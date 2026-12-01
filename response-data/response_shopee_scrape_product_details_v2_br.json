@@ -2,34 +2,33 @@
   "result": {
     "item": {
       "flag": 131072,
-      "name": "Capacete Masculino Feminino Asx City Solid Preto Fosco + Viseira",
-      "brand": "ASX Capacetes",
-      "ctime": 1742300601,
-      "image": "br-11134207-820ma-mpi9rdegiups35",
+      "name": "Kit Esponjas Mágicas Kit  –10 ou 20 unidades",
+      "brand": null,
+      "ctime": 1683642449,
+      "image": "br-11134207-820m6-mlgamdafma6d7c",
       "liked": false,
-      "price": "51900000",
-      "stock": "107377",
-      "title": "Capacete Masculino Feminino Asx City Solid Preto Fosco + Viseira",
-      "cat_id": 102187,
+      "price": "889000",
+      "stock": "200",
+      "title": "Kit Esponjas Mágicas Kit  –10 ou 20 unidades",
+      "cat_id": 100636,
       "images": [
-        "br-11134207-820ma-mpi9rdegiups35",
-        "br-11134207-820lm-mpxqnn7dtpmre5",
-        "br-11134207-820md-mpxqnn7iqpz68a",
-        "br-11134207-820l5-mpi9rdenfh8if0",
-        "br-11134207-820lb-mpi9rdegln29f3",
-        "br-11134207-820lq-mpi9rdekchkz3a",
-        "br-11134207-820l6-mpi9rdekb30j2b",
-        "br-11134207-820lf-mpi9rdeh84xs50",
-        "br-11134207-820mc-mpi9rdeh6qdcbb"
+        "br-11134207-820m6-mlgamdafma6d7c",
+        "br-11134207-7r98o-m2gto4r6kno655",
+        "br-11134207-7r98o-m2gto4r6ngt290",
+        "br-11134207-7r98o-m2gto4r6hujaf7",
+        "br-11134207-7r98o-m2gto4r6m28m3e",
+        "br-11134207-81z1k-mf2wkh355gjrb6",
+        "br-11134207-81z1k-mf2wkh3bcsuc22",
+        "br-11134207-81z1k-mf2wkh3bbe9wa8"
       ],
-      "itemid": 22798327933,
+      "itemid": 22595671675,
       "models": [
         {
-          "name": "Viseira Clear 58/M",
-          "sold": 566,
-          "price": "59900000",
-          "stock": 9554,
-          "itemid": 22798327933,
+          "name": "Kit 20 Esponjas",
+          "sold": 8,
+          "price": "1740000",
+          "stock": 100,
+          "itemid": 22595671675,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -39,16 +38,21 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 22798327933,
-          "modelid": 219172818193,
+          "item_id": 22595671675,
+          "modelid": 219611671112,
           "name_tr": null,
-          "model_id": "219172818193",
+          "model_id": "219611671112",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 9554,
+          "normal_stock": 100,
           "price_stocks": [
+            {
+              "promotion_type": 312,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -58,56 +62,17 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "59900000",
+          "price_before_discount": "3580000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "Viseira Clear e Fumê 58/M",
-          "sold": 1715,
-          "price": "51900000",
-          "stock": 749,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              8
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 189605822115,
-          "name_tr": null,
-          "model_id": "189605822115",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 749,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "51900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear 54/XS",
-          "sold": 56,
-          "price": "59900000",
-          "stock": 9942,
-          "itemid": 22798327933,
+          "name": "Kit 10 Esponjas Melamina",
+          "sold": 0,
+          "price": "1890000",
+          "stock": 0,
+          "itemid": 22595671675,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -117,16 +82,21 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 22798327933,
-          "modelid": 219172818191,
+          "item_id": 22595671675,
+          "modelid": 219611671113,
           "name_tr": null,
-          "model_id": "219172818191",
-          "has_stock": true,
-          "is_grayout": false,
+          "model_id": "219611671113",
+          "has_stock": false,
+          "is_grayout": true,
           "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9942,
+          "is_clickable": false,
+          "normal_stock": 0,
           "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -136,56 +106,17 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "59900000",
+          "price_before_discount": "3990000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "Viseira Clear e Fumê 54/XS",
-          "sold": 151,
-          "price": "51900000",
-          "stock": 9845,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              6
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 189605822120,
-          "name_tr": null,
-          "model_id": "189605822120",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9845,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "51900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear 56/S",
-          "sold": 237,
-          "price": "59900000",
-          "stock": 9837,
-          "itemid": 22798327933,
+          "name": "Kit 10 Esponjas",
+          "sold": 9,
+          "price": "889000",
+          "stock": 100,
+          "itemid": 22595671675,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -195,16 +126,21 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 22798327933,
-          "modelid": 219172818192,
+          "item_id": 22595671675,
+          "modelid": 219611671111,
           "name_tr": null,
-          "model_id": "219172818192",
+          "model_id": "219611671111",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 9837,
+          "normal_stock": 100,
           "price_stocks": [
+            {
+              "promotion_type": 312,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -214,340 +150,30 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "59900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear e Fumê 60/L",
-          "sold": 994,
-          "price": "51900000",
-          "stock": 8984,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              9
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 189605822116,
-          "name_tr": null,
-          "model_id": "189605822116",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 8984,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "51900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear 60/L",
-          "sold": 301,
-          "price": "59900000",
-          "stock": 9746,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              3
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 219172818188,
-          "name_tr": null,
-          "model_id": "219172818188",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9746,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "59900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear e Fumê 62/XL",
-          "sold": 287,
-          "price": "51900000",
-          "stock": 9705,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              10
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 189605822117,
-          "name_tr": null,
-          "model_id": "189605822117",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9705,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "51900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear 62/XL",
-          "sold": 71,
-          "price": "59900000",
-          "stock": 9922,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              4
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 219172818189,
-          "name_tr": null,
-          "model_id": "219172818189",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9922,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "59900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear e Fumê 64/XXL",
-          "sold": 161,
-          "price": "51900000",
-          "stock": 9836,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              11
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 189605822118,
-          "name_tr": null,
-          "model_id": "189605822118",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9836,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "51900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear 64/XXL",
-          "sold": 62,
-          "price": "59900000",
-          "stock": 9935,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              5
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 219172818190,
-          "name_tr": null,
-          "model_id": "219172818190",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9935,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "59900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "Viseira Clear e Fumê 56/S",
-          "sold": 660,
-          "price": "51900000",
-          "stock": 9322,
-          "itemid": 22798327933,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              7
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 22798327933,
-          "modelid": 189605822119,
-          "name_tr": null,
-          "model_id": "189605822119",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9322,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "51900000",
+          "price_before_discount": "1999000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 951936951,
+      "shopid": 997044557,
       "status": 1,
       "is_mart": false,
-      "item_id": 22798327933,
-      "shop_id": 951936951,
+      "item_id": 22595671675,
+      "shop_id": 997044557,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 4791598,
+      "brand_id": 0,
       "currency": "BRL",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 2908,
+      "cmt_count": 18,
       "coin_info": {
-        "coin_earn_items": [
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          },
-          {
-            "coin_earn": 500
-          }
-        ],
+        "coin_earn_items": [],
         "coin_earn_label": null,
         "spend_cash_unit": 1000
       },
@@ -556,43 +182,28 @@
       "item_type": 0,
       "label_ids": [
         844931064601283,
-        700065053,
-        700070055,
+        298513406,
+        1718087960,
+        1428713,
+        700065075,
+        1400065057,
         822062091122182,
         595473041,
         835343123222554,
-        1823833,
-        1400620050,
-        2203725,
-        298788369,
-        1718397968,
-        298818315,
-        1823810,
-        998291046,
         1718388139,
-        700960097,
-        647826546,
-        1428713,
-        1718087960,
-        1113741,
-        298933337,
-        647826554,
-        299253360,
-        1400065020,
-        1400070023,
-        700065061,
-        595968039
+        1718388158,
+        595968044
       ],
-      "price_max": "59900000",
-      "price_min": "51900000",
+      "price_max": "1740000",
+      "price_min": "889000",
       "attributes": [
         {
-          "id": 101638,
+          "id": 101219,
           "url": null,
-          "name": "Condição do Item",
+          "name": "Produto personalizado",
           "type": null,
-          "value": "Novo",
-          "val_id": 14703,
+          "value": "Não",
+          "val_id": 7222,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -602,342 +213,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 101663,
+          "id": 100130,
           "url": null,
-          "name": "Materiais Externos",
+          "name": "Funcionalidades",
           "type": null,
-          "value": "ABS",
-          "val_id": 14900,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101664,
-          "url": null,
-          "name": "Idade",
-          "type": null,
-          "value": "Adultos",
-          "val_id": 14899,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101665,
-          "url": null,
-          "name": "Estilo de Condução em Moto",
-          "type": null,
-          "value": "Urbano",
-          "val_id": 14876,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101666,
-          "url": null,
-          "name": "Materiais Internos",
-          "type": null,
-          "value": "EPS, Poliestireno",
-          "val_id": 14901,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101667,
-          "url": null,
-          "name": "Acabamento",
-          "type": null,
-          "value": "Fosco",
-          "val_id": 14893,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101668,
-          "url": null,
-          "name": "Normas de Segurança",
-          "type": null,
-          "value": "Certificado pelo Inmetro",
-          "val_id": 14904,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101647,
-          "url": null,
-          "name": "Cor",
-          "type": null,
-          "value": "Preto",
-          "val_id": 14896,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100612,
-          "url": null,
-          "name": "Tamanho do Capacete",
-          "type": null,
-          "value": "60, 58, 56, 62, 64",
-          "val_id": 14905,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101669,
-          "url": null,
-          "name": "Tipo de Viseira",
-          "type": null,
-          "value": "Simples",
-          "val_id": 14908,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101670,
-          "url": null,
-          "name": "Tipo de Fechamento",
-          "type": null,
-          "value": "Micrométrico",
-          "val_id": 14907,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101673,
-          "url": null,
-          "name": "Cor Principal",
-          "type": null,
-          "value": "Preto",
-          "val_id": 14897,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101645,
-          "url": null,
-          "name": "Embalagem do Envio",
-          "type": null,
-          "value": "Auto-Expedível",
-          "val_id": 14726,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100134,
-          "url": null,
-          "name": "Material",
-          "type": null,
-          "value": "ABS",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100162,
-          "url": null,
-          "name": "Estampa",
-          "type": null,
-          "value": "Monocolor",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "Tipo de Garantia",
-          "type": null,
-          "value": "Garantia de Fábrica",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100889,
-          "url": null,
-          "name": "Estilo do Capacete",
-          "type": null,
-          "value": "Urbano",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "Quantidade da embalagem",
-          "type": null,
-          "value": "1 Unidade",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101029,
-          "url": null,
-          "name": "Tamanho Do Pacote",
-          "type": null,
-          "value": "1Box",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101491,
-          "url": null,
-          "name": "Certificação de Capacete de Moto",
-          "type": null,
-          "value": "Inmetro",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101639,
-          "url": null,
-          "name": "Modelo",
-          "type": null,
-          "value": "Solid",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101640,
-          "url": null,
-          "name": "Linha",
-          "type": null,
-          "value": "City",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 102292,
-          "url": null,
-          "name": "Número de registro INMETRO",
-          "type": null,
-          "value": "006660/2023",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 102293,
-          "url": null,
-          "name": "Número da Peça (Part Number)",
-          "type": null,
-          "value": "1",
-          "val_id": 0,
+          "value": "Absorvente de �gua",
+          "val_id": 14211,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -949,21 +230,21 @@
       ],
       "categories": [
         {
-          "catid": 102187,
+          "catid": 100636,
           "no_sub": false,
-          "display_name": "Peças e Acessórios para Veículos",
+          "display_name": "Casa e Decoração",
           "is_default_subcat": false
         },
         {
-          "catid": 102260,
+          "catid": 100716,
           "no_sub": false,
-          "display_name": "Acessórios para Motocicletas",
+          "display_name": "Artigos de Cuidados com a Casa",
           "is_default_subcat": false
         },
         {
-          "catid": 102541,
+          "catid": 101206,
           "no_sub": true,
-          "display_name": "Capacetes",
+          "display_name": "Esponjas e Esfregões",
           "is_default_subcat": false
         }
       ],
@@ -972,83 +253,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "LOJA OFICIAL ASX — COMPRA DIRETO DA FÁBRICA\nNós somos a Loja Oficial ASX, canal exclusivo da marca na Shopee. Aqui você recebe nosso Produto Oficial, garantindo Segurança, Autenticidade e Qualidade em seu produto ASX.\n\nAO COMPRAR DIRETAMENTE CONOSCO, VOCÊ GARANTE\n• Produtos 100% Originais ASX\n• Compra Segura Direto do Fabricante\n• Suporte Especializado\n• Envio Rápido da Fábrica\n• Garantia Oficial de 6 meses\n• Nota Fiscal\n\nATENÇÃO\nAcompanha viseira fumê, apenas na variação \"viseira clear e fumê\"\n\nCOMO ESCOLHER O TAMANHO CORRETAMENTE\nPara a sua segurança, o capacete não pode ficar largo. O ajuste inicial deve ser firme, pois a espuma interna irá lacear e se moldar ao seu rosto com o uso. Por isso, é essencial ler toda a descrição antes da compra e seguir a medição oficial ASX. NÃO utilize como referência capacetes de outras marcas, cada fabricante possui sua própria modelagem.\n\nOs capacetes ASX possuem modelagem esportiva, ficando mais justos no início. É normal que sinta um pouco de pressão sob as bochechas ou apresentar uma leve dificuldade ao colocar nos primeiros dias. Não se preocupe! A forração vai laceando e deixando tudo mais confortável. Escolha o tamanho conforme as instruções abaixo e aguarde o período de adaptação. Em poucos usos, o encaixe fica ideal.\n\nCOMO REALIZAR A MEDIÇÃO\nCom uma fita métrica, meça a circunferência da cabeça passando pela ponta da orelha e pela sobrancelha. Compare o resultado com os tamanhos disponíveis:\n• Se a medida for um número par inteiro (ex.: 58, 60), escolha o mesmo tamanho do capacete.\n• Se for um número ímpar (ex.: 57, 59) ou uma medida quebrada (ex.: 57,2 / 58,3), selecione o próximo número par acima.\n\nCARACTERÍSTICAS DO PRODUTO\n• Casco aerodinâmico em resina termoplástica ABS\n• Pintura e verniz automotivos PPG\n• Estrutura interna canaletada em EPS com dupla densidade\n• Sistema de ventilação de fácil acionamento\n• Forro removível e hipoalergênico\n• Viseira em policarbonato de 2 mm com proteção antirrisco\n• Sistema de troca rápida da viseira\n• Cinta jugular com engate rápido micrométrico\n• Narigueira antiembaçante\n• Bavete (item indispensável na redução do vento interno)\n\nESPECIFICAÇÕES DO PRODUTO\n• Marca: ASX\n• Casco: City\n• Modelo: Solid\n• Acabamento: Fosco\n• Cor: Preto e Grafite\n• Viseira: Transparente\n• Adesivos refletivos já incluídos e instalados\n\nCONTEÚDO DA EMBALAGEM\n• 1 Capacete (acompanha Viseira Clear Instalada)\n• 1 Saqueto\n• 1 Manual do Usuário\n\nIMPORTANTE\nO capacete acompanha selo do InMetro e adesivos refletivos, já instalados. Estes itens são obrigatórios por lei e normas de segurança e não devem ser removidos.",
-      "global_sold": 5261,
+      "description": "Kit Esponjas Mágicas – Limpeza Fácil e Eficiente\n\nNeste anúncio você encontra 3 opções de kits, 10 ou 20 Esponjas Mágicas Tira Manchas :\n\n🔹 Kit Esponjas Melamina Alta Qualidade 10 unidades\n🔹 Kit Esponjas Mágicas 10 unidades\n🔹 Kit Esponjas Mágicas  20 unidades\n\nAmbas são ideais para remover manchas e sujeiras leves apenas com água, sem a necessidade de produtos químicos. São práticas, multiuso e funcionam em diversas superfícies: paredes, plástico, madeira, fórmica, inox, vinil, couro, vidro, rejuntes e azulejos.\n\n✨ Eliminam riscos de giz, marcas de mãos, manchas de copos, sujeiras de calçados, bolor em vidros e muito mais.\n\n📏 Dimensões aproximadas:\n\n• Esponja: 10 x 7 x 3 cm\n\n• Esponja 10 - 20 unidades : 10 x 6 x 2 cm\n\n⚠️ Atenção:\n\n• Sempre umedeça antes do uso e não torça a esponja.\n\n• Não utilize com produtos químicos nem em superfícies de contato com alimentos.\n\n• O desgaste é natural conforme o uso.\n\nGaranta já o kit da sua preferência e descubra a praticidade da Esponja Mágica no dia a dia!",
+      "global_sold": 54,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 56188,
+      "liked_count": 35,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "107377",
+      "normal_stock": "200",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11117089,
+          "catid": 11059983,
           "no_sub": false,
-          "display_name": "Acessórios para Veículos",
+          "display_name": "Casa e Construção",
           "is_default_subcat": false
         },
         {
-          "catid": 11117090,
+          "catid": 11060113,
           "no_sub": false,
-          "display_name": "Acessórios para Motocicletas",
+          "display_name": "Artigos de Cuidados com a Casa",
           "is_default_subcat": false
         },
         {
-          "catid": 11117627,
+          "catid": 11061742,
           "no_sub": true,
-          "display_name": "Capacetes",
+          "display_name": "Esponjas e Esfregões",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "ASX Capacetes Oficial",
-        "ctime": 1675955514,
-        "shopid": 951936951,
+        "name": "BlackHouseUtilidades",
+        "ctime": 1683374036,
+        "shopid": 997044557,
         "status": null,
-        "userid": 952051043,
+        "userid": 997212352,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "cfa0e1c87ba6b2293b18a7cb2ed463ca",
-          "username": "asxcapacetesoficial",
+          "portrait": "13defc2a04a8b849b39d23ea0e25178b",
+          "username": "blackhouseutilidades",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 1
+          "following_count": 4
         },
         "vacation": false,
-        "item_count": 138,
+        "item_count": 355,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.941074,
+        "rating_star": 4.831146,
         "rating_normal": null,
-        "response_rate": 93,
-        "response_time": 1826,
+        "response_rate": 98,
+        "response_time": 11949,
         "shop_location": null,
-        "follower_count": 18757,
+        "follower_count": 44050,
         "is_official_shop": null,
-        "last_active_time": 1796103124,
-        "is_shopee_verified": false,
+        "last_active_time": 1796125984,
+        "is_shopee_verified": true,
         "is_preferred_plus_seller": false,
-        "show_official_shop_label": true
+        "show_official_shop_label": false
       },
-      "shop_location": "São Paulo",
-      "show_discount": 0,
-      "stock_display": "107377",
+      "shop_location": "Rio de Janeiro",
+      "show_discount": 56,
+      "stock_display": "200",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -1058,41 +339,23 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 5261,
+      "historical_sold": 54,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "Tamanho do Capacete",
+          "name": "Marca",
           "type": 0,
           "images": [
-            "br-11134207-820lr-mpxqnn7psyrked",
-            "br-11134207-820lr-mpxqnn7prk74a9",
-            "br-11134207-820lw-mpxqnn7pq5mofc",
-            "br-11134207-820lq-mpxqnn7por28f0",
-            "br-11134207-820ly-mpxqnn7pnchs23",
-            "br-11134207-820l5-mpxqnn7plxxc2f",
-            "br-11134207-820li-mpxqnn7pudc0ae",
-            "br-11134207-820l8-mpxqnn7pvrwg63",
-            "br-11134207-820m2-mpxqnn7px6gw1a",
-            "br-11134207-820ma-mpxqnn7pyl1c7d",
-            "br-11134207-820ma-mpxqnn7pyl1c7d",
-            "br-11134207-820ma-mpxqnn7pyl1c7d"
+            "br-11134207-81z1k-mf2wkh3dcft249",
+            "br-11134207-81z1k-mf2wkh3ddudi09",
+            "br-11134207-81z1k-mf2wkh3df8xy63"
           ],
           "name_tr": null,
           "options": [
-            "Viseira Clear 54/XS",
-            "Viseira Clear 56/S",
-            "Viseira Clear 58/M",
-            "Viseira Clear 60/L",
-            "Viseira Clear 62/XL",
-            "Viseira Clear 64/XXL",
-            "Viseira Clear e Fumê 54/XS",
-            "Viseira Clear e Fumê 56/S",
-            "Viseira Clear e Fumê 58/M",
-            "Viseira Clear e Fumê 60/L",
-            "Viseira Clear e Fumê 62/XL",
-            "Viseira Clear e Fumê 64/XXL"
+            "Kit 10 Esponjas Melamina",
+            "Kit 10 Esponjas",
+            "Kit 20 Esponjas"
           ],
           "options_tr": null,
           "properties": null,
@@ -1100,29 +363,11 @@
           "selling_points": [
             "",
             "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            2,
             0,
             0
           ]
@@ -1130,31 +375,31 @@
       ],
       "video_info_list": [
         {
-          "vid": "br-11110105-6v6x6-mpidtwq8gxz7ce",
+          "vid": "br-11110105-6jrnl-lhj7csd0p6k728",
           "formats": [
             {
-              "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-              "defn": "V720P",
-              "path": "api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-              "width": 720,
-              "format": 1600008,
-              "height": 1280,
+              "url": "https://down-bs-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
+              "defn": "V540P",
+              "path": "api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
+              "width": 960,
+              "format": 1600323,
+              "height": 540,
               "profile": "MP4"
             }
           ],
           "version": 2,
-          "duration": 20,
-          "mms_data": "{\"vid\":\"br-11110105-6v6x6-mpidtwq8gxz7ce\",\"biz\":107,\"duration\":20107,\"create_time\":1781552170,\"update_time\":1781552178,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-6v6x6-mpidtwq8gxz7ce_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4\",\"width\":720,\"height\":1280,\"bitrate\":713751,\"abitrate\":128534,\"size\":2127738,\"fps\":25,\"duration\":20040,\"update_time\":1781552186,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":430416,\"abitrate\":32649,\"size\":1178070,\"fps\":25,\"duration\":20040,\"update_time\":1781552192,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16003091781552187.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16003091781552187.mp4\",\"width\":720,\"height\":1280,\"bitrate\":278099,\"abitrate\":128534,\"size\":1039208,\"fps\":25,\"duration\":20040,\"update_time\":1781552203,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-          "thumb_url": "br-11110105-6v6x6-mpidtwq8gxz7ce_cover",
+          "duration": 60,
+          "mms_data": "{\"vid\":\"br-11110105-6jrnl-lhj7csd0p6k728\",\"biz\":107,\"duration\":60002,\"create_time\":1685715244,\"update_time\":1719642119,\"serviceID\":2,\"cover\":\"https://down-tx-br.img.susercontent.com/br-11110105-23060-43secmcnhtrv31\",\"cover_list\":[],\"formats\":[{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"url\":\"https://down-bs-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":282107,\"abitrate\":98080,\"size\":2898341,\"fps\":25.01668,\"duration\":60155,\"update_time\":1710323533,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":282107,\"abitrate\":98080,\"size\":2898341,\"fps\":25.01668,\"duration\":60155,\"update_time\":1710323533,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+          "video_id": "8c244e135013c3fbd5afcd17e425d10d",
+          "thumb_url": "f03f368274cbb5cabbd8b8011ed319b2",
           "item_cover": null,
           "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.default.mp4",
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
             "defn": "V540P",
             "path": "",
-            "width": 540,
+            "width": 960,
             "format": 1600323,
-            "height": 960,
+            "height": 540,
             "profile": "MP4"
           },
           "is_aigc_item_cover": null
@@ -1164,7 +409,7 @@
       "bundle_deal_info": null,
       "complaint_policy": null,
       "is_free_shipping": false,
-      "is_official_shop": true,
+      "is_official_shop": false,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
@@ -1178,7 +423,7 @@
       "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": true,
+      "is_partial_fulfilled": false,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
       "max_quantity_display": null,
@@ -1187,7 +432,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "51900000",
+      "price_before_discount": "1999000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -1202,15 +447,15 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "59900000",
-      "price_min_before_discount": "51900000",
+      "price_max_before_discount": "3580000",
+      "price_min_before_discount": "1999000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -1223,46 +468,9 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 2908,
+    "cmt_count": 18,
     "coin_info": {
-      "coin_earn_items": [
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        },
-        {
-          "coin_earn": 500
-        }
-      ],
+      "coin_earn_items": [],
       "coin_earn_label": null,
       "spend_cash_unit": 1000
     },
@@ -1270,7 +478,27 @@
     "event_type": 0,
     "flash_sale": null,
     "size_guide": null,
-    "top_banner": null,
+    "top_banner": {
+      "flash_sale": {
+        "skin": {
+          "end_time": 1796180400,
+          "main_color": "#EE4D2D",
+          "secondary_color": "#FF7337"
+        },
+        "promotion_id": 531387669229573
+      },
+      "shopee_vip": null,
+      "live_stream": null,
+      "deep_discount": null,
+      "exclusive_price": null,
+      "welcome_package": null,
+      "vip_savings_banner": null,
+      "banner_display_type": null,
+      "recommended_voucher": null,
+      "membership_exclusive": null,
+      "platform_exclusive_sku": null,
+      "recommended_shop_voucher": null
+    },
     "free_return": null,
     "live_stream": null,
     "button_group": {
@@ -1284,10 +512,10 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -1297,37 +525,37 @@
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "ASX Capacetes Oficial",
-      "ctime": 1675955514,
-      "shopid": 951936951,
+      "name": "BlackHouseUtilidades",
+      "ctime": 1683374036,
+      "shopid": 997044557,
       "status": null,
-      "userid": 952051043,
+      "userid": 997212352,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "cfa0e1c87ba6b2293b18a7cb2ed463ca",
-        "username": "asxcapacetesoficial",
+        "portrait": "13defc2a04a8b849b39d23ea0e25178b",
+        "username": "blackhouseutilidades",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 1
+        "following_count": 4
       },
       "vacation": false,
-      "item_count": 138,
+      "item_count": 355,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.941074,
+      "rating_star": 4.831146,
       "rating_normal": null,
-      "response_rate": 93,
-      "response_time": 1826,
+      "response_rate": 98,
+      "response_time": 11949,
       "shop_location": null,
-      "follower_count": 18757,
+      "follower_count": 44050,
       "is_official_shop": null,
-      "last_active_time": 1796103124,
-      "is_shopee_verified": false,
+      "last_active_time": 1796125984,
+      "is_shopee_verified": true,
       "is_preferred_plus_seller": false,
-      "show_official_shop_label": true
+      "show_official_shop_label": false
     },
     "shop_vouchers": null,
     "teaser_banner": null,
@@ -1372,64 +600,53 @@
     "ongoing_banner": null,
     "product_images": {
       "video": {
-        "vid": "br-11110105-6v6x6-mpidtwq8gxz7ce",
+        "vid": "br-11110105-6jrnl-lhj7csd0p6k728",
         "formats": [
           {
-            "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-            "defn": "V720P",
-            "path": "api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-            "width": 720,
-            "format": 1600008,
-            "height": 1280,
+            "url": "https://down-bs-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
+            "defn": "V540P",
+            "path": "api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
+            "width": 960,
+            "format": 1600323,
+            "height": 540,
             "profile": "MP4"
           }
         ],
         "version": 2,
-        "duration": 20,
-        "mms_data": "{\"vid\":\"br-11110105-6v6x6-mpidtwq8gxz7ce\",\"biz\":107,\"duration\":20107,\"create_time\":1781552170,\"update_time\":1781552178,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-6v6x6-mpidtwq8gxz7ce_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4\",\"width\":720,\"height\":1280,\"bitrate\":713751,\"abitrate\":128534,\"size\":2127738,\"fps\":25,\"duration\":20040,\"update_time\":1781552186,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":430416,\"abitrate\":32649,\"size\":1178070,\"fps\":25,\"duration\":20040,\"update_time\":1781552192,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16003091781552187.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16003091781552187.mp4\",\"width\":720,\"height\":1280,\"bitrate\":278099,\"abitrate\":128534,\"size\":1039208,\"fps\":25,\"duration\":20040,\"update_time\":1781552203,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-        "thumb_url": "br-11110105-6v6x6-mpidtwq8gxz7ce_cover",
+        "duration": 60,
+        "mms_data": "{\"vid\":\"br-11110105-6jrnl-lhj7csd0p6k728\",\"biz\":107,\"duration\":60002,\"create_time\":1685715244,\"update_time\":1719642119,\"serviceID\":2,\"cover\":\"https://down-tx-br.img.susercontent.com/br-11110105-23060-43secmcnhtrv31\",\"cover_list\":[],\"formats\":[{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"url\":\"https://down-bs-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":282107,\"abitrate\":98080,\"size\":2898341,\"fps\":25.01668,\"duration\":60155,\"update_time\":1710323533,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":282107,\"abitrate\":98080,\"size\":2898341,\"fps\":25.01668,\"duration\":60155,\"update_time\":1710323533,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+        "video_id": "8c244e135013c3fbd5afcd17e425d10d",
+        "thumb_url": "f03f368274cbb5cabbd8b8011ed319b2",
         "item_cover": null,
         "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.default.mp4",
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
           "defn": "V540P",
           "path": "",
-          "width": 540,
+          "width": 960,
           "format": 1600323,
-          "height": 960,
+          "height": 540,
           "profile": "MP4"
         },
         "is_aigc_item_cover": null
       },
       "images": [
-        "br-11134207-820ma-mpi9rdegiups35",
-        "br-11134207-820lm-mpxqnn7dtpmre5",
-        "br-11134207-820md-mpxqnn7iqpz68a",
-        "br-11134207-820l5-mpi9rdenfh8if0",
-        "br-11134207-820lb-mpi9rdegln29f3",
-        "br-11134207-820lq-mpi9rdekchkz3a",
-        "br-11134207-820l6-mpi9rdekb30j2b",
-        "br-11134207-820lf-mpi9rdeh84xs50",
-        "br-11134207-820mc-mpi9rdeh6qdcbb"
+        "br-11134207-820m6-mlgamdafma6d7c",
+        "br-11134207-7r98o-m2gto4r6kno655",
+        "br-11134207-7r98o-m2gto4r6ngt290",
+        "br-11134207-7r98o-m2gto4r6hujaf7",
+        "br-11134207-7r98o-m2gto4r6m28m3e",
+        "br-11134207-81z1k-mf2wkh355gjrb6",
+        "br-11134207-81z1k-mf2wkh3bcsuc22",
+        "br-11134207-81z1k-mf2wkh3bbe9wa8"
       ],
       "models": [
         {
           "tier_index": [
             2
           ],
-          "gallery_image": "br-11134207-820lw-mpxqnn7pq5mofc",
+          "gallery_image": "br-11134207-81z1k-mf2wkh3df8xy63",
           "gallery_image_info": {
-            "image_hash": "br-11134207-820lw-mpxqnn7pq5mofc",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            8
-          ],
-          "gallery_image": "br-11134207-820m2-mpxqnn7px6gw1a",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820m2-mpxqnn7px6gw1a",
+            "image_hash": "br-11134207-81z1k-mf2wkh3df8xy63",
             "is_aigc_image": false
           }
         },
@@ -1437,19 +654,9 @@
           "tier_index": [
             0
           ],
-          "gallery_image": "br-11134207-820lr-mpxqnn7psyrked",
+          "gallery_image": "br-11134207-81z1k-mf2wkh3dcft249",
           "gallery_image_info": {
-            "image_hash": "br-11134207-820lr-mpxqnn7psyrked",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            6
-          ],
-          "gallery_image": "br-11134207-820li-mpxqnn7pudc0ae",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820li-mpxqnn7pudc0ae",
+            "image_hash": "br-11134207-81z1k-mf2wkh3dcft249",
             "is_aigc_image": false
           }
         },
@@ -1457,79 +664,9 @@
           "tier_index": [
             1
           ],
-          "gallery_image": "br-11134207-820lr-mpxqnn7prk74a9",
+          "gallery_image": "br-11134207-81z1k-mf2wkh3ddudi09",
           "gallery_image_info": {
-            "image_hash": "br-11134207-820lr-mpxqnn7prk74a9",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            9
-          ],
-          "gallery_image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ma-mpxqnn7pyl1c7d",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            3
-          ],
-          "gallery_image": "br-11134207-820lq-mpxqnn7por28f0",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820lq-mpxqnn7por28f0",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            10
-          ],
-          "gallery_image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ma-mpxqnn7pyl1c7d",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            4
-          ],
-          "gallery_image": "br-11134207-820ly-mpxqnn7pnchs23",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ly-mpxqnn7pnchs23",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            11
-          ],
-          "gallery_image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ma-mpxqnn7pyl1c7d",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            5
-          ],
-          "gallery_image": "br-11134207-820l5-mpxqnn7plxxc2f",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820l5-mpxqnn7plxxc2f",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            7
-          ],
-          "gallery_image": "br-11134207-820l8-mpxqnn7pvrwg63",
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820l8-mpxqnn7pvrwg63",
+            "image_hash": "br-11134207-81z1k-mf2wkh3ddudi09",
             "is_aigc_image": false
           }
         }
@@ -1545,33 +682,43 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": {
+            "url": "br-11134207-820m6-mlgamdafma6d7c",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": 2
+          },
+          "video": null
+        },
+        {
           "image": null,
           "video": {
-            "vid": "br-11110105-6v6x6-mpidtwq8gxz7ce",
+            "vid": "br-11110105-6jrnl-lhj7csd0p6k728",
             "formats": [
               {
-                "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-                "defn": "V720P",
-                "path": "api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-                "width": 720,
-                "format": 1600008,
-                "height": 1280,
+                "url": "https://down-bs-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
+                "defn": "V540P",
+                "path": "api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
+                "width": 960,
+                "format": 1600323,
+                "height": 540,
                 "profile": "MP4"
               }
             ],
             "version": 2,
-            "duration": 20,
-            "mms_data": "{\"vid\":\"br-11110105-6v6x6-mpidtwq8gxz7ce\",\"biz\":107,\"duration\":20107,\"create_time\":1781552170,\"update_time\":1781552178,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-6v6x6-mpidtwq8gxz7ce_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4\",\"width\":720,\"height\":1280,\"bitrate\":713751,\"abitrate\":128534,\"size\":2127738,\"fps\":25,\"duration\":20040,\"update_time\":1781552186,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":430416,\"abitrate\":32649,\"size\":1178070,\"fps\":25,\"duration\":20040,\"update_time\":1781552192,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16003091781552187.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16003091781552187.mp4\",\"width\":720,\"height\":1280,\"bitrate\":278099,\"abitrate\":128534,\"size\":1039208,\"fps\":25,\"duration\":20040,\"update_time\":1781552203,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.16000081781552176.mp4",
-            "thumb_url": "br-11110105-6v6x6-mpidtwq8gxz7ce_cover",
+            "duration": 60,
+            "mms_data": "{\"vid\":\"br-11110105-6jrnl-lhj7csd0p6k728\",\"biz\":107,\"duration\":60002,\"create_time\":1685715244,\"update_time\":1719642119,\"serviceID\":2,\"cover\":\"https://down-tx-br.img.susercontent.com/br-11110105-23060-43secmcnhtrv31\",\"cover_list\":[],\"formats\":[{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"url\":\"https://down-bs-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":282107,\"abitrate\":98080,\"size\":2898341,\"fps\":25.01668,\"duration\":60155,\"update_time\":1710323533,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":282107,\"abitrate\":98080,\"size\":2898341,\"fps\":25.01668,\"duration\":60155,\"update_time\":1710323533,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+            "video_id": "8c244e135013c3fbd5afcd17e425d10d",
+            "thumb_url": "f03f368274cbb5cabbd8b8011ed319b2",
             "item_cover": null,
             "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v6x6-mpidtwq8gxz7ce.default.mp4",
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6jrnl-lhj7csd0p6k728.default.mp4",
               "defn": "V540P",
               "path": "",
-              "width": 540,
+              "width": 960,
               "format": 1600323,
-              "height": 960,
+              "height": 540,
               "profile": "MP4"
             },
             "is_aigc_item_cover": null
@@ -1579,7 +726,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820ma-mpi9rdegiups35",
+            "url": "br-11134207-7r98o-m2gto4r6kno655",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1589,7 +736,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820lm-mpxqnn7dtpmre5",
+            "url": "br-11134207-7r98o-m2gto4r6ngt290",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1599,7 +746,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820md-mpxqnn7iqpz68a",
+            "url": "br-11134207-7r98o-m2gto4r6hujaf7",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1609,7 +756,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820l5-mpi9rdenfh8if0",
+            "url": "br-11134207-7r98o-m2gto4r6m28m3e",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1619,7 +766,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820lb-mpi9rdegln29f3",
+            "url": "br-11134207-81z1k-mf2wkh355gjrb6",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1629,7 +776,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820lq-mpi9rdekchkz3a",
+            "url": "br-11134207-81z1k-mf2wkh3bcsuc22",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1639,27 +786,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820l6-mpi9rdekb30j2b",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "br-11134207-820lf-mpi9rdeh84xs50",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "br-11134207-820mc-mpi9rdeh6qdcbb",
+            "url": "br-11134207-81z1k-mf2wkh3bbe9wa8",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1668,188 +795,58 @@
           "video": null
         }
       ],
-      "promotion_images": [],
+      "promotion_images": [
+        {
+          "type": 2,
+          "image": "br-11134207-820m6-mlgamdafma6d7c"
+        }
+      ],
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
       "first_tier_variations": [
         {
-          "name": "Viseira Clear 54/XS",
-          "image": "br-11134207-820lr-mpxqnn7psyrked",
+          "name": "Kit 10 Esponjas Melamina",
+          "image": "br-11134207-81z1k-mf2wkh3dcft249",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "br-11134207-820lr-mpxqnn7psyrked",
+          "gallery_image": "br-11134207-81z1k-mf2wkh3dcft249",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "br-11134207-820lr-mpxqnn7psyrked",
+            "image_hash": "br-11134207-81z1k-mf2wkh3dcft249",
             "is_aigc_image": false
           }
         },
         {
-          "name": "Viseira Clear 56/S",
-          "image": "br-11134207-820lr-mpxqnn7prk74a9",
+          "name": "Kit 10 Esponjas",
+          "image": "br-11134207-81z1k-mf2wkh3ddudi09",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "br-11134207-820lr-mpxqnn7prk74a9",
+          "gallery_image": "br-11134207-81z1k-mf2wkh3ddudi09",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "br-11134207-820lr-mpxqnn7prk74a9",
+            "image_hash": "br-11134207-81z1k-mf2wkh3ddudi09",
             "is_aigc_image": false
           }
         },
         {
-          "name": "Viseira Clear 58/M",
-          "image": "br-11134207-820lw-mpxqnn7pq5mofc",
+          "name": "Kit 20 Esponjas",
+          "image": "br-11134207-81z1k-mf2wkh3df8xy63",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "br-11134207-820lw-mpxqnn7pq5mofc",
+          "gallery_image": "br-11134207-81z1k-mf2wkh3df8xy63",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "br-11134207-820lw-mpxqnn7pq5mofc",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear 60/L",
-          "image": "br-11134207-820lq-mpxqnn7por28f0",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820lq-mpxqnn7por28f0",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820lq-mpxqnn7por28f0",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear 62/XL",
-          "image": "br-11134207-820ly-mpxqnn7pnchs23",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820ly-mpxqnn7pnchs23",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ly-mpxqnn7pnchs23",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear 64/XXL",
-          "image": "br-11134207-820l5-mpxqnn7plxxc2f",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820l5-mpxqnn7plxxc2f",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820l5-mpxqnn7plxxc2f",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear e Fumê 54/XS",
-          "image": "br-11134207-820li-mpxqnn7pudc0ae",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820li-mpxqnn7pudc0ae",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820li-mpxqnn7pudc0ae",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear e Fumê 56/S",
-          "image": "br-11134207-820l8-mpxqnn7pvrwg63",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820l8-mpxqnn7pvrwg63",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820l8-mpxqnn7pvrwg63",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear e Fumê 58/M",
-          "image": "br-11134207-820m2-mpxqnn7px6gw1a",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820m2-mpxqnn7px6gw1a",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820m2-mpxqnn7px6gw1a",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear e Fumê 60/L",
-          "image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ma-mpxqnn7pyl1c7d",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear e Fumê 62/XL",
-          "image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ma-mpxqnn7pyl1c7d",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Viseira Clear e Fumê 64/XXL",
-          "image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "br-11134207-820ma-mpxqnn7pyl1c7d",
+            "image_hash": "br-11134207-81z1k-mf2wkh3df8xy63",
             "is_aigc_image": false
           }
         }
@@ -1859,30 +856,21 @@
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
       "sorted_variation_image_index_list": [
-        0,
         1,
         2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
+        0
       ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 2908,
-      "global_sold": 5261,
+      "cmt_count": 18,
+      "global_sold": 54,
       "hide_rating": false,
-      "liked_count": 56188,
+      "liked_count": 35,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 5261,
+      "historical_sold": 54,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -1907,9 +895,9 @@
       }
     },
     "removed_fields": [
-      "item.add_on_deal_info",
       "product_price.price",
-      "product_price.price_before_discount"
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -1923,46 +911,28 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "47748000"
+        "single_value": "889000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "51900000"
+        "single_value": "1999000"
       }
     },
     "tier_variations": [
       {
-        "name": "Tamanho do Capacete",
+        "name": "Marca",
         "type": 0,
         "images": [
-          "br-11134207-820lr-mpxqnn7psyrked",
-          "br-11134207-820lr-mpxqnn7prk74a9",
-          "br-11134207-820lw-mpxqnn7pq5mofc",
-          "br-11134207-820lq-mpxqnn7por28f0",
-          "br-11134207-820ly-mpxqnn7pnchs23",
-          "br-11134207-820l5-mpxqnn7plxxc2f",
-          "br-11134207-820li-mpxqnn7pudc0ae",
-          "br-11134207-820l8-mpxqnn7pvrwg63",
-          "br-11134207-820m2-mpxqnn7px6gw1a",
-          "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "br-11134207-820ma-mpxqnn7pyl1c7d",
-          "br-11134207-820ma-mpxqnn7pyl1c7d"
+          "br-11134207-81z1k-mf2wkh3dcft249",
+          "br-11134207-81z1k-mf2wkh3ddudi09",
+          "br-11134207-81z1k-mf2wkh3df8xy63"
         ],
         "options": [
-          "Viseira Clear 54/XS",
-          "Viseira Clear 56/S",
-          "Viseira Clear 58/M",
-          "Viseira Clear 60/L",
-          "Viseira Clear 62/XL",
-          "Viseira Clear 64/XXL",
-          "Viseira Clear e Fumê 54/XS",
-          "Viseira Clear e Fumê 56/S",
-          "Viseira Clear e Fumê 58/M",
-          "Viseira Clear e Fumê 60/L",
-          "Viseira Clear e Fumê 62/XL",
-          "Viseira Clear e Fumê 64/XXL"
+          "Kit 10 Esponjas Melamina",
+          "Kit 10 Esponjas",
+          "Kit 20 Esponjas"
         ]
       }
     ],
@@ -2000,26 +970,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=4791598",
-          "name": "Marca",
-          "type": 1,
-          "value": "ASX Capacetes",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 4791598,
-          "full_url": "https://shopee.com.br/search?brands=4791598",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101638,
+          "id": 101219,
           "url": null,
-          "name": "Condição do Item",
+          "name": "Produto personalizado",
           "type": 5,
-          "value": "Novo",
+          "value": "Não",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2030,341 +985,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 101663,
+          "id": 100130,
           "url": null,
-          "name": "Materiais Externos",
+          "name": "Funcionalidades",
           "type": 5,
-          "value": "ABS",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101664,
-          "url": null,
-          "name": "Idade",
-          "type": 5,
-          "value": "Adultos",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101665,
-          "url": null,
-          "name": "Estilo de Condução em Moto",
-          "type": 5,
-          "value": "Urbano",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101666,
-          "url": null,
-          "name": "Materiais Internos",
-          "type": 5,
-          "value": "EPS, Poliestireno",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101667,
-          "url": null,
-          "name": "Acabamento",
-          "type": 5,
-          "value": "Fosco",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101668,
-          "url": null,
-          "name": "Normas de Segurança",
-          "type": 5,
-          "value": "Certificado pelo Inmetro",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101647,
-          "url": null,
-          "name": "Cor",
-          "type": 5,
-          "value": "Preto",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100612,
-          "url": null,
-          "name": "Tamanho do Capacete",
-          "type": 5,
-          "value": "60, 58, 56, 62, 64",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101669,
-          "url": null,
-          "name": "Tipo de Viseira",
-          "type": 5,
-          "value": "Simples",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101670,
-          "url": null,
-          "name": "Tipo de Fechamento",
-          "type": 5,
-          "value": "Micrométrico",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101673,
-          "url": null,
-          "name": "Cor Principal",
-          "type": 5,
-          "value": "Preto",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101645,
-          "url": null,
-          "name": "Embalagem do Envio",
-          "type": 5,
-          "value": "Auto-Expedível",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100134,
-          "url": null,
-          "name": "Material",
-          "type": 5,
-          "value": "ABS",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100162,
-          "url": null,
-          "name": "Estampa",
-          "type": 5,
-          "value": "Monocolor",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "Tipo de Garantia",
-          "type": 5,
-          "value": "Garantia de Fábrica",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100889,
-          "url": null,
-          "name": "Estilo do Capacete",
-          "type": 5,
-          "value": "Urbano",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "Quantidade da embalagem",
-          "type": 5,
-          "value": "1 Unidade",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101029,
-          "url": null,
-          "name": "Tamanho Do Pacote",
-          "type": 5,
-          "value": "1Box",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101491,
-          "url": null,
-          "name": "Certificação de Capacete de Moto",
-          "type": 5,
-          "value": "Inmetro",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101639,
-          "url": null,
-          "name": "Modelo",
-          "type": 5,
-          "value": "Solid",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101640,
-          "url": null,
-          "name": "Linha",
-          "type": 5,
-          "value": "City",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 102292,
-          "url": null,
-          "name": "Número de registro INMETRO",
-          "type": 5,
-          "value": "006660/2023",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 102293,
-          "url": null,
-          "name": "Número da Peça (Part Number)",
-          "type": 5,
-          "value": "1",
+          "value": "Absorvente de �gua",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2379,7 +1004,7 @@
           "url": null,
           "name": "Envio de",
           "type": 6,
-          "value": "São Paulo",
+          "value": "Rio de Janeiro",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2392,21 +1017,21 @@
       ],
       "categories": [
         {
-          "catid": 11117089,
+          "catid": 11059983,
           "no_sub": false,
-          "display_name": "Acessórios para Veículos",
+          "display_name": "Casa e Construção",
           "is_default_subcat": false
         },
         {
-          "catid": 11117090,
+          "catid": 11060113,
           "no_sub": false,
-          "display_name": "Acessórios para Motocicletas",
+          "display_name": "Artigos de Cuidados com a Casa",
           "is_default_subcat": false
         },
         {
-          "catid": 11117627,
+          "catid": 11061742,
           "no_sub": true,
-          "display_name": "Capacetes",
+          "display_name": "Esponjas e Esfregões",
           "is_default_subcat": false
         }
       ],
@@ -2421,15 +1046,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "LOJA OFICIAL ASX — COMPRA DIRETO DA FÁBRICA",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Nós somos a Loja Oficial ASX, canal exclusivo da marca na Shopee. Aqui você recebe nosso Produto Oficial, garantindo Segurança, Autenticidade e Qualidade em seu produto ASX.",
+          "text": "Kit Esponjas Mágicas – Limpeza Fácil e Eficiente",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2445,55 +1062,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "AO COMPRAR DIRETAMENTE CONOSCO, VOCÊ GARANTE",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Produtos 100% Originais ASX",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Compra Segura Direto do Fabricante",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Suporte Especializado",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Envio Rápido da Fábrica",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Garantia Oficial de 6 meses",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Nota Fiscal",
+          "text": "Neste anúncio você encontra 3 opções de kits, 10 ou 20 Esponjas Mágicas Tira Manchas :",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2509,7 +1078,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "ATENÇÃO",
+          "text": "🔹 Kit Esponjas Melamina Alta Qualidade 10 unidades",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2517,7 +1086,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Acompanha viseira fumê, apenas na variação \"viseira clear e fumê\"",
+          "text": "🔹 Kit Esponjas Mágicas 10 unidades",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2525,23 +1094,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "COMO ESCOLHER O TAMANHO CORRETAMENTE",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Para a sua segurança, o capacete não pode ficar largo. O ajuste inicial deve ser firme, pois a espuma interna irá lacear e se moldar ao seu rosto com o uso. Por isso, é essencial ler toda a descrição antes da compra e seguir a medição oficial ASX. NÃO utilize como referência capacetes de outras marcas, cada fabricante possui sua própria modelagem.",
+          "text": "🔹 Kit Esponjas Mágicas  20 unidades",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2557,7 +1110,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Os capacetes ASX possuem modelagem esportiva, ficando mais justos no início. É normal que sinta um pouco de pressão sob as bochechas ou apresentar uma leve dificuldade ao colocar nos primeiros dias. Não se preocupe! A forração vai laceando e deixando tudo mais confortável. Escolha o tamanho conforme as instruções abaixo e aguarde o período de adaptação. Em poucos usos, o encaixe fica ideal.",
+          "text": "Ambas são ideais para remover manchas e sujeiras leves apenas com água, sem a necessidade de produtos químicos. São práticas, multiuso e funcionam em diversas superfícies: paredes, plástico, madeira, fórmica, inox, vinil, couro, vidro, rejuntes e azulejos.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2573,31 +1126,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "COMO REALIZAR A MEDIÇÃO",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Com uma fita métrica, meça a circunferência da cabeça passando pela ponta da orelha e pela sobrancelha. Compare o resultado com os tamanhos disponíveis:",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Se a medida for um número par inteiro (ex.: 58, 60), escolha o mesmo tamanho do capacete.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Se for um número ímpar (ex.: 57, 59) ou uma medida quebrada (ex.: 57,2 / 58,3), selecione o próximo número par acima.",
+          "text": "✨ Eliminam riscos de giz, marcas de mãos, manchas de copos, sujeiras de calçados, bolor em vidros e muito mais.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2613,87 +1142,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "CARACTERÍSTICAS DO PRODUTO",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Casco aerodinâmico em resina termoplástica ABS",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Pintura e verniz automotivos PPG",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Estrutura interna canaletada em EPS com dupla densidade",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Sistema de ventilação de fácil acionamento",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Forro removível e hipoalergênico",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Viseira em policarbonato de 2 mm com proteção antirrisco",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Sistema de troca rápida da viseira",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Cinta jugular com engate rápido micrométrico",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Narigueira antiembaçante",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Bavete (item indispensável na redução do vento interno)",
+          "text": "📏 Dimensões aproximadas:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2709,63 +1158,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "ESPECIFICAÇÕES DO PRODUTO",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Marca: ASX",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Casco: City",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Modelo: Solid",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Acabamento: Fosco",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Cor: Preto e Grafite",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Viseira: Transparente",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Adesivos refletivos já incluídos e instalados",
+          "text": "• Esponja: 10 x 7 x 3 cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2781,31 +1174,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "CONTEÚDO DA EMBALAGEM",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• 1 Capacete (acompanha Viseira Clear Instalada)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• 1 Saqueto",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• 1 Manual do Usuário",
+          "text": "• Esponja 10 - 20 unidades : 10 x 6 x 2 cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2821,7 +1190,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "IMPORTANTE",
+          "text": "⚠️ Atenção:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2829,7 +1198,63 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "O capacete acompanha selo do InMetro e adesivos refletivos, já instalados. Estes itens são obrigatórios por lei e normas de segurança e não devem ser removidos.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "• Sempre umedeça antes do uso e não torça a esponja.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "• Não utilize com produtos químicos nem em superfícies de contato com alimentos.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "• O desgaste é natural conforme o uso.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Garanta já o kit da sua preferência e descubra a praticidade da Esponja Mágica no dia a dia!",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2852,16 +1277,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-01T05:36:50.464382+00:00",
-  "created_at": "2026-12-01T05:36:19",
-  "request_id": "d716b632-dadd-4893-a350-c4ece3fb6839",
-  "updated_at": "2026-12-01T05:36:26",
+  "timestamp": "2026-12-01T11:59:07.944651+00:00",
+  "created_at": "2026-12-01T11:58:30",
+  "request_id": "39f25ca7-93f8-4f49-b5fe-e703c33266e8",
+  "updated_at": "2026-12-01T11:58:37",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.com.br/product/951936951/22798327933",
+    "url": "https://shopee.com.br/product/997044557/22595671675",
     "is_batch_scraping_shopee": true
   }
 }
