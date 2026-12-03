@@ -1,30 +1,32 @@
 {
   "result": {
     "item": {
-      "flag": 196608,
-      "name": "Combo 3 Pcs Bella Park - Mama & Bebe Body Mist 100ml",
-      "brand": null,
-      "ctime": 1790740435,
-      "image": "my-11134207-820ld-mtooabieajno83",
+      "flag": 196610,
+      "name": "HARROWS Dart - STEEL TIP - SUPERGRIP 21G - 25G",
+      "brand": "Harrows",
+      "ctime": 1546348605,
+      "image": "sg-11134201-22110-6bi8h1v3cbkv97",
       "liked": false,
-      "price": "4590000",
-      "stock": "100",
-      "title": "Combo 3 Pcs Bella Park - Mama & Bebe Body Mist 100ml",
-      "cat_id": 100632,
+      "price": "29900000",
+      "stock": "8",
+      "title": "HARROWS Dart - STEEL TIP - SUPERGRIP 21G - 25G",
+      "cat_id": 100637,
       "images": [
-        "my-11134207-820ld-mtooabieajno83",
-        "my-11134207-820l8-mtooags8amfc9c",
-        "my-11134207-820l8-mtoobywuvytme9",
-        "my-11134207-820lh-mtooauwfdnnk74"
+        "sg-11134201-22110-6bi8h1v3cbkv97",
+        "360a1a59130e254add2f3f39cccfba56",
+        "0d576eea7f117127b7fea4fe21b79fb1",
+        "fb4790bf2383961c59bda7249dfa64ac",
+        "sg-11134201-22110-y0icyzv3cbkvf0",
+        "sg-11134201-22110-tu584yv3cbkv21"
       ],
-      "itemid": 51468597139,
+      "itemid": 1799161655,
       "models": [
         {
-          "name": "",
-          "sold": 1,
-          "price": "4590000",
-          "stock": 100,
-          "itemid": 51468597139,
+          "name": "21G",
+          "sold": 3,
+          "price": "29900000",
+          "stock": 0,
+          "itemid": 1799161655,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -34,15 +36,15 @@
             "is_pre_order": false,
             "estimated_days": 1
           },
-          "item_id": 51468597139,
-          "modelid": 371561352322,
+          "item_id": 1799161655,
+          "modelid": 3037763436,
           "name_tr": null,
-          "model_id": "371561352322",
-          "has_stock": true,
-          "is_grayout": false,
+          "model_id": "3037763436",
+          "has_stock": false,
+          "is_grayout": true,
           "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 100,
+          "is_clickable": false,
+          "normal_stock": 0,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -53,31 +55,199 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "4590000",
+          "price_before_discount": "29900000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "22G",
+          "sold": 5,
+          "price": "29900000",
+          "stock": 2,
+          "itemid": 1799161655,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 1799161655,
+          "modelid": 3037763437,
+          "name_tr": null,
+          "model_id": "3037763437",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 2,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29900000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "23G",
+          "sold": 3,
+          "price": "29900000",
+          "stock": 2,
+          "itemid": 1799161655,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 1799161655,
+          "modelid": 3037763438,
+          "name_tr": null,
+          "model_id": "3037763438",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 2,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29900000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "24G",
+          "sold": 5,
+          "price": "29900000",
+          "stock": 2,
+          "itemid": 1799161655,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 1799161655,
+          "modelid": 3037763439,
+          "name_tr": null,
+          "model_id": "3037763439",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 2,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29900000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "25G",
+          "sold": 0,
+          "price": "29900000",
+          "stock": 2,
+          "itemid": 1799161655,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 1799161655,
+          "modelid": 3037763440,
+          "name_tr": null,
+          "model_id": "3037763440",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 2,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29900000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 928667288,
+      "shopid": 99451794,
       "status": 1,
       "is_mart": false,
-      "item_id": 51468597139,
-      "shop_id": 928667288,
+      "item_id": 1799161655,
+      "shop_id": 99451794,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 0,
+      "brand_id": 1004915,
       "cod_flag": null,
       "currency": "MYR",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 0,
+      "cmt_count": 11,
       "coin_info": {
         "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
           {
             "coin_earn": 0
           }
@@ -89,55 +259,61 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1000114,
         1000084,
-        299098311,
-        1006343,
-        1428713,
-        1718087960,
-        844931086908638,
+        1143716,
+        700190083,
+        837903335771681,
         844931064601283,
-        1118580,
+        844931086908638,
+        1006343,
         700025130,
-        1068774,
-        1400025189,
-        700695014,
-        1073699,
-        1118579,
+        1115141,
+        1400025181,
         822059822081036,
+        827294065223694,
+        1118580,
         827294065221646,
-        2298656,
-        298803373,
-        700815066,
         1119699,
+        298668348,
+        298648628,
+        1718087960,
+        1428713,
+        1000114,
+        298668347,
+        832287094416386,
+        700695014,
+        1118579,
+        1073699,
+        298803373,
         1004885,
-        701120050,
-        1400850189,
-        1718387998,
-        1400845300,
-        1400835184,
+        2108630,
+        1798633,
+        1803634,
+        700815066,
+        299043410,
+        2298656,
         998031039
       ],
-      "price_max": "4590000",
-      "price_min": "4590000",
+      "price_max": "29900000",
+      "price_min": "29900000",
       "attributes": null,
       "categories": [
         {
-          "catid": 100632,
+          "catid": 100637,
           "no_sub": false,
-          "display_name": "Mom & Baby",
+          "display_name": "Sports & Outdoors",
           "is_default_subcat": false
         },
         {
-          "catid": 100678,
+          "catid": 100725,
           "no_sub": false,
-          "display_name": "Bath & Body Care",
+          "display_name": "Sports & Outdoor Recreation Equipments",
           "is_default_subcat": false
         },
         {
-          "catid": 100973,
+          "catid": 101296,
           "no_sub": true,
-          "display_name": "Baby Colognes & Fragrances",
+          "display_name": "Darts",
           "is_default_subcat": false
         }
       ],
@@ -146,41 +322,41 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "BELLA PARK MAMA & BEBE BODY MIST  (100ml)\n\nWangian lembut untuk momen manis Mama & Si Manja.\nBella Park Mama & Bebe Body Mist hadir dengan haruman yang lembut, ringan dan menyenangkan untuk kegunaan harian. Direka dengan karakter wangian yang soft dan comforting, sesuai digunakan apabila anda mahukan haruman yang tidak terlalu kuat tetapi tetap memberikan rasa segar dan wangi.\n\n3 Pilihan Wangian\nMILKY\n- Haruman manis, ceria dan lembut yang memberikan aura playful serta menyenangkan. Sesuai untuk yang sukakan bau sweet dan comforting.\nBLOSSOM\n- Haruman floral yang segar, feminin dan lembut, memberikan sensasi seperti bunga yang sedang berkembang. Pilihan yang sesuai untuk bau fresh, clean dan elegant.\nPOWDER\n- Haruman powdery yang lembut, bersih dan menenangkan. Memberikan karakter bau yang cozy dan comforting dengan sentuhan baby-powder inspired.",
-      "global_sold": 1,
+      "description": "Description for Harrows Dart Super Grip 90% Tungsten B621, 23 Grms - Silver | 12050066-657\n \n\nHarrows Supergrip 90% Tungsten Steel Tip Darts Made from 90% tungsten these Harrows Supergrip darts are designed for advanced players that require a more severe grip for consistent release. They are complete with robust flights and pro player shafts.\n\nHarrows super grip Darts. 90% tungsten Includes Supergrip stems, flights and hard case\n\nManufactured using the finest 90% tungsten.\nFront tapered barrel design.\nA unique combination of deep single and dual rings along the length of the barrel, resulting in the world renowned ‘Supergrip’ grip.\nFinished with a durable black coating, then re-cut to leave a stunning two-tone finish.\n\nWeight 22G/23G/24G\n\nDiameter 6.8MM/6.9MM/7.4MM\n\nLength 50MM/50MM/50MM",
+      "global_sold": 16,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 25,
+      "liked_count": 46,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "100",
+      "normal_stock": "8",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11000345,
+          "catid": 11001273,
           "no_sub": false,
-          "display_name": "Baby & Toys",
+          "display_name": "Sports & Outdoor",
           "is_default_subcat": false
         },
         {
-          "catid": 11000385,
+          "catid": 11001377,
           "no_sub": false,
-          "display_name": "Bath & Toiletries",
+          "display_name": "Others",
           "is_default_subcat": false
         },
         {
-          "catid": 11000394,
+          "catid": 11001833,
           "no_sub": true,
           "display_name": "Others",
           "is_default_subcat": false
@@ -188,41 +364,46 @@
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "BELLA PARK HQ",
-        "ctime": 1672279181,
-        "shopid": 928667288,
+        "name": "Yummi Dart Home",
+        "ctime": 1540744861,
+        "shopid": 99451794,
         "status": null,
-        "userid": 928753951,
+        "userid": 99453272,
         "account": {
-          "fbid": "",
+          "fbid": "10156242650580797",
           "status": 1,
-          "portrait": "6aaab3218dbf065c88294800ce3f3e17",
-          "username": "bellaparkhq",
+          "portrait": "my-11134216-7rasf-m5c9dmtjw503e6",
+          "username": "cheapdart",
           "is_seller": true,
+          "hide_likes": 0,
           "email_verified": true,
           "phone_verified": true,
-          "total_avg_star": 0,
-          "following_count": 3
+          "total_avg_star": 5,
+          "following_count": 3035,
+          "feed_account_info": {
+            "is_kol": false,
+            "can_post_feed": true
+          }
         },
         "vacation": false,
-        "item_count": 28,
+        "item_count": 2189,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.93745,
+        "rating_star": 4.932391,
         "rating_normal": null,
-        "response_rate": 64,
-        "response_time": 19907,
+        "response_rate": 95,
+        "response_time": 1633,
         "shop_location": null,
-        "follower_count": 15299,
-        "is_official_shop": true,
-        "last_active_time": 1796240655,
-        "is_shopee_verified": false,
+        "follower_count": 6798,
+        "is_official_shop": false,
+        "last_active_time": 1796274971,
+        "is_shopee_verified": true,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "Kelantan",
+      "shop_location": "Selangor",
       "show_discount": 0,
-      "stock_display": "100",
+      "stock_display": "8",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 1,
@@ -232,26 +413,38 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 1,
+      "historical_sold": 16,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "WEIGHT",
           "type": 0,
-          "images": null,
+          "images": [
+            "sg-11134201-22110-2d3trex45akv0a",
+            "sg-11134201-22110-aqu5pzz45akv32",
+            "sg-11134201-22110-69ovxi645akve3",
+            "sg-11134201-22110-n9lowha55akv9a",
+            "sg-11134201-22110-pctwq2c55akv39"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "21G",
+            "22G",
+            "23G",
+            "24G",
+            "25G"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": [
-            ""
-          ],
+          "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
+            2,
+            0,
+            0,
+            0,
             0
           ]
         }
@@ -260,14 +453,14 @@
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
-      "is_free_shipping": false,
-      "is_official_shop": true,
+      "is_free_shipping": true,
+      "is_official_shop": false,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 1,
+      "min_purchase_limit": 0,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -284,108 +477,8 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "4590000",
-      "rich_text_description": {
-        "paragraph_list": [
-          {
-            "text": "BELLA PARK MAMA & BEBE BODY MIST  (100ml)",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Wangian lembut untuk momen manis Mama & Si Manja.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Bella Park Mama & Bebe Body Mist hadir dengan haruman yang lembut, ringan dan menyenangkan untuk kegunaan harian. Direka dengan karakter wangian yang soft dan comforting, sesuai digunakan apabila anda mahukan haruman yang tidak terlalu kuat tetapi tetap memberikan rasa segar dan wangi.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "3 Pilihan Wangian",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "MILKY",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "- Haruman manis, ceria dan lembut yang memberikan aura playful serta menyenangkan. Sesuai untuk yang sukakan bau sweet dan comforting.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "BLOSSOM",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "- Haruman floral yang segar, feminin dan lembut, memberikan sensasi seperti bunga yang sedang berkembang. Pilihan yang sesuai untuk bau fresh, clean dan elegant.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "POWDER",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "- Haruman powdery yang lembut, bersih dan menenangkan. Memberikan karakter bau yang cozy dan comforting dengan sentuhan baby-powder inspired.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          }
-        ],
-        "source_language": null
-      },
+      "price_before_discount": "29900000",
+      "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
       "is_live_streaming_price": null,
@@ -399,15 +492,15 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "4590000",
-      "price_min_before_discount": "4590000",
+      "price_max_before_discount": "29900000",
+      "price_min_before_discount": "29900000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -420,9 +513,21 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 0,
+    "cmt_count": 11,
     "coin_info": {
       "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
         {
           "coin_earn": 0
         }
@@ -450,10 +555,10 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -468,35 +573,40 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "BELLA PARK HQ",
-      "ctime": 1672279181,
-      "shopid": 928667288,
+      "name": "Yummi Dart Home",
+      "ctime": 1540744861,
+      "shopid": 99451794,
       "status": null,
-      "userid": 928753951,
+      "userid": 99453272,
       "account": {
-        "fbid": "",
+        "fbid": "10156242650580797",
         "status": 1,
-        "portrait": "6aaab3218dbf065c88294800ce3f3e17",
-        "username": "bellaparkhq",
+        "portrait": "my-11134216-7rasf-m5c9dmtjw503e6",
+        "username": "cheapdart",
         "is_seller": true,
+        "hide_likes": 0,
         "email_verified": true,
         "phone_verified": true,
-        "total_avg_star": 0,
-        "following_count": 3
+        "total_avg_star": 5,
+        "following_count": 3035,
+        "feed_account_info": {
+          "is_kol": false,
+          "can_post_feed": true
+        }
       },
       "vacation": false,
-      "item_count": 28,
+      "item_count": 2189,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.93745,
+      "rating_star": 4.932391,
       "rating_normal": null,
-      "response_rate": 64,
-      "response_time": 19907,
+      "response_rate": 95,
+      "response_time": 1633,
       "shop_location": null,
-      "follower_count": 15299,
-      "is_official_shop": true,
-      "last_active_time": 1796240655,
-      "is_shopee_verified": false,
+      "follower_count": 6798,
+      "is_official_shop": false,
+      "last_active_time": 1796274971,
+      "is_shopee_verified": true,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
@@ -544,12 +654,65 @@
     "product_images": {
       "video": null,
       "images": [
-        "my-11134207-820ld-mtooabieajno83",
-        "my-11134207-820l8-mtooags8amfc9c",
-        "my-11134207-820l8-mtoobywuvytme9",
-        "my-11134207-820lh-mtooauwfdnnk74"
+        "sg-11134201-22110-6bi8h1v3cbkv97",
+        "360a1a59130e254add2f3f39cccfba56",
+        "0d576eea7f117127b7fea4fe21b79fb1",
+        "fb4790bf2383961c59bda7249dfa64ac",
+        "sg-11134201-22110-y0icyzv3cbkvf0",
+        "sg-11134201-22110-tu584yv3cbkv21"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "sg-11134201-22110-2d3trex45akv0a",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-2d3trex45akv0a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "sg-11134201-22110-aqu5pzz45akv32",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-aqu5pzz45akv32",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "sg-11134201-22110-69ovxi645akve3",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-69ovxi645akve3",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "sg-11134201-22110-n9lowha55akv9a",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-n9lowha55akv9a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4
+          ],
+          "gallery_image": "sg-11134201-22110-pctwq2c55akv39",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-pctwq2c55akv39",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
         "image": "my-11134258-820ld-mvqy9xurbytd54",
@@ -568,7 +731,7 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "my-11134207-820ld-mtooabieajno83",
+            "url": "sg-11134201-22110-6bi8h1v3cbkv97",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -578,7 +741,7 @@
         },
         {
           "image": {
-            "url": "my-11134207-820l8-mtooags8amfc9c",
+            "url": "360a1a59130e254add2f3f39cccfba56",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -588,7 +751,7 @@
         },
         {
           "image": {
-            "url": "my-11134207-820l8-mtoobywuvytme9",
+            "url": "0d576eea7f117127b7fea4fe21b79fb1",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -598,7 +761,27 @@
         },
         {
           "image": {
-            "url": "my-11134207-820lh-mtooauwfdnnk74",
+            "url": "fb4790bf2383961c59bda7249dfa64ac",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-22110-y0icyzv3cbkvf0",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-22110-tu584yv3cbkv21",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -611,23 +794,105 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "21G",
+          "image": "sg-11134201-22110-2d3trex45akv0a",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-22110-2d3trex45akv0a",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-2d3trex45akv0a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "22G",
+          "image": "sg-11134201-22110-aqu5pzz45akv32",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-22110-aqu5pzz45akv32",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-aqu5pzz45akv32",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "23G",
+          "image": "sg-11134201-22110-69ovxi645akve3",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-22110-69ovxi645akve3",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-69ovxi645akve3",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "24G",
+          "image": "sg-11134201-22110-n9lowha55akv9a",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-22110-n9lowha55akv9a",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-n9lowha55akv9a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "25G",
+          "image": "sg-11134201-22110-pctwq2c55akv39",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-22110-pctwq2c55akv39",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-22110-pctwq2c55akv39",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 0,
-      "global_sold": 1,
+      "cmt_count": 11,
+      "global_sold": 16,
       "hide_rating": false,
-      "liked_count": 25,
+      "liked_count": 46,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 1,
+      "historical_sold": 16,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -659,10 +924,10 @@
     "service_drawer": {
       "services": [
         {
-          "id": 41,
-          "icon": "tw-11134258-7rase-m16woi3dw0ive9",
+          "id": 33,
+          "icon": "tw-11134258-7rasj-m16woho4ibx4c6",
           "type": null,
-          "title": "15 Days Free Returns",
+          "title": "15-Day Free Returns",
           "insurance": null,
           "description": "Request for a free return within 15 days and get a full refund*. Applicable to selected items. Electronic Category products must remain SEALED (i.e., the seal is not broken, been tampered with, or altered). Exclusion Applied. View T&C here.",
           "free_return": null,
@@ -671,51 +936,27 @@
           "insurance_drawer": null
         },
         {
-          "id": 43,
-          "icon": "tw-11134258-7rash-m16woi8xmhlz70",
-          "type": null,
-          "title": "100% Authentic",
-          "insurance": null,
-          "description": "Shopee assures that all Shopee Mall products are 100% authentic. If you receive non-authentic product from one of our authorized Shopee Mall sellers, Shopee will reimburse up to 8x the amount you paid for the product. Shop with confidence with our 100% Authenticity Guarantee.",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://help.shopee.com.my/portal/4/article/78852-%5BShopee-Mall-Return%5D-I-received-a-fake-item-from-a-Shopee-Mall-seller%2C-how-do-I-claim-my-8x-money-back?previousPage=search%20results%20page",
-          "insurance_drawer": null
-        },
-        {
-          "id": 44,
-          "icon": "tw-11134258-7rasa-m16woi7to3iw58",
-          "type": null,
-          "title": "Free Shipping",
-          "insurance": null,
-          "description": "Enjoy Free Shipping with a minimum spend for products purchased from Shopee Mall with our Free Shipping vouchers.",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://shopee.com.my/m/free-shipping-deals",
-          "insurance_drawer": null
-        },
-        {
-          "id": 46,
-          "icon": "tw-11134258-7rasf-m16woi29w7vcd0",
+          "id": 36,
+          "icon": "tw-11134258-7rasc-m16wohqmdacn1e",
           "type": null,
           "title": "Cash on Delivery",
           "insurance": null,
-          "description": "1. Shopee offers Cash On Delivery (COD) in Malaysia for Doorstep Delivery or orders under RM500.  2. You order will be assigned to Shopee Supported Logistics partners for delivery.  3. Pay cash to the courier upon parcel delivery.  4. Do note that the amount payable will be rounded to the nearest 5 cents.  5. A reminder to beware of fraudulent behaviors, you do not need to make any payments directly to seller for Cash On Delivery orders.",
+          "description": "1. Shopee offers Cash On Delivery (COD) in Malaysia for Doorstep Delivery or orders under RM500.  2. You order will be assigned to Shopee Supported Logistics partners for delivery.  3. Pay cash to the courier upon parcel delivery.  4. Do note that the amount payable will be rounded to the nearest 5 cents.  5. A reminder to beware of fraudulent behaviors, you do not need to make any payments directly to seller for Cash On Delivery orders.",
           "free_return": null,
           "product_type": 0,
           "redirection_url": "",
           "insurance_drawer": null
         },
         {
-          "id": 48,
-          "icon": "my-11134258-820lb-mh61x5t76az2a0",
+          "id": 39,
+          "icon": "my-11134258-820le-mh61vqjnxp1p06",
           "type": null,
-          "title": "Allergy Care",
+          "title": "Product Care",
           "insurance": null,
-          "description": "Protect yourself against allergies and side-effects. Exclusively available for Malaysian customers.",
+          "description": "Protect your purchase with complimentary product protection against damage, fire, flood and theft, plus enjoy services such as home improvement, recycle services, and childcare services as part of the Service. Exclusively available for Malaysian customers.",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://protection.shopee.com.my/ec/ec-pdp.html?from=pdp&locale=EN&product_id=1753020014929152041",
+          "redirection_url": "https://protection.shopee.com.my/ec/ec-pdp.html?from=pdp&locale=EN&product_id=1469261722131235072",
           "insurance_drawer": {}
         }
       ]
@@ -728,21 +969,32 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "3901000"
+        "single_value": "17780000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "4590000"
+        "single_value": "29900000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "WEIGHT",
         "type": 0,
+        "images": [
+          "sg-11134201-22110-2d3trex45akv0a",
+          "sg-11134201-22110-aqu5pzz45akv32",
+          "sg-11134201-22110-69ovxi645akve3",
+          "sg-11134201-22110-n9lowha55akv9a",
+          "sg-11134201-22110-pctwq2c55akv39"
+        ],
         "options": [
-          ""
+          "21G",
+          "22G",
+          "23G",
+          "24G",
+          "25G"
         ]
       }
     ],
@@ -763,28 +1015,18 @@
     "service_entrance": {
       "services": [
         {
-          "id": 41,
-          "text": "15 Days Free Returns",
+          "id": 33,
+          "text": "15-Day Free Returns",
           "type": null
         },
         {
-          "id": 43,
-          "text": "100% Authentic",
-          "type": null
-        },
-        {
-          "id": 44,
-          "text": "Free Shipping",
-          "type": null
-        },
-        {
-          "id": 46,
+          "id": 36,
           "text": "Cash on Delivery",
           "type": null
         },
         {
-          "id": 48,
-          "text": "Allergy Care",
+          "id": 39,
+          "text": "Product Care",
           "type": null
         }
       ]
@@ -807,10 +1049,25 @@
       "attrs": [
         {
           "id": null,
+          "url": "/search?brands=1004915",
+          "name": "Brand",
+          "type": 1,
+          "value": "Harrows",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": 1004915,
+          "full_url": "https://shopee.com.my/search?brands=1004915",
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": null,
           "url": null,
           "name": "Ships From",
           "type": 6,
-          "value": "Kelantan",
+          "value": "Selangor",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -823,19 +1080,19 @@
       ],
       "categories": [
         {
-          "catid": 11000345,
+          "catid": 11001273,
           "no_sub": false,
-          "display_name": "Baby & Toys",
+          "display_name": "Sports & Outdoor",
           "is_default_subcat": false
         },
         {
-          "catid": 11000385,
+          "catid": 11001377,
           "no_sub": false,
-          "display_name": "Bath & Toiletries",
+          "display_name": "Others",
           "is_default_subcat": false
         },
         {
-          "catid": 11000394,
+          "catid": 11001833,
           "no_sub": true,
           "display_name": "Others",
           "is_default_subcat": false
@@ -852,7 +1109,15 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "BELLA PARK MAMA & BEBE BODY MIST  (100ml)",
+          "text": "Description for Harrows Dart Super Grip 90% Tungsten B621, 23 Grms - Silver | 12050066-657",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -868,15 +1133,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Wangian lembut untuk momen manis Mama & Si Manja.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Bella Park Mama & Bebe Body Mist hadir dengan haruman yang lembut, ringan dan menyenangkan untuk kegunaan harian. Direka dengan karakter wangian yang soft dan comforting, sesuai digunakan apabila anda mahukan haruman yang tidak terlalu kuat tetapi tetap memberikan rasa segar dan wangi.",
+          "text": "Harrows Supergrip 90% Tungsten Steel Tip Darts Made from 90% tungsten these Harrows Supergrip darts are designed for advanced players that require a more severe grip for consistent release. They are complete with robust flights and pro player shafts.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -892,7 +1149,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "3 Pilihan Wangian",
+          "text": "Harrows super grip Darts. 90% tungsten Includes Supergrip stems, flights and hard case",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -900,7 +1157,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "MILKY",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Manufactured using the finest 90% tungsten.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -908,7 +1173,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- Haruman manis, ceria dan lembut yang memberikan aura playful serta menyenangkan. Sesuai untuk yang sukakan bau sweet dan comforting.",
+          "text": "Front tapered barrel design.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -916,7 +1181,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "BLOSSOM",
+          "text": "A unique combination of deep single and dual rings along the length of the barrel, resulting in the world renowned ‘Supergrip’ grip.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -924,7 +1189,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- Haruman floral yang segar, feminin dan lembut, memberikan sensasi seperti bunga yang sedang berkembang. Pilihan yang sesuai untuk bau fresh, clean dan elegant.",
+          "text": "Finished with a durable black coating, then re-cut to leave a stunning two-tone finish.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -932,7 +1197,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "POWDER",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Weight 22G/23G/24G",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -940,7 +1213,31 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- Haruman powdery yang lembut, bersih dan menenangkan. Memberikan karakter bau yang cozy dan comforting dengan sentuhan baby-powder inspired.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Diameter 6.8MM/6.9MM/7.4MM",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Length 50MM/50MM/50MM",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -948,7 +1245,7 @@
           "empty_paragraph_count": null
         }
       ],
-      "source_language": "ms"
+      "source_language": "en"
     },
     "size_recommendation": null,
     "membership_exclusive": null,
@@ -963,16 +1260,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-02T22:01:31.174376+00:00",
-  "created_at": "2026-12-02T22:00:59",
-  "request_id": "7c3c0e2f-52b4-4f6c-bf2f-3c4406a51c9e",
-  "updated_at": "2026-12-02T22:01:02",
+  "timestamp": "2026-12-03T05:30:03.354577+00:00",
+  "created_at": "2026-12-03T05:29:31",
+  "request_id": "c2810fa0-47d5-4b4d-b0b8-3abcd23cffed",
+  "updated_at": "2026-12-03T05:29:36",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 3.0,
+  "elapsed_time": 5.0,
   "request_data": {
-    "url": "https://shopee.com.my/product/928667288/51468597139",
+    "url": "https://shopee.com.my/product/99451794/1799161655",
     "is_batch_scraping_shopee": true
   }
 }
