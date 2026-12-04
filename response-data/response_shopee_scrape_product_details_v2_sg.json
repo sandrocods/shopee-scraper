@@ -1,49 +1,59 @@
 {
   "result": {
     "item": {
-      "flag": 196608,
-      "name": "Polar Bear Sitting White Tissue Box",
+      "flag": 131072,
+      "name": "【SG】30PCS Disposable Baby Oral Infant Mouth Cleaner Toothbrush Swab Wipes Tongue Soft Gauze Newborn",
       "brand": null,
-      "ctime": 1683205420,
-      "image": "sg-11134207-7qvdh-lh4cd41m49ga01",
+      "ctime": 1731225165,
+      "image": "sg-11134207-821ek-mgniauw3o9ak9c",
       "liked": false,
-      "price": "2888000",
-      "stock": "2",
-      "title": "Polar Bear Sitting White Tissue Box",
-      "cat_id": 100636,
+      "price": "196000",
+      "stock": "169",
+      "title": "【SG】30PCS Disposable Baby Oral Infant Mouth Cleaner Toothbrush Swab Wipes Tongue Soft Gauze Newborn",
+      "cat_id": 100632,
       "images": [
-        "sg-11134207-7qvdh-lh4cd41m49ga01",
-        "sg-11134207-7qves-lh4cd41m5o0q7e",
-        "sg-11134207-7qve5-lh4cd41m72l646",
-        "sg-11134207-7qveo-lh4cd41m8h5m20"
+        "sg-11134207-821ek-mgniauw3o9ak9c",
+        "sg-11134207-7repw-m2ezwkg1ji68f3",
+        "sg-11134207-7reoo-m2ezwmwtuqvp8c",
+        "sg-11134207-7repc-m2ezwotx1np7cf",
+        "sg-11134207-7reo1-m2ezwrngyg0z7c",
+        "sg-11134207-7renk-m2ezwttzrj5of5",
+        "sg-11134207-7rep8-m2ezwvyanvugdb",
+        "sg-11134207-7req2-m2ezwxy5qptv3c",
+        "sg-11134207-7renk-m2ezx1gekk7q0c"
       ],
-      "itemid": 23066951375,
+      "itemid": 29067147143,
       "models": [
         {
-          "name": "",
-          "sold": 0,
-          "price": "2888000",
-          "stock": 2,
-          "itemid": 23066951375,
+          "name": "Bunny Pink",
+          "sold": 31,
+          "price": "205000",
+          "stock": 5,
+          "itemid": 29067147143,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              3
             ],
             "is_pre_order": false,
             "estimated_days": 1
           },
-          "item_id": 23066951375,
-          "modelid": 231628674095,
+          "item_id": 29067147143,
+          "modelid": 147653892822,
           "name_tr": null,
-          "model_id": "231628674095",
+          "model_id": "147653892822",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 2,
+          "normal_stock": 5,
           "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -53,17 +63,149 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "2888000",
+          "price_before_discount": "400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "1 Box of 30 Sticks",
+          "sold": 3232,
+          "price": "302000",
+          "stock": 154,
+          "itemid": 29067147143,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 29067147143,
+          "modelid": 166790879618,
+          "name_tr": null,
+          "model_id": "166790879618",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 154,
+          "price_stocks": [
+            {
+              "promotion_type": 201,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "Bunny Yellow",
+          "sold": 29,
+          "price": "196000",
+          "stock": 5,
+          "itemid": 29067147143,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 29067147143,
+          "modelid": 147653892820,
+          "name_tr": null,
+          "model_id": "147653892820",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 5,
+          "price_stocks": [
+            {
+              "promotion_type": 201,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "Bunny Blue",
+          "sold": 31,
+          "price": "205000",
+          "stock": 5,
+          "itemid": 29067147143,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 29067147143,
+          "modelid": 147653892821,
+          "name_tr": null,
+          "model_id": "147653892821",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 5,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "400000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 989276855,
+      "shopid": 996934294,
       "status": 1,
       "is_mart": false,
-      "item_id": 23066951375,
-      "shop_id": 989276855,
+      "item_id": 29067147143,
+      "shop_id": 996934294,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
@@ -74,9 +216,18 @@
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 0,
+      "cmt_count": 211,
       "coin_info": {
         "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
           {
             "coin_earn": 0
           }
@@ -88,44 +239,68 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        844931064601283,
-        844931086908638,
-        1119699,
-        837903335771681,
+        22,
         1007622,
-        1718087960,
-        1428713,
+        844931064601283,
         822059734999051,
         840681033054223,
         843079680351338,
         700445044,
+        1918630,
+        1718087960,
+        1428713,
+        834230344633359,
         1688617,
         298788312,
         998031006,
-        298933384,
+        1119699,
         2208609,
-        2318721
+        298983403,
+        2213585,
+        1993633,
+        2018639,
+        700630038,
+        998056049,
+        2318721,
+        1718252942,
+        2243657
       ],
-      "price_max": "2888000",
-      "price_min": "2888000",
-      "attributes": null,
+      "price_max": "302000",
+      "price_min": "196000",
+      "attributes": [
+        {
+          "id": 100016,
+          "url": null,
+          "name": "Pack Type",
+          "type": null,
+          "value": "Value Size",
+          "val_id": 381,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        }
+      ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100632,
           "no_sub": false,
-          "display_name": "Home & Living",
+          "display_name": "Mom & Baby",
           "is_default_subcat": false
         },
         {
-          "catid": 100721,
+          "catid": 100682,
           "no_sub": false,
-          "display_name": "Home Organizers",
+          "display_name": "Baby Healthcare",
           "is_default_subcat": false
         },
         {
-          "catid": 101261,
+          "catid": 100998,
           "no_sub": true,
-          "display_name": "Tissue Holders",
+          "display_name": "Baby Oral Care",
           "is_default_subcat": false
         }
       ],
@@ -134,84 +309,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "",
-      "global_sold": 0,
+      "description": "\nProduct name: Baby tongue wash coating, gauze, cotton swab\n\nSpecification: One box of 30 pieces (double cable green box in Chinese and Thai)\n\nWeight: 0.1KG\n\nMaterial: gauze+paper roller\n\nProduct size: 8.2 * 8.2 * 11.7CM\n\n\n Features:\n\n● 【Baby Oral Care】: Our baby toothbrush helps to solve the baby's oral health problem, effectively removes oral stains, milk stains, tongue coating, and keeps the mouth clean. This baby oral cleaner can also massage the gums, baby would love teething massage.\n\n●【High-quality Material】: Soft brushes head made of 100% medical skim gauze. Paper handle is sturdy, 3D wave head can clean the mouth 360°. Soft, absorbent gauze is comfortable to use, fit baby's gums, no fluorescent whitening agent, no taste.\n\n●【Stable & Safe Design】: These cotton swabs are designed with a double suture fastening structure that won't fall off, so our tongue cleaner is very stable and safe to use\n\n●【Independent Vacuum Packing】: Each baby oral cleaner is sanitized and hermetically sealed for disposable use. 2 ways to use-Unpack and use directly & dip warm water 30°C. We recommend cleaning your baby's tongue and gums daily, even without teeth.\n\n●【Baby First Toothbrush】: Suitable for 0-36 Month Baby. ●\n\n\nPackaging method: independent packaging\n\n",
+      "global_sold": 3323,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 6,
+      "liked_count": 58,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "2",
+      "normal_stock": "169",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11000001,
+          "catid": 11011538,
           "no_sub": false,
-          "display_name": "Home & Living",
+          "display_name": "Toys, Kids & Babies",
           "is_default_subcat": false
         },
         {
-          "catid": 11011297,
+          "catid": 11011584,
           "no_sub": false,
-          "display_name": "Home Organisation",
+          "display_name": "Bath & Baby Care",
           "is_default_subcat": false
         },
         {
-          "catid": 11011304,
+          "catid": 11011585,
           "no_sub": true,
-          "display_name": "Tissue Holder",
+          "display_name": "Oral Care",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "HomeADDon",
-        "ctime": 1682055519,
-        "shopid": 989276855,
+        "name": "Aiying Island",
+        "ctime": 1683357160,
+        "shopid": 996934294,
         "status": null,
-        "userid": 989435696,
+        "userid": 997101951,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "fb7063afa21dd71e7e5bb7a723d5016e",
-          "username": "homeaddon",
+          "portrait": "b10c718ca106159e895e05d6ac28840a",
+          "username": "babyrainon888",
           "is_seller": true,
-          "hide_likes": 0,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 2
+          "following_count": 31
         },
         "vacation": false,
-        "item_count": 405,
+        "item_count": 255,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.877928,
+        "rating_star": 4.83746,
         "rating_normal": null,
-        "response_rate": 0,
-        "response_time": null,
+        "response_rate": 100,
+        "response_time": 3,
         "shop_location": null,
-        "follower_count": 795,
+        "follower_count": 5968,
         "is_official_shop": false,
-        "last_active_time": 1796360410,
+        "last_active_time": 1796385175,
         "is_shopee_verified": false,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
       "shop_location": "SG",
-      "show_discount": 0,
-      "stock_display": "2",
+      "show_discount": 70,
+      "stock_display": "169",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 1,
@@ -221,17 +395,25 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 0,
+      "historical_sold": 3323,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "OPTIONS",
           "type": 0,
-          "images": null,
+          "images": [
+            "sg-11134207-7req1-m2f06htihm7w1b",
+            "sg-11134207-7ra2n-m58ea9q41313b8",
+            "sg-11134207-7ra0x-m58eabg9kxvkf3",
+            "sg-11134207-7ra30-m58eaedf88yzaa"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "1 Box of 30 Sticks",
+            "Bunny Yellow",
+            "Bunny Blue",
+            "Bunny Pink"
           ],
           "options_tr": null,
           "properties": null,
@@ -239,59 +421,35 @@
           "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
             0
           ]
         }
       ],
       "video_info_list": [
         {
-          "vid": "sg-11110105-6jrnu-lhd60lew3nij24",
+          "vid": "sg-11110105-6khy6-m2ezy6yju2eu44",
           "formats": [
             {
-              "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4",
-              "defn": "V480P",
-              "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4",
-              "width": 480,
-              "format": 1600355,
-              "height": 640,
-              "profile": "MP4"
-            },
-            {
-              "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4",
-              "defn": "V540P",
-              "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4",
-              "width": 540,
-              "format": 1600671,
-              "height": 720,
-              "profile": "MP4"
-            },
-            {
-              "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4",
-              "defn": "V540P",
-              "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4",
-              "width": 540,
-              "format": 1600673,
-              "height": 720,
-              "profile": "MP4"
-            },
-            {
-              "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4",
+              "url": "https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
               "defn": "V720P",
-              "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4",
+              "path": "api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
               "width": 720,
-              "format": 1600325,
+              "format": 1600008,
               "height": 960,
               "profile": "MP4"
             }
           ],
           "version": 2,
-          "duration": 10,
-          "mms_data": "{\"vid\":\"sg-11110105-6jrnu-lhd60lew3nij24\",\"biz\":107,\"duration\":10007,\"create_time\":1685349779,\"update_time\":1740625363,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-23050-fojwwezagnrvf2\",\"cover_list\":[],\"formats\":[{\"format\":1600355,\"defn\":\"V480P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4\",\"width\":480,\"height\":640,\"bitrate\":177724,\"abitrate\":48962,\"size\":361596,\"fps\":24.93287,\"duration\":13034,\"update_time\":1795752551,\"codec\":\"H264\"},{\"format\":1600671,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4\",\"width\":540,\"height\":720,\"bitrate\":172067,\"abitrate\":32748,\"size\":263875,\"fps\":25,\"duration\":10007,\"update_time\":1795752525,\"codec\":\"H264\"},{\"format\":1600673,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4\",\"width\":540,\"height\":720,\"bitrate\":308868,\"abitrate\":32748,\"size\":434877,\"fps\":25,\"duration\":10007,\"update_time\":1795755230,\"codec\":\"H264\"},{\"format\":1600325,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4\",\"width\":720,\"height\":960,\"bitrate\":386696,\"abitrate\":48947,\"size\":552361,\"fps\":25.0025,\"duration\":10007,\"update_time\":1795755232,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":216466,\"abitrate\":33298,\"size\":321932,\"fps\":25,\"duration\":10007,\"update_time\":1795752524,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600315,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003151795752439.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003151795752439.mp4\",\"width\":360,\"height\":480,\"bitrate\":157335,\"abitrate\":32748,\"size\":248050,\"fps\":25,\"duration\":10007,\"update_time\":1795752441,\"codec\":\"H265\"},{\"format\":1600316,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003161795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003161795752523.mp4\",\"width\":540,\"height\":720,\"bitrate\":253015,\"abitrate\":32748,\"size\":367650,\"fps\":25,\"duration\":10007,\"update_time\":1795752527,\"codec\":\"H265\"},{\"format\":1600318,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003181795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003181795752523.mp4\",\"width\":720,\"height\":960,\"bitrate\":301455,\"abitrate\":48947,\"size\":448437,\"fps\":25.0025,\"duration\":10007,\"update_time\":1795752528,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "f77046fdd2b4ddfc2646da52728b44de",
-          "thumb_url": "dfe91da21da55275367a89da705cc7b9",
+          "duration": 15,
+          "mms_data": "{\"vid\":\"sg-11110105-6khy6-m2ezy6yju2eu44\",\"biz\":107,\"duration\":15027,\"create_time\":1731224694,\"update_time\":1731224696,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-7reod-m2ezya23b6hj1e\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4\",\"width\":720,\"height\":960,\"bitrate\":557413,\"abitrate\":96498,\"size\":1237547,\"fps\":25,\"duration\":15022,\"update_time\":1731224708,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":356863,\"abitrate\":64811,\"size\":803014,\"fps\":25,\"duration\":15022,\"update_time\":1731224712,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16003091731224708.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16003091731224708.mp4\",\"width\":720,\"height\":960,\"bitrate\":232312,\"abitrate\":96498,\"size\":632280,\"fps\":25,\"duration\":15022,\"update_time\":1731224723,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
+          "thumb_url": "sg-11110105-7reod-m2ezya23b6hj1e",
           "item_cover": null,
           "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.default.mp4",
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.default.mp4",
             "defn": "V540P",
             "path": "",
             "width": 540,
@@ -312,7 +470,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 0,
+      "min_purchase_limit": 4,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -320,7 +478,7 @@
       "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": false,
+      "is_partial_fulfilled": true,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
       "max_quantity_display": null,
@@ -329,94 +487,262 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "2888000",
+      "price_before_discount": "400000",
       "rich_text_description": {
         "paragraph_list": [
           {
+            "text": "Product name: Baby tongue wash coating, gauze, cotton swab",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Specification: One box of 30 pieces (double cable green box in Chinese and Thai)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Weight: 0.1KG",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Material: gauze+paper roller",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Product size: 8.2 * 8.2 * 11.7CM",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 2
+          },
+          {
+            "text": " Features:",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "● 【Baby Oral Care】: Our baby toothbrush helps to solve the baby's oral health problem, effectively removes oral stains, milk stains, tongue coating, and keeps the mouth clean. This baby oral cleaner can also massage the gums, baby would love teething massage.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "●【High-quality Material】: Soft brushes head made of 100% medical skim gauze. Paper handle is sturdy, 3D wave head can clean the mouth 360°. Soft, absorbent gauze is comfortable to use, fit baby's gums, no fluorescent whitening agent, no taste.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "●【Stable & Safe Design】: These cotton swabs are designed with a double suture fastening structure that won't fall off, so our tongue cleaner is very stable and safe to use",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "●【Independent Vacuum Packing】: Each baby oral cleaner is sanitized and hermetically sealed for disposable use. 2 ways to use-Unpack and use directly & dip warm water 30°C. We recommend cleaning your baby's tongue and gums daily, even without teeth.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "●【Baby First Toothbrush】: Suitable for 0-36 Month Baby. ●",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 2
+          },
+          {
+            "text": "Packaging method: independent packaging",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
             "text": null,
             "type": 1,
-            "ratio": 0.614,
-            "img_id": "sg-11134208-7rbl7-lmfpw7cgnmj47b",
+            "ratio": 1,
+            "img_id": "sg-11134208-7rept-m2eyn0s90xb727",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
             "type": 1,
-            "ratio": 0.65,
-            "img_id": "sg-11134208-7rbmd-lmfpw7cgp13kfa",
+            "ratio": 1,
+            "img_id": "sg-11134208-7reni-m2eyn0s92bvn30",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
             "type": 1,
-            "ratio": 0.66,
-            "img_id": "sg-11134208-7rblz-lmfpw7cgqfo079",
+            "ratio": 1,
+            "img_id": "sg-11134208-7ren4-m2eyn0s93qg320",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
             "type": 1,
-            "ratio": 0.618,
-            "img_id": "sg-11134208-7rbnc-lmfpw7cgru8ge2",
+            "ratio": 1,
+            "img_id": "sg-11134208-7rep9-m2eyn0s9550j7c",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
             "type": 1,
-            "ratio": 0.604,
-            "img_id": "sg-11134208-7rbm8-lmfpw7cgt8sw85",
+            "ratio": 1,
+            "img_id": "sg-11134208-7reqh-m2eyn0s96jkzc8",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
             "type": 1,
-            "ratio": 0.591,
-            "img_id": "sg-11134208-7rbn4-lmfpw7cgundcb5",
+            "ratio": 1,
+            "img_id": "sg-11134208-7renr-m2eyn0s97y5f41",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
             "type": 1,
-            "ratio": 0.66,
-            "img_id": "sg-11134208-7rbl1-lmfpw7cgw1xs32",
+            "ratio": 1,
+            "img_id": "sg-11134208-7reo6-m2eyn0s99cpv54",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
             "type": 1,
-            "ratio": 0.632,
-            "img_id": "sg-11134208-7rbk1-lmfpw7cgxgi85f",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 0.689,
-            "img_id": "sg-11134208-7rbkg-lmfpw7cgyv2o9a",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 0.704,
-            "img_id": "sg-11134208-7rbma-lmfpw7ch09n4ba",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 0.847,
-            "img_id": "sg-11134208-7rbmz-lmfqv9jzizhf56",
+            "ratio": 1,
+            "img_id": "sg-11134208-7renv-m2eyn0s9arab80",
             "description_type": 1,
             "empty_paragraph_count": null
           }
@@ -436,8 +762,8 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "2888000",
-      "price_min_before_discount": "2888000",
+      "price_max_before_discount": "1000000",
+      "price_min_before_discount": "400000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -457,9 +783,18 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 0,
+    "cmt_count": 211,
     "coin_info": {
       "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
         {
           "coin_earn": 0
         }
@@ -471,14 +806,36 @@
     "event_type": 0,
     "flash_sale": null,
     "size_guide": null,
-    "top_banner": null,
+    "top_banner": {
+      "flash_sale": null,
+      "shopee_vip": null,
+      "live_stream": null,
+      "deep_discount": {
+        "skin": {
+          "end_time": 1797523199,
+          "main_color": "#EE4D2D",
+          "branding_icon": "sg-11134258-8258p-mvvl9mo90iro59?150-54?150-54?150-54?150-54?150-54?150-54?150-54?150-54",
+          "branding_text": "LOWEST PRICE",
+          "secondary_color": "#FF7337"
+        },
+        "is_lpp": false,
+        "model_id": 147653892820,
+        "promotion_id": 521991144747088
+      },
+      "exclusive_price": null,
+      "welcome_package": null,
+      "vip_savings_banner": null,
+      "banner_display_type": null,
+      "recommended_voucher": null,
+      "membership_exclusive": null,
+      "platform_exclusive_sku": null,
+      "recommended_shop_voucher": null
+    },
     "free_return": null,
     "live_stream": null,
     "button_group": {
       "shop_opt": null,
-      "buy_with_voucher": {
-        "price": null
-      },
+      "buy_with_voucher": null,
       "ineligible_user_platform_exclusive_sku": null
     },
     "detail_level": 1,
@@ -500,35 +857,34 @@
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "HomeADDon",
-      "ctime": 1682055519,
-      "shopid": 989276855,
+      "name": "Aiying Island",
+      "ctime": 1683357160,
+      "shopid": 996934294,
       "status": null,
-      "userid": 989435696,
+      "userid": 997101951,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "fb7063afa21dd71e7e5bb7a723d5016e",
-        "username": "homeaddon",
+        "portrait": "b10c718ca106159e895e05d6ac28840a",
+        "username": "babyrainon888",
         "is_seller": true,
-        "hide_likes": 0,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 2
+        "following_count": 31
       },
       "vacation": false,
-      "item_count": 405,
+      "item_count": 255,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.877928,
+      "rating_star": 4.83746,
       "rating_normal": null,
-      "response_rate": 0,
-      "response_time": null,
+      "response_rate": 100,
+      "response_time": 3,
       "shop_location": null,
-      "follower_count": 795,
+      "follower_count": 5968,
       "is_official_shop": false,
-      "last_active_time": 1796360410,
+      "last_active_time": 1796385175,
       "is_shopee_verified": false,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
@@ -576,53 +932,26 @@
     "ongoing_banner": null,
     "product_images": {
       "video": {
-        "vid": "sg-11110105-6jrnu-lhd60lew3nij24",
+        "vid": "sg-11110105-6khy6-m2ezy6yju2eu44",
         "formats": [
           {
-            "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4",
-            "defn": "V480P",
-            "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4",
-            "width": 480,
-            "format": 1600355,
-            "height": 640,
-            "profile": "MP4"
-          },
-          {
-            "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4",
-            "defn": "V540P",
-            "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4",
-            "width": 540,
-            "format": 1600671,
-            "height": 720,
-            "profile": "MP4"
-          },
-          {
-            "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4",
-            "defn": "V540P",
-            "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4",
-            "width": 540,
-            "format": 1600673,
-            "height": 720,
-            "profile": "MP4"
-          },
-          {
-            "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4",
+            "url": "https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
             "defn": "V720P",
-            "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4",
+            "path": "api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
             "width": 720,
-            "format": 1600325,
+            "format": 1600008,
             "height": 960,
             "profile": "MP4"
           }
         ],
         "version": 2,
-        "duration": 10,
-        "mms_data": "{\"vid\":\"sg-11110105-6jrnu-lhd60lew3nij24\",\"biz\":107,\"duration\":10007,\"create_time\":1685349779,\"update_time\":1740625363,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-23050-fojwwezagnrvf2\",\"cover_list\":[],\"formats\":[{\"format\":1600355,\"defn\":\"V480P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4\",\"width\":480,\"height\":640,\"bitrate\":177724,\"abitrate\":48962,\"size\":361596,\"fps\":24.93287,\"duration\":13034,\"update_time\":1795752551,\"codec\":\"H264\"},{\"format\":1600671,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4\",\"width\":540,\"height\":720,\"bitrate\":172067,\"abitrate\":32748,\"size\":263875,\"fps\":25,\"duration\":10007,\"update_time\":1795752525,\"codec\":\"H264\"},{\"format\":1600673,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4\",\"width\":540,\"height\":720,\"bitrate\":308868,\"abitrate\":32748,\"size\":434877,\"fps\":25,\"duration\":10007,\"update_time\":1795755230,\"codec\":\"H264\"},{\"format\":1600325,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4\",\"width\":720,\"height\":960,\"bitrate\":386696,\"abitrate\":48947,\"size\":552361,\"fps\":25.0025,\"duration\":10007,\"update_time\":1795755232,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":216466,\"abitrate\":33298,\"size\":321932,\"fps\":25,\"duration\":10007,\"update_time\":1795752524,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600315,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003151795752439.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003151795752439.mp4\",\"width\":360,\"height\":480,\"bitrate\":157335,\"abitrate\":32748,\"size\":248050,\"fps\":25,\"duration\":10007,\"update_time\":1795752441,\"codec\":\"H265\"},{\"format\":1600316,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003161795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003161795752523.mp4\",\"width\":540,\"height\":720,\"bitrate\":253015,\"abitrate\":32748,\"size\":367650,\"fps\":25,\"duration\":10007,\"update_time\":1795752527,\"codec\":\"H265\"},{\"format\":1600318,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003181795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003181795752523.mp4\",\"width\":720,\"height\":960,\"bitrate\":301455,\"abitrate\":48947,\"size\":448437,\"fps\":25.0025,\"duration\":10007,\"update_time\":1795752528,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "f77046fdd2b4ddfc2646da52728b44de",
-        "thumb_url": "dfe91da21da55275367a89da705cc7b9",
+        "duration": 15,
+        "mms_data": "{\"vid\":\"sg-11110105-6khy6-m2ezy6yju2eu44\",\"biz\":107,\"duration\":15027,\"create_time\":1731224694,\"update_time\":1731224696,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-7reod-m2ezya23b6hj1e\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4\",\"width\":720,\"height\":960,\"bitrate\":557413,\"abitrate\":96498,\"size\":1237547,\"fps\":25,\"duration\":15022,\"update_time\":1731224708,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":356863,\"abitrate\":64811,\"size\":803014,\"fps\":25,\"duration\":15022,\"update_time\":1731224712,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16003091731224708.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16003091731224708.mp4\",\"width\":720,\"height\":960,\"bitrate\":232312,\"abitrate\":96498,\"size\":632280,\"fps\":25,\"duration\":15022,\"update_time\":1731224723,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
+        "thumb_url": "sg-11110105-7reod-m2ezya23b6hj1e",
         "item_cover": null,
         "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.default.mp4",
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.default.mp4",
           "defn": "V540P",
           "path": "",
           "width": 540,
@@ -633,15 +962,61 @@
         "is_aigc_item_cover": null
       },
       "images": [
-        "sg-11134207-7qvdh-lh4cd41m49ga01",
-        "sg-11134207-7qves-lh4cd41m5o0q7e",
-        "sg-11134207-7qve5-lh4cd41m72l646",
-        "sg-11134207-7qveo-lh4cd41m8h5m20"
+        "sg-11134207-821ek-mgniauw3o9ak9c",
+        "sg-11134207-7repw-m2ezwkg1ji68f3",
+        "sg-11134207-7reoo-m2ezwmwtuqvp8c",
+        "sg-11134207-7repc-m2ezwotx1np7cf",
+        "sg-11134207-7reo1-m2ezwrngyg0z7c",
+        "sg-11134207-7renk-m2ezwttzrj5of5",
+        "sg-11134207-7rep8-m2ezwvyanvugdb",
+        "sg-11134207-7req2-m2ezwxy5qptv3c",
+        "sg-11134207-7renk-m2ezx1gekk7q0c"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "sg-11134207-7ra30-m58eaedf88yzaa",
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7ra30-m58eaedf88yzaa",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "sg-11134207-7req1-m2f06htihm7w1b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7req1-m2f06htihm7w1b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "sg-11134207-7ra2n-m58ea9q41313b8",
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7ra2n-m58ea9q41313b8",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "sg-11134207-7ra0x-m58eabg9kxvkf3",
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7ra0x-m58eabg9kxvkf3",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
-        "image": "sg-11134258-822ze-mo55dwdmzzet42",
+        "image": "sg-11134258-825b6-mvwn3ixi55ae8f",
         "description": "",
         "is_pre_order": null,
         "preview_end_time": null
@@ -658,53 +1033,26 @@
         {
           "image": null,
           "video": {
-            "vid": "sg-11110105-6jrnu-lhd60lew3nij24",
+            "vid": "sg-11110105-6khy6-m2ezy6yju2eu44",
             "formats": [
               {
-                "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4",
-                "defn": "V480P",
-                "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4",
-                "width": 480,
-                "format": 1600355,
-                "height": 640,
-                "profile": "MP4"
-              },
-              {
-                "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4",
-                "defn": "V540P",
-                "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4",
-                "width": 540,
-                "format": 1600671,
-                "height": 720,
-                "profile": "MP4"
-              },
-              {
-                "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4",
-                "defn": "V540P",
-                "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4",
-                "width": 540,
-                "format": 1600673,
-                "height": 720,
-                "profile": "MP4"
-              },
-              {
-                "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4",
+                "url": "https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
                 "defn": "V720P",
-                "path": "api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4",
+                "path": "api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
                 "width": 720,
-                "format": 1600325,
+                "format": 1600008,
                 "height": 960,
                 "profile": "MP4"
               }
             ],
             "version": 2,
-            "duration": 10,
-            "mms_data": "{\"vid\":\"sg-11110105-6jrnu-lhd60lew3nij24\",\"biz\":107,\"duration\":10007,\"create_time\":1685349779,\"update_time\":1740625363,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-23050-fojwwezagnrvf2\",\"cover_list\":[],\"formats\":[{\"format\":1600355,\"defn\":\"V480P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003551795752548.5343.mp4\",\"width\":480,\"height\":640,\"bitrate\":177724,\"abitrate\":48962,\"size\":361596,\"fps\":24.93287,\"duration\":13034,\"update_time\":1795752551,\"codec\":\"H264\"},{\"format\":1600671,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006711795752523.mp4\",\"width\":540,\"height\":720,\"bitrate\":172067,\"abitrate\":32748,\"size\":263875,\"fps\":25,\"duration\":10007,\"update_time\":1795752525,\"codec\":\"H264\"},{\"format\":1600673,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16006731795755226.mp4\",\"width\":540,\"height\":720,\"bitrate\":308868,\"abitrate\":32748,\"size\":434877,\"fps\":25,\"duration\":10007,\"update_time\":1795755230,\"codec\":\"H264\"},{\"format\":1600325,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003251795755226.mp4\",\"width\":720,\"height\":960,\"bitrate\":386696,\"abitrate\":48947,\"size\":552361,\"fps\":25.0025,\"duration\":10007,\"update_time\":1795755232,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":216466,\"abitrate\":33298,\"size\":321932,\"fps\":25,\"duration\":10007,\"update_time\":1795752524,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600315,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003151795752439.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003151795752439.mp4\",\"width\":360,\"height\":480,\"bitrate\":157335,\"abitrate\":32748,\"size\":248050,\"fps\":25,\"duration\":10007,\"update_time\":1795752441,\"codec\":\"H265\"},{\"format\":1600316,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003161795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003161795752523.mp4\",\"width\":540,\"height\":720,\"bitrate\":253015,\"abitrate\":32748,\"size\":367650,\"fps\":25,\"duration\":10007,\"update_time\":1795752527,\"codec\":\"H265\"},{\"format\":1600318,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003181795752523.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.16003181795752523.mp4\",\"width\":720,\"height\":960,\"bitrate\":301455,\"abitrate\":48947,\"size\":448437,\"fps\":25.0025,\"duration\":10007,\"update_time\":1795752528,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "f77046fdd2b4ddfc2646da52728b44de",
-            "thumb_url": "dfe91da21da55275367a89da705cc7b9",
+            "duration": 15,
+            "mms_data": "{\"vid\":\"sg-11110105-6khy6-m2ezy6yju2eu44\",\"biz\":107,\"duration\":15027,\"create_time\":1731224694,\"update_time\":1731224696,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-7reod-m2ezya23b6hj1e\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4\",\"width\":720,\"height\":960,\"bitrate\":557413,\"abitrate\":96498,\"size\":1237547,\"fps\":25,\"duration\":15022,\"update_time\":1731224708,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":356863,\"abitrate\":64811,\"size\":803014,\"fps\":25,\"duration\":15022,\"update_time\":1731224712,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16003091731224708.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16003091731224708.mp4\",\"width\":720,\"height\":960,\"bitrate\":232312,\"abitrate\":96498,\"size\":632280,\"fps\":25,\"duration\":15022,\"update_time\":1731224723,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.16000081731224695.mp4",
+            "thumb_url": "sg-11110105-7reod-m2ezya23b6hj1e",
             "item_cover": null,
             "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6jrnu-lhd60lew3nij24.default.mp4",
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6khy6-m2ezy6yju2eu44.default.mp4",
               "defn": "V540P",
               "path": "",
               "width": 540,
@@ -717,7 +1065,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7qvdh-lh4cd41m49ga01",
+            "url": "sg-11134207-821ek-mgniauw3o9ak9c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -727,7 +1075,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7qves-lh4cd41m5o0q7e",
+            "url": "sg-11134207-7repw-m2ezwkg1ji68f3",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -737,7 +1085,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7qve5-lh4cd41m72l646",
+            "url": "sg-11134207-7reoo-m2ezwmwtuqvp8c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -747,7 +1095,57 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7qveo-lh4cd41m8h5m20",
+            "url": "sg-11134207-7repc-m2ezwotx1np7cf",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134207-7reo1-m2ezwrngyg0z7c",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134207-7renk-m2ezwttzrj5of5",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134207-7rep8-m2ezwvyanvugdb",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134207-7req2-m2ezwxy5qptv3c",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134207-7renk-m2ezx1gekk7q0c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -760,23 +1158,89 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "1 Box of 30 Sticks",
+          "image": "sg-11134207-7req1-m2f06htihm7w1b",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134207-7req1-m2f06htihm7w1b",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7req1-m2f06htihm7w1b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Bunny Yellow",
+          "image": "sg-11134207-7ra2n-m58ea9q41313b8",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134207-7ra2n-m58ea9q41313b8",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7ra2n-m58ea9q41313b8",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Bunny Blue",
+          "image": "sg-11134207-7ra0x-m58eabg9kxvkf3",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134207-7ra0x-m58eabg9kxvkf3",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7ra0x-m58eabg9kxvkf3",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Bunny Pink",
+          "image": "sg-11134207-7ra30-m58eaedf88yzaa",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134207-7ra30-m58eaedf88yzaa",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134207-7ra30-m58eaedf88yzaa",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2,
+        3
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 0,
-      "global_sold": 0,
+      "cmt_count": 211,
+      "global_sold": 3323,
       "hide_rating": false,
-      "liked_count": 6,
+      "liked_count": 58,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 0,
+      "historical_sold": 3323,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -801,8 +1265,10 @@
       }
     },
     "removed_fields": [
+      "item.bundle_deal_info",
       "product_price.price",
-      "product_price.price_before_discount"
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -818,18 +1284,6 @@
           "product_type": 0,
           "redirection_url": "https://shopee.sg/pdp-com",
           "insurance_drawer": null
-        },
-        {
-          "id": 35,
-          "icon": "tw-11134258-7rasg-m16w5hnfg6ooc8",
-          "type": null,
-          "title": "Damage Protection",
-          "insurance": null,
-          "description": "Protects your new item for 6 months from date of delivery, covering total loss as a result of Accidental & Liquid damage.",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://protection.shopee.sg/ec/ec-pdp.html?from=pdp&locale=EN&product_id=2130931189274438190",
-          "insurance_drawer": {}
         }
       ]
     },
@@ -841,38 +1295,52 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "2888000"
+        "single_value": "196000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "2888000"
+        "single_value": "400000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "OPTIONS",
         "type": 0,
+        "images": [
+          "sg-11134207-7req1-m2f06htihm7w1b",
+          "sg-11134207-7ra2n-m58ea9q41313b8",
+          "sg-11134207-7ra0x-m58eabg9kxvkf3",
+          "sg-11134207-7ra30-m58eaedf88yzaa"
+        ],
         "options": [
-          ""
+          "1 Box of 30 Sticks",
+          "Bunny Yellow",
+          "Bunny Blue",
+          "Bunny Pink"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": null,
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": [
         {
           "id": 32,
           "text": "15-Day Free Returns",
-          "type": null
-        },
-        {
-          "id": 35,
-          "text": "Damage Protection",
           "type": null
         }
       ]
@@ -896,6 +1364,36 @@
         {
           "id": null,
           "url": null,
+          "name": "Minimum Order",
+          "type": 4,
+          "value": "4",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100016,
+          "url": null,
+          "name": "Pack Type",
+          "type": 5,
+          "value": "Value Size",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": null,
+          "url": null,
           "name": "Ships From",
           "type": 6,
           "value": "SG",
@@ -911,21 +1409,21 @@
       ],
       "categories": [
         {
-          "catid": 11000001,
+          "catid": 11011538,
           "no_sub": false,
-          "display_name": "Home & Living",
+          "display_name": "Toys, Kids & Babies",
           "is_default_subcat": false
         },
         {
-          "catid": 11011297,
+          "catid": 11011584,
           "no_sub": false,
-          "display_name": "Home Organisation",
+          "display_name": "Bath & Baby Care",
           "is_default_subcat": false
         },
         {
-          "catid": 11011304,
+          "catid": 11011585,
           "no_sub": true,
-          "display_name": "Tissue Holder",
+          "display_name": "Oral Care",
           "is_default_subcat": false
         }
       ],
@@ -940,90 +1438,258 @@
     "product_description": {
       "paragraph_list": [
         {
+          "text": "Product name: Baby tongue wash coating, gauze, cotton swab",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Specification: One box of 30 pieces (double cable green box in Chinese and Thai)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Weight: 0.1KG",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Material: gauze+paper roller",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Product size: 8.2 * 8.2 * 11.7CM",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 2
+        },
+        {
+          "text": " Features:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "● 【Baby Oral Care】: Our baby toothbrush helps to solve the baby's oral health problem, effectively removes oral stains, milk stains, tongue coating, and keeps the mouth clean. This baby oral cleaner can also massage the gums, baby would love teething massage.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "●【High-quality Material】: Soft brushes head made of 100% medical skim gauze. Paper handle is sturdy, 3D wave head can clean the mouth 360°. Soft, absorbent gauze is comfortable to use, fit baby's gums, no fluorescent whitening agent, no taste.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "●【Stable & Safe Design】: These cotton swabs are designed with a double suture fastening structure that won't fall off, so our tongue cleaner is very stable and safe to use",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "●【Independent Vacuum Packing】: Each baby oral cleaner is sanitized and hermetically sealed for disposable use. 2 ways to use-Unpack and use directly & dip warm water 30°C. We recommend cleaning your baby's tongue and gums daily, even without teeth.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "●【Baby First Toothbrush】: Suitable for 0-36 Month Baby. ●",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 2
+        },
+        {
+          "text": "Packaging method: independent packaging",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
           "text": null,
           "type": 1,
-          "ratio": 0.614,
-          "img_id": "sg-11134208-7rbl7-lmfpw7cgnmj47b",
+          "ratio": 1,
+          "img_id": "sg-11134208-7rept-m2eyn0s90xb727",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
           "type": 1,
-          "ratio": 0.65,
-          "img_id": "sg-11134208-7rbmd-lmfpw7cgp13kfa",
+          "ratio": 1,
+          "img_id": "sg-11134208-7reni-m2eyn0s92bvn30",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
           "type": 1,
-          "ratio": 0.66,
-          "img_id": "sg-11134208-7rblz-lmfpw7cgqfo079",
+          "ratio": 1,
+          "img_id": "sg-11134208-7ren4-m2eyn0s93qg320",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
           "type": 1,
-          "ratio": 0.618,
-          "img_id": "sg-11134208-7rbnc-lmfpw7cgru8ge2",
+          "ratio": 1,
+          "img_id": "sg-11134208-7rep9-m2eyn0s9550j7c",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
           "type": 1,
-          "ratio": 0.604,
-          "img_id": "sg-11134208-7rbm8-lmfpw7cgt8sw85",
+          "ratio": 1,
+          "img_id": "sg-11134208-7reqh-m2eyn0s96jkzc8",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
           "type": 1,
-          "ratio": 0.591,
-          "img_id": "sg-11134208-7rbn4-lmfpw7cgundcb5",
+          "ratio": 1,
+          "img_id": "sg-11134208-7renr-m2eyn0s97y5f41",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
           "type": 1,
-          "ratio": 0.66,
-          "img_id": "sg-11134208-7rbl1-lmfpw7cgw1xs32",
+          "ratio": 1,
+          "img_id": "sg-11134208-7reo6-m2eyn0s99cpv54",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
           "type": 1,
-          "ratio": 0.632,
-          "img_id": "sg-11134208-7rbk1-lmfpw7cgxgi85f",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 0.689,
-          "img_id": "sg-11134208-7rbkg-lmfpw7cgyv2o9a",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 0.704,
-          "img_id": "sg-11134208-7rbma-lmfpw7ch09n4ba",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 0.847,
-          "img_id": "sg-11134208-7rbmz-lmfqv9jzizhf56",
+          "ratio": 1,
+          "img_id": "sg-11134208-7renv-m2eyn0s9arab80",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -1043,16 +1709,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-04T05:42:33.515192+00:00",
-  "created_at": "2026-12-04T05:42:06",
-  "request_id": "3b69f39f-e806-486c-99f0-0d969cafa820",
-  "updated_at": "2026-12-04T05:42:13",
+  "timestamp": "2026-12-04T11:59:33.633665+00:00",
+  "created_at": "2026-12-04T11:59:07",
+  "request_id": "ca2ea8bb-cb29-49c5-8535-f8171008d466",
+  "updated_at": "2026-12-04T11:59:10",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 7.0,
+  "elapsed_time": 3.0,
   "request_data": {
-    "url": "https://shopee.sg/product/989276855/23066951375",
+    "url": "https://shopee.sg/product/996934294/29067147143",
     "is_batch_scraping_shopee": true
   }
 }

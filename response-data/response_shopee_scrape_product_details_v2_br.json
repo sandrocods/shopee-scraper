@@ -1,35 +1,32 @@
 {
   "result": {
     "item": {
-      "flag": 131072,
-      "name": "Cortador de Queijo e Frios Com Base Aço Inox Fatias Finas e Uniformes Acompanha 5 Fios Extras",
+      "flag": 0,
+      "name": "Travesseiro Pluma de Ganso Premium Macio Conforto Hotel Luxo Antialérgico",
       "brand": null,
-      "ctime": 1794789651,
-      "image": "br-11134207-820m8-mvl25tlns54y9f",
+      "ctime": 1768921615,
+      "image": "br-11134207-820mc-mvm16bt1296q1e",
       "liked": false,
-      "price": "6190000",
-      "stock": "100",
-      "title": "Cortador de Queijo e Frios Com Base Aço Inox Fatias Finas e Uniformes Acompanha 5 Fios Extras",
+      "price": "2000000",
+      "stock": "401782",
+      "title": "Travesseiro Pluma de Ganso Premium Macio Conforto Hotel Luxo Antialérgico",
       "cat_id": 100636,
       "images": [
-        "br-11134207-820m8-mvl25tlns54y9f",
-        "br-11134207-820l9-mvl25tlntjpea9",
-        "br-11134207-820m2-mvl25tlnuy9uf3",
-        "br-11134207-820ly-mvl25tlnwcua35",
-        "br-11134207-820mg-mvl25tlnxreqca",
-        "br-11134207-820lc-mvl25tlnz5z62e",
-        "br-11134207-820mg-mvl25tlo0kjm57",
-        "br-11134207-820md-mvl25tlo1z420c",
-        "br-11134207-820l4-mvl25tlo3doi7c"
+        "br-11134207-820mc-mvm16bt1296q1e",
+        "br-11134207-820m0-mvm16bt19a0y8f",
+        "br-11134207-820l9-mvm16bt17vgie5",
+        "br-11134207-820lb-mvlyjnuhw6wye3",
+        "br-11134207-820ld-mvm16bt152bm6b",
+        "br-11134207-820lm-mvm16bt16gw2d0"
       ],
-      "itemid": 58273160430,
+      "itemid": 46854993153,
       "models": [
         {
-          "name": "",
-          "sold": 0,
-          "price": "6190000",
-          "stock": 100,
-          "itemid": 58273160430,
+          "name": "1 Unidade",
+          "sold": 1309,
+          "price": "2000000",
+          "stock": 229590,
+          "itemid": 46854993153,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -39,15 +36,15 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 58273160430,
-          "modelid": 179733365245,
+          "item_id": 46854993153,
+          "modelid": 355623779338,
           "name_tr": null,
-          "model_id": "179733365245",
+          "model_id": "355623779338",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 100,
+          "normal_stock": 229590,
           "price_stocks": [
             {
               "promotion_type": 301,
@@ -63,17 +60,105 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "10890000",
+          "price_before_discount": "5745000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2 Unidades",
+          "sold": 2258,
+          "price": "3149000",
+          "stock": 114794,
+          "itemid": 46854993153,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 46854993153,
+          "modelid": 307348847320,
+          "name_tr": null,
+          "model_id": "307348847320",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 114794,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "8999000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "4 Unidades",
+          "sold": 1630,
+          "price": "5349000",
+          "stock": 57398,
+          "itemid": 46854993153,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 46854993153,
+          "modelid": 307348847321,
+          "name_tr": null,
+          "model_id": "307348847321",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 57398,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "14999000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 972609319,
+      "shopid": 851351627,
       "status": 1,
       "is_mart": false,
-      "item_id": 58273160430,
-      "shop_id": 972609319,
+      "item_id": 46854993153,
+      "shop_id": 851351627,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
@@ -84,7 +169,7 @@
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 0,
+      "cmt_count": 2417,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -95,29 +180,181 @@
       "item_type": 0,
       "label_ids": [
         1000022,
-        1718388139,
+        844931064601283,
         1718087960,
         1428713,
-        844931064601283,
-        700065075,
-        700065090,
+        998291046,
+        1718388139,
+        700065053,
+        700065054,
         822062091122182,
         647826546,
+        595473041,
         835343123222554,
         595968044,
-        1718388158,
-        299033477
+        648421521,
+        299253361
       ],
-      "price_max": "6190000",
-      "price_min": "6190000",
+      "price_max": "5349000",
+      "price_min": "2000000",
       "attributes": [
         {
-          "id": 106664,
+          "id": 100391,
           "url": null,
-          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
+          "name": "Conjunto de Pacotes",
           "type": null,
           "value": "Não",
-          "val_id": 20997,
+          "val_id": 2527,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100772,
+          "url": null,
+          "name": "Firmeza do Colchão e Travesseiro",
+          "type": null,
+          "value": "Médio",
+          "val_id": 4103,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100807,
+          "url": null,
+          "name": "Recursos do Travesseiro",
+          "type": null,
+          "value": "Antialérgico, Antibactericida, Antiácaro, Apoio de Pescoço, Back Support",
+          "val_id": 4160,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100121,
+          "url": null,
+          "name": "Duração da Garantia",
+          "type": null,
+          "value": "3 Meses",
+          "val_id": 799,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "País de Origem",
+          "type": null,
+          "value": "Brasil",
+          "val_id": 6737,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100134,
+          "url": null,
+          "name": "Material",
+          "type": null,
+          "value": "Pena de Ganso, Fibra Siliconada",
+          "val_id": 1231,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101219,
+          "url": null,
+          "name": "Produto personalizado",
+          "type": null,
+          "value": "Não",
+          "val_id": 7222,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100095,
+          "url": null,
+          "name": "Peso do Produto",
+          "type": null,
+          "value": "440g",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100130,
+          "url": null,
+          "name": "Funcionalidades",
+          "type": null,
+          "value": "Antiácaro",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100594,
+          "url": null,
+          "name": "Comprimento",
+          "type": null,
+          "value": "70cm",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100942,
+          "url": null,
+          "name": "Dimensões do Produto (A x L x C), sem a caixa de embalagem",
+          "type": null,
+          "value": "70x50",
+          "val_id": 0,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -131,7 +368,22 @@
           "url": null,
           "name": "Quantidade da embalagem",
           "type": null,
-          "value": "1",
+          "value": "Até 4",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101029,
+          "url": null,
+          "name": "Tamanho Do Pacote",
+          "type": null,
+          "value": "40CM",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -150,15 +402,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 100717,
+          "catid": 100710,
           "no_sub": false,
-          "display_name": "Artigos de Cozinha",
+          "display_name": "Roupas de Cama",
           "is_default_subcat": false
         },
         {
-          "catid": 101233,
+          "catid": 101147,
           "no_sub": true,
-          "display_name": "Raladores, Descascadores e Cortadores",
+          "display_name": "Travesseiros",
           "is_default_subcat": false
         }
       ],
@@ -167,22 +419,22 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "FATIADOR DE QUEIJO E FRIOS EM INOX COM BASE\n\nFatias finas e uniformes de queijo e frios em segundos.\n\nCortar queijo e presunto com faca deixa fatias grossas, tortas e desperdiça produto.\n\nO Fatiador com Base tem fio de aço e estrutura em inox: a base firme não sai do lugar e o fio corta fatias uniformes. Acompanha 5 fios extras para reposição.\n\nPOR QUE VOCÊ VAI GOSTAR\n• Corte preciso e uniforme\n• Base firme e estável\n• Estrutura em aço inox\n• Fácil de usar e limpar\n• Acompanha 5 fios extras\n\nONDE USAR\n• Queijos e mussarela\n• Presunto e frios em geral\n• Cozinha de casa e uso profissional\n\nCOMO USAR\n1. Apoie a base em superfície plana\n2. Posicione o queijo ou frio sobre a base\n3. Abaixe o braço com o fio de aço\n4. Lave e seque após o uso\n\nESCLARECENDO DÚVIDAS\nO fio de aço pode ser trocado quando desgastar: o kit já vem com 5 fios extras.\n\nESPECIFICAÇÕES\n• Material: aço inox\n• Corte: fio de aço\n• Comprimento total: 24 cm\n• Peso: 400 g\n• Com base: sim\n\nCONTEÚDO DA EMBALAGEM\n• 1 fatiador de queijo e frios com base\n• 5 fios de corte extras\n\nPERGUNTAS FREQUENTES\n\nCorta presunto?\nSim, queijo, presunto e frios em geral.\n\nVem fio de reposição?\nSim, 5 fios extras.\n\nA base escorrega?\nA base é firme e estável.\n\nQual o material?\nAço inox.\n\nQual o tamanho?\n24 cm de comprimento total.\n\nÉ fácil de limpar?\nSim, basta lavar e secar.\n\nCorta queijo duro?\nÉ indicado para queijos de massa macia a semidura.\n\nServe para uso profissional?\nSim, também para uso profissional.\n\nQuanto pesa?\n400 g.\n\nQuantas unidades vêm?\n1 fatiador.\n\nFatias perfeitas para o seu lanche e sua tábua de frios: garanta já o seu fatiador!",
-      "global_sold": 0,
+      "description": "✨ Bem-vindo ✨\n💰  Siga nosso perfil para receber as nossas últimas promoções e descontos!\n🛒  Aqui você encontrará os melhores preços e produtos diversificados de alta qualidade.\n🚀  Entregamos para todo o Brasil e seu pedido será enviado/postado no mesmo DIA!\n🧡  Em caso de dúvidas, entre em contato conosco! Responderemos o mais rápido possível e faremos o possível para lhe ajudar!\n\nAo Escolher a opção 01 Unidades:\n01 Travesseiros de Fibra Silicone  50 cm x 70 cm\n\nAo Escolher a opção 02 Unidades:\n02 Travesseiros de Fibra Silicone  50 cm x 70 cm \n\nAo Escolher a opção 04 Unidades:\n04 Travesseiros de Fibra Silicone  50 cm x 70 cm \n\nTravesseiro 100% Plumas de Ganso Sintéticas – Maciez e Conforto Incomparáveis!\n\nDesfrute do máximo conforto e sofisticação com o Travesseiro 100% Plumas de Ganso, ideal para quem busca noites de sono mais aconchegantes e relaxantes. Feito com plumas selecionadas, ele proporciona uma maciez incrível e um suporte equilibrado para a cabeça e o pescoço.\n\nPrincipais benefícios:\n\n✔ Toque macio e luxuoso – Sensação leve e aconchegante ao deitar.\n\n✔ Suporte ideal – Se adapta ao formato da cabeça e do pescoço.\n\n✔ Termorregulador – Mantém a temperatura agradável durante toda a noite.\n\n✔ Hipoalergênico – Produzido com tratamento especial contra ácaros e fungos.\n\n✔ Durabilidade e qualidade premium – Material nobre e resistente.\n\nEnchimento: 100% plumas de ganso sintéticas (Fibra de Silicone)\n\nRevestimento: Tecido Micropercal 400 Fios \n\nTransforme suas noites de sono com o travesseiro que une elegância, conforto e qualidade. Garanta já o seu!",
+      "global_sold": 5197,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 3,
+      "liked_count": 1495,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "100",
+      "normal_stock": "401782",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
@@ -195,55 +447,55 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11060116,
+          "catid": 11060106,
           "no_sub": false,
-          "display_name": "Artigos de Cozinha",
+          "display_name": "Roupas de Cama",
           "is_default_subcat": false
         },
         {
-          "catid": 11061767,
+          "catid": 11061685,
           "no_sub": true,
-          "display_name": "Raladores, Descascadores e Cortadores",
+          "display_name": "Travesseiros",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "MIA UTILIDADES STORE",
-        "ctime": 1679446240,
-        "shopid": 972609319,
+        "name": "Thor Store Utilidades",
+        "ctime": 1661653652,
+        "shopid": 851351627,
         "status": null,
-        "userid": 972747877,
+        "userid": 851361389,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "br-11134216-820m7-mv3w5kqlgcg259",
-          "username": "miautilidades",
+          "portrait": "br-11134216-7r98o-m6cnuodhuwr47b",
+          "username": "thorstoreutilidades",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 2
+          "following_count": 3
         },
         "vacation": false,
-        "item_count": 407,
+        "item_count": 1555,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.726882,
+        "rating_star": 4.796668,
         "rating_normal": null,
-        "response_rate": 55,
-        "response_time": 13951,
+        "response_rate": 56,
+        "response_time": 8118,
         "shop_location": null,
-        "follower_count": 969,
+        "follower_count": 1725,
         "is_official_shop": false,
-        "last_active_time": 1796363056,
-        "is_shopee_verified": true,
+        "last_active_time": 1796385236,
+        "is_shopee_verified": false,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "Rio de Janeiro",
-      "show_discount": 43,
-      "stock_display": "100",
+      "shop_location": "São Paulo",
+      "show_discount": 65,
+      "stock_display": "401782",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -253,31 +505,72 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 0,
+      "historical_sold": 5197,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "Kit",
           "type": 0,
-          "images": null,
+          "images": [
+            "br-11134207-820md-mvm16bt0o7ib68",
+            "br-11134207-820ll-mvm16bt0wmwy3c",
+            "br-11134207-820me-mvm16bt0y1hee1"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "1 Unidade",
+            "2 Unidades",
+            "4 Unidades"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "br-11110105-6v65f-mjpqlkt8fbiac5",
+          "formats": [
+            {
+              "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+              "width": 720,
+              "format": 1600008,
+              "height": 1280,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 25,
+          "mms_data": "{\"vid\":\"br-11110105-6v65f-mjpqlkt8fbiac5\",\"biz\":107,\"duration\":25200,\"create_time\":1768921948,\"update_time\":1768921965,\"serviceID\":2,\"cover\":\"https://down-bs-br.img.susercontent.com/br-11110105-6v65f-mjpqlkt8fbiac5_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4\",\"width\":720,\"height\":1280,\"bitrate\":835053,\"abitrate\":128434,\"size\":3037502,\"fps\":25,\"duration\":25040,\"update_time\":1768921975,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":388529,\"abitrate\":32524,\"size\":1340133,\"fps\":25,\"duration\":25040,\"update_time\":1768921981,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16003091768921975.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16003091768921975.mp4\",\"width\":720,\"height\":1280,\"bitrate\":531770,\"abitrate\":128434,\"size\":2091155,\"fps\":25,\"duration\":25040,\"update_time\":1768921996,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+          "thumb_url": "br-11110105-6v65f-mjpqlkt8fbiac5_cover",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 960,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -296,7 +589,7 @@
       "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": false,
+      "is_partial_fulfilled": true,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
       "max_quantity_display": null,
@@ -305,7 +598,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "10890000",
+      "price_before_discount": "5745000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -320,12 +613,12 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "10890000",
-      "price_min_before_discount": "10890000",
+      "price_max_before_discount": "14999000",
+      "price_min_before_discount": "5745000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": true,
+      "show_shopee_verified_label": false,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
       "show_official_shop_label_in_title": false,
@@ -341,7 +634,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 0,
+    "cmt_count": 2417,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -365,7 +658,7 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": true,
+      "show_shopee_verified_label": false,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
       "show_official_shop_label_in_title": false,
@@ -378,35 +671,35 @@
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "MIA UTILIDADES STORE",
-      "ctime": 1679446240,
-      "shopid": 972609319,
+      "name": "Thor Store Utilidades",
+      "ctime": 1661653652,
+      "shopid": 851351627,
       "status": null,
-      "userid": 972747877,
+      "userid": 851361389,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "br-11134216-820m7-mv3w5kqlgcg259",
-        "username": "miautilidades",
+        "portrait": "br-11134216-7r98o-m6cnuodhuwr47b",
+        "username": "thorstoreutilidades",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 2
+        "following_count": 3
       },
       "vacation": false,
-      "item_count": 407,
+      "item_count": 1555,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.726882,
+      "rating_star": 4.796668,
       "rating_normal": null,
-      "response_rate": 55,
-      "response_time": 13951,
+      "response_rate": 56,
+      "response_time": 8118,
       "shop_location": null,
-      "follower_count": 969,
+      "follower_count": 1725,
       "is_official_shop": false,
-      "last_active_time": 1796363056,
-      "is_shopee_verified": true,
+      "last_active_time": 1796385236,
+      "is_shopee_verified": false,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
@@ -452,19 +745,76 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "br-11110105-6v65f-mjpqlkt8fbiac5",
+        "formats": [
+          {
+            "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+            "width": 720,
+            "format": 1600008,
+            "height": 1280,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 25,
+        "mms_data": "{\"vid\":\"br-11110105-6v65f-mjpqlkt8fbiac5\",\"biz\":107,\"duration\":25200,\"create_time\":1768921948,\"update_time\":1768921965,\"serviceID\":2,\"cover\":\"https://down-bs-br.img.susercontent.com/br-11110105-6v65f-mjpqlkt8fbiac5_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4\",\"width\":720,\"height\":1280,\"bitrate\":835053,\"abitrate\":128434,\"size\":3037502,\"fps\":25,\"duration\":25040,\"update_time\":1768921975,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":388529,\"abitrate\":32524,\"size\":1340133,\"fps\":25,\"duration\":25040,\"update_time\":1768921981,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16003091768921975.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16003091768921975.mp4\",\"width\":720,\"height\":1280,\"bitrate\":531770,\"abitrate\":128434,\"size\":2091155,\"fps\":25,\"duration\":25040,\"update_time\":1768921996,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+        "thumb_url": "br-11110105-6v65f-mjpqlkt8fbiac5_cover",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 960,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "br-11134207-820m8-mvl25tlns54y9f",
-        "br-11134207-820l9-mvl25tlntjpea9",
-        "br-11134207-820m2-mvl25tlnuy9uf3",
-        "br-11134207-820ly-mvl25tlnwcua35",
-        "br-11134207-820mg-mvl25tlnxreqca",
-        "br-11134207-820lc-mvl25tlnz5z62e",
-        "br-11134207-820mg-mvl25tlo0kjm57",
-        "br-11134207-820md-mvl25tlo1z420c",
-        "br-11134207-820l4-mvl25tlo3doi7c"
+        "br-11134207-820mc-mvm16bt1296q1e",
+        "br-11134207-820m0-mvm16bt19a0y8f",
+        "br-11134207-820l9-mvm16bt17vgie5",
+        "br-11134207-820lb-mvlyjnuhw6wye3",
+        "br-11134207-820ld-mvm16bt152bm6b",
+        "br-11134207-820lm-mvm16bt16gw2d0"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "br-11134207-820md-mvm16bt0o7ib68",
+          "gallery_image_info": {
+            "image_hash": "br-11134207-820md-mvm16bt0o7ib68",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "br-11134207-820ll-mvm16bt0wmwy3c",
+          "gallery_image_info": {
+            "image_hash": "br-11134207-820ll-mvm16bt0wmwy3c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "br-11134207-820me-mvm16bt0y1hee1",
+          "gallery_image_info": {
+            "image_hash": "br-11134207-820me-mvm16bt0y1hee1",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": null,
       "skincam": null,
       "beautycam": null,
@@ -476,8 +826,41 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "br-11110105-6v65f-mjpqlkt8fbiac5",
+            "formats": [
+              {
+                "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+                "width": 720,
+                "format": 1600008,
+                "height": 1280,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 25,
+            "mms_data": "{\"vid\":\"br-11110105-6v65f-mjpqlkt8fbiac5\",\"biz\":107,\"duration\":25200,\"create_time\":1768921948,\"update_time\":1768921965,\"serviceID\":2,\"cover\":\"https://down-bs-br.img.susercontent.com/br-11110105-6v65f-mjpqlkt8fbiac5_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4\",\"width\":720,\"height\":1280,\"bitrate\":835053,\"abitrate\":128434,\"size\":3037502,\"fps\":25,\"duration\":25040,\"update_time\":1768921975,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":388529,\"abitrate\":32524,\"size\":1340133,\"fps\":25,\"duration\":25040,\"update_time\":1768921981,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16003091768921975.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16003091768921975.mp4\",\"width\":720,\"height\":1280,\"bitrate\":531770,\"abitrate\":128434,\"size\":2091155,\"fps\":25,\"duration\":25040,\"update_time\":1768921996,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.16000081768921960.mp4",
+            "thumb_url": "br-11110105-6v65f-mjpqlkt8fbiac5_cover",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v65f-mjpqlkt8fbiac5.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 960,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "br-11134207-820m8-mvl25tlns54y9f",
+            "url": "br-11134207-820mc-mvm16bt1296q1e",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -487,7 +870,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820l9-mvl25tlntjpea9",
+            "url": "br-11134207-820m0-mvm16bt19a0y8f",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -497,7 +880,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820m2-mvl25tlnuy9uf3",
+            "url": "br-11134207-820l9-mvm16bt17vgie5",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -507,7 +890,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820ly-mvl25tlnwcua35",
+            "url": "br-11134207-820lb-mvlyjnuhw6wye3",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -517,7 +900,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820mg-mvl25tlnxreqca",
+            "url": "br-11134207-820ld-mvm16bt152bm6b",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -527,37 +910,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820lc-mvl25tlnz5z62e",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "br-11134207-820mg-mvl25tlo0kjm57",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "br-11134207-820md-mvl25tlo1z420c",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "br-11134207-820l4-mvl25tlo3doi7c",
+            "url": "br-11134207-820lm-mvm16bt16gw2d0",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -570,23 +923,73 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "1 Unidade",
+          "image": "br-11134207-820md-mvm16bt0o7ib68",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "br-11134207-820md-mvm16bt0o7ib68",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "br-11134207-820md-mvm16bt0o7ib68",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2 Unidades",
+          "image": "br-11134207-820ll-mvm16bt0wmwy3c",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "br-11134207-820ll-mvm16bt0wmwy3c",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "br-11134207-820ll-mvm16bt0wmwy3c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "4 Unidades",
+          "image": "br-11134207-820me-mvm16bt0y1hee1",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "br-11134207-820me-mvm16bt0y1hee1",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "br-11134207-820me-mvm16bt0y1hee1",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 0,
-      "global_sold": 0,
+      "cmt_count": 2417,
+      "global_sold": 5197,
       "hide_rating": false,
-      "liked_count": 3,
+      "liked_count": 1495,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 0,
+      "historical_sold": 5197,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -611,6 +1014,7 @@
       }
     },
     "removed_fields": [
+      "item.add_on_deal_info",
       "product_price.price",
       "product_price.price_before_discount",
       "product_price.discount"
@@ -627,28 +1031,45 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "6190000"
+        "single_value": "2000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "10890000"
+        "single_value": "5745000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "Kit",
         "type": 0,
+        "images": [
+          "br-11134207-820md-mvm16bt0o7ib68",
+          "br-11134207-820ll-mvm16bt0wmwy3c",
+          "br-11134207-820me-mvm16bt0y1hee1"
+        ],
         "options": [
-          ""
+          "1 Unidade",
+          "2 Unidades",
+          "4 Unidades"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": null,
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": []
     },
@@ -669,11 +1090,161 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": 106664,
+          "id": 100391,
           "url": null,
-          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
+          "name": "Conjunto de Pacotes",
           "type": 5,
           "value": "Não",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100772,
+          "url": null,
+          "name": "Firmeza do Colchão e Travesseiro",
+          "type": 5,
+          "value": "Médio",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100807,
+          "url": null,
+          "name": "Recursos do Travesseiro",
+          "type": 5,
+          "value": "Antialérgico, Antibactericida, Antiácaro, Apoio de Pescoço, Back Support",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100121,
+          "url": null,
+          "name": "Duração da Garantia",
+          "type": 5,
+          "value": "3 Meses",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "País de Origem",
+          "type": 5,
+          "value": "Brasil",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100134,
+          "url": null,
+          "name": "Material",
+          "type": 5,
+          "value": "Pena de Ganso, Fibra Siliconada",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101219,
+          "url": null,
+          "name": "Produto personalizado",
+          "type": 5,
+          "value": "Não",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100095,
+          "url": null,
+          "name": "Peso do Produto",
+          "type": 5,
+          "value": "440g",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100130,
+          "url": null,
+          "name": "Funcionalidades",
+          "type": 5,
+          "value": "Antiácaro",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100594,
+          "url": null,
+          "name": "Comprimento",
+          "type": 5,
+          "value": "70cm",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100942,
+          "url": null,
+          "name": "Dimensões do Produto (A x L x C), sem a caixa de embalagem",
+          "type": 5,
+          "value": "70x50",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -688,7 +1259,22 @@
           "url": null,
           "name": "Quantidade da embalagem",
           "type": 5,
-          "value": "1",
+          "value": "Até 4",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101029,
+          "url": null,
+          "name": "Tamanho Do Pacote",
+          "type": 5,
+          "value": "40CM",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -703,7 +1289,7 @@
           "url": null,
           "name": "Envio de",
           "type": 6,
-          "value": "Rio de Janeiro",
+          "value": "São Paulo",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -722,15 +1308,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11060116,
+          "catid": 11060106,
           "no_sub": false,
-          "display_name": "Artigos de Cozinha",
+          "display_name": "Roupas de Cama",
           "is_default_subcat": false
         },
         {
-          "catid": 11061767,
+          "catid": 11061685,
           "no_sub": true,
-          "display_name": "Raladores, Descascadores e Cortadores",
+          "display_name": "Travesseiros",
           "is_default_subcat": false
         }
       ],
@@ -745,7 +1331,39 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "FATIADOR DE QUEIJO E FRIOS EM INOX COM BASE",
+          "text": "✨ Bem-vindo ✨",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "💰  Siga nosso perfil para receber as nossas últimas promoções e descontos!",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🛒  Aqui você encontrará os melhores preços e produtos diversificados de alta qualidade.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🚀  Entregamos para todo o Brasil e seu pedido será enviado/postado no mesmo DIA!",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🧡  Em caso de dúvidas, entre em contato conosco! Responderemos o mais rápido possível e faremos o possível para lhe ajudar!",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -761,7 +1379,15 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Fatias finas e uniformes de queijo e frios em segundos.",
+          "text": "Ao Escolher a opção 01 Unidades:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "01 Travesseiros de Fibra Silicone  50 cm x 70 cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -777,7 +1403,15 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Cortar queijo e presunto com faca deixa fatias grossas, tortas e desperdiça produto.",
+          "text": "Ao Escolher a opção 02 Unidades:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "02 Travesseiros de Fibra Silicone  50 cm x 70 cm ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -793,7 +1427,15 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "O Fatiador com Base tem fio de aço e estrutura em inox: a base firme não sai do lugar e o fio corta fatias uniformes. Acompanha 5 fios extras para reposição.",
+          "text": "Ao Escolher a opção 04 Unidades:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "04 Travesseiros de Fibra Silicone  50 cm x 70 cm ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -809,47 +1451,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "POR QUE VOCÊ VAI GOSTAR",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Corte preciso e uniforme",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Base firme e estável",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Estrutura em aço inox",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Fácil de usar e limpar",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Acompanha 5 fios extras",
+          "text": "Travesseiro 100% Plumas de Ganso Sintéticas – Maciez e Conforto Incomparáveis!",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -865,31 +1467,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "ONDE USAR",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Queijos e mussarela",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Presunto e frios em geral",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Cozinha de casa e uso profissional",
+          "text": "Desfrute do máximo conforto e sofisticação com o Travesseiro 100% Plumas de Ganso, ideal para quem busca noites de sono mais aconchegantes e relaxantes. Feito com plumas selecionadas, ele proporciona uma maciez incrível e um suporte equilibrado para a cabeça e o pescoço.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -905,39 +1483,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "COMO USAR",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1. Apoie a base em superfície plana",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "2. Posicione o queijo ou frio sobre a base",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "3. Abaixe o braço com o fio de aço",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "4. Lave e seque após o uso",
+          "text": "Principais benefícios:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -953,15 +1499,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "ESCLARECENDO DÚVIDAS",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "O fio de aço pode ser trocado quando desgastar: o kit já vem com 5 fios extras.",
+          "text": "✔ Toque macio e luxuoso – Sensação leve e aconchegante ao deitar.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -977,47 +1515,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "ESPECIFICAÇÕES",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Material: aço inox",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Corte: fio de aço",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Comprimento total: 24 cm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Peso: 400 g",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Com base: sim",
+          "text": "✔ Suporte ideal – Se adapta ao formato da cabeça e do pescoço.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1033,23 +1531,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "CONTEÚDO DA EMBALAGEM",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• 1 fatiador de queijo e frios com base",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• 5 fios de corte extras",
+          "text": "✔ Termorregulador – Mantém a temperatura agradável durante toda a noite.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1065,7 +1547,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "PERGUNTAS FREQUENTES",
+          "text": "✔ Hipoalergênico – Produzido com tratamento especial contra ácaros e fungos.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1081,15 +1563,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Corta presunto?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Sim, queijo, presunto e frios em geral.",
+          "text": "✔ Durabilidade e qualidade premium – Material nobre e resistente.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1105,15 +1579,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Vem fio de reposição?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Sim, 5 fios extras.",
+          "text": "Enchimento: 100% plumas de ganso sintéticas (Fibra de Silicone)",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1129,15 +1595,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "A base escorrega?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "A base é firme e estável.",
+          "text": "Revestimento: Tecido Micropercal 400 Fios ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1153,175 +1611,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Qual o material?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Aço inox.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Qual o tamanho?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "24 cm de comprimento total.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "É fácil de limpar?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Sim, basta lavar e secar.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Corta queijo duro?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "É indicado para queijos de massa macia a semidura.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Serve para uso profissional?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Sim, também para uso profissional.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Quanto pesa?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "400 g.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Quantas unidades vêm?",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1 fatiador.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Fatias perfeitas para o seu lanche e sua tábua de frios: garanta já o seu fatiador!",
+          "text": "Transforme suas noites de sono com o travesseiro que une elegância, conforto e qualidade. Garanta já o seu!",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1344,16 +1634,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-04T05:49:40.948679+00:00",
-  "created_at": "2026-12-04T05:49:08",
-  "request_id": "7d609441-dad9-47bc-a0b4-f2687f5d10c8",
-  "updated_at": "2026-12-04T05:49:12",
+  "timestamp": "2026-12-04T11:59:32.934814+00:00",
+  "created_at": "2026-12-04T11:59:00",
+  "request_id": "699ba55c-a0e2-4a98-b039-3177ac402001",
+  "updated_at": "2026-12-04T11:59:05",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 4.0,
+  "elapsed_time": 5.0,
   "request_data": {
-    "url": "https://shopee.com.br/product/972609319/58273160430",
+    "url": "https://shopee.com.br/product/851351627/46854993153",
     "is_batch_scraping_shopee": true
   }
 }
