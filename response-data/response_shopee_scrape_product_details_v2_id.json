@@ -1,54 +1,89 @@
 {
   "result": {
     "item": {
-      "flag": 131072,
-      "name": "Kursi Barbershop Hidrolik / Kursi Salon / Kursi Pangkas Rambut - Model 3308",
-      "brand": null,
-      "ctime": 1721479759,
-      "image": "id-11134207-81ztc-mvo9ncubofm2bf",
+      "flag": 196608,
+      "name": "Sepatu Pria / Sepatu Running / Spotec / Raptor",
+      "brand": "Spotec",
+      "ctime": 1704514840,
+      "image": "id-11134207-7r98r-luptq51l63tcbc",
       "liked": false,
-      "price": "700000000000",
-      "stock": "31",
-      "title": "Kursi Barbershop Hidrolik / Kursi Salon / Kursi Pangkas Rambut - Model 3308",
-      "cat_id": 100636,
+      "price": "20000000000",
+      "stock": "15",
+      "title": "Sepatu Pria / Sepatu Running / Spotec / Raptor",
+      "cat_id": 100637,
       "images": [
-        "id-11134207-81ztc-mvo9ncubofm2bf",
-        "id-11134207-81ztq-mu7c1vwrr75v29",
-        "id-11134207-81zto-mu7c1vwru0araa",
-        "id-11134207-81ztp-mu7c1vwrslqbe4",
-        "id-11134207-81ztk-mu7c1vwrvev70e",
-        "id-11134207-81ztm-mu7c1vwrlkw3af",
-        "id-11134207-81ztc-mu7c1vwrmzgja2",
-        "id-11134207-81ztg-mu7c1vwroe0z3d",
-        "id-11134207-81ztp-mu7c1vwrpslf83"
+        "id-11134207-7r98r-luptq51l63tcbc",
+        "id-11134207-7r98t-luptq51l4p8waf",
+        "id-11134207-7r98r-lq5r25lo6iuw44",
+        "id-11134207-7r98u-luptq51l7idsd8"
       ],
-      "itemid": 28255815024,
+      "itemid": 24206866902,
       "models": [
         {
-          "name": "Black,tidak pakai",
+          "name": "abu m/hijau,42",
           "sold": 0,
-          "price": "700000000000",
-          "stock": 8,
-          "itemid": 28255815024,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
               1,
-              1
+              5
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 28255815024,
-          "modelid": 262403872093,
+          "item_id": 24206866902,
+          "modelid": 128928030301,
           "name_tr": null,
-          "model_id": "262403872093",
+          "model_id": "128928030301",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,45",
+          "sold": 1,
+          "price": "20000000000",
+          "stock": 4,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              8
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030293,
+          "name_tr": null,
+          "model_id": "128928030293",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 8,
+          "normal_stock": 4,
           "price_stocks": [
             {
               "promotion_type": 301,
@@ -64,17 +99,262 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "730000000000",
+          "price_before_discount": "31990000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "White,pakai",
-          "sold": 5,
-          "price": "715000000000",
-          "stock": 9,
-          "itemid": 28255815024,
+          "name": "hitam / orange,40",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532956,
+          "name_tr": null,
+          "model_id": "245179532956",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,37",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030299,
+          "name_tr": null,
+          "model_id": "128928030299",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,41",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030303,
+          "name_tr": null,
+          "model_id": "128928030303",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,40",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030296,
+          "name_tr": null,
+          "model_id": "128928030296",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,41",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030302,
+          "name_tr": null,
+          "model_id": "128928030302",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,38",
+          "sold": 0,
+          "price": "20000000000",
+          "stock": 1,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030298,
+          "name_tr": null,
+          "model_id": "128928030298",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 1,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,37",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -85,15 +365,55 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 28255815024,
-          "modelid": 262403872090,
+          "item_id": 24206866902,
+          "modelid": 245179532950,
           "name_tr": null,
-          "model_id": "262403872090",
-          "has_stock": true,
-          "is_grayout": false,
+          "model_id": "245179532950",
+          "has_stock": false,
+          "is_grayout": true,
           "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,39",
+          "sold": 1,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030294,
+          "name_tr": null,
+          "model_id": "128928030294",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
           "price_stocks": [
             {
               "promotion_type": 301,
@@ -109,36 +429,156 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "745000000000",
+          "price_before_discount": "29990000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "White,tidak pakai",
-          "sold": 2,
-          "price": "700000000000",
-          "stock": 9,
-          "itemid": 28255815024,
+          "name": "hitam / orange,39",
+          "sold": 1,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
               0,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532951,
+          "name_tr": null,
+          "model_id": "245179532951",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,42",
+          "sold": 1,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532948,
+          "name_tr": null,
+          "model_id": "245179532948",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,37",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030295,
+          "name_tr": null,
+          "model_id": "128928030295",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,38",
+          "sold": 0,
+          "price": "20000000000",
+          "stock": 1,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
               1
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 28255815024,
-          "modelid": 262403872091,
+          "item_id": 24206866902,
+          "modelid": 128928030292,
           "name_tr": null,
-          "model_id": "262403872091",
+          "model_id": "128928030292",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 9,
+          "normal_stock": 1,
           "price_stocks": [
             {
               "promotion_type": 301,
@@ -154,31 +594,276 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "730000000000",
+          "price_before_discount": "29990000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "Black,pakai",
-          "sold": 20,
-          "price": "715000000000",
+          "name": "abu m/merah,45",
+          "sold": 4,
+          "price": "31990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              8
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030307,
+          "name_tr": null,
+          "model_id": "128928030307",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "31990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,44",
+          "sold": 1,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              7
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030297,
+          "name_tr": null,
+          "model_id": "128928030297",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,44",
+          "sold": 3,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              7
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030309,
+          "name_tr": null,
+          "model_id": "128928030309",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,41",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532952,
+          "name_tr": null,
+          "model_id": "245179532952",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,40",
+          "sold": 1,
+          "price": "20000000000",
+          "stock": 1,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030305,
+          "name_tr": null,
+          "model_id": "128928030305",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 1,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,46",
+          "sold": 0,
+          "price": "31990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              9
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 410525305436,
+          "name_tr": null,
+          "model_id": "410525305436",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "31990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,46",
+          "sold": 3,
+          "price": "20000000000",
           "stock": 5,
-          "itemid": 28255815024,
+          "itemid": 24206866902,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
               1,
-              0
+              9
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 28255815024,
-          "modelid": 262403872092,
+          "item_id": 24206866902,
+          "modelid": 410525305437,
           "name_tr": null,
-          "model_id": "262403872092",
+          "model_id": "410525305437",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
@@ -199,28 +884,399 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "745000000000",
+          "price_before_discount": "31990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,38",
+          "sold": 0,
+          "price": "20000000000",
+          "stock": 2,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532955,
+          "name_tr": null,
+          "model_id": "245179532955",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 2,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,43",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              6
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532953,
+          "name_tr": null,
+          "model_id": "245179532953",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,39",
+          "sold": 1,
+          "price": "20000000000",
+          "stock": 1,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030308,
+          "name_tr": null,
+          "model_id": "128928030308",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 1,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,42",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030306,
+          "name_tr": null,
+          "model_id": "128928030306",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,45",
+          "sold": 0,
+          "price": "31990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              8
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532954,
+          "name_tr": null,
+          "model_id": "245179532954",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "31990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,46",
+          "sold": 0,
+          "price": "31990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              9
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 410525305438,
+          "name_tr": null,
+          "model_id": "410525305438",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "31990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/merah,43",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              6
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030300,
+          "name_tr": null,
+          "model_id": "128928030300",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "hitam / orange,44",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              7
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 245179532949,
+          "name_tr": null,
+          "model_id": "245179532949",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "abu m/hijau,43",
+          "sold": 0,
+          "price": "29990000000",
+          "stock": 0,
+          "itemid": 24206866902,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              6
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 24206866902,
+          "modelid": 128928030304,
+          "name_tr": null,
+          "model_id": "128928030304",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "29990000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 1308010845,
+      "shopid": 940560882,
       "status": 1,
       "is_mart": false,
-      "item_id": 28255815024,
-      "shop_id": 1308010845,
+      "item_id": 24206866902,
+      "shop_id": 940560882,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 0,
+      "brand_id": 1060683,
+      "cod_flag": null,
       "currency": "IDR",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 14,
+      "cmt_count": 11,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -230,40 +1286,84 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        844931064601283,
-        1718093079,
-        1015914,
-        700190087,
-        1918643,
-        2018619,
-        2023641,
-        700700063,
-        1400285055,
-        298933384,
         822059908662278,
         825465608497696,
-        700830033,
-        834403089593352,
-        998286023,
-        1718413078,
-        1718413129,
-        1400845212,
-        299138663,
-        700005495,
-        700005490,
-        2283908,
-        2383576
+        825465608499232,
+        844931064601283,
+        844931086908638,
+        1213641,
+        1049112,
+        1049127,
+        1718087960,
+        1428713,
+        1119699,
+        1918643,
+        2018619,
+        700700063,
+        2048660,
+        2048661,
+        2068629,
+        2023641,
+        299138386,
+        298463379,
+        1718093079,
+        1400285055,
+        700765096,
+        1400860152,
+        1718413083,
+        1718447999,
+        2383576,
+        298938357,
+        299108387,
+        2318735,
+        1718428091,
+        1015914,
+        700190087,
+        298938368,
+        1718088045,
+        2098628,
+        2098629
       ],
-      "price_max": "715000000000",
-      "price_min": "700000000000",
+      "price_max": "20000000000",
+      "price_min": "20000000000",
       "attributes": [
         {
-          "id": 100121,
+          "id": 100022,
           "url": null,
-          "name": "Masa Garansi",
+          "name": "Jenis Kelamin",
           "type": null,
-          "value": "Tidak Garansi",
-          "val_id": 5577,
+          "value": "Pria",
+          "val_id": 662,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100199,
+          "url": null,
+          "name": "Tipe Pengikat",
+          "type": null,
+          "value": "Tali",
+          "val_id": 1666,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "Asal Produk",
+          "type": null,
+          "value": "Lokal",
+          "val_id": 173,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -288,102 +1388,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100730,
-          "url": null,
-          "name": "Perakitan",
-          "type": null,
-          "value": "Sudah Dirakit",
-          "val_id": 3807,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100729,
-          "url": null,
-          "name": "Koleksi Barang Antik",
-          "type": null,
-          "value": "Tidak",
-          "val_id": 3803,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
           "id": 100134,
           "url": null,
           "name": "Bahan",
           "type": null,
-          "value": "Logam",
-          "val_id": 1223,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100785,
-          "url": null,
-          "name": "Furniture Lipat",
-          "type": null,
-          "value": "Tidak",
-          "val_id": 3982,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100744,
-          "url": null,
-          "name": "Tinggi Sandaran Kursi",
-          "type": null,
-          "value": "Tinggi",
-          "val_id": 3872,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100957,
-          "url": null,
-          "name": "Jumlah Tempat Duduk",
-          "type": null,
-          "value": "1",
-          "val_id": 5028,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "Asal Produk",
-          "type": null,
-          "value": "Indonesia",
-          "val_id": 68,
+          "value": "Sintetis, Mesh",
+          "val_id": 1280,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -397,8 +1407,8 @@
           "url": null,
           "name": "Produk Custom",
           "type": null,
-          "value": "Ya",
-          "val_id": 7221,
+          "value": "Tidak",
+          "val_id": 7222,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -408,12 +1418,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100130,
+          "id": 100163,
           "url": null,
-          "name": "Fitur Popok",
+          "name": "Musim",
           "type": null,
-          "value": "Durable, Stable, Comfort, Sturdy",
-          "val_id": 11607,
+          "value": "All Seasons",
+          "val_id": 11578,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -423,12 +1433,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100169,
+          "id": 102367,
           "url": null,
-          "name": "Gaya",
+          "name": "Sertifikat Halal",
           "type": null,
-          "value": "Retro, Vintage, Modern",
-          "val_id": 1559,
+          "value": "Ada",
+          "val_id": 16865,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -438,11 +1448,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100749,
+          "id": 100206,
           "url": null,
-          "name": "Jenis Kursi",
+          "name": "Model Sepatu",
           "type": null,
-          "value": "Kursi barber",
+          "value": "sneakers sport",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -453,12 +1463,27 @@
           "item_attribute_type": null
         },
         {
-          "id": 100942,
+          "id": 101639,
           "url": null,
-          "name": "Dimensi (P x L x T)",
+          "name": "Model",
           "type": null,
-          "value": "65cm×65cmx100cm",
+          "value": "Raptor",
           "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101256,
+          "url": null,
+          "name": "No.Sertifikat (SNI,K3L,UTTP)",
+          "type": null,
+          "value": "-",
+          "val_id": null,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -470,106 +1495,106 @@
       ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100637,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Olahraga & Outdoor",
           "is_default_subcat": false
         },
         {
-          "catid": 100713,
+          "catid": 100726,
           "no_sub": false,
-          "display_name": "Furniture",
+          "display_name": "Sepatu Olahraga",
           "is_default_subcat": false
         },
         {
-          "catid": 101171,
+          "catid": 101299,
           "no_sub": true,
-          "display_name": "Kursi & Bangku",
+          "display_name": "Sepatu Lari",
           "is_default_subcat": false
         }
       ],
       "disclaimer": null,
       "is_presale": false,
       "is_preview": false,
-      "size_chart": null,
+      "size_chart": "id-11134207-8224s-mkanis1ljklc52",
       "title_type": 1,
-      "description": "Kursi Barber - Model 3308\n\navailable in 2 colors : WHITE & BLACK\n\nSEMUA KURSI YANG KAMI JUAL SUDAH KAMI SELEKSI DARI FAKTOR : KENYAMANAN, DURABILITAS BAHAN, DAN FUNGSIONAL\n(SEJAK 2017 BERGERAK DI BIDANG BARBERSHOP)\n\nSpesifikasi :\n- biggest pump (paling besar)\n- lebar base 680 mm\n- leather super high quality (durabilitas tinggi) dengan tipe leather matte namun tetap mudah dibersihkan\n- additional features seperti hook dan tempat gantungan alat barber di samping kursi\n\n- back rest\n- foot rest dengan feature extra length, jadi lebih spacious \n- head rest adjustable",
-      "global_sold": 60,
+      "description": "Sepatu Running\nMerk : SPOTEC\n\nArtikel : Raptor\nWarna : - hitam / orange\n            \nSize : 37-45 (untuk size chart lihat gambar selanjutnya)\n\nDeskripsi :\nSepatu running / spotec Raptor adalah sepatu yang menawarkan kenyamanan serta dapat membentuk tekstur secara maksimal yang dilengkapi dengan outsole khusus untuk menghasilkan cengkraman, kestabilan yang baik dan memberikan sensasi ringan pada lapisan mesh.\n\nNote :\n type kaki lebar / gemuk silahkan up size !!!\nproduk yang sudah dibeli tidak dapat ditukar / dikembalikan . membeli berarti telah membaca dan menyetujui persyaratan dalam isi note yang telah dicantumkan .\n\n. barang 100% Original\n\npenting!!! Harap untuk menanyakan stock tersedia sebelum pemesanan\nTerimakasih, Happy shopping :)",
+      "global_sold": 17,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 134,
+      "liked_count": 11,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "31",
+      "normal_stock": "15",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11043778,
+          "catid": 11043958,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Olahraga & Outdoor",
           "is_default_subcat": false
         },
         {
-          "catid": 11043820,
+          "catid": 11044075,
           "no_sub": false,
-          "display_name": "Furniture",
+          "display_name": "Sepatu Olahraga",
           "is_default_subcat": false
         },
         {
-          "catid": 11043825,
+          "catid": 11044077,
           "no_sub": true,
-          "display_name": "Kursi & Bangku",
+          "display_name": "Sepatu Lari",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "juragankursibarber",
-        "ctime": 1721012206,
-        "shopid": 1308010845,
+        "name": "SPORT ACTIVE",
+        "ctime": 1674188113,
+        "shopid": 940560882,
         "status": null,
-        "userid": 1308568675,
+        "userid": 940661699,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "id-11134216-81ztm-mvo8v985bv9k8d",
-          "username": "juragankursibarber",
+          "portrait": "5ce806b83eeee78d13949ea600c11a29",
+          "username": "sportactive_",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 5
+          "following_count": 0
         },
         "vacation": false,
-        "item_count": 70,
+        "item_count": 205,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.906388,
+        "rating_star": 4.850861,
         "rating_normal": null,
-        "response_rate": 94,
-        "response_time": 4670,
+        "response_rate": 73,
+        "response_time": 8005,
         "shop_location": null,
-        "follower_count": 1884,
+        "follower_count": 1861,
         "is_official_shop": false,
-        "last_active_time": 1796378578,
+        "last_active_time": 1796387368,
         "is_shopee_verified": true,
         "is_preferred_plus_seller": true,
         "show_official_shop_label": null
       },
-      "shop_location": "KOTA TANGERANG",
+      "shop_location": "KOTA BANDUNG",
       "show_discount": 0,
-      "stock_display": "31",
+      "stock_display": "15",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -579,90 +1604,87 @@
       "item_has_video": true,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 60,
-      "is_fashion_item": false,
+      "historical_sold": 17,
+      "is_fashion_item": true,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "Warna",
+          "name": "warna",
           "type": 0,
           "images": [
-            "id-11134207-81ztp-mu7c4dx01gxv1c",
-            "id-11134207-81ztg-mu7c1vwry80301"
+            "id-11134207-81zti-mqikv3ujw5qlff",
+            "id-11134207-81zti-mqikv3ujxkb114",
+            "id-11134207-81zti-mqikv3ujyyvh7c"
           ],
           "name_tr": null,
           "options": [
-            "White",
-            "Black"
+            "hitam / orange",
+            "abu m/hijau",
+            "abu m/merah"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
             "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
             0,
             0
           ]
         },
         {
-          "name": "packing kayu",
+          "name": "size",
           "type": 0,
           "images": null,
           "name_tr": null,
           "options": [
-            "pakai",
-            "tidak pakai"
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
             "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            2,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
             0,
             0
           ]
         }
       ],
-      "video_info_list": [
-        {
-          "vid": "id-11110107-6kmiv-m8fxlg5d65g187",
-          "formats": [
-            {
-              "url": "https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-              "defn": "V720P",
-              "path": "api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-              "width": 720,
-              "format": 1600008,
-              "height": 1280,
-              "profile": "MP4"
-            }
-          ],
-          "version": 2,
-          "duration": 50,
-          "mms_data": "{\"vid\":\"id-11110107-6kmiv-m8fxlg5d65g187\",\"biz\":107,\"duration\":50433,\"create_time\":1744356718,\"update_time\":1744356720,\"serviceID\":6,\"cover\":\"https://down-bs-id.img.susercontent.com/id-11110107-6kmiv-m8fxlg5d65g187_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4\",\"width\":720,\"height\":1280,\"bitrate\":485402,\"abitrate\":63185,\"size\":3502130,\"fps\":25,\"duration\":50439,\"update_time\":1744356749,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":238178,\"abitrate\":32211,\"size\":1748293,\"fps\":25,\"duration\":50439,\"update_time\":1744357010,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16003091744357002.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16003091744357002.mp4\",\"width\":720,\"height\":1280,\"bitrate\":272325,\"abitrate\":63185,\"size\":2162238,\"fps\":25,\"duration\":50439,\"update_time\":1744357024,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-          "thumb_url": "id-11110107-6kmiv-m8fxlg5d65g187_cover",
-          "item_cover": null,
-          "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.default.mp4",
-            "defn": "V540P",
-            "path": "",
-            "width": 540,
-            "format": 1600323,
-            "height": 960,
-            "profile": "MP4"
-          },
-          "is_aigc_item_cover": null
-        }
-      ],
+      "video_info_list": [],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -673,7 +1695,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 1,
+      "min_purchase_limit": 0,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -690,7 +1712,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "730000000000",
+      "price_before_discount": "29990000000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -699,14 +1721,14 @@
       "is_presale_deposit_made": null,
       "presale_dday_start_time": null,
       "show_original_guarantee": null,
-      "size_tier_variation_idx": null,
+      "size_tier_variation_idx": 1,
       "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "745000000000",
-      "price_min_before_discount": "730000000000",
+      "price_max_before_discount": "31990000000",
+      "price_min_before_discount": "29990000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -726,7 +1748,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 14,
+    "cmt_count": 11,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -761,36 +1783,41 @@
     "designer_info": null,
     "product_price": null,
     "shipping_info": null,
-    "shipping_meta": null,
+    "shipping_meta": {
+      "show_cod": null,
+      "show_mart": false,
+      "show_next_day_delivery": false,
+      "show_fufilled_by_shopee": null
+    },
     "shop_detailed": {
-      "name": "juragankursibarber",
-      "ctime": 1721012206,
-      "shopid": 1308010845,
+      "name": "SPORT ACTIVE",
+      "ctime": 1674188113,
+      "shopid": 940560882,
       "status": null,
-      "userid": 1308568675,
+      "userid": 940661699,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "id-11134216-81ztm-mvo8v985bv9k8d",
-        "username": "juragankursibarber",
+        "portrait": "5ce806b83eeee78d13949ea600c11a29",
+        "username": "sportactive_",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 5
+        "following_count": 0
       },
       "vacation": false,
-      "item_count": 70,
+      "item_count": 205,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.906388,
+      "rating_star": 4.850861,
       "rating_normal": null,
-      "response_rate": 94,
-      "response_time": 4670,
+      "response_rate": 73,
+      "response_time": 8005,
       "shop_location": null,
-      "follower_count": 1884,
+      "follower_count": 1861,
       "is_official_shop": false,
-      "last_active_time": 1796378578,
+      "last_active_time": 1796387368,
       "is_shopee_verified": true,
       "is_preferred_plus_seller": true,
       "show_official_shop_label": null
@@ -837,56 +1864,99 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": {
-        "vid": "id-11110107-6kmiv-m8fxlg5d65g187",
-        "formats": [
-          {
-            "url": "https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-            "defn": "V720P",
-            "path": "api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-            "width": 720,
-            "format": 1600008,
-            "height": 1280,
-            "profile": "MP4"
-          }
-        ],
-        "version": 2,
-        "duration": 50,
-        "mms_data": "{\"vid\":\"id-11110107-6kmiv-m8fxlg5d65g187\",\"biz\":107,\"duration\":50433,\"create_time\":1744356718,\"update_time\":1744356720,\"serviceID\":6,\"cover\":\"https://down-bs-id.img.susercontent.com/id-11110107-6kmiv-m8fxlg5d65g187_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4\",\"width\":720,\"height\":1280,\"bitrate\":485402,\"abitrate\":63185,\"size\":3502130,\"fps\":25,\"duration\":50439,\"update_time\":1744356749,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":238178,\"abitrate\":32211,\"size\":1748293,\"fps\":25,\"duration\":50439,\"update_time\":1744357010,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16003091744357002.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16003091744357002.mp4\",\"width\":720,\"height\":1280,\"bitrate\":272325,\"abitrate\":63185,\"size\":2162238,\"fps\":25,\"duration\":50439,\"update_time\":1744357024,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-        "thumb_url": "id-11110107-6kmiv-m8fxlg5d65g187_cover",
-        "item_cover": null,
-        "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.default.mp4",
-          "defn": "V540P",
-          "path": "",
-          "width": 540,
-          "format": 1600323,
-          "height": 960,
-          "profile": "MP4"
-        },
-        "is_aigc_item_cover": null
-      },
+      "video": null,
       "images": [
-        "id-11134207-81ztc-mvo9ncubofm2bf",
-        "id-11134207-81ztq-mu7c1vwrr75v29",
-        "id-11134207-81zto-mu7c1vwru0araa",
-        "id-11134207-81ztp-mu7c1vwrslqbe4",
-        "id-11134207-81ztk-mu7c1vwrvev70e",
-        "id-11134207-81ztm-mu7c1vwrlkw3af",
-        "id-11134207-81ztc-mu7c1vwrmzgja2",
-        "id-11134207-81ztg-mu7c1vwroe0z3d",
-        "id-11134207-81ztp-mu7c1vwrpslf83"
+        "id-11134207-7r98r-luptq51l63tcbc",
+        "id-11134207-7r98t-luptq51l4p8waf",
+        "id-11134207-7r98r-lq5r25lo6iuw44",
+        "id-11134207-7r98u-luptq51l7idsd8"
       ],
       "models": [
         {
           "tier_index": [
             1,
+            5
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            8
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            3
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            0
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            4
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            3
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            4
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
             1
           ],
-          "gallery_image": "id-11134207-81ztg-mu7c1vwry80301",
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztg-mu7c1vwry80301",
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
             "is_aigc_image": false
           }
         },
@@ -895,20 +1965,42 @@
             0,
             0
           ],
-          "gallery_image": "id-11134207-81ztp-mu7c4dx01gxv1c",
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztp-mu7c4dx01gxv1c",
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            2
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
             "is_aigc_image": false
           }
         },
         {
           "tier_index": [
             0,
-            1
+            2
           ],
-          "gallery_image": "id-11134207-81ztp-mu7c4dx01gxv1c",
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztp-mu7c4dx01gxv1c",
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            5
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
             "is_aigc_image": false
           }
         },
@@ -917,9 +2009,196 @@
             1,
             0
           ],
-          "gallery_image": "id-11134207-81ztg-mu7c1vwry80301",
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztg-mu7c1vwry80301",
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            1
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            8
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            7
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            7
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            4
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            3
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            9
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            9
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            1
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            6
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            2
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            5
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            8
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            9
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            6
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            7
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            6
+          ],
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
             "is_aigc_image": false
           }
         }
@@ -935,41 +2214,8 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
-          "image": null,
-          "video": {
-            "vid": "id-11110107-6kmiv-m8fxlg5d65g187",
-            "formats": [
-              {
-                "url": "https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-                "defn": "V720P",
-                "path": "api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-                "width": 720,
-                "format": 1600008,
-                "height": 1280,
-                "profile": "MP4"
-              }
-            ],
-            "version": 2,
-            "duration": 50,
-            "mms_data": "{\"vid\":\"id-11110107-6kmiv-m8fxlg5d65g187\",\"biz\":107,\"duration\":50433,\"create_time\":1744356718,\"update_time\":1744356720,\"serviceID\":6,\"cover\":\"https://down-bs-id.img.susercontent.com/id-11110107-6kmiv-m8fxlg5d65g187_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4\",\"width\":720,\"height\":1280,\"bitrate\":485402,\"abitrate\":63185,\"size\":3502130,\"fps\":25,\"duration\":50439,\"update_time\":1744356749,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":238178,\"abitrate\":32211,\"size\":1748293,\"fps\":25,\"duration\":50439,\"update_time\":1744357010,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16003091744357002.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16003091744357002.mp4\",\"width\":720,\"height\":1280,\"bitrate\":272325,\"abitrate\":63185,\"size\":2162238,\"fps\":25,\"duration\":50439,\"update_time\":1744357024,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.16000081744356719.mp4",
-            "thumb_url": "id-11110107-6kmiv-m8fxlg5d65g187_cover",
-            "item_cover": null,
-            "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6kmiv-m8fxlg5d65g187.default.mp4",
-              "defn": "V540P",
-              "path": "",
-              "width": 540,
-              "format": 1600323,
-              "height": 960,
-              "profile": "MP4"
-            },
-            "is_aigc_item_cover": null
-          }
-        },
-        {
           "image": {
-            "url": "id-11134207-81ztc-mvo9ncubofm2bf",
+            "url": "id-11134207-7r98r-luptq51l63tcbc",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -979,7 +2225,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztq-mu7c1vwrr75v29",
+            "url": "id-11134207-7r98t-luptq51l4p8waf",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -989,7 +2235,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81zto-mu7c1vwru0araa",
+            "url": "id-11134207-7r98r-lq5r25lo6iuw44",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -999,57 +2245,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztp-mu7c1vwrslqbe4",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "id-11134207-81ztk-mu7c1vwrvev70e",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "id-11134207-81ztm-mu7c1vwrlkw3af",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "id-11134207-81ztc-mu7c1vwrmzgja2",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "id-11134207-81ztg-mu7c1vwroe0z3d",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "id-11134207-81ztp-mu7c1vwrpslf83",
+            "url": "id-11134207-7r98u-luptq51l7idsd8",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1064,32 +2260,47 @@
       "shopee_video_req_id": null,
       "first_tier_variations": [
         {
-          "name": "White",
-          "image": "id-11134207-81ztp-mu7c4dx01gxv1c",
+          "name": "hitam / orange",
+          "image": "id-11134207-81zti-mqikv3ujw5qlff",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "id-11134207-81ztp-mu7c4dx01gxv1c",
+          "gallery_image": "id-11134207-81zti-mqikv3ujw5qlff",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztp-mu7c4dx01gxv1c",
+            "image_hash": "id-11134207-81zti-mqikv3ujw5qlff",
             "is_aigc_image": false
           }
         },
         {
-          "name": "Black",
-          "image": "id-11134207-81ztg-mu7c1vwry80301",
+          "name": "abu m/hijau",
+          "image": "id-11134207-81zti-mqikv3ujxkb114",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "id-11134207-81ztg-mu7c1vwry80301",
+          "gallery_image": "id-11134207-81zti-mqikv3ujxkb114",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztg-mu7c1vwry80301",
+            "image_hash": "id-11134207-81zti-mqikv3ujxkb114",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "abu m/merah",
+          "image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81zti-mqikv3ujyyvh7c",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zti-mqikv3ujyyvh7c",
             "is_aigc_image": false
           }
         }
@@ -1100,19 +2311,20 @@
       "unavailable_item_recommendation": null,
       "sorted_variation_image_index_list": [
         0,
-        1
+        1,
+        2
       ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 14,
-      "global_sold": 60,
+      "cmt_count": 11,
+      "global_sold": 17,
       "hide_rating": false,
-      "liked_count": 134,
+      "liked_count": 11,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 60,
+      "historical_sold": 17,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -1146,15 +2358,27 @@
     "service_drawer": {
       "services": [
         {
+          "id": 17,
+          "icon": "id-11134258-7rash-m16tjwf7wn427e",
+          "type": null,
+          "title": "Bebas Pengembalian",
+          "insurance": null,
+          "description": "Kamu dapat mengajukan Pengembalian Dana jika berubah pikiran setelah membeli produk ini.",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://shopee.co.id/m/bebas-pengembalian",
+          "insurance_drawer": null
+        },
+        {
           "id": 20,
           "icon": "id-11134258-7rasc-m16tmyxi6x3361",
           "type": null,
-          "title": "Proteksi Furnitur",
+          "title": "Proteksi Kerusakan +",
           "insurance": null,
-          "description": "Melindungi barangmu dari kerampokan, kerusakan yang tidak disengaja, dan kerusakan saat perakitan hingga 2 tahun",
+          "description": "Melindungi barang belanjaanmu dari kerusakan total hingga 6 bulan",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://insurance.shopee.co.id/ec/ec-pdp.html?from=pdp&locale=ID&product_id=1690597860413811810",
+          "redirection_url": "https://insurance.shopee.co.id/ec/ec-pdp.html?from=pdp&locale=ID&product_id=1749285878540410882",
           "insurance_drawer": {}
         }
       ]
@@ -1167,34 +2391,44 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "700000000000"
+        "single_value": "20000000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "730000000000"
+        "single_value": "29990000000"
       }
     },
     "tier_variations": [
       {
-        "name": "Warna",
+        "name": "warna",
         "type": 0,
         "images": [
-          "id-11134207-81ztp-mu7c4dx01gxv1c",
-          "id-11134207-81ztg-mu7c1vwry80301"
+          "id-11134207-81zti-mqikv3ujw5qlff",
+          "id-11134207-81zti-mqikv3ujxkb114",
+          "id-11134207-81zti-mqikv3ujyyvh7c"
         ],
         "options": [
-          "White",
-          "Black"
+          "hitam / orange",
+          "abu m/hijau",
+          "abu m/merah"
         ]
       },
       {
-        "name": "packing kayu",
+        "name": "size",
         "type": 0,
         "options": [
-          "pakai",
-          "tidak pakai"
+          "37",
+          "38",
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46"
         ]
       }
     ],
@@ -1205,8 +2439,13 @@
     "service_entrance": {
       "services": [
         {
+          "id": 17,
+          "text": "Bebas Pengembalian",
+          "type": null
+        },
+        {
           "id": 20,
-          "text": "Proteksi Furnitur",
+          "text": "Proteksi Kerusakan +",
           "type": null
         }
       ]
@@ -1229,10 +2468,25 @@
       "attrs": [
         {
           "id": null,
-          "url": null,
+          "url": "/search?brands=1060683",
           "name": "Merek",
           "type": 1,
-          "value": "-",
+          "value": "Spotec",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": 1060683,
+          "full_url": "https://shopee.co.id/search?brands=1060683",
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100022,
+          "url": null,
+          "name": "Jenis Kelamin",
+          "type": 5,
+          "value": "Pria",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1243,11 +2497,26 @@
           "item_attribute_type": null
         },
         {
-          "id": 100121,
+          "id": 100199,
           "url": null,
-          "name": "Masa Garansi",
+          "name": "Tipe Pengikat",
           "type": 5,
-          "value": "Tidak Garansi",
+          "value": "Tali",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "Asal Produk",
+          "type": 5,
+          "value": "Lokal",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1273,101 +2542,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100730,
-          "url": null,
-          "name": "Perakitan",
-          "type": 5,
-          "value": "Sudah Dirakit",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100729,
-          "url": null,
-          "name": "Koleksi Barang Antik",
-          "type": 5,
-          "value": "Tidak",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
           "id": 100134,
           "url": null,
           "name": "Bahan",
           "type": 5,
-          "value": "Logam",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100785,
-          "url": null,
-          "name": "Furniture Lipat",
-          "type": 5,
-          "value": "Tidak",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100744,
-          "url": null,
-          "name": "Tinggi Sandaran Kursi",
-          "type": 5,
-          "value": "Tinggi",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100957,
-          "url": null,
-          "name": "Jumlah Tempat Duduk",
-          "type": 5,
-          "value": "1",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "Asal Produk",
-          "type": 5,
-          "value": "Indonesia",
+          "value": "Sintetis, Mesh",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1382,7 +2561,7 @@
           "url": null,
           "name": "Produk Custom",
           "type": 5,
-          "value": "Ya",
+          "value": "Tidak",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1393,11 +2572,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100130,
+          "id": 100163,
           "url": null,
-          "name": "Fitur Popok",
+          "name": "Musim",
           "type": 5,
-          "value": "Durable, Stable, Comfort, Sturdy",
+          "value": "All Seasons",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1408,11 +2587,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100169,
+          "id": 102367,
           "url": null,
-          "name": "Gaya",
+          "name": "Sertifikat Halal",
           "type": 5,
-          "value": "Retro, Vintage, Modern",
+          "value": "Ada",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1423,11 +2602,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100749,
+          "id": 100206,
           "url": null,
-          "name": "Jenis Kursi",
+          "name": "Model Sepatu",
           "type": 5,
-          "value": "Kursi barber",
+          "value": "sneakers sport",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1438,11 +2617,26 @@
           "item_attribute_type": null
         },
         {
-          "id": 100942,
+          "id": 101639,
           "url": null,
-          "name": "Dimensi (P x L x T)",
+          "name": "Model",
           "type": 5,
-          "value": "65cm×65cmx100cm",
+          "value": "Raptor",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101256,
+          "url": null,
+          "name": "No.Sertifikat (SNI,K3L,UTTP)",
+          "type": 5,
+          "value": "-",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1457,7 +2651,7 @@
           "url": null,
           "name": "Dikirim Dari",
           "type": 6,
-          "value": "KOTA TANGERANG",
+          "value": "KOTA BANDUNG",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1470,21 +2664,21 @@
       ],
       "categories": [
         {
-          "catid": 11043778,
+          "catid": 11043958,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Olahraga & Outdoor",
           "is_default_subcat": false
         },
         {
-          "catid": 11043820,
+          "catid": 11044075,
           "no_sub": false,
-          "display_name": "Furniture",
+          "display_name": "Sepatu Olahraga",
           "is_default_subcat": false
         },
         {
-          "catid": 11043825,
+          "catid": 11044077,
           "no_sub": true,
-          "display_name": "Kursi & Bangku",
+          "display_name": "Sepatu Lari",
           "is_default_subcat": false
         }
       ],
@@ -1499,7 +2693,15 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Kursi Barber - Model 3308",
+          "text": "Sepatu Running",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Merk : SPOTEC",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1515,7 +2717,31 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "available in 2 colors : WHITE & BLACK",
+          "text": "Artikel : Raptor",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Warna : - hitam / orange",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "            ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Size : 37-45 (untuk size chart lihat gambar selanjutnya)",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1531,7 +2757,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "SEMUA KURSI YANG KAMI JUAL SUDAH KAMI SELEKSI DARI FAKTOR : KENYAMANAN, DURABILITAS BAHAN, DAN FUNGSIONAL",
+          "text": "Deskripsi :",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1539,55 +2765,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "(SEJAK 2017 BERGERAK DI BIDANG BARBERSHOP)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Spesifikasi :",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- biggest pump (paling besar)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- lebar base 680 mm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- leather super high quality (durabilitas tinggi) dengan tipe leather matte namun tetap mudah dibersihkan",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- additional features seperti hook dan tempat gantungan alat barber di samping kursi",
+          "text": "Sepatu running / spotec Raptor adalah sepatu yang menawarkan kenyamanan serta dapat membentuk tekstur secara maksimal yang dilengkapi dengan outsole khusus untuk menghasilkan cengkraman, kestabilan yang baik dan memberikan sensasi ringan pada lapisan mesh.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1603,7 +2781,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "- back rest",
+          "text": "Note :",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1611,7 +2789,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- foot rest dengan feature extra length, jadi lebih spacious ",
+          "text": " type kaki lebar / gemuk silahkan up size !!!",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1619,7 +2797,47 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- head rest adjustable",
+          "text": "produk yang sudah dibeli tidak dapat ditukar / dikembalikan . membeli berarti telah membaca dan menyetujui persyaratan dalam isi note yang telah dicantumkan .",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": ". barang 100% Original",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "penting!!! Harap untuk menanyakan stock tersedia sebelum pemesanan",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Terimakasih, Happy shopping :)",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1642,16 +2860,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-04T11:57:44.393182+00:00",
-  "created_at": "2026-12-04T11:57:12",
-  "request_id": "cd35750a-ded8-498c-9422-c58b17a3679a",
-  "updated_at": "2026-12-04T11:57:22",
+  "timestamp": "2026-12-04T16:25:43.558805+00:00",
+  "created_at": "2026-12-04T16:25:17",
+  "request_id": "9f07d080-19ae-4e99-bb59-f82f08918b1a",
+  "updated_at": "2026-12-04T16:25:24",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 10.0,
+  "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.co.id/product/1308010845/28255815024",
+    "url": "https://shopee.co.id/product/940560882/24206866902",
     "is_batch_scraping_shopee": true
   }
 }
