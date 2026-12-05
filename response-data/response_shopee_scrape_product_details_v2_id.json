@@ -2,58 +2,51 @@
   "result": {
     "item": {
       "flag": 196608,
-      "name": "TOILET CLEANER cairan pembersih lantai keramik kamar mandi -1000 ml - WC - paling ampuh",
-      "brand": null,
-      "ctime": 1795575191,
-      "image": "id-11134207-81ztd-mvw2go30x4aq18",
+      "name": "Kartu Edukasi Flashcard Edukasi Anak / Kartu Belajar Kartu Pintar Anak - Mizan",
+      "brand": "MIZAN",
+      "ctime": 1693296544,
+      "image": "id-11134207-81ztn-mtjjh4c0w1l677",
       "liked": false,
-      "price": "1250000000",
-      "stock": "965443",
-      "title": "TOILET CLEANER cairan pembersih lantai keramik kamar mandi -1000 ml - WC - paling ampuh",
-      "cat_id": 100636,
+      "price": "4400000000",
+      "stock": "64",
+      "title": "Kartu Edukasi Flashcard Edukasi Anak / Kartu Belajar Kartu Pintar Anak - Mizan",
+      "cat_id": 100632,
       "images": [
-        "id-11134207-81ztd-mvw2go30x4aq18",
-        "id-11134207-81ztl-mvy14f08cq9s30",
-        "id-11134207-81ztf-mvw2ef6xmfb53e",
-        "id-11134207-81ztj-mvcoqve9ut5683",
-        "id-11134207-81ztc-mvw0rd3wg00511",
-        "id-11134207-81ztp-mvw2650misqoe0",
-        "id-11134207-81ztg-mvy14ezz9fyf05",
-        "id-11134207-81ztp-mvy14ezzggsnac",
-        "id-11134207-81ztc-mvy1f43pfzt142"
+        "id-11134207-81ztn-mtjjh4c0w1l677",
+        "id-11134207-81zth-mtjjh4c0xg5m49",
+        "id-11134207-81zto-mtfbl8hy6znuea",
+        "id-11134207-81ztj-mtfbl8hy2ryia2",
+        "id-11134207-81ztf-mtfbl8hy8e8a4e",
+        "id-11134207-81zth-mtfbl8hy9ssq27",
+        "id-11134207-81zti-mtfbl8hy46iy82"
       ],
-      "itemid": 56522150731,
+      "itemid": 22152878160,
       "models": [
         {
-          "name": "toilet 1 liter",
-          "sold": 2,
-          "price": "1250000000",
-          "stock": 965443,
-          "itemid": 56522150731,
+          "name": "Kata Pertamaku",
+          "sold": 160,
+          "price": "3980000000",
+          "stock": 14,
+          "itemid": 22152878160,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              1
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 56522150731,
-          "modelid": 421775634529,
+          "item_id": 22152878160,
+          "modelid": 59343376825,
           "name_tr": null,
-          "model_id": "421775634529",
+          "model_id": "59343376825",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 965443,
+          "normal_stock": 14,
           "price_stocks": [
-            {
-              "promotion_type": 301,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -63,29 +56,224 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "3000000000",
+          "price_before_discount": "3980000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "Huruf Angka Hijaiyah",
+          "sold": 109,
+          "price": "4400000000",
+          "stock": 13,
+          "itemid": 22152878160,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 22152878160,
+          "modelid": 59343376826,
+          "name_tr": null,
+          "model_id": "59343376826",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 13,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "4400000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "Buah & Sayur",
+          "sold": 109,
+          "price": "3040000000",
+          "stock": 0,
+          "itemid": 22152878160,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 22152878160,
+          "modelid": 49693527347,
+          "name_tr": null,
+          "model_id": "49693527347",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3040000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "Binatang",
+          "sold": 162,
+          "price": "3980000000",
+          "stock": 15,
+          "itemid": 22152878160,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 22152878160,
+          "modelid": 49693527348,
+          "name_tr": null,
+          "model_id": "49693527348",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 15,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3980000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "Bentuk & Warna",
+          "sold": 94,
+          "price": "3350000000",
+          "stock": 12,
+          "itemid": 22152878160,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 22152878160,
+          "modelid": 49693527349,
+          "name_tr": null,
+          "model_id": "49693527349",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 12,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3350000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "Huruf & Angka",
+          "sold": 185,
+          "price": "4400000000",
+          "stock": 10,
+          "itemid": 22152878160,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 22152878160,
+          "modelid": 49693527350,
+          "name_tr": null,
+          "model_id": "49693527350",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 10,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "4400000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 980605807,
+      "shopid": 946711426,
       "status": 1,
       "is_mart": false,
-      "item_id": 56522150731,
-      "shop_id": 980605807,
+      "item_id": 22152878160,
+      "shop_id": 946711426,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 0,
+      "brand_id": 1058324,
       "cod_flag": null,
       "currency": "IDR",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 0,
+      "cmt_count": 227,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -95,41 +283,42 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        2018619,
-        2023641,
-        1718087960,
-        1428713,
-        1049112,
-        700005486,
-        1718093079,
-        822059908662278,
-        840990690654214,
-        825465608494624,
-        825465608499232,
-        825465608497696,
         844931064601283,
         844931086908638,
-        1119699,
-        2383576,
-        1718596,
-        2213765,
-        700960317,
-        2283908,
-        2318633,
-        700810080,
+        1400285055,
+        1213641,
         1015914,
-        700190087
+        700190087,
+        1000031,
+        298458395,
+        1119699,
+        1718093079,
+        2018619,
+        2023641,
+        298893311,
+        700085284,
+        700765096,
+        1718447999,
+        700005509,
+        1049138,
+        822059908662278,
+        2048661,
+        825465608492064,
+        825465608499232,
+        825465608497696,
+        2048660,
+        2383576
       ],
-      "price_max": "1250000000",
-      "price_min": "1250000000",
+      "price_max": "4400000000",
+      "price_min": "3350000000",
       "attributes": [
         {
-          "id": 100370,
+          "id": 100135,
           "url": null,
-          "name": "Jenis Garansi",
+          "name": "Rekomendasi Usia",
           "type": null,
-          "value": "Tidak Garansi",
-          "val_id": 5576,
+          "value": "1-3 tahun",
+          "val_id": 1220,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -154,87 +343,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 101306,
+          "id": 101291,
           "url": null,
-          "name": "Quantity per Pack",
+          "name": "Mystery Box",
           "type": null,
-          "value": "1",
-          "val_id": 11855,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100010,
-          "url": null,
-          "name": "Masa Penyimpanan",
-          "type": null,
-          "value": "24 Bulan",
-          "val_id": 605,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100036,
-          "url": null,
-          "name": "Formulasi",
-          "type": null,
-          "value": "Cair",
-          "val_id": 708,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "Asal Produk",
-          "type": null,
-          "value": "Indonesia",
-          "val_id": 68,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100025,
-          "url": null,
-          "name": "Aroma",
-          "type": null,
-          "value": "Bunga, Lemon, pembersih kerak, tanpa aroma",
-          "val_id": 744,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100248,
-          "url": null,
-          "name": "Volume",
-          "type": null,
-          "value": "400ml",
-          "val_id": 620,
+          "value": "Ya",
+          "val_id": 11439,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -248,7 +362,7 @@
           "url": null,
           "name": "Jumlah Produk Dalam Kemasan",
           "type": null,
-          "value": "1",
+          "value": "33",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -259,12 +373,27 @@
           "item_attribute_type": null
         },
         {
-          "id": 101029,
+          "id": 101256,
           "url": null,
-          "name": "Ukuran Per Produk",
+          "name": "No.Sertifikat (SNI,K3L,UTTP)",
           "type": null,
-          "value": "1000ML",
+          "value": "lainnya",
           "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "Asal Produk",
+          "type": null,
+          "value": "-",
+          "val_id": null,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -276,21 +405,27 @@
       ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100632,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Ibu & Bayi",
           "is_default_subcat": false
         },
         {
-          "catid": 100716,
+          "catid": 100684,
           "no_sub": false,
-          "display_name": "Perawatan Rumah",
+          "display_name": "Mainan",
           "is_default_subcat": false
         },
         {
-          "catid": 101215,
+          "catid": 101012,
+          "no_sub": false,
+          "display_name": "Mainan Edukatif",
+          "is_default_subcat": false
+        },
+        {
+          "catid": 102182,
           "no_sub": true,
-          "display_name": "Perawatan Rumah Lainnya",
+          "display_name": "Kartu Edukasi Anak",
           "is_default_subcat": false
         }
       ],
@@ -299,83 +434,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "TOILET CLEANER cairan pembersih lantai keramik kamar mandi -1000 ml - WC - paling ampuh",
-      "global_sold": 2,
+      "description": "Kartu Edukasi Mizan Group\n\nFormat Kartu: 7 x 10 cm\nJenis Kertas Kartu: Art Carton \n\nTARGET PEMBACA \nKartu edukasi ini direkomendasikan untuk anak usia 1–3 tahun sebagai sarana belajar yang interaktif.\n\nPilihan Variasi:\n1. Huruf Dan Angka (36 Kartu)\n2. Kata Pertamaku (30 Kartu bolak-balik)\n3. Binatang (30 Kartu bolak-balik)\n4. Huruf Hijaiah Dan Angka Arab (39 Kartu)\n5. Bentuk Dan Warna (20 Kartu)\n\nKEUNGGULAN\n- Dilengkapi dengan kosakata bilingual (Indonesia-Inggris)\n- Dilengkapi pengenalan objek-objek terkait bentuk dan warna yang dibahas\n- Media belajar bahasa asing sejak dini\n- Kartu tebal, tidak mudah robek dan rusak\n- Dilengkapi dengan box untuk memudahkan penyimpanan kartu\n- Ukuran kartu standar, mudah dimainkan dan dibawa ke mana saja\n- Media melatih kemampuan kognitif anak\n- Media melatih kemampuan motorik halus anak\n- Media melatih fokus dan konsentrasi anak\n- Menumbuhkan kecerdasan visual, matematika, dan bahasa sejak dini\n- Menumbuhkan rasa senang belajar sejak dini\n- Media bonding dan quality time yang praktis dan terjangkau bagi orang tua dan anak\n- Sarana belajar, bermain, dan berekspresi yang interaktif dan menyenangkan\n\nAZ Stationery & Educational Toys\nMenjual perlengkapan :\nAlat Tulis Kantor & Sekolah\nMainan Edukasi Anak\nBuku Cerita Anak\nPerlengkapan Pesta\n\nNote :\nGratis Extra Buble Wrap / Kardus\nPacking dijamin aman\nKomplain wajib menyertakan video unboxing\n\nPengiriman Instan langsung dikirim setelah check out (08.00 - 21.30 WITA)\nPengiriman Reguler / Hemat / Kargo checkout sebelum jam 14.30 WITA dikirim di hari yang sama",
+      "global_sold": 819,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 0,
+      "liked_count": 114,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "965443",
+      "normal_stock": "64",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11043778,
+          "catid": 11043350,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Ibu & Bayi",
           "is_default_subcat": false
         },
         {
-          "catid": 11043886,
+          "catid": 11043439,
           "no_sub": false,
-          "display_name": "Kebersihan & Binatu",
+          "display_name": "Mainan",
           "is_default_subcat": false
         },
         {
-          "catid": 11043894,
+          "catid": 11043446,
           "no_sub": true,
-          "display_name": "Kebersihan & Binatu Lainnya",
+          "display_name": "Mainan Edukatif",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "alifa cleaner",
-        "ctime": 1680673679,
-        "shopid": 980605807,
+        "name": "AZ Stationery & Edutoys",
+        "ctime": 1675263253,
+        "shopid": 946711426,
         "status": null,
-        "userid": 980754440,
+        "userid": 946819534,
         "account": {
-          "fbid": "1312485009329787",
+          "fbid": "",
           "status": 1,
-          "portrait": "id-11134233-81ztp-me8ui37q22o184",
-          "username": "alifacleaner",
+          "portrait": "id-11134233-7rasf-m555i5ste4ao52",
+          "username": "az_stationery_edutoys",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 1
+          "following_count": 36
         },
         "vacation": false,
-        "item_count": 24,
+        "item_count": 1451,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.721546,
+        "rating_star": 4.913873,
         "rating_normal": null,
-        "response_rate": 80,
-        "response_time": 5446,
+        "response_rate": 100,
+        "response_time": 2186,
         "shop_location": null,
-        "follower_count": 298,
+        "follower_count": 16459,
         "is_official_shop": false,
-        "last_active_time": 1796420981,
+        "last_active_time": 1796447047,
         "is_shopee_verified": true,
         "is_preferred_plus_seller": true,
         "show_official_shop_label": null
       },
-      "shop_location": "KAB. BOGOR",
+      "shop_location": "KOTA BANJARMASIN",
       "show_discount": 0,
-      "stock_display": "965443",
+      "stock_display": "64",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -385,59 +520,79 @@
       "item_has_video": true,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 2,
+      "historical_sold": 819,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "Ukuran",
+          "name": "Variasi",
           "type": 0,
           "images": [
-            "id-11134207-81ztg-mvy14ezzc93b89"
+            "id-11134207-81ztk-mtfbugfyst1l62",
+            "id-11134207-81ztc-mtfbugftvthd1d",
+            "id-11134207-81ztn-mtfbugftx81t87",
+            "id-11134207-81ztc-mtfbugftymm974",
+            "id-11134207-81ztj-mtfbugfu016p7f",
+            "id-11134207-81zto-mtfbugfu1fr5c1"
           ],
           "name_tr": null,
           "options": [
-            "toilet 1 liter"
+            "Bentuk & Warna",
+            "Kata Pertamaku",
+            "Binatang",
+            "Huruf & Angka",
+            "Huruf Angka Hijaiyah",
+            "Buah & Sayur"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
-            0
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
           ]
         }
       ],
       "video_info_list": [
         {
-          "vid": "id-11110105-6vii8-mvy1c0hsketi0d",
+          "vid": "id-11110105-6vgym-mtxrsnwouwi2e6",
           "formats": [
             {
-              "url": "https://down-ws-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
+              "url": "https://down-tx-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
               "defn": "V360P",
-              "path": "api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
+              "path": "api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
               "width": 360,
               "format": 1600004,
-              "height": 808,
+              "height": 646,
               "profile": "MP4"
             }
           ],
           "version": 2,
-          "duration": 0,
-          "mms_data": "{\"vid\":\"id-11110105-6vii8-mvy1c0hsketi0d\",\"biz\":107,\"duration\":67407,\"create_time\":1795575149,\"update_time\":1795575157,\"serviceID\":2,\"cover\":\"https://down-tx-id.img.susercontent.com/id-11110105-6vii8-mvy1c0hsketi0d_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600004,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4\",\"url\":\"https://down-ws-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4\",\"width\":360,\"height\":808,\"bitrate\":390882,\"abitrate\":48120,\"size\":3346342,\"fps\":25,\"duration\":60040,\"update_time\":1795575163,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.default.mp4\",\"width\":378,\"height\":848,\"bitrate\":410937,\"abitrate\":32130,\"size\":3376878,\"fps\":25,\"duration\":60040,\"update_time\":1795575168,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
-          "thumb_url": "id-11110105-6vii8-mvy1c0hsketi0d_cover",
+          "duration": 28,
+          "mms_data": "{\"vid\":\"id-11110105-6vgym-mtxrsnwouwi2e6\",\"biz\":107,\"duration\":28283,\"create_time\":1791200625,\"update_time\":1791200627,\"serviceID\":2,\"cover\":\"https://down-aka-id.img.susercontent.com/id-11110105-6vgym-mtxrsnwouwi2e6_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600004,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4\",\"width\":360,\"height\":646,\"bitrate\":328691,\"abitrate\":48316,\"size\":1346063,\"fps\":25,\"duration\":28040,\"update_time\":1791200631,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.default.mp4\",\"width\":464,\"height\":832,\"bitrate\":385475,\"abitrate\":32439,\"size\":1489520,\"fps\":25,\"duration\":28040,\"update_time\":1791200636,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
+          "thumb_url": "id-11110105-6vgym-mtxrsnwouwi2e6_cover",
           "item_cover": null,
           "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.default.mp4",
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.default.mp4",
             "defn": "V540P",
             "path": "",
-            "width": 378,
+            "width": 464,
             "format": 1600323,
-            "height": 848,
+            "height": 832,
             "profile": "MP4"
           },
           "is_aigc_item_cover": null
@@ -470,7 +625,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "3000000000",
+      "price_before_discount": "3350000000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -485,8 +640,8 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "3000000000",
-      "price_min_before_discount": "3000000000",
+      "price_max_before_discount": "4400000000",
+      "price_min_before_discount": "3350000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -506,7 +661,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 0,
+    "cmt_count": 227,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -548,34 +703,34 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "alifa cleaner",
-      "ctime": 1680673679,
-      "shopid": 980605807,
+      "name": "AZ Stationery & Edutoys",
+      "ctime": 1675263253,
+      "shopid": 946711426,
       "status": null,
-      "userid": 980754440,
+      "userid": 946819534,
       "account": {
-        "fbid": "1312485009329787",
+        "fbid": "",
         "status": 1,
-        "portrait": "id-11134233-81ztp-me8ui37q22o184",
-        "username": "alifacleaner",
+        "portrait": "id-11134233-7rasf-m555i5ste4ao52",
+        "username": "az_stationery_edutoys",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 1
+        "following_count": 36
       },
       "vacation": false,
-      "item_count": 24,
+      "item_count": 1451,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.721546,
+      "rating_star": 4.913873,
       "rating_normal": null,
-      "response_rate": 80,
-      "response_time": 5446,
+      "response_rate": 100,
+      "response_time": 2186,
       "shop_location": null,
-      "follower_count": 298,
+      "follower_count": 16459,
       "is_official_shop": false,
-      "last_active_time": 1796420981,
+      "last_active_time": 1796447047,
       "is_shopee_verified": true,
       "is_preferred_plus_seller": true,
       "show_official_shop_label": null
@@ -609,7 +764,7 @@
       "display_on_time_delivery_guarantee": true,
       "enable_fashion_review_improvements": null,
       "expand_size_guide_section_by_default": null,
-      "hide_shipping_channel_promotion_text": true,
+      "hide_shipping_channel_promotion_text": false,
       "variation_selection_debounce_delay_ms": null,
       "installment_drawer_updated_spl_display": null,
       "top_section_featured_video_ab_test_group": null,
@@ -623,54 +778,102 @@
     "ongoing_banner": null,
     "product_images": {
       "video": {
-        "vid": "id-11110105-6vii8-mvy1c0hsketi0d",
+        "vid": "id-11110105-6vgym-mtxrsnwouwi2e6",
         "formats": [
           {
-            "url": "https://down-ws-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
+            "url": "https://down-tx-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
             "defn": "V360P",
-            "path": "api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
+            "path": "api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
             "width": 360,
             "format": 1600004,
-            "height": 808,
+            "height": 646,
             "profile": "MP4"
           }
         ],
         "version": 2,
-        "duration": 0,
-        "mms_data": "{\"vid\":\"id-11110105-6vii8-mvy1c0hsketi0d\",\"biz\":107,\"duration\":67407,\"create_time\":1795575149,\"update_time\":1795575157,\"serviceID\":2,\"cover\":\"https://down-tx-id.img.susercontent.com/id-11110105-6vii8-mvy1c0hsketi0d_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600004,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4\",\"url\":\"https://down-ws-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4\",\"width\":360,\"height\":808,\"bitrate\":390882,\"abitrate\":48120,\"size\":3346342,\"fps\":25,\"duration\":60040,\"update_time\":1795575163,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.default.mp4\",\"width\":378,\"height\":848,\"bitrate\":410937,\"abitrate\":32130,\"size\":3376878,\"fps\":25,\"duration\":60040,\"update_time\":1795575168,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
-        "thumb_url": "id-11110105-6vii8-mvy1c0hsketi0d_cover",
+        "duration": 28,
+        "mms_data": "{\"vid\":\"id-11110105-6vgym-mtxrsnwouwi2e6\",\"biz\":107,\"duration\":28283,\"create_time\":1791200625,\"update_time\":1791200627,\"serviceID\":2,\"cover\":\"https://down-aka-id.img.susercontent.com/id-11110105-6vgym-mtxrsnwouwi2e6_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600004,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4\",\"width\":360,\"height\":646,\"bitrate\":328691,\"abitrate\":48316,\"size\":1346063,\"fps\":25,\"duration\":28040,\"update_time\":1791200631,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.default.mp4\",\"width\":464,\"height\":832,\"bitrate\":385475,\"abitrate\":32439,\"size\":1489520,\"fps\":25,\"duration\":28040,\"update_time\":1791200636,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
+        "thumb_url": "id-11110105-6vgym-mtxrsnwouwi2e6_cover",
         "item_cover": null,
         "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.default.mp4",
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.default.mp4",
           "defn": "V540P",
           "path": "",
-          "width": 378,
+          "width": 464,
           "format": 1600323,
-          "height": 848,
+          "height": 832,
           "profile": "MP4"
         },
         "is_aigc_item_cover": null
       },
       "images": [
-        "id-11134207-81ztd-mvw2go30x4aq18",
-        "id-11134207-81ztl-mvy14f08cq9s30",
-        "id-11134207-81ztf-mvw2ef6xmfb53e",
-        "id-11134207-81ztj-mvcoqve9ut5683",
-        "id-11134207-81ztc-mvw0rd3wg00511",
-        "id-11134207-81ztp-mvw2650misqoe0",
-        "id-11134207-81ztg-mvy14ezz9fyf05",
-        "id-11134207-81ztp-mvy14ezzggsnac",
-        "id-11134207-81ztc-mvy1f43pfzt142"
+        "id-11134207-81ztn-mtjjh4c0w1l677",
+        "id-11134207-81zth-mtjjh4c0xg5m49",
+        "id-11134207-81zto-mtfbl8hy6znuea",
+        "id-11134207-81ztj-mtfbl8hy2ryia2",
+        "id-11134207-81ztf-mtfbl8hy8e8a4e",
+        "id-11134207-81zth-mtfbl8hy9ssq27",
+        "id-11134207-81zti-mtfbl8hy46iy82"
       ],
       "models": [
         {
           "tier_index": [
+            1
+          ],
+          "gallery_image": "id-11134207-81ztc-mtfbugftvthd1d",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztc-mtfbugftvthd1d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4
+          ],
+          "gallery_image": "id-11134207-81ztj-mtfbugfu016p7f",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztj-mtfbugfu016p7f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5
+          ],
+          "gallery_image": "id-11134207-81zto-mtfbugfu1fr5c1",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zto-mtfbugfu1fr5c1",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "id-11134207-81ztn-mtfbugftx81t87",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztn-mtfbugftx81t87",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
             0
           ],
-          "gallery_image": "id-11134207-81ztg-mvy14ezzc93b89",
+          "gallery_image": "id-11134207-81ztk-mtfbugfyst1l62",
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztg-mvy14ezzc93b89",
+            "image_hash": "id-11134207-81ztk-mtfbugfyst1l62",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "id-11134207-81ztc-mtfbugftymm974",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztc-mtfbugftymm974",
             "is_aigc_image": false
           }
         }
@@ -688,31 +891,31 @@
         {
           "image": null,
           "video": {
-            "vid": "id-11110105-6vii8-mvy1c0hsketi0d",
+            "vid": "id-11110105-6vgym-mtxrsnwouwi2e6",
             "formats": [
               {
-                "url": "https://down-ws-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
+                "url": "https://down-tx-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
                 "defn": "V360P",
-                "path": "api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
+                "path": "api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
                 "width": 360,
                 "format": 1600004,
-                "height": 808,
+                "height": 646,
                 "profile": "MP4"
               }
             ],
             "version": 2,
-            "duration": 0,
-            "mms_data": "{\"vid\":\"id-11110105-6vii8-mvy1c0hsketi0d\",\"biz\":107,\"duration\":67407,\"create_time\":1795575149,\"update_time\":1795575157,\"serviceID\":2,\"cover\":\"https://down-tx-id.img.susercontent.com/id-11110105-6vii8-mvy1c0hsketi0d_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600004,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4\",\"url\":\"https://down-ws-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4\",\"width\":360,\"height\":808,\"bitrate\":390882,\"abitrate\":48120,\"size\":3346342,\"fps\":25,\"duration\":60040,\"update_time\":1795575163,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.default.mp4\",\"width\":378,\"height\":848,\"bitrate\":410937,\"abitrate\":32130,\"size\":3376878,\"fps\":25,\"duration\":60040,\"update_time\":1795575168,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.16000041795575154.mp4",
-            "thumb_url": "id-11110105-6vii8-mvy1c0hsketi0d_cover",
+            "duration": 28,
+            "mms_data": "{\"vid\":\"id-11110105-6vgym-mtxrsnwouwi2e6\",\"biz\":107,\"duration\":28283,\"create_time\":1791200625,\"update_time\":1791200627,\"serviceID\":2,\"cover\":\"https://down-aka-id.img.susercontent.com/id-11110105-6vgym-mtxrsnwouwi2e6_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600004,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4\",\"url\":\"https://down-tx-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4\",\"width\":360,\"height\":646,\"bitrate\":328691,\"abitrate\":48316,\"size\":1346063,\"fps\":25,\"duration\":28040,\"update_time\":1791200631,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.default.mp4\",\"width\":464,\"height\":832,\"bitrate\":385475,\"abitrate\":32439,\"size\":1489520,\"fps\":25,\"duration\":28040,\"update_time\":1791200636,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.16000041791200626.mp4",
+            "thumb_url": "id-11110105-6vgym-mtxrsnwouwi2e6_cover",
             "item_cover": null,
             "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vii8-mvy1c0hsketi0d.default.mp4",
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6vgym-mtxrsnwouwi2e6.default.mp4",
               "defn": "V540P",
               "path": "",
-              "width": 378,
+              "width": 464,
               "format": 1600323,
-              "height": 848,
+              "height": 832,
               "profile": "MP4"
             },
             "is_aigc_item_cover": null
@@ -720,7 +923,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztd-mvw2go30x4aq18",
+            "url": "id-11134207-81ztn-mtjjh4c0w1l677",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -730,7 +933,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztl-mvy14f08cq9s30",
+            "url": "id-11134207-81zth-mtjjh4c0xg5m49",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -740,7 +943,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztf-mvw2ef6xmfb53e",
+            "url": "id-11134207-81zto-mtfbl8hy6znuea",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -750,7 +953,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztj-mvcoqve9ut5683",
+            "url": "id-11134207-81ztj-mtfbl8hy2ryia2",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -760,7 +963,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztc-mvw0rd3wg00511",
+            "url": "id-11134207-81ztf-mtfbl8hy8e8a4e",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -770,7 +973,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztp-mvw2650misqoe0",
+            "url": "id-11134207-81zth-mtfbl8hy9ssq27",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -780,27 +983,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztg-mvy14ezz9fyf05",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "id-11134207-81ztp-mvy14ezzggsnac",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "id-11134207-81ztc-mvy1f43pfzt142",
+            "url": "id-11134207-81zti-mtfbl8hy46iy82",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -815,17 +998,92 @@
       "shopee_video_req_id": null,
       "first_tier_variations": [
         {
-          "name": "toilet 1 liter",
-          "image": "id-11134207-81ztg-mvy14ezzc93b89",
+          "name": "Bentuk & Warna",
+          "image": "id-11134207-81ztk-mtfbugfyst1l62",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "id-11134207-81ztg-mvy14ezzc93b89",
+          "gallery_image": "id-11134207-81ztk-mtfbugfyst1l62",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "id-11134207-81ztg-mvy14ezzc93b89",
+            "image_hash": "id-11134207-81ztk-mtfbugfyst1l62",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Kata Pertamaku",
+          "image": "id-11134207-81ztc-mtfbugftvthd1d",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81ztc-mtfbugftvthd1d",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztc-mtfbugftvthd1d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Binatang",
+          "image": "id-11134207-81ztn-mtfbugftx81t87",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81ztn-mtfbugftx81t87",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztn-mtfbugftx81t87",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Huruf & Angka",
+          "image": "id-11134207-81ztc-mtfbugftymm974",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81ztc-mtfbugftymm974",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztc-mtfbugftymm974",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Huruf Angka Hijaiyah",
+          "image": "id-11134207-81ztj-mtfbugfu016p7f",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81ztj-mtfbugfu016p7f",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztj-mtfbugfu016p7f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Buah & Sayur",
+          "image": "id-11134207-81zto-mtfbugfu1fr5c1",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81zto-mtfbugfu1fr5c1",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zto-mtfbugfu1fr5c1",
             "is_aigc_image": false
           }
         }
@@ -834,18 +1092,25 @@
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 0,
-      "global_sold": 2,
+      "cmt_count": 227,
+      "global_sold": 819,
       "hide_rating": false,
-      "liked_count": 0,
+      "liked_count": 114,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 2,
+      "historical_sold": 819,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -870,10 +1135,7 @@
       }
     },
     "removed_fields": [
-      "product_price.price",
-      "product_price.price_before_discount",
-      "product_price.discount",
-      "product_price.discount_text"
+      "product_price.price"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -912,24 +1174,34 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "1250000000"
+        "single_value": "4400000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "3000000000"
+        "single_value": "4400000000"
       }
     },
     "tier_variations": [
       {
-        "name": "Ukuran",
+        "name": "Variasi",
         "type": 0,
         "images": [
-          "id-11134207-81ztg-mvy14ezzc93b89"
+          "id-11134207-81ztk-mtfbugfyst1l62",
+          "id-11134207-81ztc-mtfbugftvthd1d",
+          "id-11134207-81ztn-mtfbugftx81t87",
+          "id-11134207-81ztc-mtfbugftymm974",
+          "id-11134207-81ztj-mtfbugfu016p7f",
+          "id-11134207-81zto-mtfbugfu1fr5c1"
         ],
         "options": [
-          "toilet 1 liter"
+          "Bentuk & Warna",
+          "Kata Pertamaku",
+          "Binatang",
+          "Huruf & Angka",
+          "Huruf Angka Hijaiyah",
+          "Buah & Sayur"
         ]
       }
     ],
@@ -969,25 +1241,25 @@
       "attrs": [
         {
           "id": null,
-          "url": null,
+          "url": "/search?brands=1058324",
           "name": "Merek",
           "type": 1,
-          "value": "-",
+          "value": "MIZAN",
           "val_id": null,
           "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
+          "brand_id": 1058324,
+          "full_url": "https://shopee.co.id/search?brands=1058324",
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
           "item_attribute_type": null
         },
         {
-          "id": 100370,
+          "id": 100135,
           "url": null,
-          "name": "Jenis Garansi",
+          "name": "Rekomendasi Usia",
           "type": 5,
-          "value": "Tidak Garansi",
+          "value": "1-3 tahun",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1013,86 +1285,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 101306,
+          "id": 101291,
           "url": null,
-          "name": "Quantity per Pack",
+          "name": "Mystery Box",
           "type": 5,
-          "value": "1",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100010,
-          "url": null,
-          "name": "Masa Penyimpanan",
-          "type": 5,
-          "value": "24 Bulan",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100036,
-          "url": null,
-          "name": "Formulasi",
-          "type": 5,
-          "value": "Cair",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "Asal Produk",
-          "type": 5,
-          "value": "Indonesia",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100025,
-          "url": null,
-          "name": "Aroma",
-          "type": 5,
-          "value": "Bunga, Lemon, pembersih kerak, tanpa aroma",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100248,
-          "url": null,
-          "name": "Volume",
-          "type": 5,
-          "value": "400ml",
+          "value": "Ya",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1107,7 +1304,7 @@
           "url": null,
           "name": "Jumlah Produk Dalam Kemasan",
           "type": 5,
-          "value": "1",
+          "value": "33",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1118,11 +1315,26 @@
           "item_attribute_type": null
         },
         {
-          "id": 101029,
+          "id": 101256,
           "url": null,
-          "name": "Ukuran Per Produk",
+          "name": "No.Sertifikat (SNI,K3L,UTTP)",
           "type": 5,
-          "value": "1000ML",
+          "value": "lainnya",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "Asal Produk",
+          "type": 5,
+          "value": "-",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1137,7 +1349,7 @@
           "url": null,
           "name": "Dikirim Dari",
           "type": 6,
-          "value": "KAB. BOGOR",
+          "value": "KOTA BANJARMASIN",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1150,26 +1362,26 @@
       ],
       "categories": [
         {
-          "catid": 11043778,
+          "catid": 11043350,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Ibu & Bayi",
           "is_default_subcat": false
         },
         {
-          "catid": 11043886,
+          "catid": 11043439,
           "no_sub": false,
-          "display_name": "Kebersihan & Binatu",
+          "display_name": "Mainan",
           "is_default_subcat": false
         },
         {
-          "catid": 11043894,
+          "catid": 11043446,
           "no_sub": true,
-          "display_name": "Kebersihan & Binatu Lainnya",
+          "display_name": "Mainan Edukatif",
           "is_default_subcat": false
         }
       ],
       "related_items": [],
-      "upfront_attrs": null,
+      "upfront_attrs": [],
       "fresh_featured_attrs": null
     },
     "shop_vouchers_meta": null,
@@ -1179,7 +1391,351 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "TOILET CLEANER cairan pembersih lantai keramik kamar mandi -1000 ml - WC - paling ampuh",
+          "text": "Kartu Edukasi Mizan Group",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Format Kartu: 7 x 10 cm",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Jenis Kertas Kartu: Art Carton ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "TARGET PEMBACA ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Kartu edukasi ini direkomendasikan untuk anak usia 1–3 tahun sebagai sarana belajar yang interaktif.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Pilihan Variasi:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "1. Huruf Dan Angka (36 Kartu)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "2. Kata Pertamaku (30 Kartu bolak-balik)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "3. Binatang (30 Kartu bolak-balik)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "4. Huruf Hijaiah Dan Angka Arab (39 Kartu)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "5. Bentuk Dan Warna (20 Kartu)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "KEUNGGULAN",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Dilengkapi dengan kosakata bilingual (Indonesia-Inggris)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Dilengkapi pengenalan objek-objek terkait bentuk dan warna yang dibahas",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Media belajar bahasa asing sejak dini",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Kartu tebal, tidak mudah robek dan rusak",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Dilengkapi dengan box untuk memudahkan penyimpanan kartu",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Ukuran kartu standar, mudah dimainkan dan dibawa ke mana saja",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Media melatih kemampuan kognitif anak",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Media melatih kemampuan motorik halus anak",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Media melatih fokus dan konsentrasi anak",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Menumbuhkan kecerdasan visual, matematika, dan bahasa sejak dini",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Menumbuhkan rasa senang belajar sejak dini",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Media bonding dan quality time yang praktis dan terjangkau bagi orang tua dan anak",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "- Sarana belajar, bermain, dan berekspresi yang interaktif dan menyenangkan",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "AZ Stationery & Educational Toys",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Menjual perlengkapan :",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Alat Tulis Kantor & Sekolah",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Mainan Edukasi Anak",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Buku Cerita Anak",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Perlengkapan Pesta",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Note :",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Gratis Extra Buble Wrap / Kardus",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Packing dijamin aman",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Komplain wajib menyertakan video unboxing",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Pengiriman Instan langsung dikirim setelah check out (08.00 - 21.30 WITA)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Pengiriman Reguler / Hemat / Kargo checkout sebelum jam 14.30 WITA dikirim di hari yang sama",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1202,16 +1758,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-04T22:31:19.966248+00:00",
-  "created_at": "2026-12-04T22:30:58",
-  "request_id": "f3dc0baa-78d1-4ab1-948c-8aa958edb81d",
-  "updated_at": "2026-12-04T22:31:02",
+  "timestamp": "2026-12-05T05:06:15.037524+00:00",
+  "created_at": "2026-12-05T05:05:48",
+  "request_id": "3ece5509-2889-48c8-9299-24b381f9b99d",
+  "updated_at": "2026-12-05T05:05:52",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 4.0,
   "request_data": {
-    "url": "https://shopee.co.id/product/980605807/56522150731",
+    "url": "https://shopee.co.id/product/946711426/22152878160",
     "is_batch_scraping_shopee": true
   }
 }
