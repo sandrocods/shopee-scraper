@@ -2,30 +2,29 @@
   "result": {
     "item": {
       "flag": 131072,
-      "name": "Lona Impermeável 5×3 Premium Proteção Plástica Reforçada com Ilhós para Camping, Carreta e Telhado",
-      "brand": "AJAX",
-      "ctime": 1763556069,
-      "image": "sg-11134201-82257-mhffc75c153d5b",
+      "name": "Desentupidor de Pia Cozinha Vaso Caixa de Gordura Rapido e Facil",
+      "brand": null,
+      "ctime": 1778203621,
+      "image": "br-11134207-820ma-mnz1tlubehoi54",
       "liked": false,
-      "price": "5869000",
-      "stock": "931",
-      "title": "Lona Impermeável 5×3 Premium Proteção Plástica Reforçada com Ilhós para Camping, Carreta e Telhado",
+      "price": "768000",
+      "stock": "11265",
+      "title": "Desentupidor de Pia Cozinha Vaso Caixa de Gordura Rapido e Facil",
       "cat_id": 100636,
       "images": [
-        "sg-11134201-82257-mhffc75c153d5b",
-        "sg-11134201-8227w-mhffc86m86bv9d",
-        "sg-11134201-82273-mhffc96mnjf237",
-        "sg-11134201-82269-mhffca4f3caz00",
-        "sg-11134201-8227l-mhffcbd23tvs1d"
+        "br-11134207-820ma-mnz1tlubehoi54",
+        "br-11134207-820mc-mnz1tlugbh8h36",
+        "br-11134207-820lj-mnz1tlueraisa5",
+        "br-11134207-820l7-mnz1tlubd34241"
       ],
-      "itemid": 22899191593,
+      "itemid": 23594951442,
       "models": [
         {
-          "name": "",
-          "sold": 2560,
-          "price": "5869000",
-          "stock": 931,
-          "itemid": 22899191593,
+          "name": "100g",
+          "sold": 9121,
+          "price": "768000",
+          "stock": 4028,
+          "itemid": 23594951442,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -35,15 +34,15 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 22899191593,
-          "modelid": 149550313137,
+          "item_id": 23594951442,
+          "modelid": 179416111803,
           "name_tr": null,
-          "model_id": "149550313137",
+          "model_id": "179416111803",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 931,
+          "normal_stock": 4028,
           "price_stocks": [
             {
               "promotion_type": 324,
@@ -59,28 +58,155 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "8800000",
+          "price_before_discount": "1799000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "250g",
+          "sold": 9463,
+          "price": "1269000",
+          "stock": 3718,
+          "itemid": 23594951442,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23594951442,
+          "modelid": 179416111800,
+          "name_tr": null,
+          "model_id": "179416111800",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 3718,
+          "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2999000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "500g",
+          "sold": 8355,
+          "price": "1268000",
+          "stock": 3003,
+          "itemid": 23594951442,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23594951442,
+          "modelid": 179416111801,
+          "name_tr": null,
+          "model_id": "179416111801",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 3003,
+          "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3999000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "1kg",
+          "sold": 20639,
+          "price": "4999000",
+          "stock": 516,
+          "itemid": 23594951442,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23594951442,
+          "modelid": 179416111802,
+          "name_tr": null,
+          "model_id": "179416111802",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 516,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "4999000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 396955354,
+      "shopid": 751932079,
       "status": 1,
       "is_mart": false,
-      "item_id": 22899191593,
-      "shop_id": 396955354,
+      "item_id": 23594951442,
+      "shop_id": 751932079,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 4302299,
+      "brand_id": 0,
       "currency": "BRL",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 1276,
+      "cmt_count": 26643,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -95,29 +221,73 @@
         1718087960,
         1428713,
         700065053,
-        700065054,
         822062091122182,
-        647826546,
         595473041,
         835343123222554,
         1718388139,
         595968044,
-        298803386,
-        1978602,
-        299253361,
-        700960097,
+        2298802,
+        2143613,
+        299253360,
+        2103651,
+        1400065431,
         298623321
       ],
-      "price_max": "5869000",
-      "price_min": "5869000",
+      "price_max": "4999000",
+      "price_min": "768000",
       "attributes": [
+        {
+          "id": 100783,
+          "url": null,
+          "name": "Tipo de Suprimentos Domiciliares",
+          "type": null,
+          "value": "Outros",
+          "val_id": 4067,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100370,
+          "url": null,
+          "name": "Tipo de Garantia",
+          "type": null,
+          "value": "Garantia do Fabricante",
+          "val_id": 2419,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100130,
+          "url": null,
+          "name": "Funcionalidades",
+          "type": null,
+          "value": "Grosso",
+          "val_id": 14194,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
         {
           "id": 100134,
           "url": null,
           "name": "Material",
           "type": null,
-          "value": "Lona",
-          "val_id": 0,
+          "value": "Pedra",
+          "val_id": 1813,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -127,12 +297,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100942,
+          "id": 100036,
           "url": null,
-          "name": "Dimensões do Produto (A x L x C), sem a caixa de embalagem",
+          "name": "Formulação",
           "type": null,
-          "value": "5x3",
-          "val_id": 0,
+          "value": "Pó",
+          "val_id": 765,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -142,12 +312,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100999,
+          "id": 100133,
           "url": null,
-          "name": "Quantidade da embalagem",
+          "name": "Dieta especializada",
           "type": null,
-          "value": "1",
-          "val_id": 0,
+          "value": "Antibacteriano",
+          "val_id": 1258,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -157,12 +327,42 @@
           "item_attribute_type": null
         },
         {
-          "id": 101029,
+          "id": 100037,
           "url": null,
-          "name": "Tamanho Do Pacote",
+          "name": "País de Origem",
           "type": null,
-          "value": "41CM",
-          "val_id": 0,
+          "value": "Brazil",
+          "val_id": 11663,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100025,
+          "url": null,
+          "name": "Aroma",
+          "type": null,
+          "value": "Cítrico",
+          "val_id": 716,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 106664,
+          "url": null,
+          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
+          "type": null,
+          "value": "Não",
+          "val_id": 20997,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -180,15 +380,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 100715,
+          "catid": 100716,
           "no_sub": false,
-          "display_name": "Ferramentas e Melhorias para a Casa",
+          "display_name": "Artigos de Cuidados com a Casa",
           "is_default_subcat": false
         },
         {
-          "catid": 101196,
+          "catid": 101215,
           "no_sub": true,
-          "display_name": "Cortinas, Toldos e Lonas",
+          "display_name": "Outros",
           "is_default_subcat": false
         }
       ],
@@ -197,22 +397,22 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "*PAGAMENTOS APROVADOS ATÉ 12:00, SERÁ ENVIADO NO MESMO DIA!!!*\n\nLona Plástica Encerado Impermeável 5 x 3 Metros Multiuso\n\nEssa lona plástica pode ser utilizada em diversas ocasiões, perfeita para cobrir caminhões, telhados, quintais, piscinas e coberturas em geral, indicada para utilizar como forro e o que mais conseguir imaginar.\n\nPossui fio sintético ao redor da bainha, que permite cantos e dobras mais reforçados para maior durabilidade.\n\nPossui ilhoses, ou seja, furos com bordas metálicas reforçadas a cada 1 metro permitindo o uso de acessórios para fixação.\n\nProduto impermeável e com aditivo que protege contra os raios ultraviolentas, sendo resiste a sol e chuva.\n\nEspecificações:\n\n*Material: Polietileno\n*Medidas: 5 metros x 3 Metros\n*Gramatura: 70g/m²\n*Possui proteção contra raios ultravioletas: Sim\n*Resistente a sol e chuva: Sim\n*Impermeável: Sim\n*Produto Inflamável: Não",
-      "global_sold": 2560,
+      "description": "ENVIO IMEDIATO + NOTA FISCAL GARANTIDA\n\n\n\n\n\nCompras aprovadas até às 11h são postadas no mesmo dia útil!\n\n\n\n\n\nReceba seu pedido com rapidez, segurança e garantia de procedência. Todos os envios acompanham nota fiscal.\n\n\n\n\n\n IMPORTANTE:\n\nPensando na redução do uso de plástico e no cuidado com o meio ambiente, algumas quantidades do produto podem ser enviadas em embalagem selada a vácuo, mantendo a qualidade, segurança e eficiência do produto durante o transporte.\n\n\n\n\n DESENTOP MAX DOLFF – POTÊNCIA CONTRA ENTUPIMENTOS!\n\n\n\n\n\nO Desentop Max DOLFF foi desenvolvido para agir de forma rápida e eficiente na limpeza e desobstrução de tubulações, fossas, esgotos, pias, ralos e caixas de gordura.\n\n\n\n\nSua fórmula granulada de alta performance ajuda a dissolver resíduos orgânicos, gordura acumulada, sujeiras e incrustações, combatendo também o mau cheiro e auxiliando na prevenção de novos entupimentos.\n\n\n\n\nIdeal para uso doméstico, comercial e profissional.\n\n\n\n\n\n BENEFÍCIOS DO PRODUTO\n\n\n\n\n\n• Ação rápida e eficiente\n\n• Auxilia na remoção de gordura e resíduos\n\n• Reduz odores desagradáveis\n\n• Fácil aplicação\n\n• Indicado para fossas, pias, ralos, vasos sanitários e caixas de gordura\n\n• Uso residencial e profissional\n\n• Produto potente e econômico\n\n\n\n\nO QUE VOCÊ VAI RECEBER\n\n\n\n\n\n 250g\n\n• 01 unidade Desentop Max Dolff 250g\n\n\n\n500g\n\n• 02 unidades Desentop Max Dolff 250g\n\n\n\n 1kg\n\n• 01 unidade Desentop Max Dolff 1kg\n\n\n\n\nEmbalagem segura e lacrada\n\nProduto pronto para uso\n\n Nota fiscal garantida\n\n Envio rápido e seguro\n\n\n\nPOR QUE ESCOLHER A DOLFF?\n\n\n\n\n\nA Dolff trabalha com produtos de alta qualidade, oferecendo eficiência, agilidade no envio e compromisso com a satisfação dos clientes.\n",
+      "global_sold": 47578,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 1644,
+      "liked_count": 36567,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "931",
+      "normal_stock": "11265",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
@@ -225,55 +425,55 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11060121,
+          "catid": 11060113,
           "no_sub": false,
-          "display_name": "Ferramentas e Melhorias para a Casa",
+          "display_name": "Artigos de Cuidados com a Casa",
           "is_default_subcat": false
         },
         {
-          "catid": 11061802,
+          "catid": 11061739,
           "no_sub": true,
-          "display_name": "Cortinas, Toldos e Lonas",
+          "display_name": "Outros",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "GRUPO FALPYNEX",
-        "ctime": 1614786819,
-        "shopid": 396955354,
+        "name": "Dolff House",
+        "ctime": 1650391328,
+        "shopid": 751932079,
         "status": null,
-        "userid": 396974931,
+        "userid": 751951664,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "br-11134216-81z1k-mi8p4hch98g10e",
-          "username": "grupofalpy",
+          "portrait": "br-11134216-820l7-muzfhem9tou9c3",
+          "username": "analauradornelas891",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 11
+          "following_count": 4
         },
         "vacation": false,
-        "item_count": 42,
+        "item_count": 11,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.795162,
+        "rating_star": 4.57092,
         "rating_normal": null,
-        "response_rate": 68,
-        "response_time": 9387,
+        "response_rate": 96,
+        "response_time": 13061,
         "shop_location": null,
-        "follower_count": 530,
+        "follower_count": 1238,
         "is_official_shop": false,
-        "last_active_time": 1796401253,
-        "is_shopee_verified": false,
+        "last_active_time": 1796421387,
+        "is_shopee_verified": true,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
       "shop_location": "São Paulo",
-      "show_discount": 33,
-      "stock_display": "931",
+      "show_discount": 68,
+      "stock_display": "11265",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -283,31 +483,71 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 2560,
+      "historical_sold": 47578,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "Tamanho",
           "type": 0,
           "images": null,
           "name_tr": null,
           "options": [
-            ""
+            "100g",
+            "250g",
+            "500g",
+            "1kg"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "br-11110105-6v7oy-msk7m8cv86x1d7",
+          "formats": [
+            {
+              "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+              "width": 576,
+              "format": 1600008,
+              "height": 1024,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 10,
+          "mms_data": "{\"vid\":\"br-11110105-6v7oy-msk7m8cv86x1d7\",\"biz\":107,\"duration\":10033,\"create_time\":1788200507,\"update_time\":1788200512,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-6v7oy-msk7m8cv86x1d7_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4\",\"width\":576,\"height\":1024,\"bitrate\":698091,\"abitrate\":60740,\"size\":961892,\"fps\":25,\"duration\":10039,\"update_time\":1788200515,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":481876,\"abitrate\":32754,\"size\":655536,\"fps\":25,\"duration\":10039,\"update_time\":1788200519,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+          "thumb_url": "br-11110105-6v7oy-msk7m8cv86x1d7_cover",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 960,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -335,7 +575,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "8800000",
+      "price_before_discount": "1799000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -350,12 +590,12 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "8800000",
-      "price_min_before_discount": "8800000",
+      "price_max_before_discount": "4999000",
+      "price_min_before_discount": "1799000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
       "show_official_shop_label_in_title": false,
@@ -371,7 +611,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 1276,
+    "cmt_count": 26643,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -395,7 +635,7 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
       "show_official_shop_label_in_title": false,
@@ -408,35 +648,35 @@
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "GRUPO FALPYNEX",
-      "ctime": 1614786819,
-      "shopid": 396955354,
+      "name": "Dolff House",
+      "ctime": 1650391328,
+      "shopid": 751932079,
       "status": null,
-      "userid": 396974931,
+      "userid": 751951664,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "br-11134216-81z1k-mi8p4hch98g10e",
-        "username": "grupofalpy",
+        "portrait": "br-11134216-820l7-muzfhem9tou9c3",
+        "username": "analauradornelas891",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 11
+        "following_count": 4
       },
       "vacation": false,
-      "item_count": 42,
+      "item_count": 11,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.795162,
+      "rating_star": 4.57092,
       "rating_normal": null,
-      "response_rate": 68,
-      "response_time": 9387,
+      "response_rate": 96,
+      "response_time": 13061,
       "shop_location": null,
-      "follower_count": 530,
+      "follower_count": 1238,
       "is_official_shop": false,
-      "last_active_time": 1796401253,
-      "is_shopee_verified": false,
+      "last_active_time": 1796421387,
+      "is_shopee_verified": true,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
@@ -482,13 +722,41 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "br-11110105-6v7oy-msk7m8cv86x1d7",
+        "formats": [
+          {
+            "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+            "width": 576,
+            "format": 1600008,
+            "height": 1024,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 10,
+        "mms_data": "{\"vid\":\"br-11110105-6v7oy-msk7m8cv86x1d7\",\"biz\":107,\"duration\":10033,\"create_time\":1788200507,\"update_time\":1788200512,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-6v7oy-msk7m8cv86x1d7_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4\",\"width\":576,\"height\":1024,\"bitrate\":698091,\"abitrate\":60740,\"size\":961892,\"fps\":25,\"duration\":10039,\"update_time\":1788200515,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":481876,\"abitrate\":32754,\"size\":655536,\"fps\":25,\"duration\":10039,\"update_time\":1788200519,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+        "thumb_url": "br-11110105-6v7oy-msk7m8cv86x1d7_cover",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 960,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "sg-11134201-82257-mhffc75c153d5b",
-        "sg-11134201-8227w-mhffc86m86bv9d",
-        "sg-11134201-82273-mhffc96mnjf237",
-        "sg-11134201-82269-mhffca4f3caz00",
-        "sg-11134201-8227l-mhffcbd23tvs1d"
+        "br-11134207-820ma-mnz1tlubehoi54",
+        "br-11134207-820mc-mnz1tlugbh8h36",
+        "br-11134207-820lj-mnz1tlueraisa5",
+        "br-11134207-820l7-mnz1tlubd34241"
       ],
       "models": null,
       "overlay": null,
@@ -502,8 +770,41 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "br-11110105-6v7oy-msk7m8cv86x1d7",
+            "formats": [
+              {
+                "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+                "width": 576,
+                "format": 1600008,
+                "height": 1024,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 10,
+            "mms_data": "{\"vid\":\"br-11110105-6v7oy-msk7m8cv86x1d7\",\"biz\":107,\"duration\":10033,\"create_time\":1788200507,\"update_time\":1788200512,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-6v7oy-msk7m8cv86x1d7_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4\",\"width\":576,\"height\":1024,\"bitrate\":698091,\"abitrate\":60740,\"size\":961892,\"fps\":25,\"duration\":10039,\"update_time\":1788200515,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":481876,\"abitrate\":32754,\"size\":655536,\"fps\":25,\"duration\":10039,\"update_time\":1788200519,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.16000081788200511.mp4",
+            "thumb_url": "br-11110105-6v7oy-msk7m8cv86x1d7_cover",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6v7oy-msk7m8cv86x1d7.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 960,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "sg-11134201-82257-mhffc75c153d5b",
+            "url": "br-11134207-820ma-mnz1tlubehoi54",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -513,7 +814,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-8227w-mhffc86m86bv9d",
+            "url": "br-11134207-820mc-mnz1tlugbh8h36",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -523,7 +824,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-82273-mhffc96mnjf237",
+            "url": "br-11134207-820lj-mnz1tlueraisa5",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -533,17 +834,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-82269-mhffca4f3caz00",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-8227l-mhffcbd23tvs1d",
+            "url": "br-11134207-820l7-mnz1tlubd34241",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -565,14 +856,14 @@
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 1276,
-      "global_sold": 2560,
+      "cmt_count": 26643,
+      "global_sold": 47578,
       "hide_rating": false,
-      "liked_count": 1644,
+      "liked_count": 36567,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 2560,
+      "historical_sold": 47578,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -613,21 +904,24 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "5869000"
+        "single_value": "768000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "8800000"
+        "single_value": "1799000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "Tamanho",
         "type": 0,
         "options": [
-          ""
+          "100g",
+          "250g",
+          "500g",
+          "1kg"
         ]
       }
     ],
@@ -655,15 +949,45 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=4302299",
-          "name": "Marca",
-          "type": 1,
-          "value": "AJAX",
+          "id": 100783,
+          "url": null,
+          "name": "Tipo de Suprimentos Domiciliares",
+          "type": 5,
+          "value": "Outros",
           "val_id": null,
           "name_tr": null,
-          "brand_id": 4302299,
-          "full_url": "https://shopee.com.br/search?brands=4302299",
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100370,
+          "url": null,
+          "name": "Tipo de Garantia",
+          "type": 5,
+          "value": "Garantia do Fabricante",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100130,
+          "url": null,
+          "name": "Funcionalidades",
+          "type": 5,
+          "value": "Grosso",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
@@ -674,7 +998,7 @@
           "url": null,
           "name": "Material",
           "type": 5,
-          "value": "Lona",
+          "value": "Pedra",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -685,11 +1009,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100942,
+          "id": 100036,
           "url": null,
-          "name": "Dimensões do Produto (A x L x C), sem a caixa de embalagem",
+          "name": "Formulação",
           "type": 5,
-          "value": "5x3",
+          "value": "Pó",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -700,11 +1024,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100999,
+          "id": 100133,
           "url": null,
-          "name": "Quantidade da embalagem",
+          "name": "Dieta especializada",
           "type": 5,
-          "value": "1",
+          "value": "Antibacteriano",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -715,11 +1039,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 101029,
+          "id": 100037,
           "url": null,
-          "name": "Tamanho Do Pacote",
+          "name": "País de Origem",
           "type": 5,
-          "value": "41CM",
+          "value": "Brazil",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100025,
+          "url": null,
+          "name": "Aroma",
+          "type": 5,
+          "value": "Cítrico",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 106664,
+          "url": null,
+          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
+          "type": 5,
+          "value": "Não",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -753,15 +1107,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11060121,
+          "catid": 11060113,
           "no_sub": false,
-          "display_name": "Ferramentas e Melhorias para a Casa",
+          "display_name": "Artigos de Cuidados com a Casa",
           "is_default_subcat": false
         },
         {
-          "catid": 11061802,
+          "catid": 11061739,
           "no_sub": true,
-          "display_name": "Cortinas, Toldos e Lonas",
+          "display_name": "Outros",
           "is_default_subcat": false
         }
       ],
@@ -776,7 +1130,55 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "*PAGAMENTOS APROVADOS ATÉ 12:00, SERÁ ENVIADO NO MESMO DIA!!!*",
+          "text": "ENVIO IMEDIATO + NOTA FISCAL GARANTIDA",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": "Compras aprovadas até às 11h são postadas no mesmo dia útil!",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": "Receba seu pedido com rapidez, segurança e garantia de procedência. Todos os envios acompanham nota fiscal.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": " IMPORTANTE:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -792,7 +1194,103 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Lona Plástica Encerado Impermeável 5 x 3 Metros Multiuso",
+          "text": "Pensando na redução do uso de plástico e no cuidado com o meio ambiente, algumas quantidades do produto podem ser enviadas em embalagem selada a vácuo, mantendo a qualidade, segurança e eficiência do produto durante o transporte.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 4
+        },
+        {
+          "text": " DESENTOP MAX DOLFF – POTÊNCIA CONTRA ENTUPIMENTOS!",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": "O Desentop Max DOLFF foi desenvolvido para agir de forma rápida e eficiente na limpeza e desobstrução de tubulações, fossas, esgotos, pias, ralos e caixas de gordura.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 4
+        },
+        {
+          "text": "Sua fórmula granulada de alta performance ajuda a dissolver resíduos orgânicos, gordura acumulada, sujeiras e incrustações, combatendo também o mau cheiro e auxiliando na prevenção de novos entupimentos.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 4
+        },
+        {
+          "text": "Ideal para uso doméstico, comercial e profissional.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": " BENEFÍCIOS DO PRODUTO",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": "• Ação rápida e eficiente",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -808,7 +1306,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Essa lona plástica pode ser utilizada em diversas ocasiões, perfeita para cobrir caminhões, telhados, quintais, piscinas e coberturas em geral, indicada para utilizar como forro e o que mais conseguir imaginar.",
+          "text": "• Auxilia na remoção de gordura e resíduos",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -824,7 +1322,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Possui fio sintético ao redor da bainha, que permite cantos e dobras mais reforçados para maior durabilidade.",
+          "text": "• Reduz odores desagradáveis",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -840,7 +1338,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Possui ilhoses, ou seja, furos com bordas metálicas reforçadas a cada 1 metro permitindo o uso de acessórios para fixação.",
+          "text": "• Fácil aplicação",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -856,7 +1354,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Produto impermeável e com aditivo que protege contra os raios ultraviolentas, sendo resiste a sol e chuva.",
+          "text": "• Indicado para fossas, pias, ralos, vasos sanitários e caixas de gordura",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -872,7 +1370,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Especificações:",
+          "text": "• Uso residencial e profissional",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -888,7 +1386,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "*Material: Polietileno",
+          "text": "• Produto potente e econômico",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -896,7 +1394,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "*Medidas: 5 metros x 3 Metros",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 4
+        },
+        {
+          "text": "O QUE VOCÊ VAI RECEBER",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -904,7 +1410,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "*Gramatura: 70g/m²",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": " 250g",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -912,7 +1426,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "*Possui proteção contra raios ultravioletas: Sim",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "• 01 unidade Desentop Max Dolff 250g",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -920,7 +1442,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "*Resistente a sol e chuva: Sim",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 3
+        },
+        {
+          "text": "500g",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -928,7 +1458,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "*Impermeável: Sim",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "• 02 unidades Desentop Max Dolff 250g",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -936,7 +1474,127 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "*Produto Inflamável: Não",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 3
+        },
+        {
+          "text": " 1kg",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "• 01 unidade Desentop Max Dolff 1kg",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 4
+        },
+        {
+          "text": "Embalagem segura e lacrada",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Produto pronto para uso",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": " Nota fiscal garantida",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": " Envio rápido e seguro",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 3
+        },
+        {
+          "text": "POR QUE ESCOLHER A DOLFF?",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 5
+        },
+        {
+          "text": "A Dolff trabalha com produtos de alta qualidade, oferecendo eficiência, agilidade no envio e compromisso com a satisfação dos clientes.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -959,16 +1617,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-04T16:22:42.199483+00:00",
-  "created_at": "2026-12-04T16:21:42",
-  "request_id": "854fe4e4-d2ee-4714-a2ce-66201918085a",
-  "updated_at": "2026-12-04T16:21:45",
+  "timestamp": "2026-12-04T22:26:06.567615+00:00",
+  "created_at": "2026-12-04T22:25:27",
+  "request_id": "0a68c151-4920-488d-a190-359082d9f3ec",
+  "updated_at": "2026-12-04T22:25:34",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 3.0,
+  "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.com.br/product/396955354/22899191593",
+    "url": "https://shopee.com.br/product/751932079/23594951442",
     "is_batch_scraping_shopee": true
   }
 }
