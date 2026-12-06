@@ -1,50 +1,52 @@
 {
   "result": {
     "item": {
-      "flag": 131074,
-      "name": "Sayur Bayam Fresh Per Ikat Segar Daun Bayam Hijau Pilihan",
-      "brand": "Mracang Market",
-      "ctime": 1548858523,
-      "image": "id-11134207-822wn-mnb0jsnvh8g31f",
+      "flag": 196608,
+      "name": "FRDM Streetwear Celana Pendek Shortpant Corduroy Tebal Celana Hitam",
+      "brand": "FRDM",
+      "ctime": 1612521814,
+      "image": "id-11134207-7r98q-lqzshhf5utfh69",
       "liked": false,
-      "price": "300000000",
-      "stock": "22",
-      "title": "Sayur Bayam Fresh Per Ikat Segar Daun Bayam Hijau Pilihan",
-      "cat_id": 100629,
+      "price": "6800000000",
+      "stock": "2087",
+      "title": "FRDM Streetwear Celana Pendek Shortpant Corduroy Tebal Celana Hitam",
+      "cat_id": 100011,
       "images": [
-        "id-11134207-822wn-mnb0jsnvh8g31f",
-        "sg-11134201-81zur-mmranjbsivie86",
-        "sg-11134201-81zwb-mmranjaaoe85ef",
-        "sg-11134201-81zvy-mmranjc63nk47d",
-        "sg-11134201-81zw0-mmranjb8qo03cf",
-        "sg-11134201-81zwj-mmranjderzsw1f"
+        "id-11134207-7r98q-lqzshhf5utfh69",
+        "id-11134207-7r98o-lqzshhevv7zbdb",
+        "id-11134207-7r98z-lqzshhf5ut6xf3",
+        "id-11134207-7r98o-lqzshhelvmx93e",
+        "id-11134207-7r991-lvis2tugra2r1c",
+        "id-11134207-7r98z-lvis2tugson7d2",
+        "id-11134207-7r98o-lkt7r11ijzqk80"
       ],
-      "itemid": 1879876152,
+      "itemid": 9513794624,
       "models": [
         {
-          "name": "",
-          "sold": 36226,
-          "price": "300000000",
-          "stock": 22,
-          "itemid": 1879876152,
+          "name": "SP CDR GREY,XL/34",
+          "sold": 18,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              4,
+              2
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 1879876152,
-          "modelid": 70672989621,
+          "item_id": 9513794624,
+          "modelid": 99424702409,
           "name_tr": null,
-          "model_id": "70672989621",
-          "has_stock": true,
-          "is_grayout": false,
+          "model_id": "99424702409",
+          "has_stock": false,
+          "is_grayout": true,
           "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 22,
+          "is_clickable": false,
+          "normal_stock": 0,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -54,31 +56,1249 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "300000000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR CHOCO,M/30",
+          "sold": 56,
+          "price": "6800000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245161432438,
+          "name_tr": null,
+          "model_id": "245161432438",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR GREY,L/32",
+          "sold": 18,
+          "price": "7200000000",
+          "stock": 41,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702414,
+          "name_tr": null,
+          "model_id": "99424702414",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 41,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR SAGE,M/30",
+          "sold": 7,
+          "price": "6800000000",
+          "stock": 43,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245860532511,
+          "name_tr": null,
+          "model_id": "245860532511",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 43,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR DENIM,XL/34",
+          "sold": 10,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              7,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245860532516,
+          "name_tr": null,
+          "model_id": "245860532516",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR NAVY,XL/34",
+          "sold": 36,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 186776372004,
+          "name_tr": null,
+          "model_id": "186776372004",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR BLACK,M/30",
+          "sold": 163,
+          "price": "8000000000",
+          "stock": 445,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702403,
+          "name_tr": null,
+          "model_id": "99424702403",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 445,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR SAGE,L/32",
+          "sold": 5,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245860532512,
+          "name_tr": null,
+          "model_id": "245860532512",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR HIJAU ARMY,M/30",
+          "sold": 47,
+          "price": "7600000000",
+          "stock": 455,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702411,
+          "name_tr": null,
+          "model_id": "99424702411",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 455,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR BEIGE,XL/34",
+          "sold": 11,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702413,
+          "name_tr": null,
+          "model_id": "99424702413",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR BEIGE,M/30",
+          "sold": 22,
+          "price": "7200000000",
+          "stock": 10,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702410,
+          "name_tr": null,
+          "model_id": "99424702410",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 10,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR HIJAU ARMY,XL/34",
+          "sold": 53,
+          "price": "7600000000",
+          "stock": 36,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702412,
+          "name_tr": null,
+          "model_id": "99424702412",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 36,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR GREY,M/30",
+          "sold": 33,
+          "price": "7000000000",
+          "stock": 17,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702406,
+          "name_tr": null,
+          "model_id": "99424702406",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 17,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR CHOCO,XL/34",
+          "sold": 48,
+          "price": "8000000000",
+          "stock": 43,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245161432440,
+          "name_tr": null,
+          "model_id": "245161432440",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 43,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR NAVY,L/32",
+          "sold": 52,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 186776372001,
+          "name_tr": null,
+          "model_id": "186776372001",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR SAGE,XL/34",
+          "sold": 3,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245860532513,
+          "name_tr": null,
+          "model_id": "245860532513",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR DENIM,M/30",
+          "sold": 7,
+          "price": "7600000000",
+          "stock": 43,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              7,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245860532514,
+          "name_tr": null,
+          "model_id": "245860532514",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 43,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR BLACK,XL/34",
+          "sold": 129,
+          "price": "7800000000",
+          "stock": 456,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702407,
+          "name_tr": null,
+          "model_id": "99424702407",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 456,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6265,
+              6419
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR BEIGE,L/32",
+          "sold": 23,
+          "price": "7600000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702408,
+          "name_tr": null,
+          "model_id": "99424702408",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR BLACK,L/32",
+          "sold": 198,
+          "price": "8000000000",
+          "stock": 456,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702404,
+          "name_tr": null,
+          "model_id": "99424702404",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 456,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR HIJAU ARMY,L/32",
+          "sold": 72,
+          "price": "7800000000",
+          "stock": 35,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 99424702405,
+          "name_tr": null,
+          "model_id": "99424702405",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 35,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR NAVY,M/30",
+          "sold": 41,
+          "price": "7800000000",
+          "stock": 7,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 186776372002,
+          "name_tr": null,
+          "model_id": "186776372002",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 7,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270,
+              6415
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR CHOCO,L/32",
+          "sold": 60,
+          "price": "6800000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245161432439,
+          "name_tr": null,
+          "model_id": "245161432439",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "SP CDR DENIM,L/32",
+          "sold": 7,
+          "price": "20000000000",
+          "stock": 0,
+          "itemid": 9513794624,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              7,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 9513794624,
+          "modelid": 245860532515,
+          "name_tr": null,
+          "model_id": "245860532515",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6417,
+              6271
+            ]
+          },
+          "price_before_discount": "20000000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 89921731,
+      "shopid": 88741981,
       "status": 1,
       "is_mart": false,
-      "item_id": 1879876152,
-      "shop_id": 89921731,
+      "item_id": 9513794624,
+      "shop_id": 88741981,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 5103517,
+      "brand_id": 1227128,
+      "cod_flag": null,
       "currency": "IDR",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 5605,
+      "cmt_count": 577,
       "coin_info": {
-        "coin_earn_items": [],
+        "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          }
+        ],
         "coin_earn_label": null,
         "spend_cash_unit": 100000
       },
@@ -86,54 +1306,73 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        47,
-        1000245,
-        1000375,
-        1000492,
-        1000494,
-        1001037,
-        35,
-        44,
-        1000340,
-        1015914,
+        1002164,
+        700025154,
+        700190019,
+        1001033,
+        700020158,
         844931064601283,
-        1400285055,
-        700190087,
+        298458334,
+        822059908662278,
+        1049120,
+        700005490,
         1213641,
+        1015914,
+        700190087,
+        1400285055,
+        825465608493600,
+        825465608494624,
+        825465608497696,
+        825465608499232,
+        700585022,
+        700585023,
+        1000031,
         298458395,
-        1718087960,
-        1428713,
+        1119699,
         1718093079,
-        2018619,
-        2023641,
+        1428713,
+        1718087960,
+        1918643,
+        2018618,
+        700700063,
+        1012729,
         298893311,
-        700085284,
-        298983360,
-        700810080,
-        700960097,
+        298463379,
+        2048661,
+        2048660,
+        298888358,
+        2213652,
+        2203670,
+        2203635,
+        844931086908638,
         700765096,
+        299138386,
+        1400066568,
+        1400860152,
+        1718413083,
+        2008656,
         2283908,
         1718447999,
         2383576,
-        998431074,
-        1049116,
-        1049117,
-        822059908662278,
-        825465608492064,
-        825465608493600,
-        2048660,
-        2048661
+        298938357,
+        299108387,
+        2318735,
+        1718428091,
+        2098629,
+        2098628,
+        298938368,
+        1718088045
       ],
-      "price_max": "300000000",
-      "price_min": "300000000",
+      "price_max": "8000000000",
+      "price_min": "6800000000",
       "attributes": [
         {
-          "id": 100010,
+          "id": 100134,
           "url": null,
-          "name": "Masa Penyimpanan",
+          "name": "Bahan",
           "type": null,
-          "value": "1 Bulan",
-          "val_id": 563,
+          "value": "Katun",
+          "val_id": 1149,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -143,12 +1382,42 @@
           "item_attribute_type": null
         },
         {
-          "id": 100048,
+          "id": 100162,
           "url": null,
-          "name": "Jenis Penyimpanan",
+          "name": "Motif",
           "type": null,
-          "value": "Lainnya",
-          "val_id": 473,
+          "value": "Polos",
+          "val_id": 1463,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100169,
+          "url": null,
+          "name": "Gaya",
+          "type": null,
+          "value": "Basic",
+          "val_id": 1504,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100240,
+          "url": null,
+          "name": "",
+          "type": null,
+          "value": "-",
+          "val_id": 1540,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -173,12 +1442,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 101306,
+          "id": 100155,
           "url": null,
-          "name": "Quantity per Pack",
+          "name": "Acara",
           "type": null,
-          "value": "1",
-          "val_id": 11855,
+          "value": "Kasual",
+          "val_id": 1387,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -188,12 +1457,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100999,
+          "id": 100177,
           "url": null,
-          "name": "Jumlah Produk Dalam Kemasan",
+          "name": "Jenis Celana Pendek",
           "type": null,
-          "value": "1",
-          "val_id": 0,
+          "value": "Bermuda",
+          "val_id": 1533,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -203,12 +1472,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100963,
+          "id": 101004,
           "url": null,
-          "name": "No. Izin Edar (BPOM, PIRT)",
+          "name": "Ukuran Jumbo",
           "type": null,
-          "value": "-",
-          "val_id": null,
+          "value": "Ya",
+          "val_id": 5487,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -218,12 +1487,42 @@
           "item_attribute_type": null
         },
         {
-          "id": 101258,
+          "id": 100171,
           "url": null,
-          "name": "No. Sertifikasi (Halal)",
+          "name": "Tinggi Pinggang",
           "type": null,
-          "value": "-",
-          "val_id": null,
+          "value": "Mid Waist",
+          "val_id": 1534,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101219,
+          "url": null,
+          "name": "Produk Custom",
+          "type": null,
+          "value": "Tidak",
+          "val_id": 7222,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101291,
+          "url": null,
+          "name": "Mystery Box",
+          "type": null,
+          "value": "Ya",
+          "val_id": 11439,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -235,117 +1534,99 @@
       ],
       "categories": [
         {
-          "catid": 100629,
+          "catid": 100011,
           "no_sub": false,
-          "display_name": "Makanan & Minuman",
+          "display_name": "Pakaian Pria",
           "is_default_subcat": false
         },
         {
-          "catid": 100653,
-          "no_sub": false,
-          "display_name": "Makanan Segar & Beku",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 100851,
-          "no_sub": false,
-          "display_name": "Sayuran",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 102073,
+          "catid": 100053,
           "no_sub": true,
-          "display_name": "Sayuran Daun",
+          "display_name": "Celana Pendek",
           "is_default_subcat": false
         }
       ],
       "disclaimer": null,
       "is_presale": false,
       "is_preview": false,
-      "size_chart": null,
+      "size_chart": "id-11134207-7ra0r-mbw6j0mk3o9c63",
       "title_type": 1,
-      "description": "Sayur Bayam Fresh Per Ikat\n\nBayam segar pilihan dengan daun hijau alami dan kualitas terbaik. Cocok untuk berbagai masakan rumahan yang sehat dan bergizi.\n\nDetail Produk:\n\nSatuan: Per ikat\nKondisi: Fresh / segar harian\nKualitas: Pilihan\nKemasan: Rapi & higienis\n\nKeunggulan:\n\nDaun hijau segar dan tidak layu\nDipilih dari bayam kualitas terbaik\nCocok untuk berbagai olahan\nPraktis dan siap dimasak\n\nCocok untuk:\nSayur bening, tumisan, pecel, lalapan, dan menu sehat lainnya\n\nPenyimpanan:\nSimpan di kulkas / chiller agar tetap segar\n\nPengiriman:\n\nProduk dikirim dalam kondisi fresh\nDisarankan memilih instan / same day\n\nCatatan:\nUkuran ikatan dapat sedikit berbeda tergantung hasil panen.",
-      "global_sold": 36261,
+      "description": "Frdm Streetwear menggunakan bahan yang terjamin kualitasnya sehingga nyaman untuk dipakai dalam kegiatan sehari hari.\nBahan corduroy tebal\n\nPola reguler di atas lutut\n\nLogo label woven\n\nAda 2 kantong kanan kiri\n\n1 kantong belakang\n\nPinggang karet elastis bisa disesuaikan\n\n\nMaterial: Courduroy\n\nSIZE CHART :\nM (P 38 X L 48)\nL (P 40 X L 50)\nXL (P 42 X L 52)",
+      "global_sold": 1256,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 332,
+      "liked_count": 915,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "22",
+      "normal_stock": "2087",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11043451,
+          "catid": 11042849,
           "no_sub": false,
-          "display_name": "Makanan & Minuman",
+          "display_name": "Pakaian Pria",
           "is_default_subcat": false
         },
         {
-          "catid": 11043529,
-          "no_sub": false,
-          "display_name": "Makanan Segar & Beku",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 11043538,
+          "catid": 11042876,
           "no_sub": true,
-          "display_name": "Sayuran",
+          "display_name": "Celana Pendek",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "mracang_market",
-        "ctime": 1536642518,
-        "shopid": 89921731,
+        "name": "FRDM Streetwear Official Shop",
+        "ctime": 1536325174,
+        "shopid": 88741981,
         "status": null,
-        "userid": 89923209,
+        "userid": 88743459,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "id-11134233-7r98p-lq7s9id9aqmd3c",
-          "username": "mracang_market",
+          "portrait": "id-11134216-7rasl-m0wrsg9eka6oa0",
+          "username": "freedomstreetwear",
           "is_seller": true,
           "hide_likes": 1,
           "email_verified": true,
           "phone_verified": true,
-          "total_avg_star": 4.988219,
-          "following_count": 287,
+          "total_avg_star": 5,
+          "following_count": 0,
           "feed_account_info": {
             "is_kol": false,
             "can_post_feed": true
           }
         },
         "vacation": false,
-        "item_count": 690,
+        "item_count": 107,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.943714,
+        "rating_star": 4.733105,
         "rating_normal": null,
-        "response_rate": 96,
-        "response_time": 994,
+        "response_rate": 68,
+        "response_time": 5429,
         "shop_location": null,
-        "follower_count": 26437,
-        "is_official_shop": false,
-        "last_active_time": 1796484650,
-        "is_shopee_verified": true,
-        "is_preferred_plus_seller": true,
+        "follower_count": 107556,
+        "is_official_shop": true,
+        "last_active_time": 1796497050,
+        "is_shopee_verified": false,
+        "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "KOTA SURABAYA",
+      "shop_location": "KAB. TANGERANG",
       "show_discount": 0,
-      "stock_display": "22",
+      "stock_display": "2087",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -355,73 +1636,84 @@
       "item_has_video": true,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 36261,
-      "is_fashion_item": false,
+      "historical_sold": 1256,
+      "is_fashion_item": true,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "Warna",
           "type": 0,
-          "images": null,
+          "images": [
+            "id-11134207-7r98o-lkt7r11ik03zdb",
+            "id-11134207-7r98o-lkt7r11ileofbc",
+            "id-11134207-7r98t-lqzshhelzumlbb",
+            "id-11134207-7r98o-lkt7r11io7tb0d",
+            "id-11134207-7r98o-lkt7r11ipmdr64",
+            "id-11134207-7r98x-lqzshhelx1hp5f",
+            "id-11134207-7r98o-lvis2tugu37n6a",
+            "id-11134207-7r98o-lvis2tugvhs3e6"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "SP CDR NAVY",
+            "SP CDR BLACK",
+            "SP CDR HIJAU ARMY",
+            "SP CDR BEIGE",
+            "SP CDR GREY",
+            "SP CDR CHOCO",
+            "SP CDR SAGE",
+            "SP CDR DENIM"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": [
-            ""
-          ],
+          "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "SIZE",
+          "type": 0,
+          "images": null,
+          "name_tr": null,
+          "options": [
+            "M/30",
+            "L/32",
+            "XL/34"
+          ],
+          "options_tr": null,
+          "properties": null,
+          "summed_stocks": null,
+          "selling_points": null,
+          "selling_points_tr": null,
+          "display_indicators": [
+            0,
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [
-        {
-          "vid": "id-11110107-6ke1e-lr851hy5qdal96",
-          "formats": [
-            {
-              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-              "defn": "V720P",
-              "path": "api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-              "width": 720,
-              "format": 1600008,
-              "height": 1280,
-              "profile": "MP4"
-            }
-          ],
-          "version": 2,
-          "duration": 26,
-          "mms_data": "{\"vid\":\"id-11110107-6ke1e-lr851hy5qdal96\",\"biz\":107,\"duration\":26343,\"create_time\":1706837872,\"update_time\":1706837874,\"serviceID\":6,\"cover\":\"https://down-tx-id.img.susercontent.com/id-11110107-7r991-lr851l0baxer5f\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4\",\"width\":720,\"height\":1280,\"bitrate\":883394,\"abitrate\":60052,\"size\":3127326,\"fps\":25.03799,\"duration\":26332,\"update_time\":1706837891,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":438205,\"abitrate\":60048,\"size\":1660782,\"fps\":25.03799,\"duration\":26347,\"update_time\":1706837925,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16003091706837912.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16003091706837912.mp4\",\"width\":720,\"height\":1280,\"bitrate\":695832,\"abitrate\":60052,\"size\":2513571,\"fps\":25.03799,\"duration\":26332,\"update_time\":1706837958,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-          "thumb_url": "id-11110107-7r991-lr851l0baxer5f",
-          "item_cover": null,
-          "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.default.mp4",
-            "defn": "V540P",
-            "path": "",
-            "width": 540,
-            "format": 1600323,
-            "height": 960,
-            "profile": "MP4"
-          },
-          "is_aigc_item_cover": null
-        }
-      ],
+      "video_info_list": [],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
-      "is_free_shipping": true,
-      "is_official_shop": false,
+      "is_free_shipping": false,
+      "is_official_shop": true,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 0,
+      "min_purchase_limit": 1,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -438,7 +1730,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "300000000",
+      "price_before_discount": "20000000000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -447,21 +1739,21 @@
       "is_presale_deposit_made": null,
       "presale_dday_start_time": null,
       "show_original_guarantee": null,
-      "size_tier_variation_idx": null,
+      "size_tier_variation_idx": 1,
       "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "300000000",
-      "price_min_before_discount": "300000000",
+      "price_max_before_discount": "20000000000",
+      "price_min_before_discount": "20000000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": true,
+      "show_shopee_verified_label": false,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": false,
+      "show_official_shop_label_in_title": true,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -474,9 +1766,82 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 5605,
+    "cmt_count": 577,
     "coin_info": {
-      "coin_earn_items": [],
+      "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        }
+      ],
       "coin_earn_label": null,
       "spend_cash_unit": 100000
     },
@@ -498,10 +1863,10 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": true,
+      "show_shopee_verified_label": false,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": false,
+      "show_official_shop_label_in_title": true,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -509,43 +1874,48 @@
     "designer_info": null,
     "product_price": null,
     "shipping_info": null,
-    "shipping_meta": null,
+    "shipping_meta": {
+      "show_cod": null,
+      "show_mart": false,
+      "show_next_day_delivery": false,
+      "show_fufilled_by_shopee": null
+    },
     "shop_detailed": {
-      "name": "mracang_market",
-      "ctime": 1536642518,
-      "shopid": 89921731,
+      "name": "FRDM Streetwear Official Shop",
+      "ctime": 1536325174,
+      "shopid": 88741981,
       "status": null,
-      "userid": 89923209,
+      "userid": 88743459,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "id-11134233-7r98p-lq7s9id9aqmd3c",
-        "username": "mracang_market",
+        "portrait": "id-11134216-7rasl-m0wrsg9eka6oa0",
+        "username": "freedomstreetwear",
         "is_seller": true,
         "hide_likes": 1,
         "email_verified": true,
         "phone_verified": true,
-        "total_avg_star": 4.988219,
-        "following_count": 287,
+        "total_avg_star": 5,
+        "following_count": 0,
         "feed_account_info": {
           "is_kol": false,
           "can_post_feed": true
         }
       },
       "vacation": false,
-      "item_count": 690,
+      "item_count": 107,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.943714,
+      "rating_star": 4.733105,
       "rating_normal": null,
-      "response_rate": 96,
-      "response_time": 994,
+      "response_rate": 68,
+      "response_time": 5429,
       "shop_location": null,
-      "follower_count": 26437,
-      "is_official_shop": false,
-      "last_active_time": 1796484650,
-      "is_shopee_verified": true,
-      "is_preferred_plus_seller": true,
+      "follower_count": 107556,
+      "is_official_shop": true,
+      "last_active_time": 1796497050,
+      "is_shopee_verified": false,
+      "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
     "shop_vouchers": null,
@@ -577,7 +1947,7 @@
       "display_on_time_delivery_guarantee": true,
       "enable_fashion_review_improvements": null,
       "expand_size_guide_section_by_default": null,
-      "hide_shipping_channel_promotion_text": false,
+      "hide_shipping_channel_promotion_text": true,
       "variation_selection_debounce_delay_ms": null,
       "installment_drawer_updated_spl_display": null,
       "top_section_featured_video_ab_test_group": null,
@@ -590,45 +1960,282 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": {
-        "vid": "id-11110107-6ke1e-lr851hy5qdal96",
-        "formats": [
-          {
-            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-            "defn": "V720P",
-            "path": "api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-            "width": 720,
-            "format": 1600008,
-            "height": 1280,
-            "profile": "MP4"
-          }
-        ],
-        "version": 2,
-        "duration": 26,
-        "mms_data": "{\"vid\":\"id-11110107-6ke1e-lr851hy5qdal96\",\"biz\":107,\"duration\":26343,\"create_time\":1706837872,\"update_time\":1706837874,\"serviceID\":6,\"cover\":\"https://down-tx-id.img.susercontent.com/id-11110107-7r991-lr851l0baxer5f\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4\",\"width\":720,\"height\":1280,\"bitrate\":883394,\"abitrate\":60052,\"size\":3127326,\"fps\":25.03799,\"duration\":26332,\"update_time\":1706837891,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":438205,\"abitrate\":60048,\"size\":1660782,\"fps\":25.03799,\"duration\":26347,\"update_time\":1706837925,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16003091706837912.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16003091706837912.mp4\",\"width\":720,\"height\":1280,\"bitrate\":695832,\"abitrate\":60052,\"size\":2513571,\"fps\":25.03799,\"duration\":26332,\"update_time\":1706837958,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-        "thumb_url": "id-11110107-7r991-lr851l0baxer5f",
-        "item_cover": null,
-        "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.default.mp4",
-          "defn": "V540P",
-          "path": "",
-          "width": 540,
-          "format": 1600323,
-          "height": 960,
-          "profile": "MP4"
-        },
-        "is_aigc_item_cover": null
-      },
+      "video": null,
       "images": [
-        "id-11134207-822wn-mnb0jsnvh8g31f",
-        "sg-11134201-81zur-mmranjbsivie86",
-        "sg-11134201-81zwb-mmranjaaoe85ef",
-        "sg-11134201-81zvy-mmranjc63nk47d",
-        "sg-11134201-81zw0-mmranjb8qo03cf",
-        "sg-11134201-81zwj-mmranjderzsw1f"
+        "id-11134207-7r98q-lqzshhf5utfh69",
+        "id-11134207-7r98o-lqzshhevv7zbdb",
+        "id-11134207-7r98z-lqzshhf5ut6xf3",
+        "id-11134207-7r98o-lqzshhelvmx93e",
+        "id-11134207-7r991-lvis2tugra2r1c",
+        "id-11134207-7r98z-lvis2tugson7d2",
+        "id-11134207-7r98o-lkt7r11ijzqk80"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            4,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ipmdr64",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ipmdr64",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98x-lqzshhelx1hp5f",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98x-lqzshhelx1hp5f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ipmdr64",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ipmdr64",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98o-lvis2tugu37n6a",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugu37n6a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            7,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98o-lvis2tugvhs3e6",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugvhs3e6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ik03zdb",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ik03zdb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ileofbc",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ileofbc",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98o-lvis2tugu37n6a",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugu37n6a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98t-lqzshhelzumlbb",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98t-lqzshhelzumlbb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11io7tb0d",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11io7tb0d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11io7tb0d",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11io7tb0d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98t-lqzshhelzumlbb",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98t-lqzshhelzumlbb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ipmdr64",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ipmdr64",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98x-lqzshhelx1hp5f",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98x-lqzshhelx1hp5f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ik03zdb",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ik03zdb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98o-lvis2tugu37n6a",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugu37n6a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            7,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98o-lvis2tugvhs3e6",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugvhs3e6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            2
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ileofbc",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ileofbc",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11io7tb0d",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11io7tb0d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ileofbc",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ileofbc",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98t-lqzshhelzumlbb",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98t-lqzshhelzumlbb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            0
+          ],
+          "gallery_image": "id-11134207-7r98o-lkt7r11ik03zdb",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ik03zdb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98x-lqzshhelx1hp5f",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98x-lqzshhelx1hp5f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            7,
+            1
+          ],
+          "gallery_image": "id-11134207-7r98o-lvis2tugvhs3e6",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugvhs3e6",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": null,
       "skincam": null,
       "beautycam": null,
@@ -640,41 +2247,8 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
-          "image": null,
-          "video": {
-            "vid": "id-11110107-6ke1e-lr851hy5qdal96",
-            "formats": [
-              {
-                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-                "defn": "V720P",
-                "path": "api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-                "width": 720,
-                "format": 1600008,
-                "height": 1280,
-                "profile": "MP4"
-              }
-            ],
-            "version": 2,
-            "duration": 26,
-            "mms_data": "{\"vid\":\"id-11110107-6ke1e-lr851hy5qdal96\",\"biz\":107,\"duration\":26343,\"create_time\":1706837872,\"update_time\":1706837874,\"serviceID\":6,\"cover\":\"https://down-tx-id.img.susercontent.com/id-11110107-7r991-lr851l0baxer5f\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4\",\"width\":720,\"height\":1280,\"bitrate\":883394,\"abitrate\":60052,\"size\":3127326,\"fps\":25.03799,\"duration\":26332,\"update_time\":1706837891,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":438205,\"abitrate\":60048,\"size\":1660782,\"fps\":25.03799,\"duration\":26347,\"update_time\":1706837925,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16003091706837912.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16003091706837912.mp4\",\"width\":720,\"height\":1280,\"bitrate\":695832,\"abitrate\":60052,\"size\":2513571,\"fps\":25.03799,\"duration\":26332,\"update_time\":1706837958,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.16000081706837873.mp4",
-            "thumb_url": "id-11110107-7r991-lr851l0baxer5f",
-            "item_cover": null,
-            "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/id-11110107-6ke1e-lr851hy5qdal96.default.mp4",
-              "defn": "V540P",
-              "path": "",
-              "width": 540,
-              "format": 1600323,
-              "height": 960,
-              "profile": "MP4"
-            },
-            "is_aigc_item_cover": null
-          }
-        },
-        {
           "image": {
-            "url": "id-11134207-822wn-mnb0jsnvh8g31f",
+            "url": "id-11134207-7r98q-lqzshhf5utfh69",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -684,7 +2258,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-81zur-mmranjbsivie86",
+            "url": "id-11134207-7r98o-lqzshhevv7zbdb",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -694,7 +2268,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-81zwb-mmranjaaoe85ef",
+            "url": "id-11134207-7r98z-lqzshhf5ut6xf3",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -704,7 +2278,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-81zvy-mmranjc63nk47d",
+            "url": "id-11134207-7r98o-lqzshhelvmx93e",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -714,7 +2288,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-81zw0-mmranjb8qo03cf",
+            "url": "id-11134207-7r991-lvis2tugra2r1c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -724,7 +2298,17 @@
         },
         {
           "image": {
-            "url": "sg-11134201-81zwj-mmranjderzsw1f",
+            "url": "id-11134207-7r98z-lvis2tugson7d2",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "id-11134207-7r98o-lkt7r11ijzqk80",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -737,23 +2321,153 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "SP CDR NAVY",
+          "image": "id-11134207-7r98o-lkt7r11ik03zdb",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98o-lkt7r11ik03zdb",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ik03zdb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "SP CDR BLACK",
+          "image": "id-11134207-7r98o-lkt7r11ileofbc",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98o-lkt7r11ileofbc",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ileofbc",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "SP CDR HIJAU ARMY",
+          "image": "id-11134207-7r98t-lqzshhelzumlbb",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98t-lqzshhelzumlbb",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98t-lqzshhelzumlbb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "SP CDR BEIGE",
+          "image": "id-11134207-7r98o-lkt7r11io7tb0d",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98o-lkt7r11io7tb0d",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11io7tb0d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "SP CDR GREY",
+          "image": "id-11134207-7r98o-lkt7r11ipmdr64",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98o-lkt7r11ipmdr64",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lkt7r11ipmdr64",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "SP CDR CHOCO",
+          "image": "id-11134207-7r98x-lqzshhelx1hp5f",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98x-lqzshhelx1hp5f",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98x-lqzshhelx1hp5f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "SP CDR SAGE",
+          "image": "id-11134207-7r98o-lvis2tugu37n6a",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98o-lvis2tugu37n6a",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugu37n6a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "SP CDR DENIM",
+          "image": "id-11134207-7r98o-lvis2tugvhs3e6",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-7r98o-lvis2tugvhs3e6",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-7r98o-lvis2tugvhs3e6",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 5605,
-      "global_sold": 36261,
+      "cmt_count": 577,
+      "global_sold": 1256,
       "hide_rating": false,
-      "liked_count": 332,
+      "liked_count": 915,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 36261,
+      "historical_sold": 1256,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -778,11 +2492,63 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount",
+      "product_price.discount_text"
     ],
     "return_on_spot": null,
     "service_drawer": {
-      "services": []
+      "services": [
+        {
+          "id": 30,
+          "icon": "id-11134258-7rasf-m16to6a8qyv348",
+          "type": null,
+          "title": "15 Hari Pengembalian",
+          "insurance": null,
+          "description": "Untuk memastikan kepuasanmu, Shopee Mall memberikan periode pengembalian yang lebih panjang (15 hari setelah barang diterima).",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://shopee.co.id/m/bebas-pengembalian",
+          "insurance_drawer": null
+        },
+        {
+          "id": 23,
+          "icon": "id-11134258-7ras9-m16tplrze8uad8",
+          "type": null,
+          "title": "100% Original",
+          "insurance": null,
+          "description": "Produk ini dijamin 100% asli dan akan dikirimkan secara langsung. Jika produk yang diterima tidak asli, kamu dapat mengajukan Pengembalian Dana.",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://shopee.co.id/m/shopee-garansi-ori",
+          "insurance_drawer": null
+        },
+        {
+          "id": 24,
+          "icon": "id-11134258-7rasd-m16tqrbslb2a02",
+          "type": null,
+          "title": "COD-Cek Dulu",
+          "insurance": null,
+          "description": "Bayar pesanan di tempat. Kamu berhak untuk membuka dan memeriksa barang sebelum melakukan pembayaran ke Kurir.",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://shopee.co.id/m/tentang-cod-cekdulu",
+          "insurance_drawer": null
+        },
+        {
+          "id": 25,
+          "icon": "id-11134258-7rasl-m16tq158wlk5ff",
+          "type": null,
+          "title": "Proteksi Kerusakan +",
+          "insurance": null,
+          "description": "Melindungi barang belanjaanmu dari kerusakan total hingga 6 bulan",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://insurance.shopee.co.id/ec/ec-pdp.html?from=pdp&locale=ID&product_id=1749285878540410882",
+          "insurance_drawer": {}
+        }
+      ]
     },
     "tax_disclaimer": null,
     "bcrs_disclaimer": null,
@@ -792,21 +2558,47 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "300000000"
+        "single_value": "6800000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "300000000"
+        "single_value": "20000000000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "Warna",
+        "type": 0,
+        "images": [
+          "id-11134207-7r98o-lkt7r11ik03zdb",
+          "id-11134207-7r98o-lkt7r11ileofbc",
+          "id-11134207-7r98t-lqzshhelzumlbb",
+          "id-11134207-7r98o-lkt7r11io7tb0d",
+          "id-11134207-7r98o-lkt7r11ipmdr64",
+          "id-11134207-7r98x-lqzshhelx1hp5f",
+          "id-11134207-7r98o-lvis2tugu37n6a",
+          "id-11134207-7r98o-lvis2tugvhs3e6"
+        ],
+        "options": [
+          "SP CDR NAVY",
+          "SP CDR BLACK",
+          "SP CDR HIJAU ARMY",
+          "SP CDR BEIGE",
+          "SP CDR GREY",
+          "SP CDR CHOCO",
+          "SP CDR SAGE",
+          "SP CDR DENIM"
+        ]
+      },
+      {
+        "name": "SIZE",
         "type": 0,
         "options": [
-          ""
+          "M/30",
+          "L/32",
+          "XL/34"
         ]
       }
     ],
@@ -815,7 +2607,28 @@
     "product_shipping": null,
     "promotion_drawer": null,
     "service_entrance": {
-      "services": []
+      "services": [
+        {
+          "id": 30,
+          "text": "15 Hari Pengembalian",
+          "type": null
+        },
+        {
+          "id": 23,
+          "text": "100% Original",
+          "type": null
+        },
+        {
+          "id": 24,
+          "text": "COD-Cek Dulu",
+          "type": null
+        },
+        {
+          "id": 25,
+          "text": "Proteksi Kerusakan +",
+          "type": null
+        }
+      ]
     },
     "flash_sale_booked": null,
     "alcohol_disclaimer": null,
@@ -835,25 +2648,25 @@
       "attrs": [
         {
           "id": null,
-          "url": "/search?brands=5103517",
+          "url": "/search?brands=1227128",
           "name": "Merek",
           "type": 1,
-          "value": "Mracang Market",
+          "value": "FRDM",
           "val_id": null,
           "name_tr": null,
-          "brand_id": 5103517,
-          "full_url": "https://shopee.co.id/search?brands=5103517",
+          "brand_id": 1227128,
+          "full_url": "https://shopee.co.id/search?brands=1227128",
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
           "item_attribute_type": null
         },
         {
-          "id": 100010,
+          "id": 100134,
           "url": null,
-          "name": "Masa Penyimpanan",
+          "name": "Bahan",
           "type": 5,
-          "value": "1 Bulan",
+          "value": "Katun",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -864,11 +2677,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 100048,
+          "id": 100162,
           "url": null,
-          "name": "Jenis Penyimpanan",
+          "name": "Motif",
           "type": 5,
-          "value": "Lainnya",
+          "value": "Polos",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100169,
+          "url": null,
+          "name": "Gaya",
+          "type": 5,
+          "value": "Basic",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100240,
+          "url": null,
+          "name": "",
+          "type": 5,
+          "value": "-",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -894,11 +2737,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 101306,
+          "id": 100155,
           "url": null,
-          "name": "Quantity per Pack",
+          "name": "Acara",
           "type": 5,
-          "value": "1",
+          "value": "Kasual",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -909,11 +2752,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100999,
+          "id": 100177,
           "url": null,
-          "name": "Jumlah Produk Dalam Kemasan",
+          "name": "Jenis Celana Pendek",
           "type": 5,
-          "value": "1",
+          "value": "Bermuda",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -924,11 +2767,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100963,
+          "id": 101004,
           "url": null,
-          "name": "No. Izin Edar (BPOM, PIRT)",
+          "name": "Ukuran Jumbo",
           "type": 5,
-          "value": "-",
+          "value": "Ya",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -939,11 +2782,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 101258,
+          "id": 100171,
           "url": null,
-          "name": "No. Sertifikasi (Halal)",
+          "name": "Tinggi Pinggang",
           "type": 5,
-          "value": "-",
+          "value": "Mid Waist",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101219,
+          "url": null,
+          "name": "Produk Custom",
+          "type": 5,
+          "value": "Tidak",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101291,
+          "url": null,
+          "name": "Mystery Box",
+          "type": 5,
+          "value": "Ya",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -958,7 +2831,7 @@
           "url": null,
           "name": "Dikirim Dari",
           "type": 6,
-          "value": "KOTA SURABAYA",
+          "value": "KAB. TANGERANG",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -971,21 +2844,15 @@
       ],
       "categories": [
         {
-          "catid": 11043451,
+          "catid": 11042849,
           "no_sub": false,
-          "display_name": "Makanan & Minuman",
+          "display_name": "Pakaian Pria",
           "is_default_subcat": false
         },
         {
-          "catid": 11043529,
-          "no_sub": false,
-          "display_name": "Makanan Segar & Beku",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 11043538,
+          "catid": 11042876,
           "no_sub": true,
-          "display_name": "Sayuran",
+          "display_name": "Celana Pendek",
           "is_default_subcat": false
         }
       ],
@@ -1000,7 +2867,15 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Sayur Bayam Fresh Per Ikat",
+          "text": "Frdm Streetwear menggunakan bahan yang terjamin kualitasnya sehingga nyaman untuk dipakai dalam kegiatan sehari hari.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Bahan corduroy tebal",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1016,7 +2891,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Bayam segar pilihan dengan daun hijau alami dan kualitas terbaik. Cocok untuk berbagai masakan rumahan yang sehat dan bergizi.",
+          "text": "Pola reguler di atas lutut",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1032,7 +2907,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Detail Produk:",
+          "text": "Logo label woven",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1048,31 +2923,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Satuan: Per ikat",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Kondisi: Fresh / segar harian",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Kualitas: Pilihan",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Kemasan: Rapi & higienis",
+          "text": "Ada 2 kantong kanan kiri",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1088,7 +2939,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Keunggulan:",
+          "text": "1 kantong belakang",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1104,7 +2955,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Daun hijau segar dan tidak layu",
+          "text": "Pinggang karet elastis bisa disesuaikan",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1112,23 +2963,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Dipilih dari bayam kualitas terbaik",
-          "type": 0,
+          "text": null,
+          "type": 10001,
           "ratio": null,
           "img_id": null,
           "description_type": 1,
-          "empty_paragraph_count": null
+          "empty_paragraph_count": 2
         },
         {
-          "text": "Cocok untuk berbagai olahan",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Praktis dan siap dimasak",
+          "text": "Material: Courduroy",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1144,7 +2987,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Cocok untuk:",
+          "text": "SIZE CHART :",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1152,7 +2995,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Sayur bening, tumisan, pecel, lalapan, dan menu sehat lainnya",
+          "text": "M (P 38 X L 48)",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1160,15 +3003,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Penyimpanan:",
+          "text": "L (P 40 X L 50)",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1176,71 +3011,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Simpan di kulkas / chiller agar tetap segar",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Pengiriman:",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Produk dikirim dalam kondisi fresh",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Disarankan memilih instan / same day",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Catatan:",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Ukuran ikatan dapat sedikit berbeda tergantung hasil panen.",
+          "text": "XL (P 42 X L 52)",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1263,16 +3034,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-05T15:37:29.255318+00:00",
-  "created_at": "2026-12-05T15:37:07",
-  "request_id": "52da8c6b-edfe-4c34-be23-e038cec63be8",
-  "updated_at": "2026-12-05T15:37:11",
+  "timestamp": "2026-12-05T22:17:47.668390+00:00",
+  "created_at": "2026-12-05T22:17:26",
+  "request_id": "11b485a0-b480-4420-9678-28b81ea10148",
+  "updated_at": "2026-12-05T22:17:30",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 4.0,
   "request_data": {
-    "url": "https://shopee.co.id/product/89921731/1879876152",
+    "url": "https://shopee.co.id/product/88741981/9513794624",
     "is_batch_scraping_shopee": true
   }
 }

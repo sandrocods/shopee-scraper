@@ -1,49 +1,94 @@
 {
   "result": {
     "item": {
-      "flag": 65536,
-      "name": "[ 5 ม้วน ] TAPE-3M-150 เทปพันสายไฟ สีดำ Black ทนแรงดันไฟฟ้าได้ 600V 3/4นิ้ว ยาว 10เมตร สามเอ็ม เทปฉนวนไฟฟ้า Adhesive ...",
-      "brand": "3M(3เอ็ม)",
-      "ctime": 1627967038,
-      "image": "sg-11134201-7renj-m24w63tr83k097",
+      "flag": 196608,
+      "name": "ยาง มิชลิน Michelin City Extra TL/TT ขอบ 17  แบบใช้ยางใน และ แบบไม่ใช้ยางใน",
+      "brand": "Michelin(มิชลิน)",
+      "ctime": 1693217462,
+      "image": "th-11134207-7r98o-lkz4a15bipyk94",
       "liked": false,
-      "price": "9400000",
-      "stock": "999997",
-      "title": "[ 5 ม้วน ] TAPE-3M-150 เทปพันสายไฟ สีดำ Black ทนแรงดันไฟฟ้าได้ 600V 3/4นิ้ว ยาว 10เมตร สามเอ็ม เทปฉนวนไฟฟ้า Adhesive ...",
-      "cat_id": 100636,
+      "price": "75000000",
+      "stock": "131",
+      "title": "ยาง มิชลิน Michelin City Extra TL/TT ขอบ 17  แบบใช้ยางใน และ แบบไม่ใช้ยางใน",
+      "cat_id": 102187,
       "images": [
-        "sg-11134201-7renj-m24w63tr83k097",
-        "sg-11134201-7repk-m24w64cmf34wad",
-        "sg-11134201-7repj-m24w64uxo9zk9a",
-        "sg-11134201-7renz-m24w65c50ile89",
-        "sg-11134201-7reos-m24w669plytb0e"
+        "th-11134207-7r98o-lkz4a15bipyk94",
+        "th-11134207-7r98o-lkz4a15boc8c6a",
+        "th-11134207-7r98o-lkz4a15bd3os65",
+        "th-11134207-7r98o-lkz4a15blj3g9c",
+        "th-11134207-7r98o-lkz4a15bfwtoc6",
+        "th-11134207-7r98o-lkz4a15b8vzgd8"
       ],
-      "itemid": 10223155490,
+      "itemid": 23378281059,
       "models": [
         {
-          "name": "",
-          "sold": 333,
-          "price": "9400000",
-          "stock": 999997,
-          "itemid": 10223155490,
+          "name": "2.25-17 TT",
+          "sold": 56,
+          "price": "89000000",
+          "stock": 25,
+          "itemid": 23378281059,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              1
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 10223155490,
-          "modelid": 27076569795,
+          "item_id": 23378281059,
+          "modelid": 196990007926,
           "name_tr": null,
-          "model_id": "27076569795",
+          "model_id": "196990007926",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 999997,
+          "normal_stock": 25,
+          "price_stocks": [
+            {
+              "promotion_type": 502,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "89000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "70/90-17 TL",
+          "sold": 54,
+          "price": "115000000",
+          "stock": 30,
+          "itemid": 23378281059,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23378281059,
+          "modelid": 118425294873,
+          "name_tr": null,
+          "model_id": "118425294873",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 30,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -54,29 +99,229 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "9400000",
+          "price_before_discount": "115000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2.50-17 TT",
+          "sold": 92,
+          "price": "99000000",
+          "stock": 8,
+          "itemid": 23378281059,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23378281059,
+          "modelid": 196990007920,
+          "name_tr": null,
+          "model_id": "196990007920",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 8,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "99000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2.75-17 TT",
+          "sold": 49,
+          "price": "119000000",
+          "stock": 25,
+          "itemid": 23378281059,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23378281059,
+          "modelid": 196990007921,
+          "name_tr": null,
+          "model_id": "196990007921",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 25,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "119000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "60/90-17 TL",
+          "sold": 29,
+          "price": "99000000",
+          "stock": 3,
+          "itemid": 23378281059,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23378281059,
+          "modelid": 196990007922,
+          "name_tr": null,
+          "model_id": "196990007922",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 3,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "99000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "80/90-17 TL",
+          "sold": 52,
+          "price": "139000000",
+          "stock": 33,
+          "itemid": 23378281059,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23378281059,
+          "modelid": 196990007924,
+          "name_tr": null,
+          "model_id": "196990007924",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 33,
+          "price_stocks": [
+            {
+              "promotion_type": 502,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "139000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "50/100-17 TT",
+          "sold": 4,
+          "price": "75000000",
+          "stock": 7,
+          "itemid": 23378281059,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 23378281059,
+          "modelid": 196990007925,
+          "name_tr": null,
+          "model_id": "196990007925",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 7,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "75000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 95326684,
+      "shopid": 951949747,
       "status": 1,
       "is_mart": false,
-      "item_id": 10223155490,
-      "shop_id": 95326684,
+      "item_id": 23378281059,
+      "shop_id": 951949747,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1146209,
+      "brand_id": 1146757,
       "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 72,
+      "cmt_count": 116,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -86,64 +331,73 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1009116,
+        844931064601283,
         844931086908638,
+        822059879271430,
+        822120593886220,
+        1000110,
+        1908622,
         1000028,
         1001365,
-        822059879271430,
-        1718087960,
-        1428713,
-        700640027,
-        1908622,
-        1000110,
-        822120593886220,
         298888364,
         2058593,
-        298923318,
-        843623424279161,
-        1049107,
-        299108450,
         2218676,
         299103340,
-        822120593887756,
-        1718388151,
-        1400845277,
-        2298886,
-        700960304,
-        998301363,
-        299283385,
-        998236066,
-        299048420,
-        2063604,
-        2058612,
-        2058592,
+        1718087960,
+        1428713,
+        1798587,
+        298803386,
+        700960097,
+        1978602,
+        701025034,
+        300023314,
+        1015641,
         2288632,
+        2058612,
+        2288631,
+        2058592,
         998286006,
+        2063604,
         2063592,
         2063618,
-        2288631,
         298893326
       ],
-      "price_max": "9400000",
-      "price_min": "9400000",
-      "attributes": null,
+      "price_max": "139000000",
+      "price_min": "75000000",
+      "attributes": [
+        {
+          "id": 100391,
+          "url": null,
+          "name": "เป็นแบบเซ็ต",
+          "type": null,
+          "value": "ไม่",
+          "val_id": 2527,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        }
+      ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 102187,
           "no_sub": false,
-          "display_name": "เครื่องใช้ในบ้าน",
+          "display_name": "อะไหล่และอุปกรณ์เสริมยานยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 100715,
+          "catid": 102264,
           "no_sub": false,
-          "display_name": "เครื่องมือและอุปกรณ์ปรับปรุงบ้าน",
+          "display_name": "ยางและล้อ",
           "is_default_subcat": false
         },
         {
-          "catid": 101186,
+          "catid": 102553,
           "no_sub": true,
-          "display_name": "เทปและกาว",
+          "display_name": "ยางรถจักรยานยนต์",
           "is_default_subcat": false
         }
       ],
@@ -152,86 +406,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "TAPE-3M-150 เทปพันสายไฟ สีดำ Black ทนแรงดันไฟฟ้าได้ 600V 3/4นิ้ว ยาว 10เมตร สามเอ็ม เทปฉนวนไฟฟ้า Adhesive and Tape ใช้สำหรับพันสายไฟ 3เอ็ม Electrical insulation เทปดำ สำหรับงานไฟฟ้า Vinyl Electrical Tape",
-      "global_sold": 333,
+      "description": "ยาง มิชลิน Michelin City Extra TL/TT แบบใช้ยางใน แบะ แบบไม่ใช้ยางใน\nMICHELIN CITY EXTRA\nทนทานและเชื่อถือได้ จึงขับขี่ได้อย่างไร้กังวล\nแข็งแกร่งทนทาน\nอายุใช้งานยาวนาน\nสมรรถนะการยึดเกาะถนนเปียกเป็นเยี่ยม\nแข็งแกร่งทนทาน\nใช้โครงสร้างยางที่ขึ้นชื่อเรื่องความทนทานต่อการบาดตำแบบเดียวกับ ‘มิชลิน ซิตี้ โปร’ (MICHELIN City Pro) แต่ได้รับการพัฒนาต่อยอดเพื่อการใช้งานขับขี่ในชีวิตประจำวันได้อย่างมั่นใจไร้กังวลยิ่งขึ้น \nอายุใช้งานยาวนาน*\nลายดอกยางได้รับการออกแบบเพื่อการใช้งานยาวนานหลายกิโลเมตร\nสมรรถนะการยึดเกาะถนนเปียกเป็นเยี่ยม\nเทคโนโลยีร่องระบายน้ำบนหน้ายาง (Water Sipe Technology) ช่วยให้ยางมีสมรรถนะการยึดเกาะและความปลอดภัยเมื่อขับขี่บนสภาพพื้นถนนเปียก**\n",
+      "global_sold": 341,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 39,
+      "liked_count": 220,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "999997",
+      "normal_stock": "131",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044956,
+          "catid": 11044950,
           "no_sub": false,
-          "display_name": "เครื่องใช้ในบ้าน",
+          "display_name": "ยานยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 11045172,
+          "catid": 11045110,
           "no_sub": false,
-          "display_name": "อุปกรณ์ปรับปรุงบ้าน",
+          "display_name": "ชิ้นส่วนอะไหล่มอเตอร์ไซค์",
           "is_default_subcat": false
         },
         {
-          "catid": 11045768,
+          "catid": 11045579,
           "no_sub": true,
-          "display_name": "เทปและกาว",
+          "display_name": "ยางมอเตอร์ไซค์และอุปกรณ์เสริม",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "SPE Banmoh",
-        "ctime": 1539078136,
-        "shopid": 95326684,
+        "name": "NBC Service",
+        "ctime": 1675957286,
+        "shopid": 951949747,
         "status": null,
-        "userid": 95328162,
+        "userid": 952063850,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "th-11134216-81ztm-mj5kyifva96v9c",
-          "username": "spe.online",
+          "portrait": "th-11134233-7ra0q-mcrxj3fhrt8l45",
+          "username": "nbc_service",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 5,
-          "following_count": 5,
-          "feed_account_info": {
-            "can_post_feed": true
-          }
+          "following_count": 2
         },
         "vacation": false,
-        "item_count": 7587,
+        "item_count": 558,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.921285,
+        "rating_star": 4.929257,
         "rating_normal": null,
-        "response_rate": 91,
-        "response_time": 3379,
+        "response_rate": 99,
+        "response_time": 7006,
         "shop_location": null,
-        "follower_count": 23910,
+        "follower_count": 15297,
         "is_official_shop": false,
-        "last_active_time": 1796485993,
+        "last_active_time": 1796508207,
         "is_shopee_verified": true,
         "is_preferred_plus_seller": true,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดกรุงเทพมหานคร",
-      "show_discount": 0,
-      "stock_display": "999997",
+      "shop_location": "จังหวัดสมุทรสาคร",
+      "show_discount": 10,
+      "stock_display": "131",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -241,26 +492,36 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 333,
+      "historical_sold": 341,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "ขนาด",
           "type": 0,
           "images": null,
           "name_tr": null,
           "options": [
-            ""
+            "50/100-17 TT",
+            "2.25-17 TT",
+            "2.50-17 TT",
+            "2.75-17 TT",
+            "60/90-17 TL",
+            "70/90-17 TL",
+            "80/90-17 TL"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": [
-            ""
-          ],
+          "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             0
           ]
         }
@@ -276,7 +537,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 0,
+      "min_purchase_limit": 1,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -293,7 +554,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "9400000",
+      "price_before_discount": "75000000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -308,8 +569,8 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "9400000",
-      "price_min_before_discount": "9400000",
+      "price_max_before_discount": "139000000",
+      "price_min_before_discount": "75000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -329,7 +590,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 72,
+    "cmt_count": 116,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -359,34 +620,7 @@
       "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
-    "bottom_banner": {
-      "shopee_vip": null,
-      "live_stream": null,
-      "deep_discount": null,
-      "exclusive_price": {
-        "skin": {
-          "text": "VIP Price | สมัครสมาชิก VIP ซื้อได้ในราคา {promotion_price}",
-          "url_link": "https://u.shopee.co.th/share-shopee-vip"
-        },
-        "price": {
-          "range_max": -1,
-          "range_min": -1,
-          "price_mask": null,
-          "single_value": 9200000
-        },
-        "model_id": 27076569795,
-        "promotion_id": 526726942114085,
-        "promotion_price": {
-          "range_max": -1,
-          "range_min": -1,
-          "price_mask": null,
-          "single_value": 9200000
-        }
-      },
-      "flash_sale_preview": null,
-      "membership_exclusive": null,
-      "platform_exclusive_sku": null
-    },
+    "bottom_banner": null,
     "deep_discount": null,
     "designer_info": null,
     "product_price": null,
@@ -398,37 +632,34 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "SPE Banmoh",
-      "ctime": 1539078136,
-      "shopid": 95326684,
+      "name": "NBC Service",
+      "ctime": 1675957286,
+      "shopid": 951949747,
       "status": null,
-      "userid": 95328162,
+      "userid": 952063850,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "th-11134216-81ztm-mj5kyifva96v9c",
-        "username": "spe.online",
+        "portrait": "th-11134233-7ra0q-mcrxj3fhrt8l45",
+        "username": "nbc_service",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 5,
-        "following_count": 5,
-        "feed_account_info": {
-          "can_post_feed": true
-        }
+        "following_count": 2
       },
       "vacation": false,
-      "item_count": 7587,
+      "item_count": 558,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.921285,
+      "rating_star": 4.929257,
       "rating_normal": null,
-      "response_rate": 91,
-      "response_time": 3379,
+      "response_rate": 99,
+      "response_time": 7006,
       "shop_location": null,
-      "follower_count": 23910,
+      "follower_count": 15297,
       "is_official_shop": false,
-      "last_active_time": 1796485993,
+      "last_active_time": 1796508207,
       "is_shopee_verified": true,
       "is_preferred_plus_seller": true,
       "show_official_shop_label": null
@@ -477,11 +708,12 @@
     "product_images": {
       "video": null,
       "images": [
-        "sg-11134201-7renj-m24w63tr83k097",
-        "sg-11134201-7repk-m24w64cmf34wad",
-        "sg-11134201-7repj-m24w64uxo9zk9a",
-        "sg-11134201-7renz-m24w65c50ile89",
-        "sg-11134201-7reos-m24w669plytb0e"
+        "th-11134207-7r98o-lkz4a15bipyk94",
+        "th-11134207-7r98o-lkz4a15boc8c6a",
+        "th-11134207-7r98o-lkz4a15bd3os65",
+        "th-11134207-7r98o-lkz4a15blj3g9c",
+        "th-11134207-7r98o-lkz4a15bfwtoc6",
+        "th-11134207-7r98o-lkz4a15b8vzgd8"
       ],
       "models": null,
       "overlay": {
@@ -502,7 +734,7 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "sg-11134201-7renj-m24w63tr83k097",
+            "url": "th-11134207-7r98o-lkz4a15bipyk94",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -512,7 +744,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7repk-m24w64cmf34wad",
+            "url": "th-11134207-7r98o-lkz4a15boc8c6a",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -522,7 +754,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7repj-m24w64uxo9zk9a",
+            "url": "th-11134207-7r98o-lkz4a15bd3os65",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -532,7 +764,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7renz-m24w65c50ile89",
+            "url": "th-11134207-7r98o-lkz4a15blj3g9c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -542,7 +774,17 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7reos-m24w669plytb0e",
+            "url": "th-11134207-7r98o-lkz4a15bfwtoc6",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-7r98o-lkz4a15b8vzgd8",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -564,14 +806,14 @@
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 72,
-      "global_sold": 333,
+      "cmt_count": 116,
+      "global_sold": 341,
       "hide_rating": false,
-      "liked_count": 39,
+      "liked_count": 220,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 333,
+      "historical_sold": 341,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -596,7 +838,8 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -623,21 +866,27 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "9400000"
+        "single_value": "75000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "9400000"
+        "single_value": "75000000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "ขนาด",
         "type": 0,
         "options": [
-          ""
+          "50/100-17 TT",
+          "2.25-17 TT",
+          "2.50-17 TT",
+          "2.75-17 TT",
+          "60/90-17 TL",
+          "70/90-17 TL",
+          "80/90-17 TL"
         ]
       }
     ],
@@ -672,14 +921,29 @@
       "attrs": [
         {
           "id": null,
-          "url": "/search?brands=1146209",
+          "url": "/search?brands=1146757",
           "name": "สินค้า",
           "type": 1,
-          "value": "3M(3เอ็ม)",
+          "value": "Michelin(มิชลิน)",
           "val_id": null,
           "name_tr": null,
-          "brand_id": 1146209,
-          "full_url": "https://shopee.co.th/search?brands=1146209",
+          "brand_id": 1146757,
+          "full_url": "https://shopee.co.th/search?brands=1146757",
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100391,
+          "url": null,
+          "name": "เป็นแบบเซ็ต",
+          "type": 5,
+          "value": "ไม่",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
@@ -690,7 +954,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดกรุงเทพมหานคร",
+          "value": "จังหวัดสมุทรสาคร",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -703,21 +967,21 @@
       ],
       "categories": [
         {
-          "catid": 11044956,
+          "catid": 11044950,
           "no_sub": false,
-          "display_name": "เครื่องใช้ในบ้าน",
+          "display_name": "ยานยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 11045172,
+          "catid": 11045110,
           "no_sub": false,
-          "display_name": "อุปกรณ์ปรับปรุงบ้าน",
+          "display_name": "ชิ้นส่วนอะไหล่มอเตอร์ไซค์",
           "is_default_subcat": false
         },
         {
-          "catid": 11045768,
+          "catid": 11045579,
           "no_sub": true,
-          "display_name": "เทปและกาว",
+          "display_name": "ยางมอเตอร์ไซค์และอุปกรณ์เสริม",
           "is_default_subcat": false
         }
       ],
@@ -732,7 +996,95 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "TAPE-3M-150 เทปพันสายไฟ สีดำ Black ทนแรงดันไฟฟ้าได้ 600V 3/4นิ้ว ยาว 10เมตร สามเอ็ม เทปฉนวนไฟฟ้า Adhesive and Tape ใช้สำหรับพันสายไฟ 3เอ็ม Electrical insulation เทปดำ สำหรับงานไฟฟ้า Vinyl Electrical Tape",
+          "text": "ยาง มิชลิน Michelin City Extra TL/TT แบบใช้ยางใน แบะ แบบไม่ใช้ยางใน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "MICHELIN CITY EXTRA",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ทนทานและเชื่อถือได้ จึงขับขี่ได้อย่างไร้กังวล",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "แข็งแกร่งทนทาน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "อายุใช้งานยาวนาน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "สมรรถนะการยึดเกาะถนนเปียกเป็นเยี่ยม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "แข็งแกร่งทนทาน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ใช้โครงสร้างยางที่ขึ้นชื่อเรื่องความทนทานต่อการบาดตำแบบเดียวกับ ‘มิชลิน ซิตี้ โปร’ (MICHELIN City Pro) แต่ได้รับการพัฒนาต่อยอดเพื่อการใช้งานขับขี่ในชีวิตประจำวันได้อย่างมั่นใจไร้กังวลยิ่งขึ้น ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "อายุใช้งานยาวนาน*",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ลายดอกยางได้รับการออกแบบเพื่อการใช้งานยาวนานหลายกิโลเมตร",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "สมรรถนะการยึดเกาะถนนเปียกเป็นเยี่ยม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "เทคโนโลยีร่องระบายน้ำบนหน้ายาง (Water Sipe Technology) ช่วยให้ยางมีสมรรถนะการยึดเกาะและความปลอดภัยเมื่อขับขี่บนสภาพพื้นถนนเปียก**",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -755,16 +1107,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-05T15:55:04.822969+00:00",
-  "created_at": "2026-12-05T15:54:21",
-  "request_id": "af01dcd1-694d-450b-bd46-e91c9e3f7f55",
-  "updated_at": "2026-12-05T15:54:25",
+  "timestamp": "2026-12-05T22:08:36.867925+00:00",
+  "created_at": "2026-12-05T22:08:04",
+  "request_id": "f3bccddb-da62-4283-992d-c027c3c8992a",
+  "updated_at": "2026-12-05T22:08:08",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 4.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/95326684/10223155490",
+    "url": "https://shopee.co.th/product/951949747/23378281059",
     "is_batch_scraping_shopee": true
   }
 }
