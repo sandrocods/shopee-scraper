@@ -1,32 +1,35 @@
 {
   "result": {
     "item": {
-      "flag": 268435458,
-      "name": "Nature's Superfoods Organic Raw Cacao Nibs 250g l Good for the Heart l Magnesium, Antioxidants l Unsweetened",
-      "brand": "Nature's Superfoods",
-      "ctime": 1540547105,
-      "image": "sg-11134207-7rdwz-mbw0t6ljqp8u47",
+      "flag": 131072,
+      "name": "LYDIMOON Lactobionic Acid pore minimizer Essence pore minimizer serum 30ml Anti-acne moisturizing shrinking pores brightening skin tone",
+      "brand": null,
+      "ctime": 1748238800,
+      "image": "cn-11134207-7ras8-ma8248bvi9bp04",
       "liked": false,
-      "price": "2050000",
-      "stock": "63",
-      "title": "Nature's Superfoods Organic Raw Cacao Nibs 250g l Good for the Heart l Magnesium, Antioxidants l Unsweetened",
-      "cat_id": 100629,
+      "price": "1150000",
+      "stock": "2995",
+      "title": "LYDIMOON Lactobionic Acid pore minimizer Essence pore minimizer serum 30ml Anti-acne moisturizing shrinking pores brightening skin tone",
+      "cat_id": 100630,
       "images": [
-        "sg-11134207-7rdwz-mbw0t6ljqp8u47",
-        "sg-11134207-7rbmi-m5i4ffc1qow0e6",
-        "sg-11134207-7rbk5-m5i4gcl131ou96",
-        "35f1d09da360132f6f34e7457f724b20",
-        "sg-11134207-7rbmm-lni0coudct81e4",
-        "dda9841e45791083dcef9c4d81fd0d67"
+        "cn-11134207-7ras8-ma8248bvi9bp04",
+        "cn-11134207-7ras8-ma8248bvnvlh56",
+        "cn-11134207-7ras8-ma8248bvl2fz9d",
+        "cn-11134207-7ras8-ma8248bvjnvj14",
+        "cn-11134207-7ras8-ma8248bvjnw57a",
+        "cn-11134207-7ras8-ma8248bvl2gl6b",
+        "cn-11134207-7ras8-ma8248bvpa5xe8",
+        "cn-11134207-7ras8-ma8248bvi9b3c4",
+        "cn-11134207-7ras8-ma8248bvmh113f"
       ],
-      "itemid": 1608628736,
+      "itemid": 42052175990,
       "models": [
         {
-          "name": "",
-          "sold": 1989,
-          "price": "2050000",
-          "stock": 63,
-          "itemid": 1608628736,
+          "name": "30ml",
+          "sold": 1,
+          "price": "1150000",
+          "stock": 999,
+          "itemid": 42052175990,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -36,15 +39,59 @@
             "is_pre_order": false,
             "estimated_days": 1
           },
-          "item_id": 1608628736,
-          "modelid": 41878209380,
+          "item_id": 42052175990,
+          "modelid": 128344952322,
           "name_tr": null,
-          "model_id": "41878209380",
+          "model_id": "128344952322",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 63,
+          "normal_stock": 999,
+          "price_stocks": [
+            {
+              "promotion_type": 201,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "BUY 2 GET 1 FREE",
+          "sold": 2,
+          "price": "5000000",
+          "stock": 997,
+          "itemid": 42052175990,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 42052175990,
+          "modelid": 128344952323,
+          "name_tr": null,
+          "model_id": "128344952323",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 997,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -55,31 +102,75 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "2050000",
+          "price_before_discount": "5000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "BUY 3 GET 2 FREE",
+          "sold": 0,
+          "price": "7500000",
+          "stock": 999,
+          "itemid": 42052175990,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 42052175990,
+          "modelid": 128344952324,
+          "name_tr": null,
+          "model_id": "128344952324",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 999,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "7500000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 97335446,
+      "shopid": 987815774,
       "status": 1,
       "is_mart": false,
-      "item_id": 1608628736,
-      "shop_id": 97335446,
+      "item_id": 42052175990,
+      "shop_id": 987815774,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1115342,
-      "cod_flag": null,
+      "brand_id": 0,
       "currency": "SGD",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 572,
+      "cmt_count": 1,
       "coin_info": {
         "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
           {
             "coin_earn": 0
           }
@@ -92,55 +183,38 @@
       "item_type": 0,
       "label_ids": [
         22,
-        1010074,
-        1011653,
-        1013124,
-        700025219,
-        1428754,
-        1000018,
-        825249635454464,
-        298628334,
-        1000035,
+        1000024,
         1007622,
-        298843359,
-        700630038,
-        1993633,
-        1718163007,
+        1007623,
+        837903335771681,
+        1428713,
+        1718087960,
+        844931064601283,
         822059734999051,
-        843079680351338,
         700445044,
         840681033054223,
-        2018639,
+        843079680351338,
+        1119699,
+        998146050,
         2208609,
-        1718087960,
-        1428713,
-        2213585,
+        2018639,
+        700630038,
+        1993633,
         2318721,
-        700960097,
-        843158296243269,
-        839720755463713,
-        822120593197072,
-        843080294718104,
-        843080294716568,
-        298788312,
-        998031006,
-        814381247146502,
-        298933337,
-        998301212,
-        700815075,
-        298888328,
-        2098767
+        1400895028,
+        2213585,
+        997961078
       ],
-      "price_max": "2050000",
-      "price_min": "2050000",
+      "price_max": "7500000",
+      "price_min": "1150000",
       "attributes": [
         {
           "id": 100095,
           "url": null,
           "name": "Weight",
           "type": null,
-          "value": "250g",
-          "val_id": 586,
+          "value": "30g",
+          "val_id": 545,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -150,12 +224,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100009,
+          "id": 100049,
           "url": null,
-          "name": "Specialty Diet",
+          "name": "Skin Type",
           "type": null,
-          "value": "Gluten Free, GMO Free, Lactose Free, Sugar Free, Low GI",
-          "val_id": 444,
+          "value": "All Skin Type",
+          "val_id": 780,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -165,26 +239,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100251,
+          "id": 100010,
           "url": null,
-          "name": "Dietary Needs",
+          "name": "Shelf Life",
           "type": null,
-          "value": "Organic, Raw, Vegan",
-          "val_id": 83,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "Region of Origin",
-          "type": null,
-          "value": "Peru",
+          "value": "3 years",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -195,26 +254,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100061,
+          "id": 100974,
           "url": null,
-          "name": "Expiry Date",
+          "name": "Ingredient",
           "type": null,
-          "value": "31-10-2023",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": true,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "Quantity",
-          "type": null,
-          "value": "1",
+          "value": "Water, glycerin, propylene glycol, hydrolyzed micronucleus gel, lactobionic acid",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -227,27 +271,21 @@
       ],
       "categories": [
         {
-          "catid": 100629,
+          "catid": 100630,
           "no_sub": false,
-          "display_name": "Food & Beverage",
+          "display_name": "Beauty",
           "is_default_subcat": false
         },
         {
-          "catid": 100647,
+          "catid": 100664,
           "no_sub": false,
-          "display_name": "Food Staples",
+          "display_name": "Skincare",
           "is_default_subcat": false
         },
         {
-          "catid": 100796,
-          "no_sub": false,
-          "display_name": "Dried Goods",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 101579,
+          "catid": 100896,
           "no_sub": true,
-          "display_name": "Beans & Grains",
+          "display_name": "Facial Serum & Essence",
           "is_default_subcat": false
         }
       ],
@@ -256,87 +294,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "The Feel-Good Superfood; High in Antioxidants & Magnesium.\n\nNature’s Superfoods’ Organic Raw Cacao Nibs (pronounced ‘Ka-CAW’) is made from organic unroasted cacao beans from the premium variety 'Criollo' (deemed as ‘king of cacao’ for its fine flavor & fragrance), ensuring maximum nutrient retention at every stage. Unsweetened, with no additive or preservative. Our Raw Cacao superfoods are non-alkalized and not Dutch processed. \n\nThe raw cacao beans are lightly fermented to bring out the cocoa flavor, increase nutrient availability and reduce phytic acid content, before being crushed into little bits, called nibs.  Minimally processed and unroasted, raw cacao nibs contains higher amounts of antioxidants, magnesium, iron and potassium than the highly processed, roasted chocolate chips. In short, the less heat applied, the more antioxidants and important nutrients you get from cacao. \n\nRaw Cacao is rich in Flavonoids, Polyphenols, Magnesium, Sulfur, Good Fats, Minerals, and Vitamins. Flavonoid antioxidants in cacao have significant benefits for the heart - this helps with blood pressure and blood sugar levels. \n\nRaw Cacao is one of the world’s richest sources of antioxidants as well as bliss nutrients that act as a natural mood lifter; such as phenethylamine (PEA, the feel-good neurotransmitter responsible for the feeling of love), tryptophan (mood-enhancer and commonly deficient amino acid in those who consume a diet of mostly cooked food) and serotonin (a neurotransmitter that acts as an anti-depressant). \n\nQ: What is the difference between Raw Cacao and processed chocolate/cocoa? \n\nA: Cocoa is raw cacao that’s been roasted at high temperatures. Sadly, roasting effects and lowers the overall nutritional value. Hence, Raw Cacao (non-roasted) has much higher levels of antioxidant flavonoids, enzymes, and minerals such are magnesium and iron.\n\nOrganic Certifications: USDA, EU, JAS\n-Certified Organic\n-Raw\n-Vegan\n-Gluten-Free\n-Unsweetened, Dairy-Free\n-Low GI\n-Non-GMO\n\nHealth Benefits\n-Good mood\n-Well-being\n-Focus\nAdditional Benefits\n\n-Promotes heart health including regulation of blood pressure (high magnesium content)\nWeight management (helps suppress appetite due to its coumarin content)\n\nQ: Does Raw Cacao have caffeine? \nA: The answer is yes - in minuscule amounts. Just to give a little perspective: \n1 teaspoon of Cacao Powder = about 6.6mg of caffeine\n1 teaspoon of Cacao Nibs = about 4.6mg of caffeine\n1 cup of brewed coffee = 80-135mg of caffeine.\n\nWhile Cacao contains insignificant amounts of caffeine, it does have high amounts of theobromine which is a gentle, mild stimulant with a longer-lasting and non-addictive effect, whereas the effect of caffeine is strong, fast acting, short lived and can be addictive. The stimulating effect of theobromine is much like waking up after a good night's sleep.\n\nBotanical name: Theobroma cacao L., Criollo variety\n\nHow to enjoy Cacao Nibs: \n1) Use them as crunchy toppings for yogurt, oatmeal, smoothies & desserts. \n2) Add directly to trail mix- nuts and seeds. \n\nTaste: Crunchy & Bitter (Note that this is 100% cacao that is unsweetened). If you wish for the nibs to be a little sweet, pls try another product of ours - Organic Sweet Raw Cacao Nibs, where the Cacao nibs are coated with prebiotic, low-calorie, naturally sweet Yacon Syrup.\n\nQ: Does Raw Cacao have caffeine? \nA: The answer is yes - in minuscule amounts. Just to give a little perspective: \n1 teaspoon of Cacao Powder = about 6.6mg of caffeine\n1 teaspoon of Cacao Nibs = about 4.6mg of caffeine\n1 cup of brewed coffee = 80-135mg of caffeine.\n\nWhile Cacao contains insignificant amounts of caffeine, it does have high amounts of theobromine which is a gentle, mild stimulant with a longer-lasting and non-addictive effect, whereas the effect of caffeine is strong, fast acting, short lived and can be addictive. The stimulating effect of theobromine is much like waking up after a good night's sleep.\n\nRecommended Serving: 3-5 teaspoons (15-25 g) a day for adults. Children to take half the serving. \n\nIngredients: 100% Organic Raw Cacao Nibs, Criollo variety  (Unsweetened) \nStore product in a dry, dark place. Place in an airtight container.\t\nCertified Organic: USDA, EU\nHalal certified\nProduce of Peru\n\nPlease rest assured that all our raw cacao superfoods are heavy metal safe in accordance with EU, USA and SFA (Singapore) regulations. \n\n#organic #rawcacaonibs #cacao ",
-      "global_sold": 1991,
+      "description": "Product information:\n💜[Product name]: LYDIMOON Pore Tightening Essence\n💜[Specification]: 30ml\n💜[Shelf life]: 3 years\n💜[Suitable for skin type]: Suitable for all skin types\n💜[Ingredients]: Water, glycerin, propylene glycol, hydrolyzed micronucleus gel, lactobionic acid\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎨Lactobionic acid:\nRegulates skin pH, promotes keratin metabolism and renewal, improves enlarged pores, eliminates acne and repairs, reduces the production of blackheads, and makes the skin more firm, delicate, soft, smooth and elastic.\n🎨Glycerin:\nIt has a good moisturizing effect, can maintain the moisture content of the skin, prevent moisture loss, improve dryness and roughness, and make the skin feel soft and moist.\n🎨Propylene glycol:\nIt is a kind of polyol, non-greasy, strong in permeability, good moisturizing performance, can help the skin retain moisture, making the skin more hydrated and shiny.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🥳🥳【Features】\n1. Oil control, shrink pores\n3. Eliminate acne and redness\n4. Reduce the number of blackheads\n5. Quickly eliminate acne and prevent the formation of new acne.\n6. Moisturize the skin and make it translucent\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n🧐🧐【How to use】\nAfter cleaning the face, take 3-5 drops of pore shrinking essence on the palm of your hand, apply it on the face, and gently massage until absorbed.",
+      "global_sold": 3,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 452,
+      "liked_count": 3,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "63",
+      "normal_stock": "2995",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11011871,
+          "catid": 11012301,
           "no_sub": false,
-          "display_name": "Food & Beverages",
+          "display_name": "Beauty & Personal Care",
           "is_default_subcat": false
         },
         {
-          "catid": 11011936,
+          "catid": 11012427,
           "no_sub": false,
-          "display_name": "Food Staples",
+          "display_name": "Skincare",
           "is_default_subcat": false
         },
         {
-          "catid": 11011942,
+          "catid": 11012437,
           "no_sub": true,
-          "display_name": "Canned & Dried Food",
+          "display_name": "Serum & Treatment",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "Nature's Superfoods Official Store",
-        "ctime": 1539934569,
-        "shopid": 97335446,
+        "name": "ROME ROSE",
+        "ctime": 1681807553,
+        "shopid": 987815774,
         "status": null,
-        "userid": 97336924,
+        "userid": 987973143,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "9bb2b4cd85271f0d89fa56d19c9d7b48",
-          "username": "naturessuperfoods",
+          "portrait": "cn-11134216-7r98o-lodsedc23vdu05",
+          "username": "beautyglowing.sg",
           "is_seller": true,
-          "hide_likes": 0,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 8,
-          "feed_account_info": {
-            "can_post_feed": true
-          }
+          "following_count": 1
         },
         "vacation": false,
-        "item_count": 70,
+        "item_count": 64,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.923769,
+        "rating_star": 4.792666,
         "rating_normal": null,
-        "response_rate": 84,
-        "response_time": 6149,
+        "response_rate": 15,
+        "response_time": 4523,
         "shop_location": null,
-        "follower_count": 15644,
-        "is_official_shop": true,
-        "last_active_time": 1796793127,
+        "follower_count": 1268,
+        "is_official_shop": false,
+        "last_active_time": 1796814072,
         "is_shopee_verified": false,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
       "shop_location": "SG",
-      "show_discount": 0,
-      "stock_display": "63",
+      "show_discount": 54,
+      "stock_display": "2995",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 1,
@@ -344,19 +378,25 @@
       "is_super_vitem": null,
       "is_unavailable": false,
       "item_has_video": false,
-      "badge_icon_type": 11,
+      "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 1991,
+      "historical_sold": 3,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "Specification",
           "type": 0,
-          "images": null,
+          "images": [
+            "cn-11134207-7ras8-ma827q8t8ur967",
+            "cn-11134207-7ras8-ma827strgty740",
+            "cn-11134207-7ras8-ma827v0a9x9b25"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "30ml",
+            "BUY 2 GET 1 FREE",
+            "BUY 3 GET 2 FREE"
           ],
           "options_tr": null,
           "properties": null,
@@ -364,37 +404,39 @@
           "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
             0
           ]
         }
       ],
       "video_info_list": [
         {
-          "vid": "sg-11110105-6kiol-m6dth43xqgm24d",
+          "vid": "sg-11110105-6kioh-ma824hu9l7m7ec",
           "formats": [
             {
-              "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
+              "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
               "defn": "V720P",
-              "path": "api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
+              "path": "api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
               "width": 720,
               "format": 1600008,
-              "height": 720,
+              "height": 960,
               "profile": "MP4"
             }
           ],
           "version": 2,
-          "duration": 30,
-          "mms_data": "{\"vid\":\"sg-11110105-6kiol-m6dth43xqgm24d\",\"biz\":107,\"duration\":29920,\"create_time\":1739870234,\"update_time\":1739870240,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-6kiol-m6dth43xqgm24d_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4\",\"width\":720,\"height\":720,\"bitrate\":426402,\"abitrate\":128332,\"size\":2101025,\"fps\":25,\"duration\":29920,\"update_time\":1739870249,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":235722,\"abitrate\":64342,\"size\":1148655,\"fps\":25,\"duration\":29920,\"update_time\":1739870440,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16003091739870436.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16003091739870436.mp4\",\"width\":720,\"height\":720,\"bitrate\":275543,\"abitrate\":128332,\"size\":1539825,\"fps\":25,\"duration\":29920,\"update_time\":1739870448,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
-          "thumb_url": "sg-11110105-6kiol-m6dth43xqgm24d_cover",
+          "duration": 36,
+          "mms_data": "{\"vid\":\"sg-11110105-6kioh-ma824hu9l7m7ec\",\"biz\":107,\"duration\":35943,\"create_time\":1748238531,\"update_time\":1748238533,\"serviceID\":6,\"cover\":\"https://down-bs-sg.img.susercontent.com/sg-11110105-6kioh-ma824hu9l7m7ec_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4\",\"width\":720,\"height\":960,\"bitrate\":200170,\"abitrate\":47060,\"size\":1140703,\"fps\":25,\"duration\":35943,\"update_time\":1748238550,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":178649,\"abitrate\":32041,\"size\":976696,\"fps\":25,\"duration\":35943,\"update_time\":1748238727,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16003091748238722.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16003091748238722.mp4\",\"width\":720,\"height\":960,\"bitrate\":147397,\"abitrate\":47060,\"size\":907245,\"fps\":25,\"duration\":35943,\"update_time\":1748238743,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
+          "thumb_url": "sg-11110105-6kioh-ma824hu9l7m7ec_cover",
           "item_cover": null,
           "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.default.mp4",
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.default.mp4",
             "defn": "V540P",
             "path": "",
             "width": 540,
             "format": 1600323,
-            "height": 540,
+            "height": 720,
             "profile": "MP4"
           },
           "is_aigc_item_cover": null
@@ -403,14 +445,14 @@
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
-      "is_free_shipping": true,
-      "is_official_shop": true,
+      "is_free_shipping": false,
+      "is_official_shop": false,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 1,
+      "min_purchase_limit": 0,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -418,20 +460,20 @@
       "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": true,
+      "is_partial_fulfilled": false,
       "is_prescription_item": false,
-      "is_service_by_shopee": true,
+      "is_service_by_shopee": false,
       "max_quantity_display": null,
       "selected_real_models": null,
       "welcome_package_type": null,
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "2050000",
+      "price_before_discount": "2500000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": "The Feel-Good Superfood; High in Antioxidants & Magnesium.",
+            "text": "Product information:",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -439,15 +481,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Nature’s Superfoods’ Organic Raw Cacao Nibs (pronounced ‘Ka-CAW’) is made from organic unroasted cacao beans from the premium variety 'Criollo' (deemed as ‘king of cacao’ for its fine flavor & fragrance), ensuring maximum nutrient retention at every stage. Unsweetened, with no additive or preservative. Our Raw Cacao superfoods are non-alkalized and not Dutch processed. ",
+            "text": "💜[Product name]: LYDIMOON Pore Tightening Essence",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -455,15 +489,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "The raw cacao beans are lightly fermented to bring out the cocoa flavor, increase nutrient availability and reduce phytic acid content, before being crushed into little bits, called nibs.  Minimally processed and unroasted, raw cacao nibs contains higher amounts of antioxidants, magnesium, iron and potassium than the highly processed, roasted chocolate chips. In short, the less heat applied, the more antioxidants and important nutrients you get from cacao. ",
+            "text": "💜[Specification]: 30ml",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -471,15 +497,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Raw Cacao is rich in Flavonoids, Polyphenols, Magnesium, Sulfur, Good Fats, Minerals, and Vitamins. Flavonoid antioxidants in cacao have significant benefits for the heart - this helps with blood pressure and blood sugar levels. ",
+            "text": "💜[Shelf life]: 3 years",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -487,15 +505,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Raw Cacao is one of the world’s richest sources of antioxidants as well as bliss nutrients that act as a natural mood lifter; such as phenethylamine (PEA, the feel-good neurotransmitter responsible for the feeling of love), tryptophan (mood-enhancer and commonly deficient amino acid in those who consume a diet of mostly cooked food) and serotonin (a neurotransmitter that acts as an anti-depressant). ",
+            "text": "💜[Suitable for skin type]: Suitable for all skin types",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -503,15 +513,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Q: What is the difference between Raw Cacao and processed chocolate/cocoa? ",
+            "text": "💜[Ingredients]: Water, glycerin, propylene glycol, hydrolyzed micronucleus gel, lactobionic acid",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -519,15 +521,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "A: Cocoa is raw cacao that’s been roasted at high temperatures. Sadly, roasting effects and lowers the overall nutritional value. Hence, Raw Cacao (non-roasted) has much higher levels of antioxidant flavonoids, enzymes, and minerals such are magnesium and iron.",
+            "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -535,15 +529,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Organic Certifications: USDA, EU, JAS",
+            "text": "🎨Lactobionic acid:",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -551,7 +537,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Certified Organic",
+            "text": "Regulates skin pH, promotes keratin metabolism and renewal, improves enlarged pores, eliminates acne and repairs, reduces the production of blackheads, and makes the skin more firm, delicate, soft, smooth and elastic.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -559,7 +545,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Raw",
+            "text": "🎨Glycerin:",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -567,7 +553,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Vegan",
+            "text": "It has a good moisturizing effect, can maintain the moisture content of the skin, prevent moisture loss, improve dryness and roughness, and make the skin feel soft and moist.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -575,7 +561,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Gluten-Free",
+            "text": "🎨Propylene glycol:",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -583,7 +569,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Unsweetened, Dairy-Free",
+            "text": "It is a kind of polyol, non-greasy, strong in permeability, good moisturizing performance, can help the skin retain moisture, making the skin more hydrated and shiny.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -591,7 +577,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Low GI",
+            "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -599,7 +585,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Non-GMO",
+            "text": "🥳🥳【Features】",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -607,15 +593,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Health Benefits",
+            "text": "1. Oil control, shrink pores",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -623,7 +601,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Good mood",
+            "text": "3. Eliminate acne and redness",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -631,7 +609,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Well-being",
+            "text": "4. Reduce the number of blackheads",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -639,7 +617,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Focus",
+            "text": "5. Quickly eliminate acne and prevent the formation of new acne.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -647,7 +625,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Additional Benefits",
+            "text": "6. Moisturize the skin and make it translucent",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -655,15 +633,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "-Promotes heart health including regulation of blood pressure (high magnesium content)",
+            "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -671,7 +641,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Weight management (helps suppress appetite due to its coumarin content)",
+            "text": "🧐🧐【How to use】",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -679,287 +649,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Q: Does Raw Cacao have caffeine? ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "A: The answer is yes - in minuscule amounts. Just to give a little perspective: ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "1 teaspoon of Cacao Powder = about 6.6mg of caffeine",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "1 teaspoon of Cacao Nibs = about 4.6mg of caffeine",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "1 cup of brewed coffee = 80-135mg of caffeine.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "While Cacao contains insignificant amounts of caffeine, it does have high amounts of theobromine which is a gentle, mild stimulant with a longer-lasting and non-addictive effect, whereas the effect of caffeine is strong, fast acting, short lived and can be addictive. The stimulating effect of theobromine is much like waking up after a good night's sleep.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Botanical name: Theobroma cacao L., Criollo variety",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "How to enjoy Cacao Nibs: ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "1) Use them as crunchy toppings for yogurt, oatmeal, smoothies & desserts. ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "2) Add directly to trail mix- nuts and seeds. ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Taste: Crunchy & Bitter (Note that this is 100% cacao that is unsweetened). If you wish for the nibs to be a little sweet, pls try another product of ours - Organic Sweet Raw Cacao Nibs, where the Cacao nibs are coated with prebiotic, low-calorie, naturally sweet Yacon Syrup.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Q: Does Raw Cacao have caffeine? ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "A: The answer is yes - in minuscule amounts. Just to give a little perspective: ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "1 teaspoon of Cacao Powder = about 6.6mg of caffeine",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "1 teaspoon of Cacao Nibs = about 4.6mg of caffeine",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "1 cup of brewed coffee = 80-135mg of caffeine.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "While Cacao contains insignificant amounts of caffeine, it does have high amounts of theobromine which is a gentle, mild stimulant with a longer-lasting and non-addictive effect, whereas the effect of caffeine is strong, fast acting, short lived and can be addictive. The stimulating effect of theobromine is much like waking up after a good night's sleep.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Recommended Serving: 3-5 teaspoons (15-25 g) a day for adults. Children to take half the serving. ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Ingredients: 100% Organic Raw Cacao Nibs, Criollo variety  (Unsweetened) ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Store product in a dry, dark place. Place in an airtight container.\t",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Certified Organic: USDA, EU",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Halal certified",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Produce of Peru",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "Please rest assured that all our raw cacao superfoods are heavy metal safe in accordance with EU, USA and SFA (Singapore) regulations. ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "#organic #rawcacaonibs #cacao ",
+            "text": "After cleaning the face, take 3-5 drops of pore shrinking essence on the palm of your hand, apply it on the face, and gently massage until absorbed.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -970,7 +660,23 @@
             "text": null,
             "type": 1,
             "ratio": 1,
-            "img_id": "sg-11134208-7rbkq-lni0fn1jy12283",
+            "img_id": "cn-11134208-7ras8-ma8250kt11gfaa",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "cn-11134208-7ras8-ma8250ks64yn62",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "cn-11134208-7ras8-ma8250ksll7j40",
             "description_type": 1,
             "empty_paragraph_count": null
           }
@@ -990,15 +696,15 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "2050000",
-      "price_min_before_discount": "2050000",
+      "price_max_before_discount": "7500000",
+      "price_min_before_discount": "2500000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
       "show_shopee_verified_label": false,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -1011,9 +717,15 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 572,
+    "cmt_count": 1,
     "coin_info": {
       "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
         {
           "coin_earn": 0
         }
@@ -1044,7 +756,7 @@
       "show_shopee_verified_label": false,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -1052,45 +764,36 @@
     "designer_info": null,
     "product_price": null,
     "shipping_info": null,
-    "shipping_meta": {
-      "show_cod": null,
-      "show_mart": false,
-      "show_next_day_delivery": false,
-      "show_fufilled_by_shopee": null
-    },
+    "shipping_meta": null,
     "shop_detailed": {
-      "name": "Nature's Superfoods Official Store",
-      "ctime": 1539934569,
-      "shopid": 97335446,
+      "name": "ROME ROSE",
+      "ctime": 1681807553,
+      "shopid": 987815774,
       "status": null,
-      "userid": 97336924,
+      "userid": 987973143,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "9bb2b4cd85271f0d89fa56d19c9d7b48",
-        "username": "naturessuperfoods",
+        "portrait": "cn-11134216-7r98o-lodsedc23vdu05",
+        "username": "beautyglowing.sg",
         "is_seller": true,
-        "hide_likes": 0,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 8,
-        "feed_account_info": {
-          "can_post_feed": true
-        }
+        "following_count": 1
       },
       "vacation": false,
-      "item_count": 70,
+      "item_count": 64,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.923769,
+      "rating_star": 4.792666,
       "rating_normal": null,
-      "response_rate": 84,
-      "response_time": 6149,
+      "response_rate": 15,
+      "response_time": 4523,
       "shop_location": null,
-      "follower_count": 15644,
-      "is_official_shop": true,
-      "last_active_time": 1796793127,
+      "follower_count": 1268,
+      "is_official_shop": false,
+      "last_active_time": 1796814072,
       "is_shopee_verified": false,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
@@ -1138,44 +841,78 @@
     "ongoing_banner": null,
     "product_images": {
       "video": {
-        "vid": "sg-11110105-6kiol-m6dth43xqgm24d",
+        "vid": "sg-11110105-6kioh-ma824hu9l7m7ec",
         "formats": [
           {
-            "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
+            "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
             "defn": "V720P",
-            "path": "api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
+            "path": "api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
             "width": 720,
             "format": 1600008,
-            "height": 720,
+            "height": 960,
             "profile": "MP4"
           }
         ],
         "version": 2,
-        "duration": 30,
-        "mms_data": "{\"vid\":\"sg-11110105-6kiol-m6dth43xqgm24d\",\"biz\":107,\"duration\":29920,\"create_time\":1739870234,\"update_time\":1739870240,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-6kiol-m6dth43xqgm24d_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4\",\"width\":720,\"height\":720,\"bitrate\":426402,\"abitrate\":128332,\"size\":2101025,\"fps\":25,\"duration\":29920,\"update_time\":1739870249,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":235722,\"abitrate\":64342,\"size\":1148655,\"fps\":25,\"duration\":29920,\"update_time\":1739870440,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16003091739870436.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16003091739870436.mp4\",\"width\":720,\"height\":720,\"bitrate\":275543,\"abitrate\":128332,\"size\":1539825,\"fps\":25,\"duration\":29920,\"update_time\":1739870448,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
-        "thumb_url": "sg-11110105-6kiol-m6dth43xqgm24d_cover",
+        "duration": 36,
+        "mms_data": "{\"vid\":\"sg-11110105-6kioh-ma824hu9l7m7ec\",\"biz\":107,\"duration\":35943,\"create_time\":1748238531,\"update_time\":1748238533,\"serviceID\":6,\"cover\":\"https://down-bs-sg.img.susercontent.com/sg-11110105-6kioh-ma824hu9l7m7ec_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4\",\"width\":720,\"height\":960,\"bitrate\":200170,\"abitrate\":47060,\"size\":1140703,\"fps\":25,\"duration\":35943,\"update_time\":1748238550,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":178649,\"abitrate\":32041,\"size\":976696,\"fps\":25,\"duration\":35943,\"update_time\":1748238727,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16003091748238722.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16003091748238722.mp4\",\"width\":720,\"height\":960,\"bitrate\":147397,\"abitrate\":47060,\"size\":907245,\"fps\":25,\"duration\":35943,\"update_time\":1748238743,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
+        "thumb_url": "sg-11110105-6kioh-ma824hu9l7m7ec_cover",
         "item_cover": null,
         "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.default.mp4",
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.default.mp4",
           "defn": "V540P",
           "path": "",
           "width": 540,
           "format": 1600323,
-          "height": 540,
+          "height": 720,
           "profile": "MP4"
         },
         "is_aigc_item_cover": null
       },
       "images": [
-        "sg-11134207-7rdwz-mbw0t6ljqp8u47",
-        "sg-11134207-7rbmi-m5i4ffc1qow0e6",
-        "sg-11134207-7rbk5-m5i4gcl131ou96",
-        "35f1d09da360132f6f34e7457f724b20",
-        "sg-11134207-7rbmm-lni0coudct81e4",
-        "dda9841e45791083dcef9c4d81fd0d67"
+        "cn-11134207-7ras8-ma8248bvi9bp04",
+        "cn-11134207-7ras8-ma8248bvnvlh56",
+        "cn-11134207-7ras8-ma8248bvl2fz9d",
+        "cn-11134207-7ras8-ma8248bvjnvj14",
+        "cn-11134207-7ras8-ma8248bvjnw57a",
+        "cn-11134207-7ras8-ma8248bvl2gl6b",
+        "cn-11134207-7ras8-ma8248bvpa5xe8",
+        "cn-11134207-7ras8-ma8248bvi9b3c4",
+        "cn-11134207-7ras8-ma8248bvmh113f"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "cn-11134207-7ras8-ma827q8t8ur967",
+          "gallery_image_info": {
+            "image_hash": "cn-11134207-7ras8-ma827q8t8ur967",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "cn-11134207-7ras8-ma827strgty740",
+          "gallery_image_info": {
+            "image_hash": "cn-11134207-7ras8-ma827strgty740",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "cn-11134207-7ras8-ma827v0a9x9b25",
+          "gallery_image_info": {
+            "image_hash": "cn-11134207-7ras8-ma827v0a9x9b25",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
         "image": "sg-11134258-8258t-mvwnpp4rueis8c",
@@ -1195,31 +932,31 @@
         {
           "image": null,
           "video": {
-            "vid": "sg-11110105-6kiol-m6dth43xqgm24d",
+            "vid": "sg-11110105-6kioh-ma824hu9l7m7ec",
             "formats": [
               {
-                "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
+                "url": "https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
                 "defn": "V720P",
-                "path": "api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
+                "path": "api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
                 "width": 720,
                 "format": 1600008,
-                "height": 720,
+                "height": 960,
                 "profile": "MP4"
               }
             ],
             "version": 2,
-            "duration": 30,
-            "mms_data": "{\"vid\":\"sg-11110105-6kiol-m6dth43xqgm24d\",\"biz\":107,\"duration\":29920,\"create_time\":1739870234,\"update_time\":1739870240,\"serviceID\":2,\"cover\":\"https://down-ws-sg.img.susercontent.com/sg-11110105-6kiol-m6dth43xqgm24d_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4\",\"width\":720,\"height\":720,\"bitrate\":426402,\"abitrate\":128332,\"size\":2101025,\"fps\":25,\"duration\":29920,\"update_time\":1739870249,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":235722,\"abitrate\":64342,\"size\":1148655,\"fps\":25,\"duration\":29920,\"update_time\":1739870440,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16003091739870436.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16003091739870436.mp4\",\"width\":720,\"height\":720,\"bitrate\":275543,\"abitrate\":128332,\"size\":1539825,\"fps\":25,\"duration\":29920,\"update_time\":1739870448,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.16000081739870237.mp4",
-            "thumb_url": "sg-11110105-6kiol-m6dth43xqgm24d_cover",
+            "duration": 36,
+            "mms_data": "{\"vid\":\"sg-11110105-6kioh-ma824hu9l7m7ec\",\"biz\":107,\"duration\":35943,\"create_time\":1748238531,\"update_time\":1748238533,\"serviceID\":6,\"cover\":\"https://down-bs-sg.img.susercontent.com/sg-11110105-6kioh-ma824hu9l7m7ec_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4\",\"width\":720,\"height\":960,\"bitrate\":200170,\"abitrate\":47060,\"size\":1140703,\"fps\":25,\"duration\":35943,\"update_time\":1748238550,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":178649,\"abitrate\":32041,\"size\":976696,\"fps\":25,\"duration\":35943,\"update_time\":1748238727,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16003091748238722.mp4\",\"url\":\"https://down-ws-sg.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16003091748238722.mp4\",\"width\":720,\"height\":960,\"bitrate\":147397,\"abitrate\":47060,\"size\":907245,\"fps\":25,\"duration\":35943,\"update_time\":1748238743,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.16000081748238532.mp4",
+            "thumb_url": "sg-11110105-6kioh-ma824hu9l7m7ec_cover",
             "item_cover": null,
             "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kiol-m6dth43xqgm24d.default.mp4",
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/sg-11110105-6kioh-ma824hu9l7m7ec.default.mp4",
               "defn": "V540P",
               "path": "",
               "width": 540,
               "format": 1600323,
-              "height": 540,
+              "height": 720,
               "profile": "MP4"
             },
             "is_aigc_item_cover": null
@@ -1227,7 +964,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7rdwz-mbw0t6ljqp8u47",
+            "url": "cn-11134207-7ras8-ma8248bvi9bp04",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1237,7 +974,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7rbmi-m5i4ffc1qow0e6",
+            "url": "cn-11134207-7ras8-ma8248bvnvlh56",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1247,7 +984,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7rbk5-m5i4gcl131ou96",
+            "url": "cn-11134207-7ras8-ma8248bvl2fz9d",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1257,7 +994,7 @@
         },
         {
           "image": {
-            "url": "35f1d09da360132f6f34e7457f724b20",
+            "url": "cn-11134207-7ras8-ma8248bvjnvj14",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1267,7 +1004,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-7rbmm-lni0coudct81e4",
+            "url": "cn-11134207-7ras8-ma8248bvjnw57a",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1277,7 +1014,37 @@
         },
         {
           "image": {
-            "url": "dda9841e45791083dcef9c4d81fd0d67",
+            "url": "cn-11134207-7ras8-ma8248bvl2gl6b",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7ras8-ma8248bvpa5xe8",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7ras8-ma8248bvi9b3c4",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7ras8-ma8248bvmh113f",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1290,23 +1057,73 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "30ml",
+          "image": "cn-11134207-7ras8-ma827q8t8ur967",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "cn-11134207-7ras8-ma827q8t8ur967",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "cn-11134207-7ras8-ma827q8t8ur967",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "BUY 2 GET 1 FREE",
+          "image": "cn-11134207-7ras8-ma827strgty740",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "cn-11134207-7ras8-ma827strgty740",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "cn-11134207-7ras8-ma827strgty740",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "BUY 3 GET 2 FREE",
+          "image": "cn-11134207-7ras8-ma827v0a9x9b25",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "cn-11134207-7ras8-ma827v0a9x9b25",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "cn-11134207-7ras8-ma827v0a9x9b25",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 572,
-      "global_sold": 1991,
+      "cmt_count": 1,
+      "global_sold": 3,
       "hide_rating": false,
-      "liked_count": 452,
+      "liked_count": 3,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 1991,
+      "historical_sold": 3,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -1331,7 +1148,7 @@
       }
     },
     "removed_fields": [
-      "item.bundle_deal_info",
+      "item.add_on_deal_info",
       "product_price.price",
       "product_price.price_before_discount"
     ],
@@ -1339,40 +1156,28 @@
     "service_drawer": {
       "services": [
         {
-          "id": 40,
-          "icon": "tw-11134258-7rasc-m16w5grsqh2080",
-          "type": null,
-          "title": "100% Authentic",
-          "insurance": null,
-          "description": "Shopee Mall products are guaranteed 100% authentic, and are sourced directly from brands and authorised distributors. If you receive an inauthentic product, you may request for a 2x refund.",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://shopee.sg/m/shopee-mall-100-authentic",
-          "insurance_drawer": null
-        },
-        {
-          "id": 41,
-          "icon": "sg-11134258-825al-mscf49rkyjnoa9",
-          "type": null,
-          "title": "Fulfilled by Shopee",
-          "insurance": null,
-          "description": "Fulfilled by Shopee is an exclusive service where you can enjoy fast delivery and reliable quality.",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://shopee.sg/m/fulfilledbyshopee",
-          "insurance_drawer": null
-        },
-        {
-          "id": 39,
-          "icon": "tw-11134258-7rasj-m16w5gpau4m017",
+          "id": 32,
+          "icon": "tw-11134258-7rasb-m16w5hkxju8ofe",
           "type": null,
           "title": "15-Day Free Returns",
           "insurance": null,
-          "description": "Request a free return within 15 days from the date of delivery if the item received is incorrect or damaged. Applicable to selected items. Refund requests are subject to our return policy. T&Cs apply.",
+          "description": "Free returns can be requested within 15 days from the date of delivery. To qualify for change of mind returns, items must be in original condition, with packaging and labels intact (including free gifts) and safety seals unbroken. Applicable to selected items. T&Cs apply.",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://shopee.sg/pdp-free-return",
+          "redirection_url": "https://shopee.sg/pdp-com",
           "insurance_drawer": null
+        },
+        {
+          "id": 35,
+          "icon": "tw-11134258-7rasg-m16w5hnfg6ooc8",
+          "type": null,
+          "title": "Product Liability Protection",
+          "insurance": null,
+          "description": "Protect yourself from adverse effects arising from use/consumption of product",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://protection.shopee.sg/ec/ec-pdp.html?from=pdp&locale=EN&product_id=1797114105874617395",
+          "insurance_drawer": {}
         }
       ]
     },
@@ -1384,21 +1189,28 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "1988000"
+        "single_value": "1150000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "2050000"
+        "single_value": "2500000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "Specification",
         "type": 0,
+        "images": [
+          "cn-11134207-7ras8-ma827q8t8ur967",
+          "cn-11134207-7ras8-ma827strgty740",
+          "cn-11134207-7ras8-ma827v0a9x9b25"
+        ],
         "options": [
-          ""
+          "30ml",
+          "BUY 2 GET 1 FREE",
+          "BUY 3 GET 2 FREE"
         ]
       }
     ],
@@ -1419,18 +1231,13 @@
     "service_entrance": {
       "services": [
         {
-          "id": 40,
-          "text": "100% Authentic",
-          "type": null
-        },
-        {
-          "id": 41,
-          "text": "Fulfilled by Shopee",
-          "type": null
-        },
-        {
-          "id": 39,
+          "id": 32,
           "text": "15-Day Free Returns",
+          "type": null
+        },
+        {
+          "id": 35,
+          "text": "Product Liability Protection",
           "type": null
         }
       ]
@@ -1452,26 +1259,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=1115342",
-          "name": "Brand",
-          "type": 1,
-          "value": "Nature's Superfoods",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 1115342,
-          "full_url": "https://shopee.sg/search?brands=1115342",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
           "id": 100095,
           "url": null,
           "name": "Weight",
           "type": 5,
-          "value": "250g",
+          "value": "30g",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1482,11 +1274,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100009,
+          "id": 100049,
           "url": null,
-          "name": "Specialty Diet",
+          "name": "Skin Type",
           "type": 5,
-          "value": "Gluten Free, GMO Free, Lactose Free, Sugar Free, Low GI",
+          "value": "All Skin Type",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1497,11 +1289,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100251,
+          "id": 100010,
           "url": null,
-          "name": "Dietary Needs",
+          "name": "Shelf Life",
           "type": 5,
-          "value": "Organic, Raw, Vegan",
+          "value": "3 years",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1512,41 +1304,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100037,
+          "id": 100974,
           "url": null,
-          "name": "Region of Origin",
+          "name": "Ingredient",
           "type": 5,
-          "value": "Peru",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100061,
-          "url": null,
-          "name": "Expiry Date",
-          "type": 5,
-          "value": "31-10-2023",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "Quantity",
-          "type": 5,
-          "value": "1",
+          "value": "Water, glycerin, propylene glycol, hydrolyzed micronucleus gel, lactobionic acid",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1574,21 +1336,21 @@
       ],
       "categories": [
         {
-          "catid": 11011871,
+          "catid": 11012301,
           "no_sub": false,
-          "display_name": "Food & Beverages",
+          "display_name": "Beauty & Personal Care",
           "is_default_subcat": false
         },
         {
-          "catid": 11011936,
+          "catid": 11012427,
           "no_sub": false,
-          "display_name": "Food Staples",
+          "display_name": "Skincare",
           "is_default_subcat": false
         },
         {
-          "catid": 11011942,
+          "catid": 11012437,
           "no_sub": true,
-          "display_name": "Canned & Dried Food",
+          "display_name": "Serum & Treatment",
           "is_default_subcat": false
         }
       ],
@@ -1603,7 +1365,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "The Feel-Good Superfood; High in Antioxidants & Magnesium.",
+          "text": "Product information:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1611,15 +1373,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Nature’s Superfoods’ Organic Raw Cacao Nibs (pronounced ‘Ka-CAW’) is made from organic unroasted cacao beans from the premium variety 'Criollo' (deemed as ‘king of cacao’ for its fine flavor & fragrance), ensuring maximum nutrient retention at every stage. Unsweetened, with no additive or preservative. Our Raw Cacao superfoods are non-alkalized and not Dutch processed. ",
+          "text": "💜[Product name]: LYDIMOON Pore Tightening Essence",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1627,15 +1381,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "The raw cacao beans are lightly fermented to bring out the cocoa flavor, increase nutrient availability and reduce phytic acid content, before being crushed into little bits, called nibs.  Minimally processed and unroasted, raw cacao nibs contains higher amounts of antioxidants, magnesium, iron and potassium than the highly processed, roasted chocolate chips. In short, the less heat applied, the more antioxidants and important nutrients you get from cacao. ",
+          "text": "💜[Specification]: 30ml",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1643,15 +1389,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Raw Cacao is rich in Flavonoids, Polyphenols, Magnesium, Sulfur, Good Fats, Minerals, and Vitamins. Flavonoid antioxidants in cacao have significant benefits for the heart - this helps with blood pressure and blood sugar levels. ",
+          "text": "💜[Shelf life]: 3 years",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1659,15 +1397,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Raw Cacao is one of the world’s richest sources of antioxidants as well as bliss nutrients that act as a natural mood lifter; such as phenethylamine (PEA, the feel-good neurotransmitter responsible for the feeling of love), tryptophan (mood-enhancer and commonly deficient amino acid in those who consume a diet of mostly cooked food) and serotonin (a neurotransmitter that acts as an anti-depressant). ",
+          "text": "💜[Suitable for skin type]: Suitable for all skin types",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1675,15 +1405,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Q: What is the difference between Raw Cacao and processed chocolate/cocoa? ",
+          "text": "💜[Ingredients]: Water, glycerin, propylene glycol, hydrolyzed micronucleus gel, lactobionic acid",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1691,15 +1413,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "A: Cocoa is raw cacao that’s been roasted at high temperatures. Sadly, roasting effects and lowers the overall nutritional value. Hence, Raw Cacao (non-roasted) has much higher levels of antioxidant flavonoids, enzymes, and minerals such are magnesium and iron.",
+          "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1707,15 +1421,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Organic Certifications: USDA, EU, JAS",
+          "text": "🎨Lactobionic acid:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1723,7 +1429,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Certified Organic",
+          "text": "Regulates skin pH, promotes keratin metabolism and renewal, improves enlarged pores, eliminates acne and repairs, reduces the production of blackheads, and makes the skin more firm, delicate, soft, smooth and elastic.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1731,7 +1437,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Raw",
+          "text": "🎨Glycerin:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1739,7 +1445,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Vegan",
+          "text": "It has a good moisturizing effect, can maintain the moisture content of the skin, prevent moisture loss, improve dryness and roughness, and make the skin feel soft and moist.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1747,7 +1453,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Gluten-Free",
+          "text": "🎨Propylene glycol:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1755,7 +1461,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Unsweetened, Dairy-Free",
+          "text": "It is a kind of polyol, non-greasy, strong in permeability, good moisturizing performance, can help the skin retain moisture, making the skin more hydrated and shiny.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1763,7 +1469,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Low GI",
+          "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1771,7 +1477,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Non-GMO",
+          "text": "🥳🥳【Features】",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1779,15 +1485,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Health Benefits",
+          "text": "1. Oil control, shrink pores",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1795,7 +1493,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Good mood",
+          "text": "3. Eliminate acne and redness",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1803,7 +1501,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Well-being",
+          "text": "4. Reduce the number of blackheads",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1811,7 +1509,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Focus",
+          "text": "5. Quickly eliminate acne and prevent the formation of new acne.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1819,7 +1517,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Additional Benefits",
+          "text": "6. Moisturize the skin and make it translucent",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1827,15 +1525,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "-Promotes heart health including regulation of blood pressure (high magnesium content)",
+          "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1843,7 +1533,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Weight management (helps suppress appetite due to its coumarin content)",
+          "text": "🧐🧐【How to use】",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1851,287 +1541,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Q: Does Raw Cacao have caffeine? ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "A: The answer is yes - in minuscule amounts. Just to give a little perspective: ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1 teaspoon of Cacao Powder = about 6.6mg of caffeine",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1 teaspoon of Cacao Nibs = about 4.6mg of caffeine",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1 cup of brewed coffee = 80-135mg of caffeine.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "While Cacao contains insignificant amounts of caffeine, it does have high amounts of theobromine which is a gentle, mild stimulant with a longer-lasting and non-addictive effect, whereas the effect of caffeine is strong, fast acting, short lived and can be addictive. The stimulating effect of theobromine is much like waking up after a good night's sleep.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Botanical name: Theobroma cacao L., Criollo variety",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "How to enjoy Cacao Nibs: ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1) Use them as crunchy toppings for yogurt, oatmeal, smoothies & desserts. ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "2) Add directly to trail mix- nuts and seeds. ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Taste: Crunchy & Bitter (Note that this is 100% cacao that is unsweetened). If you wish for the nibs to be a little sweet, pls try another product of ours - Organic Sweet Raw Cacao Nibs, where the Cacao nibs are coated with prebiotic, low-calorie, naturally sweet Yacon Syrup.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Q: Does Raw Cacao have caffeine? ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "A: The answer is yes - in minuscule amounts. Just to give a little perspective: ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1 teaspoon of Cacao Powder = about 6.6mg of caffeine",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1 teaspoon of Cacao Nibs = about 4.6mg of caffeine",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "1 cup of brewed coffee = 80-135mg of caffeine.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "While Cacao contains insignificant amounts of caffeine, it does have high amounts of theobromine which is a gentle, mild stimulant with a longer-lasting and non-addictive effect, whereas the effect of caffeine is strong, fast acting, short lived and can be addictive. The stimulating effect of theobromine is much like waking up after a good night's sleep.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Recommended Serving: 3-5 teaspoons (15-25 g) a day for adults. Children to take half the serving. ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Ingredients: 100% Organic Raw Cacao Nibs, Criollo variety  (Unsweetened) ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Store product in a dry, dark place. Place in an airtight container.\t",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Certified Organic: USDA, EU",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Halal certified",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Produce of Peru",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Please rest assured that all our raw cacao superfoods are heavy metal safe in accordance with EU, USA and SFA (Singapore) regulations. ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "#organic #rawcacaonibs #cacao ",
+          "text": "After cleaning the face, take 3-5 drops of pore shrinking essence on the palm of your hand, apply it on the face, and gently massage until absorbed.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2142,7 +1552,23 @@
           "text": null,
           "type": 1,
           "ratio": 1,
-          "img_id": "sg-11134208-7rbkq-lni0fn1jy12283",
+          "img_id": "cn-11134208-7ras8-ma8250kt11gfaa",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "cn-11134208-7ras8-ma8250ks64yn62",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "cn-11134208-7ras8-ma8250ksll7j40",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -2162,16 +1588,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-09T05:20:29.666223+00:00",
-  "created_at": "2026-12-09T05:20:08",
-  "request_id": "1869e687-52c5-4f52-bac5-e6d11aec1b78",
-  "updated_at": "2026-12-09T05:20:15",
+  "timestamp": "2026-12-09T11:52:49.153417+00:00",
+  "created_at": "2026-12-09T11:52:27",
+  "request_id": "1fe1e236-4a4b-4bcc-9fdc-dd933845f44e",
+  "updated_at": "2026-12-09T11:52:30",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 7.0,
+  "elapsed_time": 3.0,
   "request_data": {
-    "url": "https://shopee.sg/product/97335446/1608628736",
+    "url": "https://shopee.sg/product/987815774/42052175990",
     "is_batch_scraping_shopee": true
   }
 }
