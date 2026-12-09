@@ -2,48 +2,52 @@
   "result": {
     "item": {
       "flag": 196608,
-      "name": "สเปรย์ขจัดคราบน้ำมัน 840ml บำรุงรักษาระบบเบรค ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากดิสก์เบรค SUMO",
-      "brand": "Sumo(ซูโม่)",
-      "ctime": 1669436767,
-      "image": "th-11134207-7ra0r-mbc3axuja9o48f",
+      "name": "(1เมตร) ริบบิ้นผ้ายับย่น ขอบหยักสีพื้น ริบบิ้นขอบย่น ที่ผูกของขวัญ ผูกดอกไม้ ตกแต่งเค้ก วาเลนไทน์",
+      "brand": null,
+      "ctime": 1746195262,
+      "image": "th-11134207-7rasf-m9aakcppq03t69",
       "liked": false,
-      "price": "14400000",
-      "stock": "499",
-      "title": "สเปรย์ขจัดคราบน้ำมัน 840ml บำรุงรักษาระบบเบรค ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากดิสก์เบรค SUMO",
-      "cat_id": 102187,
+      "price": "1400000",
+      "stock": "218",
+      "title": "(1เมตร) ริบบิ้นผ้ายับย่น ขอบหยักสีพื้น ริบบิ้นขอบย่น ที่ผูกของขวัญ ผูกดอกไม้ ตกแต่งเค้ก วาเลนไทน์",
+      "cat_id": 100638,
       "images": [
-        "th-11134207-7ra0r-mbc3axuja9o48f",
-        "th-11134207-7r992-lxgcnd5gzdn3b4",
-        "th-11134207-81ztn-mf9s6dqob6z209",
-        "th-11134207-81ztp-mfhr7ftvpma7c8",
-        "th-11134207-81ztf-mf9s6dqj8l56e1"
+        "th-11134207-7rasf-m9aakcppq03t69",
+        "th-11134207-7rase-m9aakcpzplqn5d",
+        "th-11134207-7rasa-m9aakcpzo6x5d5",
+        "th-11134207-7rasb-m9aakcppoljd7e",
+        "th-11134207-7rasl-m9aaktrqq1hl24",
+        "th-11134207-7rask-m9aaktrh33gv23",
+        "th-11134207-7rasg-m9aakzeugtmx53",
+        "th-11134207-7rasd-m9aakzfeg0njd1"
       ],
-      "itemid": 18665121693,
+      "itemid": 28035818229,
       "models": [
         {
-          "name": "",
-          "sold": 2313,
-          "price": "14400000",
-          "stock": 499,
-          "itemid": 18665121693,
+          "name": "2510-B ขาว,1 เมตร",
+          "sold": 249,
+          "price": "1400000",
+          "stock": 1,
+          "itemid": 28035818229,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
+              1,
               0
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 18665121693,
-          "modelid": 107771430604,
+          "item_id": 28035818229,
+          "modelid": 196060831477,
           "name_tr": null,
-          "model_id": "107771430604",
+          "model_id": "196060831477",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 499,
+          "normal_stock": 1,
           "price_stocks": [
             {
               "promotion_type": 202,
@@ -59,35 +63,346 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "18000000",
+          "price_before_discount": "1500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2510-C ชมพู,1 เมตร",
+          "sold": 307,
+          "price": "1400000",
+          "stock": 15,
+          "itemid": 28035818229,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 28035818229,
+          "modelid": 196060831478,
+          "name_tr": null,
+          "model_id": "196060831478",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 15,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2510-D แดง,1 เมตร",
+          "sold": 196,
+          "price": "1400000",
+          "stock": 18,
+          "itemid": 28035818229,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 28035818229,
+          "modelid": 196060831479,
+          "name_tr": null,
+          "model_id": "196060831479",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 18,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2510-F ครีม,1 เมตร",
+          "sold": 424,
+          "price": "1400000",
+          "stock": 10,
+          "itemid": 28035818229,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 28035818229,
+          "modelid": 253363018449,
+          "name_tr": null,
+          "model_id": "253363018449",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 10,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2510-G ม่วง,1 เมตร",
+          "sold": 53,
+          "price": "1400000",
+          "stock": 59,
+          "itemid": 28035818229,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 28035818229,
+          "modelid": 253363018450,
+          "name_tr": null,
+          "model_id": "253363018450",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 59,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2510-H เขียว,1 เมตร",
+          "sold": 69,
+          "price": "1400000",
+          "stock": 22,
+          "itemid": 28035818229,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 28035818229,
+          "modelid": 253363018451,
+          "name_tr": null,
+          "model_id": "253363018451",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 22,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2510-I ส้ม,1 เมตร",
+          "sold": 56,
+          "price": "1400000",
+          "stock": 21,
+          "itemid": 28035818229,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              7,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 28035818229,
+          "modelid": 253363018452,
+          "name_tr": null,
+          "model_id": "253363018452",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 21,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "2510-A ดำ,1 เมตร",
+          "sold": 61,
+          "price": "1400000",
+          "stock": 72,
+          "itemid": 28035818229,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 28035818229,
+          "modelid": 196060831476,
+          "name_tr": null,
+          "model_id": "196060831476",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 72,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1500000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 906827007,
+      "shopid": 993729523,
       "status": 1,
       "is_mart": false,
-      "item_id": 18665121693,
-      "shop_id": 906827007,
+      "item_id": 28035818229,
+      "shop_id": 993729523,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1122537,
+      "brand_id": 0,
       "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 891,
+      "cmt_count": 142,
       "coin_info": {
-        "coin_earn_items": [
-          {
-            "coin_earn": 0
-          }
-        ],
+        "coin_earn_items": [],
         "coin_earn_label": null,
         "spend_cash_unit": 100000
       },
@@ -95,45 +410,44 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
+        700640027,
         844931064601283,
-        844931086908638,
-        1718087960,
-        1428713,
-        1908622,
-        1000110,
-        1000028,
-        1001365,
-        2073655,
-        2058593,
-        998301024,
-        299103340,
-        1400845102,
-        700960097,
-        2218676,
         822059879271430,
-        298923318,
         822120593886220,
-        822120593887756,
+        298888364,
+        1908622,
         843623424279161,
+        1001365,
+        1000028,
+        1000110,
+        2058593,
+        844931086908638,
+        298923318,
+        1049107,
+        1428713,
+        1718087960,
+        2218676,
+        700960097,
+        998301363,
+        2288632,
+        2058612,
+        2058592,
+        2063604,
+        998286006,
         2063592,
         298893326,
-        2063604,
-        2058592,
-        2058612,
-        2288632,
-        2063618,
         2288631,
-        998286006
+        2063618
       ],
-      "price_max": "14400000",
-      "price_min": "14400000",
+      "price_max": "1400000",
+      "price_min": "1400000",
       "attributes": [
         {
-          "id": 100248,
+          "id": 100134,
           "url": null,
-          "name": "ปริมาณ",
+          "name": "วัสดุ",
           "type": null,
-          "value": "840ml",
+          "value": "ผ้า",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -146,27 +460,21 @@
       ],
       "categories": [
         {
-          "catid": 102187,
+          "catid": 100638,
           "no_sub": false,
-          "display_name": "อะไหล่และอุปกรณ์เสริมยานยนต์",
+          "display_name": "เครื่องเขียน",
           "is_default_subcat": false
         },
         {
-          "catid": 102224,
+          "catid": 100730,
           "no_sub": false,
-          "display_name": "อะไหล่รถยนต์",
+          "display_name": "อุปกรณ์ห่อของขวัญ",
           "is_default_subcat": false
         },
         {
-          "catid": 102238,
-          "no_sub": false,
-          "display_name": "สารเติมแต่งและน้ำมันหล่อลื่น",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 102377,
+          "catid": 101333,
           "no_sub": true,
-          "display_name": "อื่นๆ",
+          "display_name": "ริบบิ้น",
           "is_default_subcat": false
         }
       ],
@@ -175,86 +483,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "สเปรย์ขจัดคราบน้ำมัน จารบี ฝุ่นผง คราบเหนียวแน่น แทรกซึมได้ดี แห้งไว ไม่ทิ้งคราบ\n -ขจัดสิ่งสกปรกต่างๆ ที่สะสมตามชิ้นส่วนอะไหล่จากการใช้งาน เช่น คราบฝุ่นผงในระบบเบรครถ คราบสกปรก ในห้องเครื่องรถยนต์ ฯลฯ\n-ทำความสะอาด โซ่รถจักรยานยนต์ทุกประเภท (ทั้งบนถนนและทางวิบาก) และโซ่ยนต์อื่นๆ ขจัดคราบฝังแน่น เช่น ดิน น้ำมัน \n-บำรุงรักษาชิ้นส่วนอะไหล่ ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากการทำงาน\n-ทำความสะอาดแม่พิมพ์(โมลด์)\n-ไม่กัดกร่อนยาง โลหะและพลาสติก(ไม่ทำร้ายผิวมือ)\n-ทำความสะอาดในงานอุตสาหกรรมได้ เช่น เครื่องจักร เฟือง กลไกที่เข้าถึงยาก ฯลฯ(ฉีดพ่นทำความสะอาดโดยที่ไม่ต้องถอดอุปกรณ์ต่างๆ ออก)\n\nคุณสมบัติ \nสเปรย์ขจัดคราบน้ำมัน สเปรย์ขจัดไขมัน บำรุงรักษาระบบเบรค ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากดิสก์เบรค\n-ทำความสะอาด โซ่รถจักรยานยนต์ทุกประเภท (ทั้งบนถนนและทางวิบาก) และ โซ่ยนนต์อื่นๆ\n-ทำความสะอาดหน้าห้องเครื่องยนต์ทุกประเภท \n-ทำความสะอาดสิ่งสกปรกได้ดี โดยไม่ต้องทำการถอดอุปกรณ์ต่างๆออก\n-แห้งไว ไม่ทิ้งคราบ\n-ใช้งานง่าย สะดวก และรวดเร็ว\n-ไม่กระทบต่อวัสดุประเภทยาง โลหะ และพลาสติก\n\n Feature\n-Maintain brake system, Full efficiency and Zero noise.\n-Clean all types of motorcycle chains. (Both on the road and off-road) and other chains.\n-Clean the front of the engine room of all types.\n-Powerful cleaning without removing brake parts.\n-Quick dry, Leave no residue.\n-Convenient and Quickly\n-Can be used on rubber, Metal and Plastic.  \n\n  วิธีใช้ \n-เขย่าก่อนใช้งาน ฉีดห่างจากเบรค และชิ้นส่วนของเบรค ประมาณ 30-40 ซม.\n-ทิ้งไว้สักครู่ น้ำยาจะชะล้างคราบสกปรกให้ไหลออกมา โดยไม่ต้องล้างน้ำหรือเช็ดออก\n-หากมีคราบน้ำมันเยอะหรือคราบฝังแน่นที่อุปกรณ์เบรค ให้ฉีดซ้ำ 2-3 ครั้ง\n-ปล่อยให้แห้ง จากนั้นทดสอบการเบรคก่อนเริ่มการขับขี่อีกครั้ง\n\n How to use\n-Shake before use. Spray away from brake and other parts at 30-40 cm.\n-Leave for a while, The solution will wash away grease and stains, Without rinsing and Wiping off.\n-In case of greasy oil or Ingrained stains, Repeat spray 2-3 Times.\n-Let spray dry, and testing brake before beginning driving.\n\n คำแนะนำ \n-เก็บสเปรย์ขจัดคราบน้ำมันให้ห่างจากเด็ก\n-ควรสวมใส่ถุงมือ แว่นตา และหน้ากากป้องกัน ขณะใช้งาน\n-เก็บในที่เย็น แห้ง อากาศถ่ายเทสะดวก\n\n Suggestion\n-Keep away from children.\n-Wear protective gloves, Glasses and Mask when working.\n-Store in a cool, Dry, Well ventilated place.\n\n⚠ คำเตือน ⚠\n-ละอองน้ำยา ทำให้เกิดการระคายเคืองที่ตาและผิวหนังได้ เป็นอันตรายหากสูดดมหรือกลืนกิน\n-เก็บให้ห่างจากความร้อน ประกายไฟ\n-ไม่ควรเก็บในที่อุณหภูมิสูงเกิน 50℃\n\n⚠ Warning ⚠\n-Aerosol, cause skin and eyes irritation : harm ful by inhalation or swallowing.\n-Keep away from heat,Sparks\n-Should not be stored at temperatures higher than 50℃\n\n **รับประกันคุณภาพ 3 ปี นับจากวันที่ผลิต ",
-      "global_sold": 2313,
+      "description": "(พร้อมส่ง) ริบบิ้นผ้ายับย่น \nสำหรับผูกของขวัญ ผูกดอกไม้ ตกแต่งเค้ก ตกแต่งสถานที่\n\nขนาด : กว้าง 2.5 เซนติเมตร\n            ยาว 1 เมตร\n*หากสั่งซื้อหลายเมตรและไม่ต้องการให้ตัดแบ่งทีละเมตร \nกรุณาทักแชทแจ้งทางร้านด้วยนะคะ*\n\nมี 9 สี\n2510-A ดำ\n2510-B ขาว\n2510-C ชมพู\n2510-Dิ แดง\n2510-Eพีช\n2510-F ครีม\n2510-G ม่วง\n2510-H เขียว\n2510-I ส้ม\n\n** สินค้าพร้อมส่งจากไทยทุกชิ้นนะคะ **\n\n————————————————-\n\n📦 จัดส่งสินค้า จ - ส ตัดรอบ 08:00 คำสั่งซื้อหลัง 08.00 จะถูกส่งในวันถัดไปค่ะ\n",
+      "global_sold": 1454,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 527,
+      "liked_count": 351,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "499",
+      "normal_stock": "218",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044950,
+          "catid": 11044957,
           "no_sub": false,
-          "display_name": "ยานยนต์",
+          "display_name": "เครื่องเขียน หนังสือ และงานอดิเรก",
           "is_default_subcat": false
         },
         {
-          "catid": 11045108,
+          "catid": 11045185,
           "no_sub": false,
-          "display_name": "น้ำมันและของเหลว",
+          "display_name": "อุปกรณ์ DIY และงานปาร์ตี้",
           "is_default_subcat": false
         },
         {
-          "catid": 11045559,
+          "catid": 11045886,
           "no_sub": true,
-          "display_name": "น้ำยาหล่อเย็นและหม้อน้ำ",
+          "display_name": "ริบบิ้น",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "Sumoautoshop",
-        "ctime": 1669111977,
-        "shopid": 906827007,
+        "name": "KARN LUXURY HOME DIFFUSERS",
+        "ctime": 1682836175,
+        "shopid": 993729523,
         "status": null,
-        "userid": 906889507,
+        "userid": 993893474,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "th-11134216-81ztg-mj82y0mtwjk662",
-          "username": "sumo.auto",
+          "portrait": "381e9878b8a45c20634c6063c4769d33",
+          "username": "karn_luxury",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 7,
-          "feed_account_info": {
-            "can_post_feed": true
-          }
+          "following_count": 1
         },
         "vacation": false,
-        "item_count": 260,
+        "item_count": 99,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.916169,
+        "rating_star": 4.909395,
         "rating_normal": null,
-        "response_rate": 65,
-        "response_time": 8001,
+        "response_rate": 98,
+        "response_time": 8852,
         "shop_location": null,
-        "follower_count": 8004,
-        "is_official_shop": true,
-        "last_active_time": 1796765482,
-        "is_shopee_verified": false,
-        "is_preferred_plus_seller": false,
+        "follower_count": 11437,
+        "is_official_shop": false,
+        "last_active_time": 1796792268,
+        "is_shopee_verified": true,
+        "is_preferred_plus_seller": true,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดกรุงเทพมหานคร",
-      "show_discount": 20,
-      "stock_display": "499",
+      "shop_location": "จังหวัดนนทบุรี",
+      "show_discount": 7,
+      "stock_display": "218",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -264,92 +569,99 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 2313,
+      "historical_sold": 1454,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "สี",
           "type": 0,
-          "images": null,
+          "images": [
+            "th-11134207-7rasf-m9aavonwp6jkb9",
+            "th-11134207-7rask-m9aavq8iecm8f2",
+            "th-11134207-7rasl-m9aaktrqq1hl24",
+            "th-11134207-7rask-m9aaktrh33gv23",
+            "th-11134207-7rasf-m9aaw5sfmyxs81",
+            "th-11134207-7rasa-m9aaw8jhou7i09",
+            "th-11134207-7rasg-m9aakzeugtmx53",
+            "th-11134207-7rasd-m9aakzfeg0njd1"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "2510-A ดำ",
+            "2510-B ขาว",
+            "2510-C ชมพู",
+            "2510-D แดง",
+            "2510-F ครีม",
+            "2510-G ม่วง",
+            "2510-H เขียว",
+            "2510-I ส้ม"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": null,
+          "selling_points": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "selling_points_tr": null,
+          "display_indicators": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "ความยาว",
+          "type": 0,
+          "images": null,
+          "name_tr": null,
+          "options": [
+            "1 เมตร"
+          ],
+          "options_tr": null,
+          "properties": null,
+          "summed_stocks": null,
+          "selling_points": [
+            ""
+          ],
           "selling_points_tr": null,
           "display_indicators": [
             0
           ]
         }
       ],
-      "video_info_list": [
-        {
-          "vid": "th-11110105-6kh4d-mbnbpzhqvel70e",
-          "formats": [
-            {
-              "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-              "defn": "V720P",
-              "path": "api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-              "width": 720,
-              "format": 1600008,
-              "height": 1280,
-              "profile": "MP4"
-            }
-          ],
-          "version": 2,
-          "duration": 52,
-          "mms_data": "{\"vid\":\"th-11110105-6kh4d-mbnbpzhqvel70e\",\"biz\":107,\"duration\":51684,\"create_time\":1751341927,\"update_time\":1751341937,\"serviceID\":2,\"cover\":\"https://down-bs-th.img.susercontent.com/th-11110105-6kh4d-mbnbpzhqvel70e_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4\",\"width\":720,\"height\":1280,\"bitrate\":906727,\"abitrate\":128182,\"size\":6734929,\"fps\":25,\"duration\":51720,\"update_time\":1751341976,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":432885,\"abitrate\":32188,\"size\":3051275,\"fps\":25,\"duration\":51720,\"update_time\":1751342240,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16003091751342232.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16003091751342232.mp4\",\"width\":720,\"height\":1280,\"bitrate\":684674,\"abitrate\":128182,\"size\":5302931,\"fps\":25,\"duration\":51720,\"update_time\":1751342310,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-          "thumb_url": "th-11110105-6kh4d-mbnbpzhqvel70e_cover",
-          "item_cover": null,
-          "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.default.mp4",
-            "defn": "V540P",
-            "path": "",
-            "width": 540,
-            "format": 1600323,
-            "height": 960,
-            "profile": "MP4"
-          },
-          "is_aigc_item_cover": null
-        }
-      ],
+      "video_info_list": [],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
       "is_free_shipping": false,
-      "is_official_shop": true,
+      "is_official_shop": false,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 0,
+      "min_purchase_limit": 1,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
       "show_recycling_info": null,
-      "wholesale_tier_list": [
-        {
-          "price": null,
-          "max_count": 11,
-          "min_count": 6,
-          "promotion_type": 303
-        },
-        {
-          "price": null,
-          "max_count": null,
-          "min_count": 12,
-          "promotion_type": 303
-        }
-      ],
+      "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": true,
+      "is_partial_fulfilled": false,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
       "max_quantity_display": null,
@@ -358,91 +670,11 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "18000000",
+      "price_before_discount": "1500000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": null,
-            "type": 1,
-            "ratio": 1.18,
-            "img_id": "th-11134208-7rasd-m187avcoqdysaf",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.031,
-            "img_id": "th-11134208-7rasb-m187avcorsj825",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 0.975,
-            "img_id": "th-11134208-7ras9-m187avcot73oec",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.049,
-            "img_id": "th-11134208-7rasj-m187avcoulo417",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.095,
-            "img_id": "th-11134208-7rasc-m187avcow08k25",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.071,
-            "img_id": "th-11134208-7ras8-m187avcoxet078",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.185,
-            "img_id": "th-11134208-7rasd-m187avcoytdgb7",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.056,
-            "img_id": "th-11134208-7rasf-m187avcp07xwcf",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.023,
-            "img_id": "th-11134208-7rasb-m187avcp1micc2",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1.148,
-            "img_id": "th-11134208-7rase-m187dpm30apg3a",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "สเปรย์ขจัดคราบน้ำมัน จารบี ฝุ่นผง คราบเหนียวแน่น แทรกซึมได้ดี แห้งไว ไม่ทิ้งคราบ",
+            "text": "(พร้อมส่ง) ริบบิ้นผ้ายับย่น ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -450,47 +682,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": " -ขจัดสิ่งสกปรกต่างๆ ที่สะสมตามชิ้นส่วนอะไหล่จากการใช้งาน เช่น คราบฝุ่นผงในระบบเบรครถ คราบสกปรก ในห้องเครื่องรถยนต์ ฯลฯ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ทำความสะอาด โซ่รถจักรยานยนต์ทุกประเภท (ทั้งบนถนนและทางวิบาก) และโซ่ยนต์อื่นๆ ขจัดคราบฝังแน่น เช่น ดิน น้ำมัน ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-บำรุงรักษาชิ้นส่วนอะไหล่ ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากการทำงาน",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ทำความสะอาดแม่พิมพ์(โมลด์)",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ไม่กัดกร่อนยาง โลหะและพลาสติก(ไม่ทำร้ายผิวมือ)",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ทำความสะอาดในงานอุตสาหกรรมได้ เช่น เครื่องจักร เฟือง กลไกที่เข้าถึงยาก ฯลฯ(ฉีดพ่นทำความสะอาดโดยที่ไม่ต้องถอดอุปกรณ์ต่างๆ ออก)",
+            "text": "สำหรับผูกของขวัญ ผูกดอกไม้ ตกแต่งเค้ก ตกแต่งสถานที่",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -506,7 +698,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "คุณสมบัติ ",
+            "text": "ขนาด : กว้าง 2.5 เซนติเมตร",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -514,7 +706,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "สเปรย์ขจัดคราบน้ำมัน สเปรย์ขจัดไขมัน บำรุงรักษาระบบเบรค ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากดิสก์เบรค",
+            "text": "            ยาว 1 เมตร",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -522,7 +714,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-ทำความสะอาด โซ่รถจักรยานยนต์ทุกประเภท (ทั้งบนถนนและทางวิบาก) และ โซ่ยนนต์อื่นๆ",
+            "text": "*หากสั่งซื้อหลายเมตรและไม่ต้องการให้ตัดแบ่งทีละเมตร ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -530,39 +722,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-ทำความสะอาดหน้าห้องเครื่องยนต์ทุกประเภท ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ทำความสะอาดสิ่งสกปรกได้ดี โดยไม่ต้องทำการถอดอุปกรณ์ต่างๆออก",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-แห้งไว ไม่ทิ้งคราบ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ใช้งานง่าย สะดวก และรวดเร็ว",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ไม่กระทบต่อวัสดุประเภทยาง โลหะ และพลาสติก",
+            "text": "กรุณาทักแชทแจ้งทางร้านด้วยนะคะ*",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -578,7 +738,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": " Feature",
+            "text": "มี 9 สี",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -586,7 +746,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Maintain brake system, Full efficiency and Zero noise.",
+            "text": "2510-A ดำ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -594,7 +754,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Clean all types of motorcycle chains. (Both on the road and off-road) and other chains.",
+            "text": "2510-B ขาว",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -602,7 +762,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Clean the front of the engine room of all types.",
+            "text": "2510-C ชมพู",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -610,7 +770,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Powerful cleaning without removing brake parts.",
+            "text": "2510-Dิ แดง",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -618,7 +778,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Quick dry, Leave no residue.",
+            "text": "2510-Eพีช",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -626,7 +786,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Convenient and Quickly",
+            "text": "2510-F ครีม",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -634,7 +794,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-Can be used on rubber, Metal and Plastic.  ",
+            "text": "2510-G ม่วง",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -642,15 +802,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "  วิธีใช้ ",
+            "text": "2510-H เขียว",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -658,31 +810,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-เขย่าก่อนใช้งาน ฉีดห่างจากเบรค และชิ้นส่วนของเบรค ประมาณ 30-40 ซม.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ทิ้งไว้สักครู่ น้ำยาจะชะล้างคราบสกปรกให้ไหลออกมา โดยไม่ต้องล้างน้ำหรือเช็ดออก",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-หากมีคราบน้ำมันเยอะหรือคราบฝังแน่นที่อุปกรณ์เบรค ให้ฉีดซ้ำ 2-3 ครั้ง",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ปล่อยให้แห้ง จากนั้นทดสอบการเบรคก่อนเริ่มการขับขี่อีกครั้ง",
+            "text": "2510-I ส้ม",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -698,39 +826,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": " How to use",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Shake before use. Spray away from brake and other parts at 30-40 cm.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Leave for a while, The solution will wash away grease and stains, Without rinsing and Wiping off.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-In case of greasy oil or Ingrained stains, Repeat spray 2-3 Times.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Let spray dry, and testing brake before beginning driving.",
+            "text": "** สินค้าพร้อมส่งจากไทยทุกชิ้นนะคะ **",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -746,31 +842,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": " คำแนะนำ ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-เก็บสเปรย์ขจัดคราบน้ำมันให้ห่างจากเด็ก",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ควรสวมใส่ถุงมือ แว่นตา และหน้ากากป้องกัน ขณะใช้งาน",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-เก็บในที่เย็น แห้ง อากาศถ่ายเทสะดวก",
+            "text": "————————————————-",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -786,127 +858,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": " Suggestion",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Keep away from children.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Wear protective gloves, Glasses and Mask when working.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Store in a cool, Dry, Well ventilated place.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "⚠ คำเตือน ⚠",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ละอองน้ำยา ทำให้เกิดการระคายเคืองที่ตาและผิวหนังได้ เป็นอันตรายหากสูดดมหรือกลืนกิน",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-เก็บให้ห่างจากความร้อน ประกายไฟ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ไม่ควรเก็บในที่อุณหภูมิสูงเกิน 50℃",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "⚠ Warning ⚠",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Aerosol, cause skin and eyes irritation : harm ful by inhalation or swallowing.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Keep away from heat,Sparks",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-Should not be stored at temperatures higher than 50℃",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": " **รับประกันคุณภาพ 3 ปี นับจากวันที่ผลิต ",
+            "text": "📦 จัดส่งสินค้า จ - ส ตัดรอบ 08:00 คำสั่งซื้อหลัง 08.00 จะถูกส่งในวันถัดไปค่ะ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -929,15 +881,15 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "18000000",
-      "price_min_before_discount": "18000000",
+      "price_max_before_discount": "1500000",
+      "price_min_before_discount": "1500000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -950,13 +902,9 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 891,
+    "cmt_count": 142,
     "coin_info": {
-      "coin_earn_items": [
-        {
-          "coin_earn": 0
-        }
-      ],
+      "coin_earn_items": [],
       "coin_earn_label": null,
       "spend_cash_unit": 100000
     },
@@ -978,10 +926,10 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -996,39 +944,36 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "Sumoautoshop",
-      "ctime": 1669111977,
-      "shopid": 906827007,
+      "name": "KARN LUXURY HOME DIFFUSERS",
+      "ctime": 1682836175,
+      "shopid": 993729523,
       "status": null,
-      "userid": 906889507,
+      "userid": 993893474,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "th-11134216-81ztg-mj82y0mtwjk662",
-        "username": "sumo.auto",
+        "portrait": "381e9878b8a45c20634c6063c4769d33",
+        "username": "karn_luxury",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 7,
-        "feed_account_info": {
-          "can_post_feed": true
-        }
+        "following_count": 1
       },
       "vacation": false,
-      "item_count": 260,
+      "item_count": 99,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.916169,
+      "rating_star": 4.909395,
       "rating_normal": null,
-      "response_rate": 65,
-      "response_time": 8001,
+      "response_rate": 98,
+      "response_time": 8852,
       "shop_location": null,
-      "follower_count": 8004,
-      "is_official_shop": true,
-      "last_active_time": 1796765482,
-      "is_shopee_verified": false,
-      "is_preferred_plus_seller": false,
+      "follower_count": 11437,
+      "is_official_shop": false,
+      "last_active_time": 1796792268,
+      "is_shopee_verified": true,
+      "is_preferred_plus_seller": true,
       "show_official_shop_label": null
     },
     "shop_vouchers": null,
@@ -1073,44 +1018,107 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": {
-        "vid": "th-11110105-6kh4d-mbnbpzhqvel70e",
-        "formats": [
-          {
-            "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-            "defn": "V720P",
-            "path": "api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-            "width": 720,
-            "format": 1600008,
-            "height": 1280,
-            "profile": "MP4"
-          }
-        ],
-        "version": 2,
-        "duration": 52,
-        "mms_data": "{\"vid\":\"th-11110105-6kh4d-mbnbpzhqvel70e\",\"biz\":107,\"duration\":51684,\"create_time\":1751341927,\"update_time\":1751341937,\"serviceID\":2,\"cover\":\"https://down-bs-th.img.susercontent.com/th-11110105-6kh4d-mbnbpzhqvel70e_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4\",\"width\":720,\"height\":1280,\"bitrate\":906727,\"abitrate\":128182,\"size\":6734929,\"fps\":25,\"duration\":51720,\"update_time\":1751341976,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":432885,\"abitrate\":32188,\"size\":3051275,\"fps\":25,\"duration\":51720,\"update_time\":1751342240,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16003091751342232.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16003091751342232.mp4\",\"width\":720,\"height\":1280,\"bitrate\":684674,\"abitrate\":128182,\"size\":5302931,\"fps\":25,\"duration\":51720,\"update_time\":1751342310,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-        "thumb_url": "th-11110105-6kh4d-mbnbpzhqvel70e_cover",
-        "item_cover": null,
-        "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.default.mp4",
-          "defn": "V540P",
-          "path": "",
-          "width": 540,
-          "format": 1600323,
-          "height": 960,
-          "profile": "MP4"
-        },
-        "is_aigc_item_cover": null
-      },
+      "video": null,
       "images": [
-        "th-11134207-7ra0r-mbc3axuja9o48f",
-        "th-11134207-7r992-lxgcnd5gzdn3b4",
-        "th-11134207-81ztn-mf9s6dqob6z209",
-        "th-11134207-81ztp-mfhr7ftvpma7c8",
-        "th-11134207-81ztf-mf9s6dqj8l56e1"
+        "th-11134207-7rasf-m9aakcppq03t69",
+        "th-11134207-7rase-m9aakcpzplqn5d",
+        "th-11134207-7rasa-m9aakcpzo6x5d5",
+        "th-11134207-7rasb-m9aakcppoljd7e",
+        "th-11134207-7rasl-m9aaktrqq1hl24",
+        "th-11134207-7rask-m9aaktrh33gv23",
+        "th-11134207-7rasg-m9aakzeugtmx53",
+        "th-11134207-7rasd-m9aakzfeg0njd1"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            1,
+            0
+          ],
+          "gallery_image": "th-11134207-7rask-m9aavq8iecm8f2",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rask-m9aavq8iecm8f2",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            0
+          ],
+          "gallery_image": "th-11134207-7rasl-m9aaktrqq1hl24",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasl-m9aaktrqq1hl24",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3,
+            0
+          ],
+          "gallery_image": "th-11134207-7rask-m9aaktrh33gv23",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rask-m9aaktrh33gv23",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4,
+            0
+          ],
+          "gallery_image": "th-11134207-7rasf-m9aaw5sfmyxs81",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasf-m9aaw5sfmyxs81",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5,
+            0
+          ],
+          "gallery_image": "th-11134207-7rasa-m9aaw8jhou7i09",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasa-m9aaw8jhou7i09",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6,
+            0
+          ],
+          "gallery_image": "th-11134207-7rasg-m9aakzeugtmx53",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasg-m9aakzeugtmx53",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            7,
+            0
+          ],
+          "gallery_image": "th-11134207-7rasd-m9aakzfeg0njd1",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasd-m9aakzfeg0njd1",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            0
+          ],
+          "gallery_image": "th-11134207-7rasf-m9aavonwp6jkb9",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasf-m9aavonwp6jkb9",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
         "image": "th-11134258-7r98z-lza9f5c8o71l63",
@@ -1128,41 +1136,8 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
-          "image": null,
-          "video": {
-            "vid": "th-11110105-6kh4d-mbnbpzhqvel70e",
-            "formats": [
-              {
-                "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-                "defn": "V720P",
-                "path": "api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-                "width": 720,
-                "format": 1600008,
-                "height": 1280,
-                "profile": "MP4"
-              }
-            ],
-            "version": 2,
-            "duration": 52,
-            "mms_data": "{\"vid\":\"th-11110105-6kh4d-mbnbpzhqvel70e\",\"biz\":107,\"duration\":51684,\"create_time\":1751341927,\"update_time\":1751341937,\"serviceID\":2,\"cover\":\"https://down-bs-th.img.susercontent.com/th-11110105-6kh4d-mbnbpzhqvel70e_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4\",\"width\":720,\"height\":1280,\"bitrate\":906727,\"abitrate\":128182,\"size\":6734929,\"fps\":25,\"duration\":51720,\"update_time\":1751341976,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":432885,\"abitrate\":32188,\"size\":3051275,\"fps\":25,\"duration\":51720,\"update_time\":1751342240,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16003091751342232.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16003091751342232.mp4\",\"width\":720,\"height\":1280,\"bitrate\":684674,\"abitrate\":128182,\"size\":5302931,\"fps\":25,\"duration\":51720,\"update_time\":1751342310,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.16000081751341935.mp4",
-            "thumb_url": "th-11110105-6kh4d-mbnbpzhqvel70e_cover",
-            "item_cover": null,
-            "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kh4d-mbnbpzhqvel70e.default.mp4",
-              "defn": "V540P",
-              "path": "",
-              "width": 540,
-              "format": 1600323,
-              "height": 960,
-              "profile": "MP4"
-            },
-            "is_aigc_item_cover": null
-          }
-        },
-        {
           "image": {
-            "url": "th-11134207-7ra0r-mbc3axuja9o48f",
+            "url": "th-11134207-7rasf-m9aakcppq03t69",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1172,7 +1147,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-7r992-lxgcnd5gzdn3b4",
+            "url": "th-11134207-7rase-m9aakcpzplqn5d",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1182,7 +1157,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztn-mf9s6dqob6z209",
+            "url": "th-11134207-7rasa-m9aakcpzo6x5d5",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1192,7 +1167,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztp-mfhr7ftvpma7c8",
+            "url": "th-11134207-7rasb-m9aakcppoljd7e",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1202,7 +1177,37 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztf-mf9s6dqj8l56e1",
+            "url": "th-11134207-7rasl-m9aaktrqq1hl24",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-7rask-m9aaktrh33gv23",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-7rasg-m9aakzeugtmx53",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-7rasd-m9aakzfeg0njd1",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1215,23 +1220,153 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "2510-A ดำ",
+          "image": "th-11134207-7rasf-m9aavonwp6jkb9",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasf-m9aavonwp6jkb9",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasf-m9aavonwp6jkb9",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2510-B ขาว",
+          "image": "th-11134207-7rask-m9aavq8iecm8f2",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rask-m9aavq8iecm8f2",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rask-m9aavq8iecm8f2",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2510-C ชมพู",
+          "image": "th-11134207-7rasl-m9aaktrqq1hl24",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasl-m9aaktrqq1hl24",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasl-m9aaktrqq1hl24",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2510-D แดง",
+          "image": "th-11134207-7rask-m9aaktrh33gv23",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rask-m9aaktrh33gv23",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rask-m9aaktrh33gv23",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2510-F ครีม",
+          "image": "th-11134207-7rasf-m9aaw5sfmyxs81",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasf-m9aaw5sfmyxs81",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasf-m9aaw5sfmyxs81",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2510-G ม่วง",
+          "image": "th-11134207-7rasa-m9aaw8jhou7i09",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasa-m9aaw8jhou7i09",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasa-m9aaw8jhou7i09",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2510-H เขียว",
+          "image": "th-11134207-7rasg-m9aakzeugtmx53",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasg-m9aakzeugtmx53",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasg-m9aakzeugtmx53",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "2510-I ส้ม",
+          "image": "th-11134207-7rasd-m9aakzfeg0njd1",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasd-m9aakzfeg0njd1",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasd-m9aakzfeg0njd1",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 891,
-      "global_sold": 2313,
+      "cmt_count": 142,
+      "global_sold": 1454,
       "hide_rating": false,
-      "liked_count": 527,
+      "liked_count": 351,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 2313,
+      "historical_sold": 1454,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -1256,7 +1391,6 @@
       }
     },
     "removed_fields": [
-      "item.add_on_deal_info",
       "product_price.price",
       "product_price.price_before_discount",
       "product_price.discount"
@@ -1265,44 +1399,8 @@
     "service_drawer": {
       "services": [
         {
-          "id": 25,
-          "icon": "th-11134258-7rasl-m16xwcf45stwc2",
-          "type": null,
-          "title": "คืนเงิน/สินค้าฟรีใน 15 วัน",
-          "insurance": null,
-          "description": "กรณีที่ได้รับสินค้าผิด/มีตำหนิเพียงแจ้งเรื่องภายใน 15 วันหลังจากที่ได้รับสินค้าและหากคำขอเป็นไปตามเงื่อนไขที่บริษัทฯ กำหนด ลูกค้าจะได้รับเงินคืนเต็มจำนวน รับประกันการช้อปได้อย่างสบายใจและไม่มีค่าใช้จ่ายเพิ่มเติม",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "",
-          "insurance_drawer": null
-        },
-        {
-          "id": 26,
-          "icon": "th-11134258-7rasj-m16xwciq0it0a1",
-          "type": null,
-          "title": "ของแท้ 100%",
-          "insurance": null,
-          "description": "Shopee รับประกันว่าสินค้าใน Shopee Mall ทุกชิ้นเป็นของแท้ 100% หากคุณได้รับสินค้าปลอม Shopee การันตีคืนเงินเป็น 2 เท่า ของราคาสินค้าที่คุณจ่าย",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "",
-          "insurance_drawer": null
-        },
-        {
-          "id": 27,
-          "icon": "th-11134258-7rasj-m2t5xiu87kibf8",
-          "type": null,
-          "title": "ดีลพิเศษแบรนด์ชั้นนำ",
-          "insurance": null,
-          "description": "ช้อปสนุกกับดีลพิเศษจากแบรนด์ชั้นนำที่ Shopee Mall",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "",
-          "insurance_drawer": null
-        },
-        {
-          "id": 29,
-          "icon": "th-11134258-7rash-m16xwce07fasde",
+          "id": 22,
+          "icon": "th-11134258-7rasi-m16xwc9aebsk37",
           "type": null,
           "title": "เก็บเงินปลายทาง",
           "insurance": null,
@@ -1322,57 +1420,56 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "12200000"
+        "single_value": "1400000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "18000000"
+        "single_value": "1500000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "สี",
+        "type": 0,
+        "images": [
+          "th-11134207-7rasf-m9aavonwp6jkb9",
+          "th-11134207-7rask-m9aavq8iecm8f2",
+          "th-11134207-7rasl-m9aaktrqq1hl24",
+          "th-11134207-7rask-m9aaktrh33gv23",
+          "th-11134207-7rasf-m9aaw5sfmyxs81",
+          "th-11134207-7rasa-m9aaw8jhou7i09",
+          "th-11134207-7rasg-m9aakzeugtmx53",
+          "th-11134207-7rasd-m9aakzfeg0njd1"
+        ],
+        "options": [
+          "2510-A ดำ",
+          "2510-B ขาว",
+          "2510-C ชมพู",
+          "2510-D แดง",
+          "2510-F ครีม",
+          "2510-G ม่วง",
+          "2510-H เขียว",
+          "2510-I ส้ม"
+        ]
+      },
+      {
+        "name": "ความยาว",
         "type": 0,
         "options": [
-          ""
+          "1 เมตร"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
-    "promotion_drawer": {
-      "shop_vouchers": null,
-      "package_promotion": {
-        "add_on_deal": null,
-        "bundle_deal": null
-      },
-      "platform_vouchers": null,
-      "spl_zero_interest": null,
-      "lowest_price_indicator": null,
-      "affiliate_extra_commission": null
-    },
+    "promotion_drawer": null,
     "service_entrance": {
       "services": [
         {
-          "id": 25,
-          "text": "คืนเงิน/สินค้าฟรีใน 15 วัน",
-          "type": null
-        },
-        {
-          "id": 26,
-          "text": "ของแท้ 100%",
-          "type": null
-        },
-        {
-          "id": 27,
-          "text": "ดีลพิเศษแบรนด์ชั้นนำ",
-          "type": null
-        },
-        {
-          "id": 29,
+          "id": 22,
           "text": "เก็บเงินปลายทาง",
           "type": null
         }
@@ -1395,26 +1492,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=1122537",
-          "name": "สินค้า",
-          "type": 1,
-          "value": "Sumo(ซูโม่)",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 1122537,
-          "full_url": "https://shopee.co.th/search?brands=1122537",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100248,
+          "id": 100134,
           "url": null,
-          "name": "ปริมาณ",
+          "name": "วัสดุ",
           "type": 5,
-          "value": "840ml",
+          "value": "ผ้า",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1429,7 +1511,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดกรุงเทพมหานคร",
+          "value": "จังหวัดนนทบุรี",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1442,21 +1524,21 @@
       ],
       "categories": [
         {
-          "catid": 11044950,
+          "catid": 11044957,
           "no_sub": false,
-          "display_name": "ยานยนต์",
+          "display_name": "เครื่องเขียน หนังสือ และงานอดิเรก",
           "is_default_subcat": false
         },
         {
-          "catid": 11045108,
+          "catid": 11045185,
           "no_sub": false,
-          "display_name": "น้ำมันและของเหลว",
+          "display_name": "อุปกรณ์ DIY และงานปาร์ตี้",
           "is_default_subcat": false
         },
         {
-          "catid": 11045559,
+          "catid": 11045886,
           "no_sub": true,
-          "display_name": "น้ำยาหล่อเย็นและหม้อน้ำ",
+          "display_name": "ริบบิ้น",
           "is_default_subcat": false
         }
       ],
@@ -1471,87 +1553,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": null,
-          "type": 1,
-          "ratio": 1.18,
-          "img_id": "th-11134208-7rasd-m187avcoqdysaf",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.031,
-          "img_id": "th-11134208-7rasb-m187avcorsj825",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 0.975,
-          "img_id": "th-11134208-7ras9-m187avcot73oec",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.049,
-          "img_id": "th-11134208-7rasj-m187avcoulo417",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.095,
-          "img_id": "th-11134208-7rasc-m187avcow08k25",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.071,
-          "img_id": "th-11134208-7ras8-m187avcoxet078",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.185,
-          "img_id": "th-11134208-7rasd-m187avcoytdgb7",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.056,
-          "img_id": "th-11134208-7rasf-m187avcp07xwcf",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.023,
-          "img_id": "th-11134208-7rasb-m187avcp1micc2",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1.148,
-          "img_id": "th-11134208-7rase-m187dpm30apg3a",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "สเปรย์ขจัดคราบน้ำมัน จารบี ฝุ่นผง คราบเหนียวแน่น แทรกซึมได้ดี แห้งไว ไม่ทิ้งคราบ",
+          "text": "(พร้อมส่ง) ริบบิ้นผ้ายับย่น ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1559,47 +1561,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": " -ขจัดสิ่งสกปรกต่างๆ ที่สะสมตามชิ้นส่วนอะไหล่จากการใช้งาน เช่น คราบฝุ่นผงในระบบเบรครถ คราบสกปรก ในห้องเครื่องรถยนต์ ฯลฯ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ทำความสะอาด โซ่รถจักรยานยนต์ทุกประเภท (ทั้งบนถนนและทางวิบาก) และโซ่ยนต์อื่นๆ ขจัดคราบฝังแน่น เช่น ดิน น้ำมัน ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-บำรุงรักษาชิ้นส่วนอะไหล่ ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากการทำงาน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ทำความสะอาดแม่พิมพ์(โมลด์)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ไม่กัดกร่อนยาง โลหะและพลาสติก(ไม่ทำร้ายผิวมือ)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ทำความสะอาดในงานอุตสาหกรรมได้ เช่น เครื่องจักร เฟือง กลไกที่เข้าถึงยาก ฯลฯ(ฉีดพ่นทำความสะอาดโดยที่ไม่ต้องถอดอุปกรณ์ต่างๆ ออก)",
+          "text": "สำหรับผูกของขวัญ ผูกดอกไม้ ตกแต่งเค้ก ตกแต่งสถานที่",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1615,7 +1577,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "คุณสมบัติ ",
+          "text": "ขนาด : กว้าง 2.5 เซนติเมตร",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1623,7 +1585,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "สเปรย์ขจัดคราบน้ำมัน สเปรย์ขจัดไขมัน บำรุงรักษาระบบเบรค ให้ทำงานได้เต็มประสิทธิภาพ ขจัดเสียงดังจากดิสก์เบรค",
+          "text": "            ยาว 1 เมตร",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1631,7 +1593,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-ทำความสะอาด โซ่รถจักรยานยนต์ทุกประเภท (ทั้งบนถนนและทางวิบาก) และ โซ่ยนนต์อื่นๆ",
+          "text": "*หากสั่งซื้อหลายเมตรและไม่ต้องการให้ตัดแบ่งทีละเมตร ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1639,39 +1601,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-ทำความสะอาดหน้าห้องเครื่องยนต์ทุกประเภท ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ทำความสะอาดสิ่งสกปรกได้ดี โดยไม่ต้องทำการถอดอุปกรณ์ต่างๆออก",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-แห้งไว ไม่ทิ้งคราบ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ใช้งานง่าย สะดวก และรวดเร็ว",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ไม่กระทบต่อวัสดุประเภทยาง โลหะ และพลาสติก",
+          "text": "กรุณาทักแชทแจ้งทางร้านด้วยนะคะ*",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1687,7 +1617,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": " Feature",
+          "text": "มี 9 สี",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1695,7 +1625,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Maintain brake system, Full efficiency and Zero noise.",
+          "text": "2510-A ดำ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1703,7 +1633,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Clean all types of motorcycle chains. (Both on the road and off-road) and other chains.",
+          "text": "2510-B ขาว",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1711,7 +1641,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Clean the front of the engine room of all types.",
+          "text": "2510-C ชมพู",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1719,7 +1649,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Powerful cleaning without removing brake parts.",
+          "text": "2510-Dิ แดง",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1727,7 +1657,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Quick dry, Leave no residue.",
+          "text": "2510-Eพีช",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1735,7 +1665,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Convenient and Quickly",
+          "text": "2510-F ครีม",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1743,7 +1673,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-Can be used on rubber, Metal and Plastic.  ",
+          "text": "2510-G ม่วง",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1751,15 +1681,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "  วิธีใช้ ",
+          "text": "2510-H เขียว",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1767,31 +1689,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-เขย่าก่อนใช้งาน ฉีดห่างจากเบรค และชิ้นส่วนของเบรค ประมาณ 30-40 ซม.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ทิ้งไว้สักครู่ น้ำยาจะชะล้างคราบสกปรกให้ไหลออกมา โดยไม่ต้องล้างน้ำหรือเช็ดออก",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-หากมีคราบน้ำมันเยอะหรือคราบฝังแน่นที่อุปกรณ์เบรค ให้ฉีดซ้ำ 2-3 ครั้ง",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ปล่อยให้แห้ง จากนั้นทดสอบการเบรคก่อนเริ่มการขับขี่อีกครั้ง",
+          "text": "2510-I ส้ม",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1807,39 +1705,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": " How to use",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Shake before use. Spray away from brake and other parts at 30-40 cm.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Leave for a while, The solution will wash away grease and stains, Without rinsing and Wiping off.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-In case of greasy oil or Ingrained stains, Repeat spray 2-3 Times.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Let spray dry, and testing brake before beginning driving.",
+          "text": "** สินค้าพร้อมส่งจากไทยทุกชิ้นนะคะ **",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1855,31 +1721,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": " คำแนะนำ ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-เก็บสเปรย์ขจัดคราบน้ำมันให้ห่างจากเด็ก",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ควรสวมใส่ถุงมือ แว่นตา และหน้ากากป้องกัน ขณะใช้งาน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-เก็บในที่เย็น แห้ง อากาศถ่ายเทสะดวก",
+          "text": "————————————————-",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1895,127 +1737,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": " Suggestion",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Keep away from children.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Wear protective gloves, Glasses and Mask when working.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Store in a cool, Dry, Well ventilated place.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "⚠ คำเตือน ⚠",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ละอองน้ำยา ทำให้เกิดการระคายเคืองที่ตาและผิวหนังได้ เป็นอันตรายหากสูดดมหรือกลืนกิน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-เก็บให้ห่างจากความร้อน ประกายไฟ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ไม่ควรเก็บในที่อุณหภูมิสูงเกิน 50℃",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "⚠ Warning ⚠",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Aerosol, cause skin and eyes irritation : harm ful by inhalation or swallowing.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Keep away from heat,Sparks",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-Should not be stored at temperatures higher than 50℃",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": " **รับประกันคุณภาพ 3 ปี นับจากวันที่ผลิต ",
+          "text": "📦 จัดส่งสินค้า จ - ส ตัดรอบ 08:00 คำสั่งซื้อหลัง 08.00 จะถูกส่งในวันถัดไปค่ะ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2038,16 +1760,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-08T21:57:15.412786+00:00",
-  "created_at": "2026-12-08T21:56:04",
-  "request_id": "fbc2cfeb-d7e3-4eb7-b785-2cbe29e700c2",
-  "updated_at": "2026-12-08T21:56:08",
+  "timestamp": "2026-12-09T04:59:53.472851+00:00",
+  "created_at": "2026-12-09T04:58:54",
+  "request_id": "b0e0c592-c5c6-499b-a433-87d51758d2ae",
+  "updated_at": "2026-12-09T04:58:59",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 4.0,
+  "elapsed_time": 5.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/906827007/18665121693",
+    "url": "https://shopee.co.th/product/993729523/28035818229",
     "is_batch_scraping_shopee": true
   }
 }
