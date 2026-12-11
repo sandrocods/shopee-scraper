@@ -2,31 +2,33 @@
   "result": {
     "item": {
       "flag": 131072,
-      "name": "Omeleteira Multi Cook Philco 127V Original",
-      "brand": "Philco",
-      "ctime": 1782300008,
-      "image": "br-11134201-820m3-mu9s3i376rk15c",
+      "name": "Mini Seladora de Embalagem Plástica de Alimentos Portátil Sela e Veda",
+      "brand": null,
+      "ctime": 1741599456,
+      "image": "sg-11134201-7rd3k-m76ebtq7ptep20",
       "liked": false,
-      "price": "55000000",
-      "stock": "3",
-      "title": "Omeleteira Multi Cook Philco 127V Original",
-      "cat_id": 100010,
+      "price": "1999000",
+      "stock": "97970",
+      "title": "Mini Seladora de Embalagem Plástica de Alimentos Portátil Sela e Veda",
+      "cat_id": 100636,
       "images": [
-        "br-11134201-820m3-mu9s3i376rk15c",
-        "br-11134207-820mg-mpupye6uky6b1f",
-        "br-11134207-820lo-mpupye6umcqr5e",
-        "br-11134207-820mf-mpupye6unrb712",
-        "br-11134207-820lx-mpupye6up5vna2",
-        "br-11134207-820mf-mpupye6uqkg348"
+        "sg-11134201-7rd3k-m76ebtq7ptep20",
+        "sg-11134201-7rd3k-m76du7jbpaok40",
+        "sg-11134201-7rd5b-m76dua99pxnef6",
+        "sg-11134201-7rd3u-m76ducz7rzmx27",
+        "sg-11134201-7rd5r-m76dudt6iqo9ac",
+        "sg-11134201-7rd5u-m76duekdgcgx62",
+        "sg-11134201-7rd5i-m76dukk8ohsca1",
+        "sg-11134201-7rd3s-m76duhgf6q8k13"
       ],
-      "itemid": 23099555541,
+      "itemid": 22198308099,
       "models": [
         {
           "name": "",
-          "sold": 17,
-          "price": "55000000",
-          "stock": 3,
-          "itemid": 23099555541,
+          "sold": 2736,
+          "price": "1999000",
+          "stock": 97970,
+          "itemid": 22198308099,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -36,16 +38,21 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 23099555541,
-          "modelid": 159555123549,
+          "item_id": 22198308099,
+          "modelid": 238781715602,
           "name_tr": null,
-          "model_id": "159555123549",
+          "model_id": "238781715602",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 3,
+          "normal_stock": 97970,
           "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -55,28 +62,28 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "55000000",
+          "price_before_discount": "3599000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 989501275,
+      "shopid": 872424585,
       "status": 1,
       "is_mart": false,
-      "item_id": 23099555541,
-      "shop_id": 989501275,
+      "item_id": 22198308099,
+      "shop_id": 872424585,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 2413542,
+      "brand_id": 0,
       "currency": "BRL",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 9,
+      "cmt_count": 1421,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -86,38 +93,35 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
+        298513406,
         844931064601283,
-        1400070087,
-        1113742,
+        700065053,
+        700065054,
         822062091122182,
         595473041,
-        835343123222554
+        835343123222554,
+        648011521,
+        1718387984,
+        298818315,
+        1823810,
+        700810080,
+        998291046,
+        1823833,
+        1718388139,
+        595968044,
+        1718388158,
+        700960097
       ],
-      "price_max": "55000000",
-      "price_min": "55000000",
+      "price_max": "1999000",
+      "price_min": "1999000",
       "attributes": [
         {
-          "id": 100037,
+          "id": 100323,
           "url": null,
-          "name": "País de Origem",
+          "name": "Tensão de Entrada",
           "type": null,
-          "value": "Brasil",
-          "val_id": 6737,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100121,
-          "url": null,
-          "name": "Duração da Garantia",
-          "type": null,
-          "value": "12 Meses",
-          "val_id": 822,
+          "value": "110V",
+          "val_id": 0,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -132,81 +136,6 @@
           "name": "Tipo de Garantia",
           "type": null,
           "value": "Garantia do Fabricante",
-          "val_id": 2419,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100134,
-          "url": null,
-          "name": "Material",
-          "type": null,
-          "value": "Alumínio, Outros, plástico",
-          "val_id": 1465,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101219,
-          "url": null,
-          "name": "Produto personalizado",
-          "type": null,
-          "value": "Não",
-          "val_id": 7222,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 102292,
-          "url": null,
-          "name": "Número de registro INMETRO",
-          "type": null,
-          "value": "N/A – NBR não aplicável",
-          "val_id": 17633,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 106664,
-          "url": null,
-          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
-          "type": null,
-          "value": "Não",
-          "val_id": 20997,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100095,
-          "url": null,
-          "name": "Peso do Produto",
-          "type": null,
-          "value": "1.3kg",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -217,41 +146,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100323,
+          "id": 100493,
           "url": null,
-          "name": "Tensão de Entrada",
+          "name": "Tipo de Plug",
           "type": null,
-          "value": "127V",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "Dimensões do Produto (A x L x C), sem a caixa de embalagem",
-          "type": null,
-          "value": "25 cm x 12 cm x 18 cm",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "Quantidade da embalagem",
-          "type": null,
-          "value": "8",
+          "value": "brazilian plug",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -264,21 +163,21 @@
       ],
       "categories": [
         {
-          "catid": 100010,
+          "catid": 100636,
           "no_sub": false,
-          "display_name": "Eletrodomésticos",
+          "display_name": "Casa e Decoração",
           "is_default_subcat": false
         },
         {
-          "catid": 100041,
+          "catid": 100717,
           "no_sub": false,
-          "display_name": "Utensílios de Cozinha",
+          "display_name": "Artigos de Cozinha",
           "is_default_subcat": false
         },
         {
-          "catid": 100204,
+          "catid": 101235,
           "no_sub": true,
-          "display_name": "Panelas Multifuncionais e Grills",
+          "display_name": "Seladoras",
           "is_default_subcat": false
         }
       ],
@@ -287,83 +186,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "Praticidade e versatilidade para o seu dia a dia!\n\nA Philco Multi Cook foi desenvolvida para facilitar o preparo de diversas receitas de forma rápida e eficiente. Ideal para omeletes, tapiocas, crepiocas, hambúrgueres, pães de queijo e muito mais.\n\nSeu revestimento antiaderente evita que os alimentos grudem, proporcionando mais praticidade na hora de cozinhar e limpar.\n\nCaracterísticas:\n\n✅ Produto original Philco\n✅ Novo, na caixa original\n✅ Revestimento antiaderente\n✅ Aquecimento rápido e uniforme\n✅ Fácil de usar e limpar\n✅ Design compacto e moderno\n✅ Ideal para diversas receitas\n\nEspecificações:\n\n* Marca: Philco\n* Modelo: Multi Cook\n* Potência: 850W\n* Estado: Novo\n* Voltagem: 110V (ou 220V, ajuste conforme o seu produto)\n\nConteúdo da embalagem:\n\n* 1 Philco Multi Cook\n* Manual do fabricante\n* Embalagem original\n\nProduto novo, original e pronto para envio.",
-      "global_sold": 17,
+      "description": "Leia com atenção \nA seladora é lisa, não é ondeluada!\nPERFEITO para armazenar \nalimentos que os pacotes já foram abertos , se livre dos pre\n\nA mini seladora esquenta bem rapido, se segurar por muito tempo, ele poderia derreter o plástico. A recomendação seria, passa seladora por 1-2 segundos e retire e proseguir.\n\nMini Máquina Seladora de Alimentos Handheld Portátil Do Aferidor Do Calor Do Sacos SELA E VEDA\n\nPacote inclui : 1 peça máquina de selagem com Capa Protetora . \n\nFácil e rápido de usar , tamanho mini portátil , alta temperatura é super resistente , seguro de usar e reutilizáveis .. mais economia e fácil armazenamento , podendo usar em todos os tipos de saco de embalagens de alimentos . \ngadores Tradicionais , embalagem perfeita como nova \n\nMaterial : Plástico \n\nmodo de uso : ligar na tomada e apertar o botão pra opção ON , deixar esquentar e logo fazer a vedação .\n\ndesligue o botão para opção OFF , deixe esfriar totalmente antes de guardar no Estojo . \n",
+      "global_sold": 2736,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 443,
+      "liked_count": 2658,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "3",
+      "normal_stock": "97970",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11059984,
+          "catid": 11059983,
           "no_sub": false,
-          "display_name": "Eletrodomésticos",
+          "display_name": "Casa e Construção",
           "is_default_subcat": false
         },
         {
-          "catid": 11060125,
+          "catid": 11060116,
           "no_sub": false,
-          "display_name": "Utensílios de Cozinha",
+          "display_name": "Artigos de Cozinha",
           "is_default_subcat": false
         },
         {
-          "catid": 11061832,
+          "catid": 11061777,
           "no_sub": true,
-          "display_name": "Panelas Multifuncionais e Grills",
+          "display_name": "Seladoras",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "CasaEletron",
-        "ctime": 1682095026,
-        "shopid": 989501275,
+        "name": "lojamegas",
+        "ctime": 1664280708,
+        "shopid": 872424585,
         "status": null,
-        "userid": 989660479,
+        "userid": 872452163,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "br-11134216-820mb-mri5r41nw6isb7",
-          "username": "casaeletron",
+          "portrait": "br-11134216-820md-mpsv8lb688ox70",
+          "username": "lojamegas",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 2
+          "following_count": 3
         },
         "vacation": false,
-        "item_count": 15,
+        "item_count": 516,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 5,
+        "rating_star": 4.73819,
         "rating_normal": null,
-        "response_rate": 50,
-        "response_time": 7083,
+        "response_rate": 100,
+        "response_time": 3,
         "shop_location": null,
-        "follower_count": 34,
+        "follower_count": 125142,
         "is_official_shop": false,
-        "last_active_time": 1796982488,
-        "is_shopee_verified": false,
+        "last_active_time": 1797011789,
+        "is_shopee_verified": true,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "Mato Grosso",
-      "show_discount": 0,
-      "stock_display": "3",
+      "shop_location": "São Paulo",
+      "show_discount": 44,
+      "stock_display": "97970",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -373,7 +272,7 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 17,
+      "historical_sold": 2736,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
@@ -388,9 +287,7 @@
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": [
-            ""
-          ],
+          "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
             0
@@ -399,31 +296,31 @@
       ],
       "video_info_list": [
         {
-          "vid": "br-11110107-6v6x4-mpve4c1h5iwyb1",
+          "vid": "sg-11110106-6kipy-m76d3ou2txcc6b",
           "formats": [
             {
-              "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
+              "url": "https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
               "defn": "V720P",
-              "path": "api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
-              "width": 440,
+              "path": "api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
+              "width": 720,
               "format": 1600008,
-              "height": 732,
+              "height": 720,
               "profile": "MP4"
             }
           ],
           "version": 2,
-          "duration": 30,
-          "mms_data": "{\"vid\":\"br-11110107-6v6x4-mpve4c1h5iwyb1\",\"biz\":107,\"duration\":30066,\"create_time\":1782339616,\"update_time\":1782339618,\"serviceID\":6,\"cover\":\"https://down-bs-br.img.susercontent.com/br-11110107-6v6x4-mpve4c1h5iwyb1_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4\",\"width\":440,\"height\":732,\"bitrate\":397980,\"abitrate\":62316,\"size\":1757060,\"fps\":25,\"duration\":30079,\"update_time\":1782339624,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.default.mp4\",\"width\":440,\"height\":732,\"bitrate\":379111,\"abitrate\":32331,\"size\":1573473,\"fps\":25,\"duration\":30079,\"update_time\":1782339629,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
-          "thumb_url": "br-11110107-6v6x4-mpve4c1h5iwyb1_cover",
+          "duration": 21,
+          "mms_data": "{\"vid\":\"sg-11110106-6kipy-m76d3ou2txcc6b\",\"biz\":107,\"duration\":20738,\"create_time\":1741598202,\"update_time\":1741598205,\"serviceID\":2,\"cover\":\"https://down-ws-br.img.susercontent.com/sg-11110106-6kipy-m76d3ou2txcc6b_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4\",\"url\":\"https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4\",\"width\":720,\"height\":720,\"bitrate\":261853,\"abitrate\":47525,\"size\":820370,\"fps\":25,\"duration\":20760,\"update_time\":1741598209,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":198527,\"abitrate\":32589,\"size\":617596,\"fps\":25,\"duration\":20760,\"update_time\":1741598318,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16003091741598316.mp4\",\"url\":\"https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16003091741598316.mp4\",\"width\":720,\"height\":720,\"bitrate\":190898,\"abitrate\":47525,\"size\":639418,\"fps\":25,\"duration\":20760,\"update_time\":1741598326,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
+          "thumb_url": "sg-11110106-6kipy-m76d3ou2txcc6b_cover",
           "item_cover": null,
           "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.default.mp4",
+            "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.default.mp4",
             "defn": "V540P",
             "path": "",
-            "width": 440,
+            "width": 540,
             "format": 1600323,
-            "height": 732,
+            "height": 540,
             "profile": "MP4"
           },
           "is_aigc_item_cover": null
@@ -456,7 +353,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "55000000",
+      "price_before_discount": "3599000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -471,12 +368,12 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "55000000",
-      "price_min_before_discount": "55000000",
+      "price_max_before_discount": "3599000",
+      "price_min_before_discount": "3599000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
       "show_official_shop_label_in_title": false,
@@ -492,7 +389,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 9,
+    "cmt_count": 1421,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -507,9 +404,7 @@
     "live_stream": null,
     "button_group": {
       "shop_opt": null,
-      "buy_with_voucher": {
-        "price": null
-      },
+      "buy_with_voucher": null,
       "ineligible_user_platform_exclusive_sku": null
     },
     "detail_level": 1,
@@ -518,7 +413,7 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
       "show_official_shop_label_in_title": false,
@@ -531,35 +426,35 @@
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "CasaEletron",
-      "ctime": 1682095026,
-      "shopid": 989501275,
+      "name": "lojamegas",
+      "ctime": 1664280708,
+      "shopid": 872424585,
       "status": null,
-      "userid": 989660479,
+      "userid": 872452163,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "br-11134216-820mb-mri5r41nw6isb7",
-        "username": "casaeletron",
+        "portrait": "br-11134216-820md-mpsv8lb688ox70",
+        "username": "lojamegas",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 2
+        "following_count": 3
       },
       "vacation": false,
-      "item_count": 15,
+      "item_count": 516,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 5,
+      "rating_star": 4.73819,
       "rating_normal": null,
-      "response_rate": 50,
-      "response_time": 7083,
+      "response_rate": 100,
+      "response_time": 3,
       "shop_location": null,
-      "follower_count": 34,
+      "follower_count": 125142,
       "is_official_shop": false,
-      "last_active_time": 1796982488,
-      "is_shopee_verified": false,
+      "last_active_time": 1797011789,
+      "is_shopee_verified": true,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
@@ -606,42 +501,44 @@
     "ongoing_banner": null,
     "product_images": {
       "video": {
-        "vid": "br-11110107-6v6x4-mpve4c1h5iwyb1",
+        "vid": "sg-11110106-6kipy-m76d3ou2txcc6b",
         "formats": [
           {
-            "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
+            "url": "https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
             "defn": "V720P",
-            "path": "api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
-            "width": 440,
+            "path": "api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
+            "width": 720,
             "format": 1600008,
-            "height": 732,
+            "height": 720,
             "profile": "MP4"
           }
         ],
         "version": 2,
-        "duration": 30,
-        "mms_data": "{\"vid\":\"br-11110107-6v6x4-mpve4c1h5iwyb1\",\"biz\":107,\"duration\":30066,\"create_time\":1782339616,\"update_time\":1782339618,\"serviceID\":6,\"cover\":\"https://down-bs-br.img.susercontent.com/br-11110107-6v6x4-mpve4c1h5iwyb1_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4\",\"width\":440,\"height\":732,\"bitrate\":397980,\"abitrate\":62316,\"size\":1757060,\"fps\":25,\"duration\":30079,\"update_time\":1782339624,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.default.mp4\",\"width\":440,\"height\":732,\"bitrate\":379111,\"abitrate\":32331,\"size\":1573473,\"fps\":25,\"duration\":30079,\"update_time\":1782339629,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
-        "thumb_url": "br-11110107-6v6x4-mpve4c1h5iwyb1_cover",
+        "duration": 21,
+        "mms_data": "{\"vid\":\"sg-11110106-6kipy-m76d3ou2txcc6b\",\"biz\":107,\"duration\":20738,\"create_time\":1741598202,\"update_time\":1741598205,\"serviceID\":2,\"cover\":\"https://down-ws-br.img.susercontent.com/sg-11110106-6kipy-m76d3ou2txcc6b_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4\",\"url\":\"https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4\",\"width\":720,\"height\":720,\"bitrate\":261853,\"abitrate\":47525,\"size\":820370,\"fps\":25,\"duration\":20760,\"update_time\":1741598209,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":198527,\"abitrate\":32589,\"size\":617596,\"fps\":25,\"duration\":20760,\"update_time\":1741598318,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16003091741598316.mp4\",\"url\":\"https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16003091741598316.mp4\",\"width\":720,\"height\":720,\"bitrate\":190898,\"abitrate\":47525,\"size\":639418,\"fps\":25,\"duration\":20760,\"update_time\":1741598326,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
+        "thumb_url": "sg-11110106-6kipy-m76d3ou2txcc6b_cover",
         "item_cover": null,
         "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.default.mp4",
+          "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.default.mp4",
           "defn": "V540P",
           "path": "",
-          "width": 440,
+          "width": 540,
           "format": 1600323,
-          "height": 732,
+          "height": 540,
           "profile": "MP4"
         },
         "is_aigc_item_cover": null
       },
       "images": [
-        "br-11134201-820m3-mu9s3i376rk15c",
-        "br-11134207-820mg-mpupye6uky6b1f",
-        "br-11134207-820lo-mpupye6umcqr5e",
-        "br-11134207-820mf-mpupye6unrb712",
-        "br-11134207-820lx-mpupye6up5vna2",
-        "br-11134207-820mf-mpupye6uqkg348"
+        "sg-11134201-7rd3k-m76ebtq7ptep20",
+        "sg-11134201-7rd3k-m76du7jbpaok40",
+        "sg-11134201-7rd5b-m76dua99pxnef6",
+        "sg-11134201-7rd3u-m76ducz7rzmx27",
+        "sg-11134201-7rd5r-m76dudt6iqo9ac",
+        "sg-11134201-7rd5u-m76duekdgcgx62",
+        "sg-11134201-7rd5i-m76dukk8ohsca1",
+        "sg-11134201-7rd3s-m76duhgf6q8k13"
       ],
       "models": null,
       "overlay": null,
@@ -657,31 +554,31 @@
         {
           "image": null,
           "video": {
-            "vid": "br-11110107-6v6x4-mpve4c1h5iwyb1",
+            "vid": "sg-11110106-6kipy-m76d3ou2txcc6b",
             "formats": [
               {
-                "url": "https://down-zl-br.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
+                "url": "https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
                 "defn": "V720P",
-                "path": "api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
-                "width": 440,
+                "path": "api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
+                "width": 720,
                 "format": 1600008,
-                "height": 732,
+                "height": 720,
                 "profile": "MP4"
               }
             ],
             "version": 2,
-            "duration": 30,
-            "mms_data": "{\"vid\":\"br-11110107-6v6x4-mpve4c1h5iwyb1\",\"biz\":107,\"duration\":30066,\"create_time\":1782339616,\"update_time\":1782339618,\"serviceID\":6,\"cover\":\"https://down-bs-br.img.susercontent.com/br-11110107-6v6x4-mpve4c1h5iwyb1_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4\",\"url\":\"https://down-zl-br.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4\",\"width\":440,\"height\":732,\"bitrate\":397980,\"abitrate\":62316,\"size\":1757060,\"fps\":25,\"duration\":30079,\"update_time\":1782339624,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.default.mp4\",\"width\":440,\"height\":732,\"bitrate\":379111,\"abitrate\":32331,\"size\":1573473,\"fps\":25,\"duration\":30079,\"update_time\":1782339629,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.16000081782339617.mp4",
-            "thumb_url": "br-11110107-6v6x4-mpve4c1h5iwyb1_cover",
+            "duration": 21,
+            "mms_data": "{\"vid\":\"sg-11110106-6kipy-m76d3ou2txcc6b\",\"biz\":107,\"duration\":20738,\"create_time\":1741598202,\"update_time\":1741598205,\"serviceID\":2,\"cover\":\"https://down-ws-br.img.susercontent.com/sg-11110106-6kipy-m76d3ou2txcc6b_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4\",\"url\":\"https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4\",\"width\":720,\"height\":720,\"bitrate\":261853,\"abitrate\":47525,\"size\":820370,\"fps\":25,\"duration\":20760,\"update_time\":1741598209,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":198527,\"abitrate\":32589,\"size\":617596,\"fps\":25,\"duration\":20760,\"update_time\":1741598318,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16003091741598316.mp4\",\"url\":\"https://down-aka-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16003091741598316.mp4\",\"width\":720,\"height\":720,\"bitrate\":190898,\"abitrate\":47525,\"size\":639418,\"fps\":25,\"duration\":20760,\"update_time\":1741598326,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.16000081741598204.mp4",
+            "thumb_url": "sg-11110106-6kipy-m76d3ou2txcc6b_cover",
             "item_cover": null,
             "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110107/mms/br-11110107-6v6x4-mpve4c1h5iwyb1.default.mp4",
+              "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kipy-m76d3ou2txcc6b.default.mp4",
               "defn": "V540P",
               "path": "",
-              "width": 440,
+              "width": 540,
               "format": 1600323,
-              "height": 732,
+              "height": 540,
               "profile": "MP4"
             },
             "is_aigc_item_cover": null
@@ -689,7 +586,7 @@
         },
         {
           "image": {
-            "url": "br-11134201-820m3-mu9s3i376rk15c",
+            "url": "sg-11134201-7rd3k-m76ebtq7ptep20",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -699,7 +596,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820mg-mpupye6uky6b1f",
+            "url": "sg-11134201-7rd3k-m76du7jbpaok40",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -709,7 +606,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820lo-mpupye6umcqr5e",
+            "url": "sg-11134201-7rd5b-m76dua99pxnef6",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -719,7 +616,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820mf-mpupye6unrb712",
+            "url": "sg-11134201-7rd3u-m76ducz7rzmx27",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -729,7 +626,7 @@
         },
         {
           "image": {
-            "url": "br-11134207-820lx-mpupye6up5vna2",
+            "url": "sg-11134201-7rd5r-m76dudt6iqo9ac",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -739,7 +636,27 @@
         },
         {
           "image": {
-            "url": "br-11134207-820mf-mpupye6uqkg348",
+            "url": "sg-11134201-7rd5u-m76duekdgcgx62",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-7rd5i-m76dukk8ohsca1",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-7rd3s-m76duhgf6q8k13",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -761,14 +678,14 @@
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 9,
-      "global_sold": 17,
+      "cmt_count": 1421,
+      "global_sold": 2736,
       "hide_rating": false,
-      "liked_count": 443,
+      "liked_count": 2658,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 17,
+      "historical_sold": 2736,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -794,7 +711,8 @@
     },
     "removed_fields": [
       "product_price.price",
-      "product_price.price_before_discount"
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -808,13 +726,13 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "50600000"
+        "single_value": "1999000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "55000000"
+        "single_value": "3599000"
       }
     },
     "tier_variations": [
@@ -829,17 +747,7 @@
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
-    "promotion_drawer": {
-      "shop_vouchers": null,
-      "package_promotion": {
-        "add_on_deal": null,
-        "bundle_deal": null
-      },
-      "platform_vouchers": null,
-      "spl_zero_interest": null,
-      "lowest_price_indicator": null,
-      "affiliate_extra_commission": null
-    },
+    "promotion_drawer": null,
     "service_entrance": {
       "services": []
     },
@@ -860,41 +768,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=2413542",
-          "name": "Marca",
-          "type": 1,
-          "value": "Philco",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 2413542,
-          "full_url": "https://shopee.com.br/search?brands=2413542",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
+          "id": 100323,
           "url": null,
-          "name": "País de Origem",
+          "name": "Tensão de Entrada",
           "type": 5,
-          "value": "Brasil",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100121,
-          "url": null,
-          "name": "Duração da Garantia",
-          "type": 5,
-          "value": "12 Meses",
+          "value": "110V",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -920,116 +798,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100134,
+          "id": 100493,
           "url": null,
-          "name": "Material",
+          "name": "Tipo de Plug",
           "type": 5,
-          "value": "Alumínio, Outros, plástico",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101219,
-          "url": null,
-          "name": "Produto personalizado",
-          "type": 5,
-          "value": "Não",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 102292,
-          "url": null,
-          "name": "Número de registro INMETRO",
-          "type": 5,
-          "value": "N/A – NBR não aplicável",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 106664,
-          "url": null,
-          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
-          "type": 5,
-          "value": "Não",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100095,
-          "url": null,
-          "name": "Peso do Produto",
-          "type": 5,
-          "value": "1.3kg",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100323,
-          "url": null,
-          "name": "Tensão de Entrada",
-          "type": 5,
-          "value": "127V",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "Dimensões do Produto (A x L x C), sem a caixa de embalagem",
-          "type": 5,
-          "value": "25 cm x 12 cm x 18 cm",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "Quantidade da embalagem",
-          "type": 5,
-          "value": "8",
+          "value": "brazilian plug",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1044,7 +817,7 @@
           "url": null,
           "name": "Envio de",
           "type": 6,
-          "value": "Mato Grosso",
+          "value": "São Paulo",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1057,21 +830,21 @@
       ],
       "categories": [
         {
-          "catid": 11059984,
+          "catid": 11059983,
           "no_sub": false,
-          "display_name": "Eletrodomésticos",
+          "display_name": "Casa e Construção",
           "is_default_subcat": false
         },
         {
-          "catid": 11060125,
+          "catid": 11060116,
           "no_sub": false,
-          "display_name": "Utensílios de Cozinha",
+          "display_name": "Artigos de Cozinha",
           "is_default_subcat": false
         },
         {
-          "catid": 11061832,
+          "catid": 11061777,
           "no_sub": true,
-          "display_name": "Panelas Multifuncionais e Grills",
+          "display_name": "Seladoras",
           "is_default_subcat": false
         }
       ],
@@ -1086,7 +859,31 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Praticidade e versatilidade para o seu dia a dia!",
+          "text": "Leia com atenção ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "A seladora é lisa, não é ondeluada!",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "PERFEITO para armazenar ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "alimentos que os pacotes já foram abertos , se livre dos pre",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1102,7 +899,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "A Philco Multi Cook foi desenvolvida para facilitar o preparo de diversas receitas de forma rápida e eficiente. Ideal para omeletes, tapiocas, crepiocas, hambúrgueres, pães de queijo e muito mais.",
+          "text": "A mini seladora esquenta bem rapido, se segurar por muito tempo, ele poderia derreter o plástico. A recomendação seria, passa seladora por 1-2 segundos e retire e proseguir.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1118,7 +915,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Seu revestimento antiaderente evita que os alimentos grudem, proporcionando mais praticidade na hora de cozinhar e limpar.",
+          "text": "Mini Máquina Seladora de Alimentos Handheld Portátil Do Aferidor Do Calor Do Sacos SELA E VEDA",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1134,7 +931,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Características:",
+          "text": "Pacote inclui : 1 peça máquina de selagem com Capa Protetora . ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1150,7 +947,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "✅ Produto original Philco",
+          "text": "Fácil e rápido de usar , tamanho mini portátil , alta temperatura é super resistente , seguro de usar e reutilizáveis .. mais economia e fácil armazenamento , podendo usar em todos os tipos de saco de embalagens de alimentos . ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1158,47 +955,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "✅ Novo, na caixa original",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "✅ Revestimento antiaderente",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "✅ Aquecimento rápido e uniforme",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "✅ Fácil de usar e limpar",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "✅ Design compacto e moderno",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "✅ Ideal para diversas receitas",
+          "text": "gadores Tradicionais , embalagem perfeita como nova ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1214,7 +971,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Especificações:",
+          "text": "Material : Plástico ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1230,39 +987,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "* Marca: Philco",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "* Modelo: Multi Cook",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "* Potência: 850W",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "* Estado: Novo",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "* Voltagem: 110V (ou 220V, ajuste conforme o seu produto)",
+          "text": "modo de uso : ligar na tomada e apertar o botão pra opção ON , deixar esquentar e logo fazer a vedação .",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1278,55 +1003,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Conteúdo da embalagem:",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "* 1 Philco Multi Cook",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "* Manual do fabricante",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "* Embalagem original",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Produto novo, original e pronto para envio.",
+          "text": "desligue o botão para opção OFF , deixe esfriar totalmente antes de guardar no Estojo . ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1349,16 +1026,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-11T09:54:09.896829+00:00",
-  "created_at": "2026-12-11T09:53:58",
-  "request_id": "5349d5b7-4bef-47de-b198-fcef22ad3187",
-  "updated_at": "2026-12-11T09:54:05",
+  "timestamp": "2026-12-11T17:59:31.091051+00:00",
+  "created_at": "2026-12-11T17:59:14",
+  "request_id": "70bf39ca-f175-4929-985c-63d9166c05e4",
+  "updated_at": "2026-12-11T17:59:23",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 7.0,
+  "elapsed_time": 9.0,
   "request_data": {
-    "url": "https://shopee.com.br/product/989501275/23099555541",
+    "url": "https://shopee.com.br/product/872424585/22198308099",
     "is_batch_scraping_shopee": true
   }
 }

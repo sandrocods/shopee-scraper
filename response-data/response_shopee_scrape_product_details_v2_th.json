@@ -1,53 +1,317 @@
 {
   "result": {
     "item": {
-      "flag": 196608,
-      "name": "โทนอัพ พส.จีน ขนาด100g (EXP: 18/04/2026)",
+      "flag": 655360,
+      "name": "「TOP」 ไม้กลางแจ้งในครัวเรือนกันฝนและกันแดดนกพิราบสีขาว,Starling,Sparrow,นกแก้วกรงนกขนาดใหญ่",
       "brand": null,
-      "ctime": 1758699401,
-      "image": "th-11134207-81zth-mf0uvvpzh98s49",
+      "ctime": 1729664521,
+      "image": "th-11134211-81ztm-mpd64exz2tcc22",
       "liked": false,
-      "price": "1300000",
-      "stock": "2528",
-      "title": "โทนอัพ พส.จีน ขนาด100g (EXP: 18/04/2026)",
-      "cat_id": 100630,
+      "price": "574700000",
+      "stock": "395",
+      "title": "「TOP」 ไม้กลางแจ้งในครัวเรือนกันฝนและกันแดดนกพิราบสีขาว,Starling,Sparrow,นกแก้วกรงนกขนาดใหญ่",
+      "cat_id": 100631,
       "images": [
-        "th-11134207-81zth-mf0uvvpzh98s49",
-        "th-11134207-81ztl-mf0uvvpyyzv28f",
-        "th-11134207-81ztg-mf0uvvq23daj7e",
-        "th-11134207-81zth-mf0uvvrcydce47",
-        "th-11134207-81zto-mf0uvvy83ifecc",
-        "th-11134207-81ztc-mf0uvvzf0n4eb7",
-        "th-11134207-81ztq-mf0uvw09j37wa4",
-        "th-11134207-81ztf-mf0uvw0iz0nhe3",
-        "th-11134207-81ztd-mf0uvw3jsmiwf7"
+        "th-11134211-81ztm-mpd64exz2tcc22",
+        "th-11134207-7rask-m1p7jf1ihddje8",
+        "th-11134207-7rasd-m1p7jexcng4pdf",
+        "th-11134207-7rasm-m1p7jen32gyx13",
+        "th-11134207-7rasa-m1p7jeoh0fvt36",
+        "th-11134207-7rasg-m1p7jey6m8s7ba",
+        "th-11134207-7rasd-m1p7jenn4hdjca",
+        "th-11134207-7rask-m1p7jezkk76xe7",
+        "th-11134207-7rasc-m1p7jeqfd2bb74"
       ],
-      "itemid": 44020923690,
+      "itemid": 25537412871,
       "models": [
         {
-          "name": "สีม่วง",
-          "sold": 1758,
-          "price": "1300000",
-          "stock": 1237,
-          "itemid": 44020923690,
+          "name": "สีคาร์บอนไซส์ M",
+          "sold": 0,
+          "price": "574700000",
+          "stock": 50,
+          "itemid": 25537412871,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": true,
+            "estimated_days": 30
+          },
+          "item_id": 25537412871,
+          "modelid": 39827538551,
+          "name_tr": null,
+          "model_id": "39827538551",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 50,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "605000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีไม้ ไซส์ L",
+          "sold": 0,
+          "price": "774200000",
+          "stock": 50,
+          "itemid": 25537412871,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": true,
+            "estimated_days": 30
+          },
+          "item_id": 25537412871,
+          "modelid": 39827538552,
+          "name_tr": null,
+          "model_id": "39827538552",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 50,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "815000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีฟ้า ไซส์ L",
+          "sold": 1,
+          "price": "774200000",
+          "stock": 49,
+          "itemid": 25537412871,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4
+            ],
+            "is_pre_order": true,
+            "estimated_days": 30
+          },
+          "item_id": 25537412871,
+          "modelid": 39827538553,
+          "name_tr": null,
+          "model_id": "39827538553",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 49,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "815000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีไม้ ไซส์ XL",
+          "sold": 0,
+          "price": "859700000",
+          "stock": 50,
+          "itemid": 25537412871,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5
+            ],
+            "is_pre_order": true,
+            "estimated_days": 30
+          },
+          "item_id": 25537412871,
+          "modelid": 39827538546,
+          "name_tr": null,
+          "model_id": "39827538546",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 50,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "905000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "ไซส์ XL สีฟ้า",
+          "sold": 1,
+          "price": "859700000",
+          "stock": 49,
+          "itemid": 25537412871,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6
+            ],
+            "is_pre_order": true,
+            "estimated_days": 30
+          },
+          "item_id": 25537412871,
+          "modelid": 39827538547,
+          "name_tr": null,
+          "model_id": "39827538547",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 49,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "905000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีคาร์บอไนซ์ขนาด XL",
+          "sold": 2,
+          "price": "859700000",
+          "stock": 48,
+          "itemid": 25537412871,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              7
+            ],
+            "is_pre_order": true,
+            "estimated_days": 30
+          },
+          "item_id": 25537412871,
+          "modelid": 39827538548,
+          "name_tr": null,
+          "model_id": "39827538548",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 48,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "905000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีไม้ ไซส์ M",
+          "sold": 0,
+          "price": "574700000",
+          "stock": 50,
+          "itemid": 25537412871,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
               0
             ],
-            "is_pre_order": false,
-            "estimated_days": 2
+            "is_pre_order": true,
+            "estimated_days": 30
           },
-          "item_id": 44020923690,
-          "modelid": 216281052543,
+          "item_id": 25537412871,
+          "modelid": 39827538549,
           "name_tr": null,
-          "model_id": "216281052543",
+          "model_id": "39827538549",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 1237,
+          "normal_stock": 50,
           "price_stocks": [
             {
               "promotion_type": 202,
@@ -63,35 +327,35 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "8900000",
+          "price_before_discount": "605000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "สีชมพู",
-          "sold": 1864,
-          "price": "1300000",
-          "stock": 1291,
-          "itemid": 44020923690,
+          "name": "สีฟ้า ไซส์ M",
+          "sold": 1,
+          "price": "574700000",
+          "stock": 49,
+          "itemid": 25537412871,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
               1
             ],
-            "is_pre_order": false,
-            "estimated_days": 2
+            "is_pre_order": true,
+            "estimated_days": 30
           },
-          "item_id": 44020923690,
-          "modelid": 216281052544,
+          "item_id": 25537412871,
+          "modelid": 39827538550,
           "name_tr": null,
-          "model_id": "216281052544",
+          "model_id": "39827538550",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 1291,
+          "normal_stock": 49,
           "price_stocks": [
             {
               "promotion_type": 202,
@@ -107,29 +371,28 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "8900000",
+          "price_before_discount": "605000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 952276592,
+      "shopid": 815881048,
       "status": 1,
       "is_mart": false,
-      "item_id": 44020923690,
-      "shop_id": 952276592,
+      "item_id": 25537412871,
+      "shop_id": 815881048,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
       "brand_id": 0,
-      "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 410,
+      "cmt_count": 0,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -139,64 +402,62 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        700765086,
-        298643324,
+        844931046478970,
+        844931064601283,
+        822059879271430,
+        822120593887756,
         1001365,
-        1000028,
-        2073655,
-        1000110,
-        1908622,
-        2098592,
         2058593,
-        2108635,
-        2103586,
-        298938367,
-        700640027,
+        1000110,
+        1000028,
         1428713,
         1718087960,
-        844931064601283,
-        844931086908638,
-        2103651,
-        2143613,
         2218676,
-        822059879271430,
-        2103652,
-        298923318,
-        822120593886220,
-        843623424279161,
-        1049107,
-        998301363,
-        298623321,
-        700960097,
+        1400066568,
         298898339,
         2063581,
-        2058592,
-        2058612,
-        2288631,
-        2063584,
-        2063618,
-        2288632,
-        2058581,
+        2063585,
+        2063583,
         298893318,
         998286006,
-        2063583,
-        2063585,
-        2113586,
-        2063592,
-        298893326,
+        2058581,
+        2288632,
+        2058612,
+        2058592,
         298898342,
-        2063604
+        2113586,
+        2063618,
+        2063604,
+        298893326,
+        2063584,
+        2063592,
+        2288631
       ],
-      "price_max": "1300000",
-      "price_min": "1300000",
+      "price_max": "859700000",
+      "price_min": "574700000",
       "attributes": [
         {
-          "id": 100963,
+          "id": 100070,
           "url": null,
-          "name": "หมายเลขใบอนุญาต/อย.",
+          "name": "ประเภทสัตว์เลี้ยง",
           "type": null,
-          "value": "1",
-          "val_id": 0,
+          "value": "Bird",
+          "val_id": 7031,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100134,
+          "url": null,
+          "name": "วัสดุ",
+          "type": null,
+          "value": "ไม้",
+          "val_id": 1211,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -208,21 +469,27 @@
       ],
       "categories": [
         {
-          "catid": 100630,
+          "catid": 100631,
           "no_sub": false,
-          "display_name": "ผลิตภัณฑ์บำรุงและเสริมความงาม",
+          "display_name": "สัตว์เลี้ยง",
           "is_default_subcat": false
         },
         {
-          "catid": 102002,
+          "catid": 100668,
           "no_sub": false,
-          "display_name": "สบู่อาบน้ำและผลิตภัณฑ์ดูแลผิวกาย",
+          "display_name": "อุปกรณ์สำหรับสัตว์เลี้ยง",
           "is_default_subcat": false
         },
         {
-          "catid": 102007,
+          "catid": 100920,
+          "no_sub": false,
+          "display_name": "เฟอร์นิเจอร์สัตว์เลี้ยง",
+          "is_default_subcat": false
+        },
+        {
+          "catid": 101684,
           "no_sub": true,
-          "display_name": "ผลิตภัณฑ์บำรุงผิวกาย เนื้อครีม, โลชั่น, บัตเตอร์",
+          "display_name": "กรงสัตว์เลี้ยง และกล่องใส่สัตว์เลี้ยง",
           "is_default_subcat": false
         }
       ],
@@ -231,123 +498,181 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "โทนอัพพส.จีน ขนาด100g\n\nรายละเอียดสินค้า\n    โทนอัพช่วยเรื่องปรับผิวให้สว่างขึ้นในระดับนึง และบำรุผิวให้ชุ่มชื่นขึ้น ผิวไม่เป็นขลุย ครีมโทนอัพเกลี่ยง่าย ไม่เป็นคราบ \n\nมี2 สี\nสีม่วง  สำหรับผิวขาวชมพู\nสีชมพู สำหขาวเหลือง\n\nexp : 18/04/2026",
-      "global_sold": 3622,
+      "description": "💗คำแนะนำที่อบอุ่น 💗\n1. เนื่องจากความแตกต่างระหว่างจอภาพที่แตกต่างกันรูปภาพอาจไม่สะท้อนสีที่แท้จริงของรายการ ขอบคุณ!\n2. หากคุณพบความเสียหายหรือสินค้าสูญหายเมื่อคุณได้รับสินค้า โปรดติดต่อเราทันที เราจะจัดการกับมันโดยเร็วที่สุด โปรดอย่ากังวล เราจะรับผิดชอบต่อความเสียหายใดๆ ที่เกิดขึ้นกับผลิตภัณฑ์ในระหว่างการขนส่ง",
+      "global_sold": 5,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 432,
+      "liked_count": 51,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
-      "is_pre_order": false,
+      "is_pre_order": true,
       "max_quantity": null,
-      "normal_stock": "2528",
+      "normal_stock": "395",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044959,
+          "catid": 11044947,
           "no_sub": false,
-          "display_name": "ความงามและของใช้ส่วนตัว",
+          "display_name": "สัตว์เลี้ยง",
           "is_default_subcat": false
         },
         {
-          "catid": 11045201,
+          "catid": 11045084,
           "no_sub": false,
-          "display_name": "ผลิตภัณฑ์อาบน้ำและดูแลผิวกาย",
+          "display_name": "อุปกรณ์สำหรับสัตว์เลี้ยง",
           "is_default_subcat": false
         },
         {
-          "catid": 11046044,
+          "catid": 11045466,
           "no_sub": true,
-          "display_name": "ผลิตภัณฑ์บำรุงผิวกาย",
+          "display_name": "เฟอร์นิเจอร์สำหรับสัตว์เลี้ยง",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "Boxbox_cosmetics",
-        "ctime": 1676019612,
-        "shopid": 952276592,
+        "name": "บ้านสวย-TOP",
+        "ctime": 1657547268,
+        "shopid": 815881048,
         "status": null,
-        "userid": 952391018,
+        "userid": 815867257,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "th-11134216-7r98o-lliutkkl0ou6df",
-          "username": "aa_beauty.shop",
+          "portrait": "76bc80e8013c78aedf2734c772c68a9a",
+          "username": "5gfzhw2ep",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
-          "total_avg_star": 4.960492,
-          "following_count": 33
+          "total_avg_star": 0,
+          "following_count": 1655,
+          "feed_account_info": {
+            "can_post_feed": true
+          }
         },
         "vacation": false,
-        "item_count": 463,
+        "item_count": 4564,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.823225,
+        "rating_star": 4.650888,
         "rating_normal": null,
-        "response_rate": 75,
-        "response_time": 15241,
+        "response_rate": 83,
+        "response_time": 9241,
         "shop_location": null,
-        "follower_count": 52780,
+        "follower_count": 610,
         "is_official_shop": false,
-        "last_active_time": 1796981204,
+        "last_active_time": 1797010718,
         "is_shopee_verified": false,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดปทุมธานี",
-      "show_discount": 85,
-      "stock_display": "2528",
+      "shop_location": "จังหวัดกรุงเทพมหานคร",
+      "show_discount": 5,
+      "stock_display": "395",
       "description_tr": null,
       "discount_stock": null,
-      "estimated_days": 2,
+      "estimated_days": 30,
       "invoice_option": null,
       "is_super_vitem": null,
       "is_unavailable": false,
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 3622,
+      "historical_sold": 5,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "สี",
+          "name": "ขนาด",
           "type": 0,
           "images": [
-            "th-11134207-81ztd-mf0v6bwlcu18ad",
-            "th-11134207-81ztj-mf0v6k8qyubz4c"
+            "th-11134207-7rasl-m1p7oi58j6k7a5",
+            "th-11134207-7rasc-m1p7ov3xk7s923",
+            "th-11134207-7rasc-m1p7pa95edbrb6",
+            "th-11134207-7rasj-m1p7pu6o8d1308",
+            "th-11134207-7rasg-m1p7qbfd025zd4",
+            "th-11134207-7ras8-m1p7qrg7jwbt62",
+            "th-11134207-7rask-m1p7r5wgelfb9f",
+            "th-11134207-7rasj-m1p7rl1o8qgne5"
           ],
           "name_tr": null,
           "options": [
-            "สีม่วง",
-            "สีชมพู"
+            "สีไม้ ไซส์ M",
+            "สีฟ้า ไซส์ M",
+            "สีคาร์บอนไซส์ M",
+            "สีไม้ ไซส์ L",
+            "สีฟ้า ไซส์ L",
+            "สีไม้ ไซส์ XL",
+            "ไซส์ XL สีฟ้า",
+            "สีคาร์บอไนซ์ขนาด XL"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
             "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
             0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "th-11110105-6kgch-m1p7ju4sms530f",
+          "formats": [
+            {
+              "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+              "width": 720,
+              "format": 1600008,
+              "height": 720,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 44,
+          "mms_data": "{\"vid\":\"th-11110105-6kgch-m1p7ju4sms530f\",\"biz\":107,\"duration\":43625,\"create_time\":1729663579,\"update_time\":1729663585,\"serviceID\":2,\"cover\":\"https://down-aka-th.img.susercontent.com/th-11110105-7rasc-m1p7jxf9o4l35a\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4\",\"width\":720,\"height\":720,\"bitrate\":748173,\"abitrate\":128179,\"size\":4813045,\"fps\":25,\"duration\":43599,\"update_time\":1729663603,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":449184,\"abitrate\":64232,\"size\":2835544,\"fps\":25,\"duration\":43599,\"update_time\":1729663647,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16003091729663637.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16003091729663637.mp4\",\"width\":720,\"height\":720,\"bitrate\":387757,\"abitrate\":128179,\"size\":2852171,\"fps\":25,\"duration\":43599,\"update_time\":1729663687,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+          "thumb_url": "th-11110105-7rasc-m1p7jxf9o4l35a",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 540,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -366,7 +691,7 @@
       "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": true,
+      "is_partial_fulfilled": false,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
       "max_quantity_display": null,
@@ -375,11 +700,11 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "8900000",
+      "price_before_discount": "605000000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": "โทนอัพพส.จีน ขนาด100g",
+            "text": "💗คำแนะนำที่อบอุ่น 💗",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -387,15 +712,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "รายละเอียดสินค้า",
+            "text": "1. เนื่องจากความแตกต่างระหว่างจอภาพที่แตกต่างกันรูปภาพอาจไม่สะท้อนสีที่แท้จริงของรายการ ขอบคุณ!",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -403,55 +720,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "    โทนอัพช่วยเรื่องปรับผิวให้สว่างขึ้นในระดับนึง และบำรุผิวให้ชุ่มชื่นขึ้น ผิวไม่เป็นขลุย ครีมโทนอัพเกลี่ยง่าย ไม่เป็นคราบ ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "มี2 สี",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "สีม่วง  สำหรับผิวขาวชมพู",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "สีชมพู สำหขาวเหลือง",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "exp : 18/04/2026",
+            "text": "2. หากคุณพบความเสียหายหรือสินค้าสูญหายเมื่อคุณได้รับสินค้า โปรดติดต่อเราทันที เราจะจัดการกับมันโดยเร็วที่สุด โปรดอย่ากังวล เราจะรับผิดชอบต่อความเสียหายใดๆ ที่เกิดขึ้นกับผลิตภัณฑ์ในระหว่างการขนส่ง",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -469,13 +738,13 @@
       "presale_dday_start_time": null,
       "show_original_guarantee": null,
       "size_tier_variation_idx": null,
-      "all_models_has_pre_order": false,
+      "all_models_has_pre_order": true,
       "has_low_fulfillment_rate": false,
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "8900000",
-      "price_min_before_discount": "8900000",
+      "price_max_before_discount": "905000000",
+      "price_min_before_discount": "605000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -495,7 +764,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 410,
+    "cmt_count": 0,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -510,7 +779,9 @@
     "live_stream": null,
     "button_group": {
       "shop_opt": null,
-      "buy_with_voucher": null,
+      "buy_with_voucher": {
+        "price": null
+      },
       "ineligible_user_platform_exclusive_sku": null
     },
     "detail_level": 1,
@@ -525,73 +796,44 @@
       "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
-    "bottom_banner": {
-      "shopee_vip": null,
-      "live_stream": null,
-      "deep_discount": null,
-      "exclusive_price": {
-        "skin": {
-          "text": "VIP Price | สมัครสมาชิก VIP ซื้อได้ในราคา {promotion_price}",
-          "url_link": "https://u.shopee.co.th/share-shopee-vip"
-        },
-        "price": {
-          "range_max": -1,
-          "range_min": -1,
-          "price_mask": null,
-          "single_value": 800000
-        },
-        "model_id": 216281052543,
-        "promotion_id": 526742515565226,
-        "promotion_price": {
-          "range_max": -1,
-          "range_min": -1,
-          "price_mask": null,
-          "single_value": 800000
-        }
-      },
-      "flash_sale_preview": null,
-      "membership_exclusive": null,
-      "platform_exclusive_sku": null
-    },
+    "bottom_banner": null,
     "deep_discount": null,
     "designer_info": null,
     "product_price": null,
     "shipping_info": null,
-    "shipping_meta": {
-      "show_cod": null,
-      "show_mart": false,
-      "show_next_day_delivery": false,
-      "show_fufilled_by_shopee": null
-    },
+    "shipping_meta": null,
     "shop_detailed": {
-      "name": "Boxbox_cosmetics",
-      "ctime": 1676019612,
-      "shopid": 952276592,
+      "name": "บ้านสวย-TOP",
+      "ctime": 1657547268,
+      "shopid": 815881048,
       "status": null,
-      "userid": 952391018,
+      "userid": 815867257,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "th-11134216-7r98o-lliutkkl0ou6df",
-        "username": "aa_beauty.shop",
+        "portrait": "76bc80e8013c78aedf2734c772c68a9a",
+        "username": "5gfzhw2ep",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
-        "total_avg_star": 4.960492,
-        "following_count": 33
+        "total_avg_star": 0,
+        "following_count": 1655,
+        "feed_account_info": {
+          "can_post_feed": true
+        }
       },
       "vacation": false,
-      "item_count": 463,
+      "item_count": 4564,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.823225,
+      "rating_star": 4.650888,
       "rating_normal": null,
-      "response_rate": 75,
-      "response_time": 15241,
+      "response_rate": 83,
+      "response_time": 9241,
       "shop_location": null,
-      "follower_count": 52780,
+      "follower_count": 610,
       "is_official_shop": false,
-      "last_active_time": 1796981204,
+      "last_active_time": 1797010718,
       "is_shopee_verified": false,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
@@ -638,26 +880,115 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "th-11110105-6kgch-m1p7ju4sms530f",
+        "formats": [
+          {
+            "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+            "width": 720,
+            "format": 1600008,
+            "height": 720,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 44,
+        "mms_data": "{\"vid\":\"th-11110105-6kgch-m1p7ju4sms530f\",\"biz\":107,\"duration\":43625,\"create_time\":1729663579,\"update_time\":1729663585,\"serviceID\":2,\"cover\":\"https://down-aka-th.img.susercontent.com/th-11110105-7rasc-m1p7jxf9o4l35a\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4\",\"width\":720,\"height\":720,\"bitrate\":748173,\"abitrate\":128179,\"size\":4813045,\"fps\":25,\"duration\":43599,\"update_time\":1729663603,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":449184,\"abitrate\":64232,\"size\":2835544,\"fps\":25,\"duration\":43599,\"update_time\":1729663647,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16003091729663637.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16003091729663637.mp4\",\"width\":720,\"height\":720,\"bitrate\":387757,\"abitrate\":128179,\"size\":2852171,\"fps\":25,\"duration\":43599,\"update_time\":1729663687,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+        "thumb_url": "th-11110105-7rasc-m1p7jxf9o4l35a",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 540,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "th-11134207-81zth-mf0uvvpzh98s49",
-        "th-11134207-81ztl-mf0uvvpyyzv28f",
-        "th-11134207-81ztg-mf0uvvq23daj7e",
-        "th-11134207-81zth-mf0uvvrcydce47",
-        "th-11134207-81zto-mf0uvvy83ifecc",
-        "th-11134207-81ztc-mf0uvvzf0n4eb7",
-        "th-11134207-81ztq-mf0uvw09j37wa4",
-        "th-11134207-81ztf-mf0uvw0iz0nhe3",
-        "th-11134207-81ztd-mf0uvw3jsmiwf7"
+        "th-11134211-81ztm-mpd64exz2tcc22",
+        "th-11134207-7rask-m1p7jf1ihddje8",
+        "th-11134207-7rasd-m1p7jexcng4pdf",
+        "th-11134207-7rasm-m1p7jen32gyx13",
+        "th-11134207-7rasa-m1p7jeoh0fvt36",
+        "th-11134207-7rasg-m1p7jey6m8s7ba",
+        "th-11134207-7rasd-m1p7jenn4hdjca",
+        "th-11134207-7rask-m1p7jezkk76xe7",
+        "th-11134207-7rasc-m1p7jeqfd2bb74"
       ],
       "models": [
         {
           "tier_index": [
+            2
+          ],
+          "gallery_image": "th-11134207-7rasc-m1p7pa95edbrb6",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasc-m1p7pa95edbrb6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "th-11134207-7rasj-m1p7pu6o8d1308",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasj-m1p7pu6o8d1308",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4
+          ],
+          "gallery_image": "th-11134207-7rasg-m1p7qbfd025zd4",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasg-m1p7qbfd025zd4",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5
+          ],
+          "gallery_image": "th-11134207-7ras8-m1p7qrg7jwbt62",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7ras8-m1p7qrg7jwbt62",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6
+          ],
+          "gallery_image": "th-11134207-7rask-m1p7r5wgelfb9f",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rask-m1p7r5wgelfb9f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            7
+          ],
+          "gallery_image": "th-11134207-7rasj-m1p7rl1o8qgne5",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasj-m1p7rl1o8qgne5",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
             0
           ],
-          "gallery_image": "th-11134207-81ztd-mf0v6bwlcu18ad",
+          "gallery_image": "th-11134207-7rasl-m1p7oi58j6k7a5",
           "gallery_image_info": {
-            "image_hash": "th-11134207-81ztd-mf0v6bwlcu18ad",
+            "image_hash": "th-11134207-7rasl-m1p7oi58j6k7a5",
             "is_aigc_image": false
           }
         },
@@ -665,9 +996,9 @@
           "tier_index": [
             1
           ],
-          "gallery_image": "th-11134207-81ztj-mf0v6k8qyubz4c",
+          "gallery_image": "th-11134207-7rasc-m1p7ov3xk7s923",
           "gallery_image_info": {
-            "image_hash": "th-11134207-81ztj-mf0v6k8qyubz4c",
+            "image_hash": "th-11134207-7rasc-m1p7ov3xk7s923",
             "is_aigc_image": false
           }
         }
@@ -689,8 +1020,41 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "th-11110105-6kgch-m1p7ju4sms530f",
+            "formats": [
+              {
+                "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+                "width": 720,
+                "format": 1600008,
+                "height": 720,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 44,
+            "mms_data": "{\"vid\":\"th-11110105-6kgch-m1p7ju4sms530f\",\"biz\":107,\"duration\":43625,\"create_time\":1729663579,\"update_time\":1729663585,\"serviceID\":2,\"cover\":\"https://down-aka-th.img.susercontent.com/th-11110105-7rasc-m1p7jxf9o4l35a\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4\",\"width\":720,\"height\":720,\"bitrate\":748173,\"abitrate\":128179,\"size\":4813045,\"fps\":25,\"duration\":43599,\"update_time\":1729663603,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":449184,\"abitrate\":64232,\"size\":2835544,\"fps\":25,\"duration\":43599,\"update_time\":1729663647,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16003091729663637.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16003091729663637.mp4\",\"width\":720,\"height\":720,\"bitrate\":387757,\"abitrate\":128179,\"size\":2852171,\"fps\":25,\"duration\":43599,\"update_time\":1729663687,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.16000081729663581.mp4",
+            "thumb_url": "th-11110105-7rasc-m1p7jxf9o4l35a",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-m1p7ju4sms530f.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 540,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "th-11134207-81zth-mf0uvvpzh98s49",
+            "url": "th-11134211-81ztm-mpd64exz2tcc22",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -700,7 +1064,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztl-mf0uvvpyyzv28f",
+            "url": "th-11134207-7rask-m1p7jf1ihddje8",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -710,7 +1074,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztg-mf0uvvq23daj7e",
+            "url": "th-11134207-7rasd-m1p7jexcng4pdf",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -720,7 +1084,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81zth-mf0uvvrcydce47",
+            "url": "th-11134207-7rasm-m1p7jen32gyx13",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -730,7 +1094,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81zto-mf0uvvy83ifecc",
+            "url": "th-11134207-7rasa-m1p7jeoh0fvt36",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -740,7 +1104,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztc-mf0uvvzf0n4eb7",
+            "url": "th-11134207-7rasg-m1p7jey6m8s7ba",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -750,7 +1114,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztq-mf0uvw09j37wa4",
+            "url": "th-11134207-7rasd-m1p7jenn4hdjca",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -760,7 +1124,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztf-mf0uvw0iz0nhe3",
+            "url": "th-11134207-7rask-m1p7jezkk76xe7",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -770,7 +1134,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztd-mf0uvw3jsmiwf7",
+            "url": "th-11134207-7rasc-m1p7jeqfd2bb74",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -785,32 +1149,122 @@
       "shopee_video_req_id": null,
       "first_tier_variations": [
         {
-          "name": "สีม่วง",
-          "image": "th-11134207-81ztd-mf0v6bwlcu18ad",
+          "name": "สีไม้ ไซส์ M",
+          "image": "th-11134207-7rasl-m1p7oi58j6k7a5",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "th-11134207-81ztd-mf0v6bwlcu18ad",
+          "gallery_image": "th-11134207-7rasl-m1p7oi58j6k7a5",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "th-11134207-81ztd-mf0v6bwlcu18ad",
+            "image_hash": "th-11134207-7rasl-m1p7oi58j6k7a5",
             "is_aigc_image": false
           }
         },
         {
-          "name": "สีชมพู",
-          "image": "th-11134207-81ztj-mf0v6k8qyubz4c",
+          "name": "สีฟ้า ไซส์ M",
+          "image": "th-11134207-7rasc-m1p7ov3xk7s923",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "th-11134207-81ztj-mf0v6k8qyubz4c",
+          "gallery_image": "th-11134207-7rasc-m1p7ov3xk7s923",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "th-11134207-81ztj-mf0v6k8qyubz4c",
+            "image_hash": "th-11134207-7rasc-m1p7ov3xk7s923",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "สีคาร์บอนไซส์ M",
+          "image": "th-11134207-7rasc-m1p7pa95edbrb6",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasc-m1p7pa95edbrb6",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasc-m1p7pa95edbrb6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "สีไม้ ไซส์ L",
+          "image": "th-11134207-7rasj-m1p7pu6o8d1308",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasj-m1p7pu6o8d1308",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasj-m1p7pu6o8d1308",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "สีฟ้า ไซส์ L",
+          "image": "th-11134207-7rasg-m1p7qbfd025zd4",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasg-m1p7qbfd025zd4",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasg-m1p7qbfd025zd4",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "สีไม้ ไซส์ XL",
+          "image": "th-11134207-7ras8-m1p7qrg7jwbt62",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7ras8-m1p7qrg7jwbt62",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7ras8-m1p7qrg7jwbt62",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "ไซส์ XL สีฟ้า",
+          "image": "th-11134207-7rask-m1p7r5wgelfb9f",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rask-m1p7r5wgelfb9f",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rask-m1p7r5wgelfb9f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "สีคาร์บอไนซ์ขนาด XL",
+          "image": "th-11134207-7rasj-m1p7rl1o8qgne5",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7rasj-m1p7rl1o8qgne5",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7rasj-m1p7rl1o8qgne5",
             "is_aigc_image": false
           }
         }
@@ -821,28 +1275,32 @@
       "unavailable_item_recommendation": null,
       "sorted_variation_image_index_list": [
         0,
-        1
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
       ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 410,
-      "global_sold": 3622,
+      "cmt_count": 0,
+      "global_sold": 5,
       "hide_rating": false,
-      "liked_count": 432,
+      "liked_count": 51,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 3622,
+      "historical_sold": 5,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
-      "sold_count_disclosure": {
-        "type": 1
-      },
+      "sold_count_disclosure": null,
       "historical_sold_display": null,
       "should_move_ratings_above": null,
       "hide_other_product_reviews_in_shop": false
@@ -860,36 +1318,36 @@
       }
     },
     "removed_fields": [
+      "item.bundle_deal_info",
       "product_price.price",
-      "product_price.price_before_discount",
-      "product_price.discount"
+      "product_price.price_before_discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
       "services": [
         {
-          "id": 51,
-          "icon": "th-11134258-7ras9-m4u52vt3ph62c0",
+          "id": 23,
+          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
           "type": null,
-          "title": "ช้อปปี้ถูกชัวร์",
+          "title": "ความคุ้มครองสินค้า",
           "insurance": null,
-          "description": "พบราคาที่ถูกกว่า? แจ้งราคาเพื่อรับ Shopee Coins!",
+          "description": "เรียนรู้เพิ่มเติม",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://help.shopee.co.th/portal/webform/608501faae104db5a280be85f74249f1",
-          "insurance_drawer": null
+          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=1672933236801559003",
+          "insurance_drawer": {}
         },
         {
-          "id": 22,
-          "icon": "th-11134258-7rasi-m16xwc9aebsk37",
+          "id": 23,
+          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
           "type": null,
-          "title": "เก็บเงินปลายทาง",
+          "title": "ความคุ้มครองสินค้า",
           "insurance": null,
-          "description": "ชำระเงินค่าสินค้าเมื่อคำสั่งซื้อจัดส่งถึงคุณ ระบบจะใช้ระยะเวลาในการอนุมัติคำสั่งซื้อเก็บเงินปลายทางภายใน 30 นาที",
+          "description": "เรียนรู้เพิ่มเติม",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "",
-          "insurance_drawer": null
+          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210842088935241225",
+          "insurance_drawer": {}
         }
       ]
     },
@@ -901,43 +1359,65 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "1300000"
+        "single_value": "494700000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "8900000"
+        "single_value": "605000000"
       }
     },
     "tier_variations": [
       {
-        "name": "สี",
+        "name": "ขนาด",
         "type": 0,
         "images": [
-          "th-11134207-81ztd-mf0v6bwlcu18ad",
-          "th-11134207-81ztj-mf0v6k8qyubz4c"
+          "th-11134207-7rasl-m1p7oi58j6k7a5",
+          "th-11134207-7rasc-m1p7ov3xk7s923",
+          "th-11134207-7rasc-m1p7pa95edbrb6",
+          "th-11134207-7rasj-m1p7pu6o8d1308",
+          "th-11134207-7rasg-m1p7qbfd025zd4",
+          "th-11134207-7ras8-m1p7qrg7jwbt62",
+          "th-11134207-7rask-m1p7r5wgelfb9f",
+          "th-11134207-7rasj-m1p7rl1o8qgne5"
         ],
         "options": [
-          "สีม่วง",
-          "สีชมพู"
+          "สีไม้ ไซส์ M",
+          "สีฟ้า ไซส์ M",
+          "สีคาร์บอนไซส์ M",
+          "สีไม้ ไซส์ L",
+          "สีฟ้า ไซส์ L",
+          "สีไม้ ไซส์ XL",
+          "ไซส์ XL สีฟ้า",
+          "สีคาร์บอไนซ์ขนาด XL"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": null,
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": [
         {
-          "id": 51,
-          "text": "ช้อปปี้ถูกชัวร์",
+          "id": 23,
+          "text": "ความคุ้มครองสินค้า",
           "type": null
         },
         {
-          "id": 22,
-          "text": "เก็บเงินปลายทาง",
+          "id": 23,
+          "text": "ความคุ้มครองสินค้า",
           "type": null
         }
       ]
@@ -959,11 +1439,26 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": 100963,
+          "id": 100070,
           "url": null,
-          "name": "หมายเลขใบอนุญาต/อย.",
+          "name": "ประเภทสัตว์เลี้ยง",
           "type": 5,
-          "value": "1",
+          "value": "Bird",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100134,
+          "url": null,
+          "name": "วัสดุ",
+          "type": 5,
+          "value": "ไม้",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -978,7 +1473,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดปทุมธานี",
+          "value": "จังหวัดกรุงเทพมหานคร",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -991,21 +1486,21 @@
       ],
       "categories": [
         {
-          "catid": 11044959,
+          "catid": 11044947,
           "no_sub": false,
-          "display_name": "ความงามและของใช้ส่วนตัว",
+          "display_name": "สัตว์เลี้ยง",
           "is_default_subcat": false
         },
         {
-          "catid": 11045201,
+          "catid": 11045084,
           "no_sub": false,
-          "display_name": "ผลิตภัณฑ์อาบน้ำและดูแลผิวกาย",
+          "display_name": "อุปกรณ์สำหรับสัตว์เลี้ยง",
           "is_default_subcat": false
         },
         {
-          "catid": 11046044,
+          "catid": 11045466,
           "no_sub": true,
-          "display_name": "ผลิตภัณฑ์บำรุงผิวกาย",
+          "display_name": "เฟอร์นิเจอร์สำหรับสัตว์เลี้ยง",
           "is_default_subcat": false
         }
       ],
@@ -1020,7 +1515,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "โทนอัพพส.จีน ขนาด100g",
+          "text": "💗คำแนะนำที่อบอุ่น 💗",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1028,15 +1523,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "รายละเอียดสินค้า",
+          "text": "1. เนื่องจากความแตกต่างระหว่างจอภาพที่แตกต่างกันรูปภาพอาจไม่สะท้อนสีที่แท้จริงของรายการ ขอบคุณ!",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1044,55 +1531,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "    โทนอัพช่วยเรื่องปรับผิวให้สว่างขึ้นในระดับนึง และบำรุผิวให้ชุ่มชื่นขึ้น ผิวไม่เป็นขลุย ครีมโทนอัพเกลี่ยง่าย ไม่เป็นคราบ ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "มี2 สี",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "สีม่วง  สำหรับผิวขาวชมพู",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "สีชมพู สำหขาวเหลือง",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "exp : 18/04/2026",
+          "text": "2. หากคุณพบความเสียหายหรือสินค้าสูญหายเมื่อคุณได้รับสินค้า โปรดติดต่อเราทันที เราจะจัดการกับมันโดยเร็วที่สุด โปรดอย่ากังวล เราจะรับผิดชอบต่อความเสียหายใดๆ ที่เกิดขึ้นกับผลิตภัณฑ์ในระหว่างการขนส่ง",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1115,16 +1554,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-11T09:42:53.407299+00:00",
-  "created_at": "2026-12-11T09:42:32",
-  "request_id": "df5a461a-3bfe-44d5-928a-08e77293ec3c",
-  "updated_at": "2026-12-11T09:42:36",
+  "timestamp": "2026-12-11T17:59:28.798447+00:00",
+  "created_at": "2026-12-11T17:55:57",
+  "request_id": "e4420107-6f3a-481a-b75a-d8322f3f8f18",
+  "updated_at": "2026-12-11T17:56:04",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 4.0,
+  "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/952276592/44020923690",
+    "url": "https://shopee.co.th/product/815881048/25537412871",
     "is_batch_scraping_shopee": true
   }
 }
