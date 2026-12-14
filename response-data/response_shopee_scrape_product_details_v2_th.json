@@ -1,50 +1,59 @@
 {
   "result": {
     "item": {
-      "flag": 131072,
-      "name": "ราวตากผ้าสแตนเลสพับได้ 3 พับ ยาว,190cm ปรับระดับสูงต่ำได้ 3 ระดับ (105-162 cm)",
+      "flag": 196608,
+      "name": "ถังน้ำแคมป์ปิ้ง ถังน้ำพกพา ถังน้ำ อุปกรณ์แคมป์ปิ้ง ถังน้ำเดินป่า บรรจุได้มาก พับเก็บได้ พกพาสะดวก ใช้ได้หลากหลายแบบ",
       "brand": null,
-      "ctime": 1720717037,
-      "image": "th-11134201-81ztc-mw7lvbf1wrgtcd",
+      "ctime": 1701156903,
+      "image": "th-11134207-81ztk-mkewh27tp6vb0b",
       "liked": false,
-      "price": "420000000",
-      "stock": "1",
-      "title": "ราวตากผ้าสแตนเลสพับได้ 3 พับ ยาว,190cm ปรับระดับสูงต่ำได้ 3 ระดับ (105-162 cm)",
-      "cat_id": 100636,
+      "price": "6700000",
+      "stock": "4994",
+      "title": "ถังน้ำแคมป์ปิ้ง ถังน้ำพกพา ถังน้ำ อุปกรณ์แคมป์ปิ้ง ถังน้ำเดินป่า บรรจุได้มาก พับเก็บได้ พกพาสะดวก ใช้ได้หลากหลายแบบ",
+      "cat_id": 100637,
       "images": [
-        "th-11134201-81ztc-mw7lvbf1wrgtcd",
-        "th-11134201-81ztk-mvud8nusm58l1e",
-        "th-11134201-81zti-mvud8rcx9nglc1",
-        "th-11134201-81ztn-mvud8pc904jke0",
-        "th-11134201-81ztm-mvud8pafrj0n42"
+        "th-11134207-81ztk-mkewh27tp6vb0b",
+        "th-11134207-81ztj-mkewh27qdslc63",
+        "th-11134207-81zto-mkewh27k7uvcbf",
+        "th-11134207-81ztd-mkewh27nf1fm16",
+        "th-11134207-81ztn-mkewh27jo6x322",
+        "th-11134207-81ztm-mkewh27natqaca",
+        "th-11134207-81zti-mkewh27nc8aqd9",
+        "th-11134207-81ztf-mkewh27kevpicb",
+        "th-11134207-81ztj-mkewh27kdh52c9"
       ],
-      "itemid": 27155109423,
+      "itemid": 19386596257,
       "models": [
         {
-          "name": "",
-          "sold": 1,
-          "price": "420000000",
-          "stock": 1,
-          "itemid": 27155109423,
+          "name": "🔥สีน้ำตาล5L",
+          "sold": 15,
+          "price": "6700000",
+          "stock": 999,
+          "itemid": 19386596257,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              5
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 27155109423,
-          "modelid": 234777847019,
+          "item_id": 19386596257,
+          "modelid": 259163147397,
           "name_tr": null,
-          "model_id": "234777847019",
+          "model_id": "259163147397",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 1,
+          "normal_stock": 999,
           "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -54,28 +63,249 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "420000000",
+          "price_before_discount": "26500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "🔥สีเขียว10L",
+          "sold": 20,
+          "price": "8700000",
+          "stock": 999,
+          "itemid": 19386596257,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 19386596257,
+          "modelid": 259163147392,
+          "name_tr": null,
+          "model_id": "259163147392",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 999,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "26500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "🔥สีน้ำตาล10L",
+          "sold": 64,
+          "price": "8700000",
+          "stock": 999,
+          "itemid": 19386596257,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 19386596257,
+          "modelid": 259163147393,
+          "name_tr": null,
+          "model_id": "259163147393",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 999,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "26500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "🔥สีเขียว20L",
+          "sold": 23,
+          "price": "10700000",
+          "stock": 0,
+          "itemid": 19386596257,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 19386596257,
+          "modelid": 259163147394,
+          "name_tr": null,
+          "model_id": "259163147394",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": null,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "26500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "🔥สีน้ำตาล20L",
+          "sold": 14,
+          "price": "10700000",
+          "stock": 999,
+          "itemid": 19386596257,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 19386596257,
+          "modelid": 259163147395,
+          "name_tr": null,
+          "model_id": "259163147395",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 999,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "26500000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "🔥สีเขียว5L",
+          "sold": 5,
+          "price": "6700000",
+          "stock": 998,
+          "itemid": 19386596257,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 19386596257,
+          "modelid": 259163147396,
+          "name_tr": null,
+          "model_id": "259163147396",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 998,
+          "price_stocks": [
+            {
+              "promotion_type": 202,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "26500000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 84755477,
+      "shopid": 913257320,
       "status": 1,
       "is_mart": false,
-      "item_id": 27155109423,
-      "shop_id": 84755477,
+      "item_id": 19386596257,
+      "shop_id": 913257320,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
       "brand_id": 0,
+      "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 1,
+      "cmt_count": 54,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -86,101 +316,59 @@
       "item_type": 0,
       "label_ids": [
         844931064601283,
-        700640027,
+        844931086908638,
         1908622,
-        298888364,
+        1001365,
         2058593,
-        2218676,
+        1000110,
+        1000028,
         1718087960,
         1428713,
-        1000110,
+        298803386,
+        1978602,
+        998301363,
         822059879271430,
         822120593887756,
-        2058612,
+        843623424279161,
+        1049107,
+        822120593886220,
+        700810080,
+        2288632,
+        298893326,
+        998286006,
         2058592,
-        998286006
+        2063604,
+        2063618,
+        2058612,
+        2063592,
+        2288631
       ],
-      "price_max": "420000000",
-      "price_min": "420000000",
-      "attributes": [
-        {
-          "id": 101219,
-          "url": null,
-          "name": "Custom Product",
-          "type": null,
-          "value": "ไม่ใช่",
-          "val_id": 7222,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100130,
-          "url": null,
-          "name": "ลักษณะของผ้าอ้อม",
-          "type": null,
-          "value": "ปรับขนาดได้, ราวตากผ้าขนาดใหญ่, ราวตากผ้าพับได้, ราวตากผ้าสแตนเลส, ราวสนาม",
-          "val_id": 1116,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "ขนาด (ยาว x กว้าง x สูง)",
-          "type": null,
-          "value": "190x82x162cm",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "ปริมาณ",
-          "type": null,
-          "value": "1",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        }
-      ],
+      "price_max": "10700000",
+      "price_min": "6700000",
+      "attributes": null,
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100637,
           "no_sub": false,
-          "display_name": "เครื่องใช้ในบ้าน",
+          "display_name": "กีฬาและกิจกรรมกลางแจ้ง",
           "is_default_subcat": false
         },
         {
-          "catid": 100716,
+          "catid": 100725,
           "no_sub": false,
-          "display_name": "อุปกรณ์ซักรีดและผลิตภัณฑ์ดูแลบ้าน",
+          "display_name": "อุปกรณ์เล่นกีฬาและกิจกรรมกลางแจ้ง",
           "is_default_subcat": false
         },
         {
-          "catid": 101200,
+          "catid": 101273,
+          "no_sub": false,
+          "display_name": "อุปกรณ์ตั้งแคมป์และเดินป่า",
+          "is_default_subcat": false
+        },
+        {
+          "catid": 101838,
           "no_sub": true,
-          "display_name": "ราวตากผ้า",
+          "display_name": "สินค้าอื่นๆ",
           "is_default_subcat": false
         }
       ],
@@ -189,87 +377,86 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "\n\n\n\n\nราวตากผ้าสแตนเลสพับได้ 3 พับ ยาว,190cm \nปรับระดับสูงต่ำได้ 3 ระดับ (105-162 cm)\n\nราวตาก 3 พับ\nท่อบนยาว 125 cm สไลด์ได้ถึง 190 cm\n\nตอนกางออก กว้าง 90 cm\n\nความสูง ต่ำสุด 105 cm –  สูงสุด 162 cm\n\nความยาวส่วนล่าง 120 cm",
-      "global_sold": 2,
+      "description": "🚚 การจัดส่งสินค้า\n➤ กรุงเทพและปริมณฑล ประมาณ 1-2 วัน ทำการ\n➤ ต่างจังหวัด ประมาณ 2-5 วัน ทำการ\n\n📦 ส่งสินค้าและตอบข้อความภายในเวลาทำการ วันจันทร์-วันเสาร์\n⏰09.00-18.00 น.\n❌ วันอาทิตย์ร้านปิดนะคะ\n******************************************************************************\n 📌กรุณาอ่านเงื่อนไข\n➤กรณีได้รับสินค้าไม่ครบหรือชำรุดเสียหาย​ ทางร้านจะรับผิดชอบ\n➤โดยลูกค้าจะต้องถ่าย​ VDO ขณะแกะห่อพัสดุ ส่งมาเป็นหลักฐานให้ทางร้านเพื่อดำเนินการเคลมสินค้าด้วยค่ะ\n➤ ถ้าลูกค้ากดยืนยันรับสินค้าจากทางร้านแล้ว ทางร้านจะไม่รับผิดชอบใดๆ ทั้งสิ้น หรือไม่สามารถคืนสินค้า และไม่สามารถคืนเงินได้ค่ะ\n⚠️หมายเหตุ ⚠️\nภาพสินค้าเป็นเพียงภาพโฆษณา สีสินค้าจริงอาจแตกต่างกัน ขึ้นอยู่กับแสงและจอแสดงผล\nขนาดอาจจะคลาดเคลื่อน เล็กน้อย เนื่องจากเป็นสินค้านำเข้า\nกรณีที่ลูกค้ารีวิวและให้ดาวกับทางร้านแล้ว⭐️⭐️⭐️⭐️⭐️⭐️⭐️",
+      "global_sold": 235,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 107,
+      "liked_count": 73,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "1",
+      "normal_stock": "4994",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044956,
+          "catid": 11044962,
           "no_sub": false,
-          "display_name": "เครื่องใช้ในบ้าน",
+          "display_name": "กีฬาและกิจกรรมกลางแจ้ง",
           "is_default_subcat": false
         },
         {
-          "catid": 11045171,
+          "catid": 11045239,
           "no_sub": false,
-          "display_name": "อุปกรณ์สำหรับจัดเก็บ",
+          "display_name": "อุปกรณ์ตั้งแคมป์และเดินป่า",
           "is_default_subcat": false
         },
         {
-          "catid": 11045751,
+          "catid": 11046537,
           "no_sub": true,
-          "display_name": "อุปกรณ์จัดเก็บเสื้อผ้า",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "Kai By Shop",
-        "ctime": 1534430262,
-        "shopid": 84755477,
+        "name": "MYEWILD",
+        "ctime": 1670043225,
+        "shopid": 913257320,
         "status": null,
-        "userid": 84756954,
+        "userid": 913326449,
         "account": {
-          "fbid": "312983396116481",
+          "fbid": "",
           "status": 1,
-          "portrait": "th-11134233-7r98p-lx5qu1cxfgkw66",
-          "username": "kaibyshop",
+          "portrait": "th-11134216-7r98s-lohqemd8ax27bc",
+          "username": "6o0v1ygoyq",
           "is_seller": true,
-          "hide_likes": 1,
           "email_verified": true,
           "phone_verified": true,
-          "total_avg_star": 5,
-          "following_count": 15,
+          "total_avg_star": 0,
+          "following_count": 2,
           "feed_account_info": {
             "can_post_feed": true
           }
         },
         "vacation": false,
-        "item_count": 2105,
+        "item_count": 44,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.823032,
+        "rating_star": 4.817294,
         "rating_normal": null,
-        "response_rate": 79,
-        "response_time": 4016,
+        "response_rate": 100,
+        "response_time": 3,
         "shop_location": null,
-        "follower_count": 15757,
+        "follower_count": 2270,
         "is_official_shop": false,
-        "last_active_time": 1797147800,
+        "last_active_time": 1797203653,
         "is_shopee_verified": false,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดสมุทรปราการ",
-      "show_discount": 0,
-      "stock_display": "1",
+      "shop_location": "จังหวัดกรุงเทพมหานคร",
+      "show_discount": 75,
+      "stock_display": "4994",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -279,31 +466,84 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 2,
+      "historical_sold": 235,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "ข้อมูลจำเพาะ",
           "type": 0,
-          "images": null,
+          "images": [
+            "th-11134207-81ztg-mkex21gxrcas4c",
+            "th-11134207-81ztm-mkex2o4s40lf05",
+            "th-11134207-81ztk-mkex2u9tne2wcb",
+            "th-11134207-81ztm-mkex2o4s40lf05",
+            "th-11134207-81ztd-mkex3wm61xxf6f",
+            "th-11134207-81ztg-mkex428va6te63"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "🔥สีเขียว10L",
+            "🔥สีน้ำตาล10L",
+            "🔥สีเขียว20L",
+            "🔥สีน้ำตาล20L",
+            "🔥สีเขียว5L",
+            "🔥สีน้ำตาล5L"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            2,
+            0,
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "th-11110105-6ke14-lssar7f7yuem1d",
+          "formats": [
+            {
+              "url": "https://down-ws-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+              "width": 480,
+              "format": 1600008,
+              "height": 640,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 39,
+          "mms_data": "{\"vid\":\"th-11110105-6ke14-lssar7f7yuem1d\",\"biz\":107,\"duration\":39080,\"create_time\":1710237421,\"update_time\":1710237425,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-7r98s-lssarkk0rbin85\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4\",\"url\":\"https://down-ws-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4\",\"width\":480,\"height\":640,\"bitrate\":624177,\"abitrate\":12410,\"size\":3137498,\"fps\":25.02564,\"duration\":39009,\"update_time\":1710237432,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.default.mp4\",\"width\":480,\"height\":640,\"bitrate\":421955,\"abitrate\":13507,\"size\":2146751,\"fps\":25.02564,\"duration\":39019,\"update_time\":1710237462,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+          "thumb_url": "th-11110105-7r98s-lssarkk0rbin85",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 480,
+            "format": 1600323,
+            "height": 640,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -314,7 +554,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 1,
+      "min_purchase_limit": 0,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -331,51 +571,11 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "420000000",
+      "price_before_discount": "26500000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81ztf-mw6nxxqqvwg67d",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 0.933,
-            "img_id": "th-11134208-81zti-mvudakt7y4ud13",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81ztj-mvudakt7k36095",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81zti-mvudaktdaknb7e",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 2
-          },
-          {
-            "text": "ราวตากผ้าสแตนเลสพับได้ 3 พับ ยาว,190cm ",
+            "text": "🚚 การจัดส่งสินค้า",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -383,7 +583,15 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "ปรับระดับสูงต่ำได้ 3 ระดับ (105-162 cm)",
+            "text": "➤ กรุงเทพและปริมณฑล ประมาณ 1-2 วัน ทำการ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "➤ ต่างจังหวัด ประมาณ 2-5 วัน ทำการ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -399,7 +607,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "ราวตาก 3 พับ",
+            "text": "📦 ส่งสินค้าและตอบข้อความภายในเวลาทำการ วันจันทร์-วันเสาร์",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -407,7 +615,87 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "ท่อบนยาว 125 cm สไลด์ได้ถึง 190 cm",
+            "text": "⏰09.00-18.00 น.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "❌ วันอาทิตย์ร้านปิดนะคะ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "******************************************************************************",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " 📌กรุณาอ่านเงื่อนไข",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "➤กรณีได้รับสินค้าไม่ครบหรือชำรุดเสียหาย​ ทางร้านจะรับผิดชอบ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "➤โดยลูกค้าจะต้องถ่าย​ VDO ขณะแกะห่อพัสดุ ส่งมาเป็นหลักฐานให้ทางร้านเพื่อดำเนินการเคลมสินค้าด้วยค่ะ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "➤ ถ้าลูกค้ากดยืนยันรับสินค้าจากทางร้านแล้ว ทางร้านจะไม่รับผิดชอบใดๆ ทั้งสิ้น หรือไม่สามารถคืนสินค้า และไม่สามารถคืนเงินได้ค่ะ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "⚠️หมายเหตุ ⚠️",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ภาพสินค้าเป็นเพียงภาพโฆษณา สีสินค้าจริงอาจแตกต่างกัน ขึ้นอยู่กับแสงและจอแสดงผล",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาดอาจจะคลาดเคลื่อน เล็กน้อย เนื่องจากเป็นสินค้านำเข้า",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "กรณีที่ลูกค้ารีวิวและให้ดาวกับทางร้านแล้ว⭐️⭐️⭐️⭐️⭐️⭐️⭐️",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -416,49 +704,81 @@
           },
           {
             "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "ตอนกางออก กว้าง 90 cm",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "type": 1,
+            "ratio": 1.649,
+            "img_id": "th-11134208-81ztq-mkex6jgjxwxw8f",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "ความสูง ต่ำสุด 105 cm –  สูงสุด 162 cm",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "type": 1,
+            "ratio": 0.973,
+            "img_id": "th-11134208-81ztg-mkex6jgppszr02",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
+            "type": 1,
+            "ratio": 0.781,
+            "img_id": "th-11134208-81ztp-mkex6jgoxpmre1",
             "description_type": 1,
-            "empty_paragraph_count": 1
+            "empty_paragraph_count": null
           },
           {
-            "text": "ความยาวส่วนล่าง 120 cm",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "text": null,
+            "type": 1,
+            "ratio": 1.119,
+            "img_id": "th-11134208-81ztp-mkex6jiuz1fk85",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.702,
+            "img_id": "th-11134208-81ztk-mkex6jgrv285b0",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.629,
+            "img_id": "th-11134208-81ztm-mkex6jgrwgsl4c",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.687,
+            "img_id": "th-11134208-81ztf-mkex6jgrxvd1bb",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.91,
+            "img_id": "th-11134208-81ztp-mkex6jgrz9xh06",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.622,
+            "img_id": "th-11134208-81ztc-mkex6jgs232d20",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.712,
+            "img_id": "th-11134208-81ztj-mkex6jgs0ohx79",
             "description_type": 1,
             "empty_paragraph_count": null
           }
@@ -478,8 +798,8 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "420000000",
-      "price_min_before_discount": "420000000",
+      "price_max_before_discount": "26500000",
+      "price_min_before_discount": "26500000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -499,7 +819,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 1,
+    "cmt_count": 54,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -534,40 +854,44 @@
     "designer_info": null,
     "product_price": null,
     "shipping_info": null,
-    "shipping_meta": null,
+    "shipping_meta": {
+      "show_cod": null,
+      "show_mart": false,
+      "show_next_day_delivery": false,
+      "show_fufilled_by_shopee": null
+    },
     "shop_detailed": {
-      "name": "Kai By Shop",
-      "ctime": 1534430262,
-      "shopid": 84755477,
+      "name": "MYEWILD",
+      "ctime": 1670043225,
+      "shopid": 913257320,
       "status": null,
-      "userid": 84756954,
+      "userid": 913326449,
       "account": {
-        "fbid": "312983396116481",
+        "fbid": "",
         "status": 1,
-        "portrait": "th-11134233-7r98p-lx5qu1cxfgkw66",
-        "username": "kaibyshop",
+        "portrait": "th-11134216-7r98s-lohqemd8ax27bc",
+        "username": "6o0v1ygoyq",
         "is_seller": true,
-        "hide_likes": 1,
         "email_verified": true,
         "phone_verified": true,
-        "total_avg_star": 5,
-        "following_count": 15,
+        "total_avg_star": 0,
+        "following_count": 2,
         "feed_account_info": {
           "can_post_feed": true
         }
       },
       "vacation": false,
-      "item_count": 2105,
+      "item_count": 44,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.823032,
+      "rating_star": 4.817294,
       "rating_normal": null,
-      "response_rate": 79,
-      "response_time": 4016,
+      "response_rate": 100,
+      "response_time": 3,
       "shop_location": null,
-      "follower_count": 15757,
+      "follower_count": 2270,
       "is_official_shop": false,
-      "last_active_time": 1797147800,
+      "last_active_time": 1797203653,
       "is_shopee_verified": false,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
@@ -614,18 +938,112 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "th-11110105-6ke14-lssar7f7yuem1d",
+        "formats": [
+          {
+            "url": "https://down-ws-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+            "width": 480,
+            "format": 1600008,
+            "height": 640,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 39,
+        "mms_data": "{\"vid\":\"th-11110105-6ke14-lssar7f7yuem1d\",\"biz\":107,\"duration\":39080,\"create_time\":1710237421,\"update_time\":1710237425,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-7r98s-lssarkk0rbin85\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4\",\"url\":\"https://down-ws-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4\",\"width\":480,\"height\":640,\"bitrate\":624177,\"abitrate\":12410,\"size\":3137498,\"fps\":25.02564,\"duration\":39009,\"update_time\":1710237432,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.default.mp4\",\"width\":480,\"height\":640,\"bitrate\":421955,\"abitrate\":13507,\"size\":2146751,\"fps\":25.02564,\"duration\":39019,\"update_time\":1710237462,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+        "thumb_url": "th-11110105-7r98s-lssarkk0rbin85",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 480,
+          "format": 1600323,
+          "height": 640,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "th-11134201-81ztc-mw7lvbf1wrgtcd",
-        "th-11134201-81ztk-mvud8nusm58l1e",
-        "th-11134201-81zti-mvud8rcx9nglc1",
-        "th-11134201-81ztn-mvud8pc904jke0",
-        "th-11134201-81ztm-mvud8pafrj0n42"
+        "th-11134207-81ztk-mkewh27tp6vb0b",
+        "th-11134207-81ztj-mkewh27qdslc63",
+        "th-11134207-81zto-mkewh27k7uvcbf",
+        "th-11134207-81ztd-mkewh27nf1fm16",
+        "th-11134207-81ztn-mkewh27jo6x322",
+        "th-11134207-81ztm-mkewh27natqaca",
+        "th-11134207-81zti-mkewh27nc8aqd9",
+        "th-11134207-81ztf-mkewh27kevpicb",
+        "th-11134207-81ztj-mkewh27kdh52c9"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            5
+          ],
+          "gallery_image": "th-11134207-81ztg-mkex428va6te63",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztg-mkex428va6te63",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "th-11134207-81ztg-mkex21gxrcas4c",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztg-mkex21gxrcas4c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "th-11134207-81ztm-mkex2o4s40lf05",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztm-mkex2o4s40lf05",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "th-11134207-81ztk-mkex2u9tne2wcb",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztk-mkex2u9tne2wcb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "th-11134207-81ztm-mkex2o4s40lf05",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztm-mkex2o4s40lf05",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4
+          ],
+          "gallery_image": "th-11134207-81ztd-mkex3wm61xxf6f",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztd-mkex3wm61xxf6f",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
-        "image": "th-11134258-7r98z-lza9ffkfpdwp24",
+        "image": "th-11134258-7r98z-lza9f5c8o71l63",
         "description": "",
         "is_pre_order": null,
         "preview_end_time": null
@@ -640,8 +1058,41 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "th-11110105-6ke14-lssar7f7yuem1d",
+            "formats": [
+              {
+                "url": "https://down-ws-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+                "width": 480,
+                "format": 1600008,
+                "height": 640,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 39,
+            "mms_data": "{\"vid\":\"th-11110105-6ke14-lssar7f7yuem1d\",\"biz\":107,\"duration\":39080,\"create_time\":1710237421,\"update_time\":1710237425,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-7r98s-lssarkk0rbin85\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4\",\"url\":\"https://down-ws-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4\",\"width\":480,\"height\":640,\"bitrate\":624177,\"abitrate\":12410,\"size\":3137498,\"fps\":25.02564,\"duration\":39009,\"update_time\":1710237432,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.default.mp4\",\"width\":480,\"height\":640,\"bitrate\":421955,\"abitrate\":13507,\"size\":2146751,\"fps\":25.02564,\"duration\":39019,\"update_time\":1710237462,\"codec\":\"H264\"},\"extend_formats\":{},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.16000081710237424.mp4",
+            "thumb_url": "th-11110105-7r98s-lssarkk0rbin85",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke14-lssar7f7yuem1d.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 480,
+              "format": 1600323,
+              "height": 640,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "th-11134201-81ztc-mw7lvbf1wrgtcd",
+            "url": "th-11134207-81ztk-mkewh27tp6vb0b",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -651,7 +1102,7 @@
         },
         {
           "image": {
-            "url": "th-11134201-81ztk-mvud8nusm58l1e",
+            "url": "th-11134207-81ztj-mkewh27qdslc63",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -661,7 +1112,7 @@
         },
         {
           "image": {
-            "url": "th-11134201-81zti-mvud8rcx9nglc1",
+            "url": "th-11134207-81zto-mkewh27k7uvcbf",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -671,7 +1122,7 @@
         },
         {
           "image": {
-            "url": "th-11134201-81ztn-mvud8pc904jke0",
+            "url": "th-11134207-81ztd-mkewh27nf1fm16",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -681,7 +1132,47 @@
         },
         {
           "image": {
-            "url": "th-11134201-81ztm-mvud8pafrj0n42",
+            "url": "th-11134207-81ztn-mkewh27jo6x322",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztm-mkewh27natqaca",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81zti-mkewh27nc8aqd9",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztf-mkewh27kevpicb",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztj-mkewh27kdh52c9",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -694,23 +1185,121 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "🔥สีเขียว10L",
+          "image": "th-11134207-81ztg-mkex21gxrcas4c",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztg-mkex21gxrcas4c",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztg-mkex21gxrcas4c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "🔥สีน้ำตาล10L",
+          "image": "th-11134207-81ztm-mkex2o4s40lf05",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztm-mkex2o4s40lf05",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztm-mkex2o4s40lf05",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "🔥สีเขียว20L",
+          "image": "th-11134207-81ztk-mkex2u9tne2wcb",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztk-mkex2u9tne2wcb",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztk-mkex2u9tne2wcb",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "🔥สีน้ำตาล20L",
+          "image": "th-11134207-81ztm-mkex2o4s40lf05",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztm-mkex2o4s40lf05",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztm-mkex2o4s40lf05",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "🔥สีเขียว5L",
+          "image": "th-11134207-81ztd-mkex3wm61xxf6f",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztd-mkex3wm61xxf6f",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztd-mkex3wm61xxf6f",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "🔥สีน้ำตาล5L",
+          "image": "th-11134207-81ztg-mkex428va6te63",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztg-mkex428va6te63",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztg-mkex428va6te63",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        2
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 1,
-      "global_sold": 2,
+      "cmt_count": 54,
+      "global_sold": 235,
       "hide_rating": false,
-      "liked_count": 107,
+      "liked_count": 73,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 2,
+      "historical_sold": 235,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -735,34 +1324,24 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
       "services": [
         {
-          "id": 23,
-          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
+          "id": 22,
+          "icon": "th-11134258-7rasi-m16xwc9aebsk37",
           "type": null,
-          "title": "ความคุ้มครองสินค้า",
+          "title": "เก็บเงินปลายทาง",
           "insurance": null,
-          "description": "เรียนรู้เพิ่มเติม",
+          "description": "ชำระเงินค่าสินค้าเมื่อคำสั่งซื้อจัดส่งถึงคุณ ระบบจะใช้ระยะเวลาในการอนุมัติคำสั่งซื้อเก็บเงินปลายทางภายใน 30 นาที",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210842088935241225",
-          "insurance_drawer": {}
-        },
-        {
-          "id": 23,
-          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
-          "type": null,
-          "title": "ความคุ้มครองสินค้า",
-          "insurance": null,
-          "description": "เรียนรู้เพิ่มเติม",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=1672933236801559003",
-          "insurance_drawer": {}
+          "redirection_url": "",
+          "insurance_drawer": null
         }
       ]
     },
@@ -774,21 +1353,34 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "378000000"
+        "single_value": "6700000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "420000000"
+        "single_value": "26500000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "ข้อมูลจำเพาะ",
         "type": 0,
+        "images": [
+          "th-11134207-81ztg-mkex21gxrcas4c",
+          "th-11134207-81ztm-mkex2o4s40lf05",
+          "th-11134207-81ztk-mkex2u9tne2wcb",
+          "th-11134207-81ztm-mkex2o4s40lf05",
+          "th-11134207-81ztd-mkex3wm61xxf6f",
+          "th-11134207-81ztg-mkex428va6te63"
+        ],
         "options": [
-          ""
+          "🔥สีเขียว10L",
+          "🔥สีน้ำตาล10L",
+          "🔥สีเขียว20L",
+          "🔥สีน้ำตาล20L",
+          "🔥สีเขียว5L",
+          "🔥สีน้ำตาล5L"
         ]
       }
     ],
@@ -799,13 +1391,8 @@
     "service_entrance": {
       "services": [
         {
-          "id": 23,
-          "text": "ความคุ้มครองสินค้า",
-          "type": null
-        },
-        {
-          "id": 23,
-          "text": "ความคุ้มครองสินค้า",
+          "id": 22,
+          "text": "เก็บเงินปลายทาง",
           "type": null
         }
       ]
@@ -827,71 +1414,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": 101219,
-          "url": null,
-          "name": "Custom Product",
-          "type": 5,
-          "value": "ไม่ใช่",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100130,
-          "url": null,
-          "name": "ลักษณะของผ้าอ้อม",
-          "type": 5,
-          "value": "ปรับขนาดได้, ราวตากผ้าขนาดใหญ่, ราวตากผ้าพับได้, ราวตากผ้าสแตนเลส, ราวสนาม",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "ขนาด (ยาว x กว้าง x สูง)",
-          "type": 5,
-          "value": "190x82x162cm",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100999,
-          "url": null,
-          "name": "ปริมาณ",
-          "type": 5,
-          "value": "1",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
           "id": null,
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดสมุทรปราการ",
+          "value": "จังหวัดกรุงเทพมหานคร",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -904,26 +1431,26 @@
       ],
       "categories": [
         {
-          "catid": 11044956,
+          "catid": 11044962,
           "no_sub": false,
-          "display_name": "เครื่องใช้ในบ้าน",
+          "display_name": "กีฬาและกิจกรรมกลางแจ้ง",
           "is_default_subcat": false
         },
         {
-          "catid": 11045171,
+          "catid": 11045239,
           "no_sub": false,
-          "display_name": "อุปกรณ์สำหรับจัดเก็บ",
+          "display_name": "อุปกรณ์ตั้งแคมป์และเดินป่า",
           "is_default_subcat": false
         },
         {
-          "catid": 11045751,
+          "catid": 11046537,
           "no_sub": true,
-          "display_name": "อุปกรณ์จัดเก็บเสื้อผ้า",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
       "related_items": [],
-      "upfront_attrs": [],
+      "upfront_attrs": null,
       "fresh_featured_attrs": null
     },
     "shop_vouchers_meta": null,
@@ -933,47 +1460,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81ztf-mw6nxxqqvwg67d",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 0.933,
-          "img_id": "th-11134208-81zti-mvudakt7y4ud13",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81ztj-mvudakt7k36095",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81zti-mvudaktdaknb7e",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 2
-        },
-        {
-          "text": "ราวตากผ้าสแตนเลสพับได้ 3 พับ ยาว,190cm ",
+          "text": "🚚 การจัดส่งสินค้า",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -981,7 +1468,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "ปรับระดับสูงต่ำได้ 3 ระดับ (105-162 cm)",
+          "text": "➤ กรุงเทพและปริมณฑล ประมาณ 1-2 วัน ทำการ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "➤ ต่างจังหวัด ประมาณ 2-5 วัน ทำการ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -997,7 +1492,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "ราวตาก 3 พับ",
+          "text": "📦 ส่งสินค้าและตอบข้อความภายในเวลาทำการ วันจันทร์-วันเสาร์",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1005,7 +1500,87 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "ท่อบนยาว 125 cm สไลด์ได้ถึง 190 cm",
+          "text": "⏰09.00-18.00 น.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "❌ วันอาทิตย์ร้านปิดนะคะ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "******************************************************************************",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " 📌กรุณาอ่านเงื่อนไข",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "➤กรณีได้รับสินค้าไม่ครบหรือชำรุดเสียหาย​ ทางร้านจะรับผิดชอบ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "➤โดยลูกค้าจะต้องถ่าย​ VDO ขณะแกะห่อพัสดุ ส่งมาเป็นหลักฐานให้ทางร้านเพื่อดำเนินการเคลมสินค้าด้วยค่ะ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "➤ ถ้าลูกค้ากดยืนยันรับสินค้าจากทางร้านแล้ว ทางร้านจะไม่รับผิดชอบใดๆ ทั้งสิ้น หรือไม่สามารถคืนสินค้า และไม่สามารถคืนเงินได้ค่ะ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "⚠️หมายเหตุ ⚠️",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ภาพสินค้าเป็นเพียงภาพโฆษณา สีสินค้าจริงอาจแตกต่างกัน ขึ้นอยู่กับแสงและจอแสดงผล",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาดอาจจะคลาดเคลื่อน เล็กน้อย เนื่องจากเป็นสินค้านำเข้า",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "กรณีที่ลูกค้ารีวิวและให้ดาวกับทางร้านแล้ว⭐️⭐️⭐️⭐️⭐️⭐️⭐️",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1014,49 +1589,81 @@
         },
         {
           "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "ตอนกางออก กว้าง 90 cm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "type": 1,
+          "ratio": 1.649,
+          "img_id": "th-11134208-81ztq-mkex6jgjxwxw8f",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "ความสูง ต่ำสุด 105 cm –  สูงสุด 162 cm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "type": 1,
+          "ratio": 0.973,
+          "img_id": "th-11134208-81ztg-mkex6jgppszr02",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
+          "type": 1,
+          "ratio": 0.781,
+          "img_id": "th-11134208-81ztp-mkex6jgoxpmre1",
           "description_type": 1,
-          "empty_paragraph_count": 1
+          "empty_paragraph_count": null
         },
         {
-          "text": "ความยาวส่วนล่าง 120 cm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "text": null,
+          "type": 1,
+          "ratio": 1.119,
+          "img_id": "th-11134208-81ztp-mkex6jiuz1fk85",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.702,
+          "img_id": "th-11134208-81ztk-mkex6jgrv285b0",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.629,
+          "img_id": "th-11134208-81ztm-mkex6jgrwgsl4c",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.687,
+          "img_id": "th-11134208-81ztf-mkex6jgrxvd1bb",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.91,
+          "img_id": "th-11134208-81ztp-mkex6jgrz9xh06",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.622,
+          "img_id": "th-11134208-81ztc-mkex6jgs232d20",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.712,
+          "img_id": "th-11134208-81ztj-mkex6jgs0ohx79",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -1076,16 +1683,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-13T16:41:51.888631+00:00",
-  "created_at": "2026-12-13T16:41:36",
-  "request_id": "8e5426d8-ecd0-4d36-a88e-d43dfe02e456",
-  "updated_at": "2026-12-13T16:41:43",
+  "timestamp": "2026-12-13T23:15:12.608040+00:00",
+  "created_at": "2026-12-13T23:14:50",
+  "request_id": "35aa26a5-2d57-439c-b66e-dc84f6fbdc1b",
+  "updated_at": "2026-12-13T23:14:54",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 7.0,
+  "elapsed_time": 4.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/84755477/27155109423",
+    "url": "https://shopee.co.th/product/913257320/19386596257",
     "is_batch_scraping_shopee": true
   }
 }
