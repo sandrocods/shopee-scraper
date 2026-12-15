@@ -1,29 +1,33 @@
 {
   "result": {
     "item": {
-      "flag": 65536,
-      "name": "555 ลูกหมากปีกนกล่าง HONDA CIVIC FD /06-11 L/R แพ็กคู่ 555แท้ Made in Japan SB6382",
-      "brand": "555(555)",
-      "ctime": 1601210364,
-      "image": "a35aff63740411ef945a5967215724ff",
+      "flag": 196608,
+      "name": "มีดพับตัดทุเรียน มีดตัดทุเรียน สแตนเลส ตราค้างคาว USA นำเข้าจากอเมริกา รับประกัน คุณภาพดี คมทน คมนาน ใบมีดสแตนเลส แท้100",
+      "brand": null,
+      "ctime": 1689795232,
+      "image": "th-11134207-81ztc-mtouqwr26y2t09",
       "liked": false,
-      "price": "150400000",
-      "stock": "3265",
-      "title": "555 ลูกหมากปีกนกล่าง HONDA CIVIC FD /06-11 L/R แพ็กคู่ 555แท้ Made in Japan SB6382",
-      "cat_id": 102187,
+      "price": "87000000",
+      "stock": "543",
+      "title": "มีดพับตัดทุเรียน มีดตัดทุเรียน สแตนเลส ตราค้างคาว USA นำเข้าจากอเมริกา รับประกัน คุณภาพดี คมทน คมนาน ใบมีดสแตนเลส แท้100",
+      "cat_id": 100636,
       "images": [
-        "a35aff63740411ef945a5967215724ff",
-        "d1a9cc433be9faa9fe7032e5f3cfd583",
-        "91adf91a8101cc013d7fe32c09010711"
+        "th-11134207-81ztc-mtouqwr26y2t09",
+        "th-11134207-81ztj-mtour1t50nid6c",
+        "th-11134207-81ztn-mtour1x05one86",
+        "th-11134207-81ztd-mtour1vwxzwlcc",
+        "th-11134207-81ztf-mtour1trexhj58",
+        "th-11134207-81zte-mtour1x3ihhd78",
+        "th-11134207-81ztq-mtour1wbgj5sd8"
       ],
-      "itemid": 7054634090,
+      "itemid": 14599158774,
       "models": [
         {
-          "name": "",
-          "sold": 332,
-          "price": "150400000",
-          "stock": 3265,
-          "itemid": 7054634090,
+          "name": "ใบตรง",
+          "sold": 120,
+          "price": "87000000",
+          "stock": 180,
+          "itemid": 14599158774,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -33,18 +37,18 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 7054634090,
-          "modelid": 41182513992,
+          "item_id": 14599158774,
+          "modelid": 39330489698,
           "name_tr": null,
-          "model_id": "41182513992",
+          "model_id": "39330489698",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 3265,
+          "normal_stock": 180,
           "price_stocks": [
             {
-              "promotion_type": 202,
+              "promotion_type": 301,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             },
@@ -57,29 +61,117 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "206000000",
+          "price_before_discount": "92000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "ใบโค้ง",
+          "sold": 143,
+          "price": "87000000",
+          "stock": 162,
+          "itemid": 14599158774,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 14599158774,
+          "modelid": 39330489699,
+          "name_tr": null,
+          "model_id": "39330489699",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 162,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "92000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "ใบเหยี่ยว",
+          "sold": 106,
+          "price": "87500000",
+          "stock": 201,
+          "itemid": 14599158774,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 14599158774,
+          "modelid": 49680058176,
+          "name_tr": null,
+          "model_id": "49680058176",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 201,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "99000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 54558437,
+      "shopid": 970437853,
       "status": 1,
       "is_mart": false,
-      "item_id": 7054634090,
-      "shop_id": 54558437,
+      "item_id": 14599158774,
+      "shop_id": 970437853,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1150863,
+      "brand_id": 0,
       "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 160,
+      "cmt_count": 111,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -89,80 +181,30 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1009116,
-        1073695,
-        1400175097,
-        1428610,
+        844931064601283,
         844931086908638,
-        1718087960,
-        1428713,
-        700640027,
-        1908622,
-        2073655,
-        2058593,
-        1000110,
-        1000028,
-        1001365,
         822059879271430,
         822120593886220,
+        822120593887756,
+        1718087960,
+        1428713,
+        837903335771681,
         843623424279161,
-        700960097,
+        1049107,
         2218676,
-        299103340,
-        298898339,
-        2288632,
-        298893318,
-        998286006,
-        2063604,
-        2058592,
-        2063584,
-        2063592,
-        2063585,
-        2058612,
-        2063618,
-        2288631,
-        298893326
+        701025034,
+        998301363
       ],
-      "price_max": "150400000",
-      "price_min": "150400000",
+      "price_max": "87500000",
+      "price_min": "87000000",
       "attributes": [
         {
-          "id": 100037,
+          "id": 100730,
           "url": null,
-          "name": "ประเทศต้นกำเนิดสินค้า",
+          "name": "การติดตั้ง",
           "type": null,
-          "value": "ญี่ปุ่น",
-          "val_id": 1,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100121,
-          "url": null,
-          "name": "ระยะเวลาการรับประกัน",
-          "type": null,
-          "value": "ไม่รับประกัน",
-          "val_id": 5577,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "ประเภทการประกัน",
-          "type": null,
-          "value": "ไม่รับประกัน",
-          "val_id": 5576,
+          "value": "แบบสำเร็จรูป",
+          "val_id": 3807,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -174,27 +216,21 @@
       ],
       "categories": [
         {
-          "catid": 102187,
+          "catid": 100636,
           "no_sub": false,
-          "display_name": "อะไหล่และอุปกรณ์เสริมยานยนต์",
+          "display_name": "เครื่องใช้ในบ้าน",
           "is_default_subcat": false
         },
         {
-          "catid": 102224,
+          "catid": 100714,
           "no_sub": false,
-          "display_name": "อะไหล่รถยนต์",
+          "display_name": "สวน",
           "is_default_subcat": false
         },
         {
-          "catid": 102230,
-          "no_sub": false,
-          "display_name": "ระบบช่วงล่างและพวงมาลัย",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 102328,
+          "catid": 101184,
           "no_sub": true,
-          "display_name": "ลูกหมาก",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
@@ -203,87 +239,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": " - อะไหล่ 555 แท้ “Made in Japan”\n\n - แบรน์อันดับ1 ที่ช่างทุกคนรู้จักและไว้ใจ มีจำหน่ายมา กว่า 50 ปี\n\n - มีสินค้าช่วงล่างที่หลากหลาย สำหรับรถยนต์ทุกประเภท",
-      "global_sold": 332,
+      "description": "มีดพับตัดทุเรียน มีดตัดทุเรียน สแตนเลส ตราค้างคาว USA นำเข้าจากอเมริกา รับประกัน คุณภาพดี คมทน คมนาน ใบมีดสแตนเลส แท้100% พร้อมส่ง\n\nคุณสมบัติ\nใบมีดทำจากสเเตนเลสอย่างดี  ไม่เป็นสนิม นำเข้าจากอเมริกาแท้ \nด้ามจับ อะคริลิค เหมาะมือ จับกระชับ ใช้งานง่าย\nมี3ทรง ทรงตรง ทรงโค้ง เเละทรงเหยี่ยว\nคมทน คมนาน แข็งแรง ลับง่าย\nตราค้างคาว ของเเท้100%\nการรับประกัน\nรับประสินค้าตรงปก100%\nของแท้สั่งตรงจากโรงงานประเทศมาเลเซียลูกค้าพอใจกลับมาซื้อซ้ำ 90%\nสินค้าทุกชิ้นรับประกันคุณภาพ\nร้านอาซานการเกษตร อุปกรณ์ครบครันเพื่อเกษตรกรชาวสวนปาล์ม\n#มีดตัดทุเรียน #ตะขอแต่งกิ่ง #มีดพับตัดทุเรียน #มีด #มีดใบสแตนเลส #สวนทุเรียน",
+      "global_sold": 369,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 150,
+      "liked_count": 180,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "3265",
+      "normal_stock": "543",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044950,
+          "catid": 11044956,
           "no_sub": false,
-          "display_name": "ยานยนต์",
+          "display_name": "เครื่องใช้ในบ้าน",
           "is_default_subcat": false
         },
         {
-          "catid": 11045109,
+          "catid": 11045177,
           "no_sub": false,
-          "display_name": "ชิ้นส่วนอะไหล่รถยนต์",
+          "display_name": "สวน",
           "is_default_subcat": false
         },
         {
-          "catid": 11045572,
+          "catid": 11046456,
           "no_sub": true,
-          "display_name": "โช้ค, ช่วงล่างและระบบกันสะเทือนรถยนต์",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "AUTOSHOP TEAM",
-        "ctime": 1517280671,
-        "shopid": 54558437,
+        "name": "บังซาน คนทำสวน",
+        "ctime": 1679072875,
+        "shopid": 970437853,
         "status": null,
-        "userid": 54559861,
+        "userid": 970573833,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "2c5008fb3609a795c9915470da34f10e",
-          "username": "autoshopteam",
+          "portrait": "061b1e5984a84b0615cfb10ca0a13bfd",
+          "username": "palm_arsan",
           "is_seller": true,
-          "hide_likes": 0,
           "email_verified": true,
           "phone_verified": true,
-          "total_avg_star": 5,
-          "following_count": 22,
-          "feed_account_info": {
-            "can_post_feed": true
-          }
+          "total_avg_star": 0,
+          "following_count": 7
         },
         "vacation": false,
-        "item_count": 3528,
+        "item_count": 107,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.889736,
+        "rating_star": 4.886493,
         "rating_normal": null,
-        "response_rate": 100,
-        "response_time": 4083,
+        "response_rate": 79,
+        "response_time": 11243,
         "shop_location": null,
-        "follower_count": 13997,
+        "follower_count": 12365,
         "is_official_shop": false,
-        "last_active_time": 1797312800,
+        "last_active_time": 1797330911,
         "is_shopee_verified": true,
-        "is_preferred_plus_seller": true,
+        "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดกรุงเทพมหานคร",
-      "show_discount": 27,
-      "stock_display": "3265",
+      "shop_location": "จังหวัดสตูล",
+      "show_discount": 12,
+      "stock_display": "543",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -293,31 +325,72 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 332,
+      "historical_sold": 369,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "แบบ",
           "type": 0,
-          "images": null,
+          "images": [
+            "th-11134207-81ztn-mtour6udepz4b1",
+            "th-11134207-81ztd-mtour913zcat76",
+            "th-11134207-81zth-mtourbqhmry802"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "ใบตรง",
+            "ใบโค้ง",
+            "ใบเหยี่ยว"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "th-11110105-6jrnm-ljelmdttdvc8ad",
+          "formats": [
+            {
+              "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4",
+              "width": 720,
+              "format": 1600008,
+              "height": 1280,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 17,
+          "mms_data": "{\"vid\":\"th-11110105-6jrnm-ljelmdttdvc8ad\",\"biz\":107,\"duration\":16902,\"create_time\":1689795034,\"update_time\":1689795039,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-23070-r0lqavswvotvc2\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4\",\"width\":720,\"height\":1280,\"bitrate\":673725,\"abitrate\":12419,\"size\":1471160,\"fps\":25.05882,\"duration\":16972,\"update_time\":1689795050,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":370378,\"abitrate\":13517,\"size\":819300,\"fps\":25.05938,\"duration\":16895,\"update_time\":1705157161,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16003091689795051.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16003091689795051.mp4\",\"width\":720,\"height\":1280,\"bitrate\":413778,\"abitrate\":12419,\"size\":922586,\"fps\":25.05882,\"duration\":16972,\"update_time\":1689795074,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "c5bf7f30e322061be808aae149795c62",
+          "thumb_url": "1227ad9a30c0c6c831214d27841a5c84",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 960,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -345,11 +418,11 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "206000000",
+      "price_before_discount": "92000000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": " - อะไหล่ 555 แท้ “Made in Japan”",
+            "text": "มีดพับตัดทุเรียน มีดตัดทุเรียน สแตนเลส ตราค้างคาว USA นำเข้าจากอเมริกา รับประกัน คุณภาพดี คมทน คมนาน ใบมีดสแตนเลส แท้100% พร้อมส่ง",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -357,7 +430,15 @@
             "empty_paragraph_count": null
           },
           {
-            "text": " - แบรน์อันดับ1 ที่ช่างทุกคนรู้จักและไว้ใจ มีจำหน่ายมา กว่า 50 ปี",
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "คุณสมบัติ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -365,7 +446,87 @@
             "empty_paragraph_count": null
           },
           {
-            "text": " - มีสินค้าช่วงล่างที่หลากหลาย สำหรับรถยนต์ทุกประเภท",
+            "text": "ใบมีดทำจากสเเตนเลสอย่างดี  ไม่เป็นสนิม นำเข้าจากอเมริกาแท้ ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ด้ามจับ อะคริลิค เหมาะมือ จับกระชับ ใช้งานง่าย",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "มี3ทรง ทรงตรง ทรงโค้ง เเละทรงเหยี่ยว",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "คมทน คมนาน แข็งแรง ลับง่าย",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ตราค้างคาว ของเเท้100%",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "การรับประกัน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "รับประสินค้าตรงปก100%",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ของแท้สั่งตรงจากโรงงานประเทศมาเลเซียลูกค้าพอใจกลับมาซื้อซ้ำ 90%",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "สินค้าทุกชิ้นรับประกันคุณภาพ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ร้านอาซานการเกษตร อุปกรณ์ครบครันเพื่อเกษตรกรชาวสวนปาล์ม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "#มีดตัดทุเรียน #ตะขอแต่งกิ่ง #มีดพับตัดทุเรียน #มีด #มีดใบสแตนเลส #สวนทุเรียน",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -388,8 +549,8 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "206000000",
-      "price_min_before_discount": "206000000",
+      "price_max_before_discount": "99000000",
+      "price_min_before_discount": "92000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -409,7 +570,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 160,
+    "cmt_count": 111,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -451,40 +612,36 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "AUTOSHOP TEAM",
-      "ctime": 1517280671,
-      "shopid": 54558437,
+      "name": "บังซาน คนทำสวน",
+      "ctime": 1679072875,
+      "shopid": 970437853,
       "status": null,
-      "userid": 54559861,
+      "userid": 970573833,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "2c5008fb3609a795c9915470da34f10e",
-        "username": "autoshopteam",
+        "portrait": "061b1e5984a84b0615cfb10ca0a13bfd",
+        "username": "palm_arsan",
         "is_seller": true,
-        "hide_likes": 0,
         "email_verified": true,
         "phone_verified": true,
-        "total_avg_star": 5,
-        "following_count": 22,
-        "feed_account_info": {
-          "can_post_feed": true
-        }
+        "total_avg_star": 0,
+        "following_count": 7
       },
       "vacation": false,
-      "item_count": 3528,
+      "item_count": 107,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.889736,
+      "rating_star": 4.886493,
       "rating_normal": null,
-      "response_rate": 100,
-      "response_time": 4083,
+      "response_rate": 79,
+      "response_time": 11243,
       "shop_location": null,
-      "follower_count": 13997,
+      "follower_count": 12365,
       "is_official_shop": false,
-      "last_active_time": 1797312800,
+      "last_active_time": 1797330911,
       "is_shopee_verified": true,
-      "is_preferred_plus_seller": true,
+      "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
     "shop_vouchers": null,
@@ -512,6 +669,7 @@
       "first_screen_revamp_abtest_group": null,
       "merge_attributes_and_description": null,
       "display_choice_customised_section": false,
+      "display_combined_promotion_drawer": false,
       "disable_main_page_select_variation": false,
       "display_on_time_delivery_guarantee": true,
       "enable_fashion_review_improvements": null,
@@ -523,26 +681,85 @@
       "enable_fashion_featured_videos_improvements": null,
       "display_shipping_drawer_new_free_shipping_ui": false,
       "pdp_revamp_phase1_improvement_ui_review_down": null,
+      "use_spl_free_installment_label_revamp_design": null,
       "installment_drawer_collapse_cci_by_default_br": null,
       "display_shipping_drawer_new_free_shipping_text": false,
       "shift_featured_videos_above_review_ratings_section": null
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
-      "images": [
-        "a35aff63740411ef945a5967215724ff",
-        "d1a9cc433be9faa9fe7032e5f3cfd583",
-        "91adf91a8101cc013d7fe32c09010711"
-      ],
-      "models": null,
-      "overlay": {
-        "type": 0,
-        "image": "th-11134258-7r98t-lyeo7dfh782x93",
-        "description": "",
-        "is_pre_order": null,
-        "preview_end_time": null
+      "video": {
+        "vid": "th-11110105-6jrnm-ljelmdttdvc8ad",
+        "formats": [
+          {
+            "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4",
+            "width": 720,
+            "format": 1600008,
+            "height": 1280,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 17,
+        "mms_data": "{\"vid\":\"th-11110105-6jrnm-ljelmdttdvc8ad\",\"biz\":107,\"duration\":16902,\"create_time\":1689795034,\"update_time\":1689795039,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-23070-r0lqavswvotvc2\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4\",\"width\":720,\"height\":1280,\"bitrate\":673725,\"abitrate\":12419,\"size\":1471160,\"fps\":25.05882,\"duration\":16972,\"update_time\":1689795050,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":370378,\"abitrate\":13517,\"size\":819300,\"fps\":25.05938,\"duration\":16895,\"update_time\":1705157161,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16003091689795051.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16003091689795051.mp4\",\"width\":720,\"height\":1280,\"bitrate\":413778,\"abitrate\":12419,\"size\":922586,\"fps\":25.05882,\"duration\":16972,\"update_time\":1689795074,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "c5bf7f30e322061be808aae149795c62",
+        "thumb_url": "1227ad9a30c0c6c831214d27841a5c84",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 960,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
       },
+      "images": [
+        "th-11134207-81ztc-mtouqwr26y2t09",
+        "th-11134207-81ztj-mtour1t50nid6c",
+        "th-11134207-81ztn-mtour1x05one86",
+        "th-11134207-81ztd-mtour1vwxzwlcc",
+        "th-11134207-81ztf-mtour1trexhj58",
+        "th-11134207-81zte-mtour1x3ihhd78",
+        "th-11134207-81ztq-mtour1wbgj5sd8"
+      ],
+      "models": [
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "th-11134207-81ztn-mtour6udepz4b1",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztn-mtour6udepz4b1",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "th-11134207-81ztd-mtour913zcat76",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztd-mtour913zcat76",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "th-11134207-81zth-mtourbqhmry802",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81zth-mtourbqhmry802",
+            "is_aigc_image": false
+          }
+        }
+      ],
+      "overlay": null,
       "skincam": null,
       "beautycam": null,
       "try_it_on": null,
@@ -553,8 +770,41 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "th-11110105-6jrnm-ljelmdttdvc8ad",
+            "formats": [
+              {
+                "url": "https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4",
+                "width": 720,
+                "format": 1600008,
+                "height": 1280,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 17,
+            "mms_data": "{\"vid\":\"th-11110105-6jrnm-ljelmdttdvc8ad\",\"biz\":107,\"duration\":16902,\"create_time\":1689795034,\"update_time\":1689795039,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-23070-r0lqavswvotvc2\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16000081689795036.mp4\",\"width\":720,\"height\":1280,\"bitrate\":673725,\"abitrate\":12419,\"size\":1471160,\"fps\":25.05882,\"duration\":16972,\"update_time\":1689795050,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":370378,\"abitrate\":13517,\"size\":819300,\"fps\":25.05938,\"duration\":16895,\"update_time\":1705157161,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16003091689795051.mp4\",\"url\":\"https://down-tx-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.16003091689795051.mp4\",\"width\":720,\"height\":1280,\"bitrate\":413778,\"abitrate\":12419,\"size\":922586,\"fps\":25.05882,\"duration\":16972,\"update_time\":1689795074,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "c5bf7f30e322061be808aae149795c62",
+            "thumb_url": "1227ad9a30c0c6c831214d27841a5c84",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6jrnm-ljelmdttdvc8ad.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 960,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "a35aff63740411ef945a5967215724ff",
+            "url": "th-11134207-81ztc-mtouqwr26y2t09",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -564,7 +814,7 @@
         },
         {
           "image": {
-            "url": "d1a9cc433be9faa9fe7032e5f3cfd583",
+            "url": "th-11134207-81ztj-mtour1t50nid6c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -574,7 +824,47 @@
         },
         {
           "image": {
-            "url": "91adf91a8101cc013d7fe32c09010711",
+            "url": "th-11134207-81ztn-mtour1x05one86",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztd-mtour1vwxzwlcc",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztf-mtour1trexhj58",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81zte-mtour1x3ihhd78",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztq-mtour1wbgj5sd8",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -587,23 +877,73 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "ใบตรง",
+          "image": "th-11134207-81ztn-mtour6udepz4b1",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztn-mtour6udepz4b1",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztn-mtour6udepz4b1",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "ใบโค้ง",
+          "image": "th-11134207-81ztd-mtour913zcat76",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81ztd-mtour913zcat76",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81ztd-mtour913zcat76",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "ใบเหยี่ยว",
+          "image": "th-11134207-81zth-mtourbqhmry802",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-81zth-mtourbqhmry802",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-81zth-mtourbqhmry802",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 160,
-      "global_sold": 332,
+      "cmt_count": 111,
+      "global_sold": 369,
       "hide_rating": false,
-      "liked_count": 150,
+      "liked_count": 180,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 332,
+      "historical_sold": 369,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -628,7 +968,9 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -655,21 +997,28 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "135300000"
+        "single_value": "87000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "206000000"
+        "single_value": "92000000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "แบบ",
         "type": 0,
+        "images": [
+          "th-11134207-81ztn-mtour6udepz4b1",
+          "th-11134207-81ztd-mtour913zcat76",
+          "th-11134207-81zth-mtourbqhmry802"
+        ],
         "options": [
-          ""
+          "ใบตรง",
+          "ใบโค้ง",
+          "ใบเหยี่ยว"
         ]
       }
     ],
@@ -703,56 +1052,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=1150863",
-          "name": "สินค้า",
-          "type": 1,
-          "value": "555(555)",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 1150863,
-          "full_url": "https://shopee.co.th/search?brands=1150863",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
+          "id": 100730,
           "url": null,
-          "name": "ประเทศต้นกำเนิดสินค้า",
+          "name": "การติดตั้ง",
           "type": 5,
-          "value": "ญี่ปุ่น",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100121,
-          "url": null,
-          "name": "ระยะเวลาการรับประกัน",
-          "type": 5,
-          "value": "ไม่รับประกัน",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "ประเภทการประกัน",
-          "type": 5,
-          "value": "ไม่รับประกัน",
+          "value": "แบบสำเร็จรูป",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -767,7 +1071,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดกรุงเทพมหานคร",
+          "value": "จังหวัดสตูล",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -780,26 +1084,26 @@
       ],
       "categories": [
         {
-          "catid": 11044950,
+          "catid": 11044956,
           "no_sub": false,
-          "display_name": "ยานยนต์",
+          "display_name": "เครื่องใช้ในบ้าน",
           "is_default_subcat": false
         },
         {
-          "catid": 11045109,
+          "catid": 11045177,
           "no_sub": false,
-          "display_name": "ชิ้นส่วนอะไหล่รถยนต์",
+          "display_name": "สวน",
           "is_default_subcat": false
         },
         {
-          "catid": 11045572,
+          "catid": 11046456,
           "no_sub": true,
-          "display_name": "โช้ค, ช่วงล่างและระบบกันสะเทือนรถยนต์",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
       "related_items": [],
-      "upfront_attrs": [],
+      "upfront_attrs": null,
       "fresh_featured_attrs": null
     },
     "shop_vouchers_meta": null,
@@ -809,7 +1113,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": " - อะไหล่ 555 แท้ “Made in Japan”",
+          "text": "มีดพับตัดทุเรียน มีดตัดทุเรียน สแตนเลส ตราค้างคาว USA นำเข้าจากอเมริกา รับประกัน คุณภาพดี คมทน คมนาน ใบมีดสแตนเลส แท้100% พร้อมส่ง",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -817,7 +1121,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": " - แบรน์อันดับ1 ที่ช่างทุกคนรู้จักและไว้ใจ มีจำหน่ายมา กว่า 50 ปี",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "คุณสมบัติ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -825,7 +1137,87 @@
           "empty_paragraph_count": null
         },
         {
-          "text": " - มีสินค้าช่วงล่างที่หลากหลาย สำหรับรถยนต์ทุกประเภท",
+          "text": "ใบมีดทำจากสเเตนเลสอย่างดี  ไม่เป็นสนิม นำเข้าจากอเมริกาแท้ ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ด้ามจับ อะคริลิค เหมาะมือ จับกระชับ ใช้งานง่าย",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "มี3ทรง ทรงตรง ทรงโค้ง เเละทรงเหยี่ยว",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "คมทน คมนาน แข็งแรง ลับง่าย",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ตราค้างคาว ของเเท้100%",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "การรับประกัน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "รับประสินค้าตรงปก100%",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ของแท้สั่งตรงจากโรงงานประเทศมาเลเซียลูกค้าพอใจกลับมาซื้อซ้ำ 90%",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "สินค้าทุกชิ้นรับประกันคุณภาพ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ร้านอาซานการเกษตร อุปกรณ์ครบครันเพื่อเกษตรกรชาวสวนปาล์ม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "#มีดตัดทุเรียน #ตะขอแต่งกิ่ง #มีดพับตัดทุเรียน #มีด #มีดใบสแตนเลส #สวนทุเรียน",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -848,16 +1240,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-15T05:35:15.851435+00:00",
-  "created_at": "2026-12-15T05:30:54",
-  "request_id": "7b53eb01-462e-4ed7-8a7e-015f58e2c34c",
-  "updated_at": "2026-12-15T05:31:01",
+  "timestamp": "2026-12-15T11:53:22.616523+00:00",
+  "created_at": "2026-12-15T11:53:06",
+  "request_id": "7d124df0-0a71-4da2-bfcc-5ebc878d9ecd",
+  "updated_at": "2026-12-15T11:53:13",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/54558437/7054634090",
+    "url": "https://shopee.co.th/product/970437853/14599158774",
     "is_batch_scraping_shopee": true
   }
 }
