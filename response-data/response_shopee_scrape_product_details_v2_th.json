@@ -1,35 +1,29 @@
 {
   "result": {
     "item": {
-      "flag": 196608,
-      "name": "เตาอบย่างเนื้อหนาพิเศษ เตาอบเป็ด 60/80 แบบเตาอบสองชั้น สแตนเลส มีมาตรวัดอุณหภูมิ หน้าต่างมองเห็น ช่วยยืดอายุการใช้งาน",
-      "brand": null,
-      "ctime": 1723359521,
-      "image": "th-11134207-81ztp-mscco7iq562w7a",
+      "flag": 65536,
+      "name": "555 ลูกหมากปีกนกล่าง HONDA CIVIC FD /06-11 L/R แพ็กคู่ 555แท้ Made in Japan SB6382",
+      "brand": "555(555)",
+      "ctime": 1601210364,
+      "image": "a35aff63740411ef945a5967215724ff",
       "liked": false,
-      "price": "513700000",
-      "stock": "841",
-      "title": "เตาอบย่างเนื้อหนาพิเศษ เตาอบเป็ด 60/80 แบบเตาอบสองชั้น สแตนเลส มีมาตรวัดอุณหภูมิ หน้าต่างมองเห็น ช่วยยืดอายุการใช้งาน",
-      "cat_id": 100636,
+      "price": "150400000",
+      "stock": "3265",
+      "title": "555 ลูกหมากปีกนกล่าง HONDA CIVIC FD /06-11 L/R แพ็กคู่ 555แท้ Made in Japan SB6382",
+      "cat_id": 102187,
       "images": [
-        "th-11134207-81ztp-mscco7iq562w7a",
-        "th-11134207-7r98q-lyt2dt50vxxd78",
-        "th-11134207-7r98s-lyt2dt5kv4q106",
-        "th-11134207-7r98s-lyt2dt5uuq2pc0",
-        "th-11134207-7r98o-lyt2dtaao88962",
-        "th-11134207-7r98s-lyt2dtaao875d4",
-        "th-11134207-7r98w-lyt2dt3wxkfdd6",
-        "th-11134207-7r98w-lyt2dt46x5s196",
-        "th-11134207-7r992-lyt2dt4qwckp03"
+        "a35aff63740411ef945a5967215724ff",
+        "d1a9cc433be9faa9fe7032e5f3cfd583",
+        "91adf91a8101cc013d7fe32c09010711"
       ],
-      "itemid": 28057612276,
+      "itemid": 7054634090,
       "models": [
         {
-          "name": "รุ่น60 (ถ่าน)4-5ตัว",
-          "sold": 13,
-          "price": "513700000",
-          "stock": 286,
-          "itemid": 28057612276,
+          "name": "",
+          "sold": 332,
+          "price": "150400000",
+          "stock": 3265,
+          "itemid": 7054634090,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -39,15 +33,15 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 28057612276,
-          "modelid": 98976808864,
+          "item_id": 7054634090,
+          "modelid": 41182513992,
           "name_tr": null,
-          "model_id": "98976808864",
+          "model_id": "41182513992",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 286,
+          "normal_stock": 3265,
           "price_stocks": [
             {
               "promotion_type": 202,
@@ -63,195 +57,29 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "784200000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "รุ่น80(แก๊ส)13-15ตัว",
-          "sold": 47,
-          "price": "1097600000",
-          "stock": 268,
-          "itemid": 28057612276,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 28057612276,
-          "modelid": 98976808865,
-          "name_tr": null,
-          "model_id": "98976808865",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 268,
-          "price_stocks": [
-            {
-              "promotion_type": 202,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            },
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "1414200000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "รุ่น80 (ถ่าน)13-5ตัว",
-          "sold": 0,
-          "price": "1155700000",
-          "stock": 0,
-          "itemid": 28057612276,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              3
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 28057612276,
-          "modelid": 139423284682,
-          "name_tr": null,
-          "model_id": "139423284682",
-          "has_stock": false,
-          "is_grayout": true,
-          "promotionid": null,
-          "is_clickable": false,
-          "normal_stock": 0,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "1155700000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "รุ่น90 (ถ่าน)16+ตัว",
-          "sold": 0,
-          "price": "1284200000",
-          "stock": 0,
-          "itemid": 28057612276,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              4
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 28057612276,
-          "modelid": 139423284683,
-          "name_tr": null,
-          "model_id": "139423284683",
-          "has_stock": false,
-          "is_grayout": true,
-          "promotionid": null,
-          "is_clickable": false,
-          "normal_stock": 0,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "1284200000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "รุ่น90(ก๊าซ)16+ตัว",
-          "sold": 16,
-          "price": "1285800000",
-          "stock": 287,
-          "itemid": 28057612276,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              2
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 28057612276,
-          "modelid": 251430151839,
-          "name_tr": null,
-          "model_id": "251430151839",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 287,
-          "price_stocks": [
-            {
-              "promotion_type": 202,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            },
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "1570000000",
+          "price_before_discount": "206000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 469055602,
+      "shopid": 54558437,
       "status": 1,
       "is_mart": false,
-      "item_id": 28057612276,
-      "shop_id": 469055602,
+      "item_id": 7054634090,
+      "shop_id": 54558437,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 0,
+      "brand_id": 1150863,
       "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 26,
+      "cmt_count": 160,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -261,60 +89,50 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
+        1009116,
+        1073695,
+        1400175097,
+        1428610,
         844931086908638,
-        844931064601283,
+        1718087960,
+        1428713,
         700640027,
-        298888364,
         1908622,
+        2073655,
         2058593,
         1000110,
         1000028,
         1001365,
         822059879271430,
-        822120593887756,
-        299103340,
-        1400845102,
+        822120593886220,
+        843623424279161,
+        700960097,
         2218676,
-        2383619,
+        299103340,
         298898339,
-        2063585,
-        2063618,
-        2058592,
-        2058612,
-        2063584,
-        2288631,
-        2063604,
-        298893326,
-        998286006,
         2288632,
+        298893318,
+        998286006,
+        2063604,
+        2058592,
+        2063584,
         2063592,
-        298893318
+        2063585,
+        2058612,
+        2063618,
+        2288631,
+        298893326
       ],
-      "price_max": "1285800000",
-      "price_min": "513700000",
+      "price_max": "150400000",
+      "price_min": "150400000",
       "attributes": [
         {
-          "id": 100764,
+          "id": 100037,
           "url": null,
-          "name": "อุปกรณ์ไฟฟ้า",
+          "name": "ประเทศต้นกำเนิดสินค้า",
           "type": null,
-          "value": "ไม่",
-          "val_id": 3959,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "ประเภทการประกัน",
-          "type": null,
-          "value": "ประกันของโรงงาน",
-          "val_id": 2419,
+          "value": "ญี่ปุ่น",
+          "val_id": 1,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -328,8 +146,8 @@
           "url": null,
           "name": "ระยะเวลาการรับประกัน",
           "type": null,
-          "value": "3 เดือน",
-          "val_id": 799,
+          "value": "ไม่รับประกัน",
+          "val_id": 5577,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -339,57 +157,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100277,
+          "id": 100370,
           "url": null,
-          "name": "ประเภทหัวเตา",
+          "name": "ประเภทการประกัน",
           "type": null,
-          "value": "Others",
-          "val_id": 16788,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100323,
-          "url": null,
-          "name": "แรงดันไฟฟ้านำเข้า",
-          "type": null,
-          "value": "220V",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "ขนาด (ยาว x กว้าง x สูง)",
-          "type": null,
-          "value": "96*96*66cm",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101029,
-          "url": null,
-          "name": "ขนาดบรรจุ",
-          "type": null,
-          "value": "55KG",
-          "val_id": 0,
+          "value": "ไม่รับประกัน",
+          "val_id": 5576,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -401,21 +174,27 @@
       ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 102187,
           "no_sub": false,
-          "display_name": "เครื่องใช้ในบ้าน",
+          "display_name": "อะไหล่และอุปกรณ์เสริมยานยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 100717,
+          "catid": 102224,
           "no_sub": false,
-          "display_name": "เครื่องครัว",
+          "display_name": "อะไหล่รถยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 101216,
+          "catid": 102230,
+          "no_sub": false,
+          "display_name": "ระบบช่วงล่างและพวงมาลัย",
+          "is_default_subcat": false
+        },
+        {
+          "catid": 102328,
           "no_sub": true,
-          "display_name": "เตาปิ้งย่าง",
+          "display_name": "ลูกหมาก",
           "is_default_subcat": false
         }
       ],
@@ -424,86 +203,87 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "เตาเป็ดย่าง\n\nรุ่น60 (ถ่าน)4-5ตัว\n\nรุ่น80 (แก๊ส) 13-15 ตัว\n\n1.วัสดุ   สแตนเลส 410\n\n2.ฐาน   สแตนเลสหนา 1.5 มม\n\n3.ฉนวนกันความร้อนล้อมรอบ\n\n4.มาพร้อมเทอร์โมมิเตอร์\n\n5.หน้าต่างมองเห้นได้\n\n6.ระบบแยกน้ำมัน - น้ำ\n\n💌ประกาศของพ่อค้า💌\n\n(1)รายละเอียดสินค้าและจัดเก็บหน้าแรกแจ้งให้ลูกค้าทราบว่าผลิตภัณฑ์ของเราผลิตโดยโรงงานตัวแทนไม่สามารถใช้โลโก้แบรนด์ได้โดยตรง\n\n(2) ดังนั้นจะถูกกว่า แต่วัตถุดิบและสายการผลิตของเราเหมือนกันทุกประการ คุณสามารถใช้งานได้อย่างมั่นใจและไม่ต้องกังวลกับปัญหาด้านคุณภาพ\n\n(3)ผลิตภัณฑ์ทั้งหมดที่เราขายมีบริการรับประกันเหมือนกัน สามารถเปลี่ยนได้ตราบใดที่ไม่ใช่ความเสียหายที่ผู้คนสร้างขึ้นระหว่างการใช้งาน หากคุณไม่เข้าใจว่าคุณสามารถปรึกษาเราได้ที่นี่\n\n🛠 การรับประกัน 5 ปีอย่างเป็นทางการและการรับประกันการเปลี่ยน เราดำเนินงานด้วยความซื่อสัตย์และจะรับผิดชอบต่อผลิตภัณฑ์ที่มีปัญหาด้านคุณภาพ หากมีปัญหาใด ๆ เกี่ยวกับผลิตภัณฑ์โปรดถ่ายภาพและติดต่อเรา สินค้ามีปัญหาภายใน 30 วันหลังจากได้รับสินค้าเราจะแลกเปลี่ยนหรือคืนสินค้า 100%\n\n❌หากคุณไม่ติดต่อเราแต่ให้คะแนน 1-4 ดาวโดยตรง จะถือว่าคุณสละสิทธิ์การรับประกันหลังการขายโดยอัตโนมัติ\n\nหากคุณพอใจกับบริการและผลิตภัณฑ์ของเราโปรดให้คะแนนเรา 5 ดาว หากคุณมีคำถามใด ๆ โปรดฝากข้อความถึงเราก่อนที่จะออกความคิดเห็นและบทวิจารณ์เชิงลบ นี่จะทำให้เรามีโอกาสที่จะแก้ไขปัญหาใด ๆ\n\nหมายเหตุ: กรุณาเช็คอินตรงเวลาหลังจากได้รับบริการจัดส่งด่วน หากรายการไม่ถูกต้องให้ปฏิเสธ\n",
-      "global_sold": 76,
+      "description": " - อะไหล่ 555 แท้ “Made in Japan”\n\n - แบรน์อันดับ1 ที่ช่างทุกคนรู้จักและไว้ใจ มีจำหน่ายมา กว่า 50 ปี\n\n - มีสินค้าช่วงล่างที่หลากหลาย สำหรับรถยนต์ทุกประเภท",
+      "global_sold": 332,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 48,
+      "liked_count": 150,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "841",
+      "normal_stock": "3265",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044955,
+          "catid": 11044950,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
+          "display_name": "ยานยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 11045170,
+          "catid": 11045109,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าในครัวขนาดเล็ก",
+          "display_name": "ชิ้นส่วนอะไหล่รถยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 11046449,
+          "catid": 11045572,
           "no_sub": true,
-          "display_name": "อื่นๆ",
+          "display_name": "โช้ค, ช่วงล่างและระบบกันสะเทือนรถยนต์",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "Smart_appliances66",
-        "ctime": 1623924677,
-        "shopid": 469055602,
+        "name": "AUTOSHOP TEAM",
+        "ctime": 1517280671,
+        "shopid": 54558437,
         "status": null,
-        "userid": 469075179,
+        "userid": 54559861,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "173cbd4b015bda82aa42638932094e2b",
-          "username": "smart_appliances66",
+          "portrait": "2c5008fb3609a795c9915470da34f10e",
+          "username": "autoshopteam",
           "is_seller": true,
+          "hide_likes": 0,
           "email_verified": true,
           "phone_verified": true,
-          "total_avg_star": 0,
-          "following_count": 3,
+          "total_avg_star": 5,
+          "following_count": 22,
           "feed_account_info": {
             "can_post_feed": true
           }
         },
         "vacation": false,
-        "item_count": 176,
+        "item_count": 3528,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.705156,
+        "rating_star": 4.889736,
         "rating_normal": null,
         "response_rate": 100,
-        "response_time": 182,
+        "response_time": 4083,
         "shop_location": null,
-        "follower_count": 4655,
+        "follower_count": 13997,
         "is_official_shop": false,
-        "last_active_time": 1797287999,
-        "is_shopee_verified": false,
-        "is_preferred_plus_seller": false,
+        "last_active_time": 1797312800,
+        "is_shopee_verified": true,
+        "is_preferred_plus_seller": true,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดสมุทรสาคร",
-      "show_discount": 34,
-      "stock_display": "841",
+      "shop_location": "จังหวัดกรุงเทพมหานคร",
+      "show_discount": 27,
+      "stock_display": "3265",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -513,80 +293,31 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 76,
+      "historical_sold": 332,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "colour",
+          "name": "",
           "type": 0,
-          "images": [
-            "th-11134207-7r98x-lyt2g6nrqkjl92",
-            "th-11134207-7r98o-lyt2g8bpav8paa",
-            "th-11134207-7r98o-lz7ir12q3lhdd1",
-            "th-11134207-7ra0n-mdfudiqzb8j285",
-            "th-11134207-7ra0m-mdfudivz3xf2a3"
-          ],
+          "images": null,
           "name_tr": null,
           "options": [
-            "รุ่น60 (ถ่าน)4-5ตัว",
-            "รุ่น80(แก๊ส)13-15ตัว",
-            "รุ่น90(ก๊าซ)16+ตัว",
-            "รุ่น80 (ถ่าน)13-5ตัว",
-            "รุ่น90 (ถ่าน)16+ตัว"
+            ""
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
-            "",
-            "",
-            "",
-            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
-            0,
-            0,
-            0,
-            2,
-            2
+            0
           ]
         }
       ],
-      "video_info_list": [
-        {
-          "vid": "th-11110105-6kgch-lyt2dx9gupohd9",
-          "formats": [
-            {
-              "url": "https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-              "defn": "V720P",
-              "path": "api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-              "width": 720,
-              "format": 1600008,
-              "height": 960,
-              "profile": "MP4"
-            }
-          ],
-          "version": 2,
-          "duration": 60,
-          "mms_data": "{\"vid\":\"th-11110105-6kgch-lyt2dx9gupohd9\",\"biz\":107,\"duration\":59908,\"create_time\":1723359312,\"update_time\":1723359317,\"serviceID\":2,\"cover\":\"https://down-ws-th.img.susercontent.com/th-11110105-7r98o-lyt2e01my3y0f5\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4\",\"width\":720,\"height\":960,\"bitrate\":706729,\"abitrate\":128096,\"size\":6297178,\"fps\":25.01671,\"duration\":59908,\"update_time\":1723359342,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":436781,\"abitrate\":128100,\"size\":4273751,\"fps\":25.01671,\"duration\":59925,\"update_time\":1723359382,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16003091723359365.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16003091723359365.mp4\",\"width\":720,\"height\":960,\"bitrate\":531417,\"abitrate\":128096,\"size\":4989806,\"fps\":25.01671,\"duration\":59908,\"update_time\":1723359450,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-          "thumb_url": "th-11110105-7r98o-lyt2e01my3y0f5",
-          "item_cover": null,
-          "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.default.mp4",
-            "defn": "V540P",
-            "path": "",
-            "width": 540,
-            "format": 1600323,
-            "height": 720,
-            "profile": "MP4"
-          },
-          "is_aigc_item_cover": null
-        }
-      ],
+      "video_info_list": [],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -597,7 +328,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 1,
+      "min_purchase_limit": 0,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -614,11 +345,11 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "784200000",
+      "price_before_discount": "206000000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": "เตาเป็ดย่าง",
+            "text": " - อะไหล่ 555 แท้ “Made in Japan”",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -626,15 +357,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "รุ่น60 (ถ่าน)4-5ตัว",
+            "text": " - แบรน์อันดับ1 ที่ช่างทุกคนรู้จักและไว้ใจ มีจำหน่ายมา กว่า 50 ปี",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -642,314 +365,10 @@
             "empty_paragraph_count": null
           },
           {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "รุ่น80 (แก๊ส) 13-15 ตัว",
+            "text": " - มีสินค้าช่วงล่างที่หลากหลาย สำหรับรถยนต์ทุกประเภท",
             "type": 0,
             "ratio": null,
             "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "1.วัสดุ   สแตนเลส 410",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "2.ฐาน   สแตนเลสหนา 1.5 มม",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "3.ฉนวนกันความร้อนล้อมรอบ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "4.มาพร้อมเทอร์โมมิเตอร์",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "5.หน้าต่างมองเห้นได้",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "6.ระบบแยกน้ำมัน - น้ำ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "💌ประกาศของพ่อค้า💌",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "(1)รายละเอียดสินค้าและจัดเก็บหน้าแรกแจ้งให้ลูกค้าทราบว่าผลิตภัณฑ์ของเราผลิตโดยโรงงานตัวแทนไม่สามารถใช้โลโก้แบรนด์ได้โดยตรง",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "(2) ดังนั้นจะถูกกว่า แต่วัตถุดิบและสายการผลิตของเราเหมือนกันทุกประการ คุณสามารถใช้งานได้อย่างมั่นใจและไม่ต้องกังวลกับปัญหาด้านคุณภาพ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "(3)ผลิตภัณฑ์ทั้งหมดที่เราขายมีบริการรับประกันเหมือนกัน สามารถเปลี่ยนได้ตราบใดที่ไม่ใช่ความเสียหายที่ผู้คนสร้างขึ้นระหว่างการใช้งาน หากคุณไม่เข้าใจว่าคุณสามารถปรึกษาเราได้ที่นี่",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "🛠 การรับประกัน 5 ปีอย่างเป็นทางการและการรับประกันการเปลี่ยน เราดำเนินงานด้วยความซื่อสัตย์และจะรับผิดชอบต่อผลิตภัณฑ์ที่มีปัญหาด้านคุณภาพ หากมีปัญหาใด ๆ เกี่ยวกับผลิตภัณฑ์โปรดถ่ายภาพและติดต่อเรา สินค้ามีปัญหาภายใน 30 วันหลังจากได้รับสินค้าเราจะแลกเปลี่ยนหรือคืนสินค้า 100%",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "❌หากคุณไม่ติดต่อเราแต่ให้คะแนน 1-4 ดาวโดยตรง จะถือว่าคุณสละสิทธิ์การรับประกันหลังการขายโดยอัตโนมัติ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "หากคุณพอใจกับบริการและผลิตภัณฑ์ของเราโปรดให้คะแนนเรา 5 ดาว หากคุณมีคำถามใด ๆ โปรดฝากข้อความถึงเราก่อนที่จะออกความคิดเห็นและบทวิจารณ์เชิงลบ นี่จะทำให้เรามีโอกาสที่จะแก้ไขปัญหาใด ๆ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "หมายเหตุ: กรุณาเช็คอินตรงเวลาหลังจากได้รับบริการจัดส่งด่วน หากรายการไม่ถูกต้องให้ปฏิเสธ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81ztf-msxrl79c70u92f",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81zte-msxrl79bncw077",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81zth-msxrl794iays24",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81zto-msxrl79blybkbc",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81ztp-msxrl79a366i7a",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81ztq-msxrl795k8aw5d",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81ztk-msxrl79borggfd",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81ztj-msxrl7954s203d",
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 1,
-            "ratio": 1,
-            "img_id": "th-11134208-81zth-mv9ts1pkd4hz0f",
             "description_type": 1,
             "empty_paragraph_count": null
           }
@@ -969,12 +388,12 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "1570000000",
-      "price_min_before_discount": "784200000",
+      "price_max_before_discount": "206000000",
+      "price_min_before_discount": "206000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
       "show_official_shop_label_in_title": false,
@@ -990,7 +409,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 26,
+    "cmt_count": 160,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -1014,7 +433,7 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
       "show_official_shop_label_in_title": false,
@@ -1032,39 +451,40 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "Smart_appliances66",
-      "ctime": 1623924677,
-      "shopid": 469055602,
+      "name": "AUTOSHOP TEAM",
+      "ctime": 1517280671,
+      "shopid": 54558437,
       "status": null,
-      "userid": 469075179,
+      "userid": 54559861,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "173cbd4b015bda82aa42638932094e2b",
-        "username": "smart_appliances66",
+        "portrait": "2c5008fb3609a795c9915470da34f10e",
+        "username": "autoshopteam",
         "is_seller": true,
+        "hide_likes": 0,
         "email_verified": true,
         "phone_verified": true,
-        "total_avg_star": 0,
-        "following_count": 3,
+        "total_avg_star": 5,
+        "following_count": 22,
         "feed_account_info": {
           "can_post_feed": true
         }
       },
       "vacation": false,
-      "item_count": 176,
+      "item_count": 3528,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.705156,
+      "rating_star": 4.889736,
       "rating_normal": null,
       "response_rate": 100,
-      "response_time": 182,
+      "response_time": 4083,
       "shop_location": null,
-      "follower_count": 4655,
+      "follower_count": 13997,
       "is_official_shop": false,
-      "last_active_time": 1797287999,
-      "is_shopee_verified": false,
-      "is_preferred_plus_seller": false,
+      "last_active_time": 1797312800,
+      "is_shopee_verified": true,
+      "is_preferred_plus_seller": true,
       "show_official_shop_label": null
     },
     "shop_vouchers": null,
@@ -1109,99 +529,13 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": {
-        "vid": "th-11110105-6kgch-lyt2dx9gupohd9",
-        "formats": [
-          {
-            "url": "https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-            "defn": "V720P",
-            "path": "api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-            "width": 720,
-            "format": 1600008,
-            "height": 960,
-            "profile": "MP4"
-          }
-        ],
-        "version": 2,
-        "duration": 60,
-        "mms_data": "{\"vid\":\"th-11110105-6kgch-lyt2dx9gupohd9\",\"biz\":107,\"duration\":59908,\"create_time\":1723359312,\"update_time\":1723359317,\"serviceID\":2,\"cover\":\"https://down-ws-th.img.susercontent.com/th-11110105-7r98o-lyt2e01my3y0f5\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4\",\"width\":720,\"height\":960,\"bitrate\":706729,\"abitrate\":128096,\"size\":6297178,\"fps\":25.01671,\"duration\":59908,\"update_time\":1723359342,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":436781,\"abitrate\":128100,\"size\":4273751,\"fps\":25.01671,\"duration\":59925,\"update_time\":1723359382,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16003091723359365.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16003091723359365.mp4\",\"width\":720,\"height\":960,\"bitrate\":531417,\"abitrate\":128096,\"size\":4989806,\"fps\":25.01671,\"duration\":59908,\"update_time\":1723359450,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-        "thumb_url": "th-11110105-7r98o-lyt2e01my3y0f5",
-        "item_cover": null,
-        "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.default.mp4",
-          "defn": "V540P",
-          "path": "",
-          "width": 540,
-          "format": 1600323,
-          "height": 720,
-          "profile": "MP4"
-        },
-        "is_aigc_item_cover": null
-      },
+      "video": null,
       "images": [
-        "th-11134207-81ztp-mscco7iq562w7a",
-        "th-11134207-7r98q-lyt2dt50vxxd78",
-        "th-11134207-7r98s-lyt2dt5kv4q106",
-        "th-11134207-7r98s-lyt2dt5uuq2pc0",
-        "th-11134207-7r98o-lyt2dtaao88962",
-        "th-11134207-7r98s-lyt2dtaao875d4",
-        "th-11134207-7r98w-lyt2dt3wxkfdd6",
-        "th-11134207-7r98w-lyt2dt46x5s196",
-        "th-11134207-7r992-lyt2dt4qwckp03"
+        "a35aff63740411ef945a5967215724ff",
+        "d1a9cc433be9faa9fe7032e5f3cfd583",
+        "91adf91a8101cc013d7fe32c09010711"
       ],
-      "models": [
-        {
-          "tier_index": [
-            0
-          ],
-          "gallery_image": "th-11134207-7r98x-lyt2g6nrqkjl92",
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7r98x-lyt2g6nrqkjl92",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            1
-          ],
-          "gallery_image": "th-11134207-7r98o-lyt2g8bpav8paa",
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7r98o-lyt2g8bpav8paa",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            3
-          ],
-          "gallery_image": "th-11134207-7ra0n-mdfudiqzb8j285",
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7ra0n-mdfudiqzb8j285",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            4
-          ],
-          "gallery_image": "th-11134207-7ra0m-mdfudivz3xf2a3",
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7ra0m-mdfudivz3xf2a3",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            2
-          ],
-          "gallery_image": "th-11134207-7r98o-lz7ir12q3lhdd1",
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7r98o-lz7ir12q3lhdd1",
-            "is_aigc_image": false
-          }
-        }
-      ],
+      "models": null,
       "overlay": {
         "type": 0,
         "image": "th-11134258-7r98t-lyeo7dfh782x93",
@@ -1219,41 +553,8 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
-          "image": null,
-          "video": {
-            "vid": "th-11110105-6kgch-lyt2dx9gupohd9",
-            "formats": [
-              {
-                "url": "https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-                "defn": "V720P",
-                "path": "api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-                "width": 720,
-                "format": 1600008,
-                "height": 960,
-                "profile": "MP4"
-              }
-            ],
-            "version": 2,
-            "duration": 60,
-            "mms_data": "{\"vid\":\"th-11110105-6kgch-lyt2dx9gupohd9\",\"biz\":107,\"duration\":59908,\"create_time\":1723359312,\"update_time\":1723359317,\"serviceID\":2,\"cover\":\"https://down-ws-th.img.susercontent.com/th-11110105-7r98o-lyt2e01my3y0f5\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4\",\"width\":720,\"height\":960,\"bitrate\":706729,\"abitrate\":128096,\"size\":6297178,\"fps\":25.01671,\"duration\":59908,\"update_time\":1723359342,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.default.mp4\",\"width\":540,\"height\":720,\"bitrate\":436781,\"abitrate\":128100,\"size\":4273751,\"fps\":25.01671,\"duration\":59925,\"update_time\":1723359382,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16003091723359365.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16003091723359365.mp4\",\"width\":720,\"height\":960,\"bitrate\":531417,\"abitrate\":128096,\"size\":4989806,\"fps\":25.01671,\"duration\":59908,\"update_time\":1723359450,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.16000081723359314.mp4",
-            "thumb_url": "th-11110105-7r98o-lyt2e01my3y0f5",
-            "item_cover": null,
-            "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6kgch-lyt2dx9gupohd9.default.mp4",
-              "defn": "V540P",
-              "path": "",
-              "width": 540,
-              "format": 1600323,
-              "height": 720,
-              "profile": "MP4"
-            },
-            "is_aigc_item_cover": null
-          }
-        },
-        {
           "image": {
-            "url": "th-11134207-81ztp-mscco7iq562w7a",
+            "url": "a35aff63740411ef945a5967215724ff",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1263,7 +564,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-7r98q-lyt2dt50vxxd78",
+            "url": "d1a9cc433be9faa9fe7032e5f3cfd583",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1273,67 +574,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-7r98s-lyt2dt5kv4q106",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "th-11134207-7r98s-lyt2dt5uuq2pc0",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "th-11134207-7r98o-lyt2dtaao88962",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "th-11134207-7r98s-lyt2dtaao875d4",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "th-11134207-7r98w-lyt2dt3wxkfdd6",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "th-11134207-7r98w-lyt2dt46x5s196",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "th-11134207-7r992-lyt2dt4qwckp03",
+            "url": "91adf91a8101cc013d7fe32c09010711",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1346,105 +587,23 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": [
-        {
-          "name": "รุ่น60 (ถ่าน)4-5ตัว",
-          "image": "th-11134207-7r98x-lyt2g6nrqkjl92",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "th-11134207-7r98x-lyt2g6nrqkjl92",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7r98x-lyt2g6nrqkjl92",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "รุ่น80(แก๊ส)13-15ตัว",
-          "image": "th-11134207-7r98o-lyt2g8bpav8paa",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "th-11134207-7r98o-lyt2g8bpav8paa",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7r98o-lyt2g8bpav8paa",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "รุ่น90(ก๊าซ)16+ตัว",
-          "image": "th-11134207-7r98o-lz7ir12q3lhdd1",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "th-11134207-7r98o-lz7ir12q3lhdd1",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7r98o-lz7ir12q3lhdd1",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "รุ่น80 (ถ่าน)13-5ตัว",
-          "image": "th-11134207-7ra0n-mdfudiqzb8j285",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "th-11134207-7ra0n-mdfudiqzb8j285",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7ra0n-mdfudiqzb8j285",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "รุ่น90 (ถ่าน)16+ตัว",
-          "image": "th-11134207-7ra0m-mdfudivz3xf2a3",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "th-11134207-7ra0m-mdfudivz3xf2a3",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "th-11134207-7ra0m-mdfudivz3xf2a3",
-            "is_aigc_image": false
-          }
-        }
-      ],
+      "first_tier_variations": null,
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": [
-        0,
-        1,
-        2,
-        3,
-        4
-      ]
+      "sorted_variation_image_index_list": []
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 26,
-      "global_sold": 76,
+      "cmt_count": 160,
+      "global_sold": 332,
       "hide_rating": false,
-      "liked_count": 48,
+      "liked_count": 150,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 76,
+      "historical_sold": 332,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -1469,9 +628,7 @@
       }
     },
     "removed_fields": [
-      "product_price.price",
-      "product_price.price_before_discount",
-      "product_price.discount"
+      "product_price.price"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -1487,30 +644,6 @@
           "product_type": 0,
           "redirection_url": "",
           "insurance_drawer": null
-        },
-        {
-          "id": 23,
-          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
-          "type": null,
-          "title": "ความคุ้มครองสินค้า",
-          "insurance": null,
-          "description": "เรียนรู้เพิ่มเติม",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210842088935241225",
-          "insurance_drawer": {}
-        },
-        {
-          "id": 23,
-          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
-          "type": null,
-          "title": "ความคุ้มครองสินค้า",
-          "insurance": null,
-          "description": "เรียนรู้เพิ่มเติม",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=1672933236801559003",
-          "insurance_drawer": {}
         }
       ]
     },
@@ -1522,32 +655,21 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "462300000"
+        "single_value": "135300000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "784200000"
+        "single_value": "206000000"
       }
     },
     "tier_variations": [
       {
-        "name": "colour",
+        "name": "",
         "type": 0,
-        "images": [
-          "th-11134207-7r98x-lyt2g6nrqkjl92",
-          "th-11134207-7r98o-lyt2g8bpav8paa",
-          "th-11134207-7r98o-lz7ir12q3lhdd1",
-          "th-11134207-7ra0n-mdfudiqzb8j285",
-          "th-11134207-7ra0m-mdfudivz3xf2a3"
-        ],
         "options": [
-          "รุ่น60 (ถ่าน)4-5ตัว",
-          "รุ่น80(แก๊ส)13-15ตัว",
-          "รุ่น90(ก๊าซ)16+ตัว",
-          "รุ่น80 (ถ่าน)13-5ตัว",
-          "รุ่น90 (ถ่าน)16+ตัว"
+          ""
         ]
       }
     ],
@@ -1560,16 +682,6 @@
         {
           "id": 22,
           "text": "เก็บเงินปลายทาง",
-          "type": null
-        },
-        {
-          "id": 23,
-          "text": "ความคุ้มครองสินค้า",
-          "type": null
-        },
-        {
-          "id": 23,
-          "text": "ความคุ้มครองสินค้า",
           "type": null
         }
       ]
@@ -1591,26 +703,26 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": 100764,
-          "url": null,
-          "name": "อุปกรณ์ไฟฟ้า",
-          "type": 5,
-          "value": "ไม่",
+          "id": null,
+          "url": "/search?brands=1150863",
+          "name": "สินค้า",
+          "type": 1,
+          "value": "555(555)",
           "val_id": null,
           "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
+          "brand_id": 1150863,
+          "full_url": "https://shopee.co.th/search?brands=1150863",
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
           "item_attribute_type": null
         },
         {
-          "id": 100370,
+          "id": 100037,
           "url": null,
-          "name": "ประเภทการประกัน",
+          "name": "ประเทศต้นกำเนิดสินค้า",
           "type": 5,
-          "value": "ประกันของโรงงาน",
+          "value": "ญี่ปุ่น",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1625,7 +737,7 @@
           "url": null,
           "name": "ระยะเวลาการรับประกัน",
           "type": 5,
-          "value": "3 เดือน",
+          "value": "ไม่รับประกัน",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1636,56 +748,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100277,
+          "id": 100370,
           "url": null,
-          "name": "ประเภทหัวเตา",
+          "name": "ประเภทการประกัน",
           "type": 5,
-          "value": "Others",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100323,
-          "url": null,
-          "name": "แรงดันไฟฟ้านำเข้า",
-          "type": 5,
-          "value": "220V",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "ขนาด (ยาว x กว้าง x สูง)",
-          "type": 5,
-          "value": "96*96*66cm",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101029,
-          "url": null,
-          "name": "ขนาดบรรจุ",
-          "type": 5,
-          "value": "55KG",
+          "value": "ไม่รับประกัน",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1700,7 +767,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดสมุทรสาคร",
+          "value": "จังหวัดกรุงเทพมหานคร",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1713,26 +780,26 @@
       ],
       "categories": [
         {
-          "catid": 11044955,
+          "catid": 11044950,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
+          "display_name": "ยานยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 11045170,
+          "catid": 11045109,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าในครัวขนาดเล็ก",
+          "display_name": "ชิ้นส่วนอะไหล่รถยนต์",
           "is_default_subcat": false
         },
         {
-          "catid": 11046449,
+          "catid": 11045572,
           "no_sub": true,
-          "display_name": "อื่นๆ",
+          "display_name": "โช้ค, ช่วงล่างและระบบกันสะเทือนรถยนต์",
           "is_default_subcat": false
         }
       ],
       "related_items": [],
-      "upfront_attrs": null,
+      "upfront_attrs": [],
       "fresh_featured_attrs": null
     },
     "shop_vouchers_meta": null,
@@ -1742,7 +809,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "เตาเป็ดย่าง",
+          "text": " - อะไหล่ 555 แท้ “Made in Japan”",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1750,15 +817,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "รุ่น60 (ถ่าน)4-5ตัว",
+          "text": " - แบรน์อันดับ1 ที่ช่างทุกคนรู้จักและไว้ใจ มีจำหน่ายมา กว่า 50 ปี",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1766,314 +825,10 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "รุ่น80 (แก๊ส) 13-15 ตัว",
+          "text": " - มีสินค้าช่วงล่างที่หลากหลาย สำหรับรถยนต์ทุกประเภท",
           "type": 0,
           "ratio": null,
           "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "1.วัสดุ   สแตนเลส 410",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "2.ฐาน   สแตนเลสหนา 1.5 มม",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "3.ฉนวนกันความร้อนล้อมรอบ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "4.มาพร้อมเทอร์โมมิเตอร์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "5.หน้าต่างมองเห้นได้",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "6.ระบบแยกน้ำมัน - น้ำ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "💌ประกาศของพ่อค้า💌",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "(1)รายละเอียดสินค้าและจัดเก็บหน้าแรกแจ้งให้ลูกค้าทราบว่าผลิตภัณฑ์ของเราผลิตโดยโรงงานตัวแทนไม่สามารถใช้โลโก้แบรนด์ได้โดยตรง",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "(2) ดังนั้นจะถูกกว่า แต่วัตถุดิบและสายการผลิตของเราเหมือนกันทุกประการ คุณสามารถใช้งานได้อย่างมั่นใจและไม่ต้องกังวลกับปัญหาด้านคุณภาพ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "(3)ผลิตภัณฑ์ทั้งหมดที่เราขายมีบริการรับประกันเหมือนกัน สามารถเปลี่ยนได้ตราบใดที่ไม่ใช่ความเสียหายที่ผู้คนสร้างขึ้นระหว่างการใช้งาน หากคุณไม่เข้าใจว่าคุณสามารถปรึกษาเราได้ที่นี่",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "🛠 การรับประกัน 5 ปีอย่างเป็นทางการและการรับประกันการเปลี่ยน เราดำเนินงานด้วยความซื่อสัตย์และจะรับผิดชอบต่อผลิตภัณฑ์ที่มีปัญหาด้านคุณภาพ หากมีปัญหาใด ๆ เกี่ยวกับผลิตภัณฑ์โปรดถ่ายภาพและติดต่อเรา สินค้ามีปัญหาภายใน 30 วันหลังจากได้รับสินค้าเราจะแลกเปลี่ยนหรือคืนสินค้า 100%",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "❌หากคุณไม่ติดต่อเราแต่ให้คะแนน 1-4 ดาวโดยตรง จะถือว่าคุณสละสิทธิ์การรับประกันหลังการขายโดยอัตโนมัติ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "หากคุณพอใจกับบริการและผลิตภัณฑ์ของเราโปรดให้คะแนนเรา 5 ดาว หากคุณมีคำถามใด ๆ โปรดฝากข้อความถึงเราก่อนที่จะออกความคิดเห็นและบทวิจารณ์เชิงลบ นี่จะทำให้เรามีโอกาสที่จะแก้ไขปัญหาใด ๆ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "หมายเหตุ: กรุณาเช็คอินตรงเวลาหลังจากได้รับบริการจัดส่งด่วน หากรายการไม่ถูกต้องให้ปฏิเสธ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81ztf-msxrl79c70u92f",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81zte-msxrl79bncw077",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81zth-msxrl794iays24",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81zto-msxrl79blybkbc",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81ztp-msxrl79a366i7a",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81ztq-msxrl795k8aw5d",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81ztk-msxrl79borggfd",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81ztj-msxrl7954s203d",
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 1,
-          "ratio": 1,
-          "img_id": "th-11134208-81zth-mv9ts1pkd4hz0f",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -2093,16 +848,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-14T22:40:16.848911+00:00",
-  "created_at": "2026-12-14T22:33:58",
-  "request_id": "a12542a1-8743-4ee3-b8cb-fa8a0f35ec8a",
-  "updated_at": "2026-12-14T22:34:09",
+  "timestamp": "2026-12-15T05:35:15.851435+00:00",
+  "created_at": "2026-12-15T05:30:54",
+  "request_id": "7b53eb01-462e-4ed7-8a7e-015f58e2c34c",
+  "updated_at": "2026-12-15T05:31:01",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 11.0,
+  "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/469055602/28057612276",
+    "url": "https://shopee.co.th/product/54558437/7054634090",
     "is_batch_scraping_shopee": true
   }
 }
