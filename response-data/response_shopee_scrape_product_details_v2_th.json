@@ -2,52 +2,51 @@
   "result": {
     "item": {
       "flag": 196608,
-      "name": "FRY KING (PCM) เครื่องทำวาฟเฟิลสี่เหลี่ยม ทำวาฟเฟิล รุ่น FR-C23 , FR-C9 , FR-C16 , FR-C17 , FR-C19 , FR-WS03",
-      "brand": "FRY KING (ฟราย คิง)",
-      "ctime": 1729677310,
-      "image": "sg-11134201-825at-mv1eggu8w0093f",
+      "name": "PANGOLIN รองเท้าเซฟตี้ รุ่น 0283U สีน้ำตาล แพนโกลิน หัวเหล็ก พื้น PU",
+      "brand": "Pangolin(แพงโกลิน)",
+      "ctime": 1531156300,
+      "image": "th-11134207-7r98y-lnwx3d5v11dc71",
       "liked": false,
-      "price": "85800000",
-      "stock": "169",
-      "title": "FRY KING (PCM) เครื่องทำวาฟเฟิลสี่เหลี่ยม ทำวาฟเฟิล รุ่น FR-C23 , FR-C9 , FR-C16 , FR-C17 , FR-C19 , FR-WS03",
-      "cat_id": 100010,
+      "price": "263000000",
+      "stock": "607",
+      "title": "PANGOLIN รองเท้าเซฟตี้ รุ่น 0283U สีน้ำตาล แพนโกลิน หัวเหล็ก พื้น PU",
+      "cat_id": 100012,
       "images": [
-        "sg-11134201-825at-mv1eggu8w0093f",
-        "sg-11134201-824hr-mf27vxsdl7v1b0",
-        "sg-11134201-824i8-me5lfc22xnnnd4",
-        "sg-11134201-7reqn-mdv8sww7qtwd6c",
-        "sg-11134201-7reqh-mdv8sxcv3vxn65",
-        "sg-11134201-7reog-mdv8syhneu5v94",
-        "sg-11134201-7reox-m1pfpisuku6h01",
-        "sg-11134201-7reqn-m1pfpjkvftu1c4",
-        "sg-11134201-7ren4-m1pfpk9ufa9r42"
+        "th-11134207-7r98y-lnwx3d5v11dc71",
+        "th-11134207-7r98q-lnzqe78freqv06",
+        "th-11134207-7r98v-lnwx590dqpf481",
+        "th-11134207-7r98t-lnwx5cxm018030",
+        "th-11134207-7r98t-lnwx6k7aok8721",
+        "th-11134207-7r990-lnwx601g6r1jc1",
+        "f0551f638851cc021bbf4796af7a95d9",
+        "33821e43a4ff8041d531f8b440db58a2"
       ],
-      "itemid": 26615031912,
+      "itemid": 1308208867,
       "models": [
         {
-          "name": "FR-C16-ดำ-2",
-          "sold": 6,
-          "price": "85800000",
-          "stock": 169,
-          "itemid": 26615031912,
+          "name": "12 UK (46EU)",
+          "sold": 3,
+          "price": "284000000",
+          "stock": 0,
+          "itemid": 1308208867,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              9
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 26615031912,
-          "modelid": 276248443923,
+          "item_id": 1308208867,
+          "modelid": 301149846472,
           "name_tr": null,
-          "model_id": "276248443923",
-          "has_stock": true,
-          "is_grayout": false,
+          "model_id": "301149846472",
+          "has_stock": false,
+          "is_grayout": true,
           "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 169,
+          "is_clickable": false,
+          "normal_stock": 0,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -57,18 +56,23 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "85800000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "284000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "FR-C19-ลาเต้-2",
-          "sold": 13,
-          "price": "139800000",
-          "stock": 0,
-          "itemid": 26615031912,
+          "name": "4 UK (38 EU)",
+          "sold": 33,
+          "price": "263000000",
+          "stock": 1,
+          "itemid": 1308208867,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -78,15 +82,15 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 26615031912,
-          "modelid": 281435866046,
+          "item_id": 1308208867,
+          "modelid": 1689870774,
           "name_tr": null,
-          "model_id": "281435866046",
-          "has_stock": false,
-          "is_grayout": true,
+          "model_id": "1689870774",
+          "has_stock": true,
+          "is_grayout": false,
           "promotionid": null,
-          "is_clickable": false,
-          "normal_stock": 0,
+          "is_clickable": true,
+          "normal_stock": 1,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -96,57 +100,23 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "139800000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        },
-        {
-          "name": "FR-C9-ดำ-2",
-          "sold": 98,
-          "price": "89800000",
-          "stock": 0,
-          "itemid": 26615031912,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              5
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
           },
-          "item_id": 26615031912,
-          "modelid": 286248467104,
-          "name_tr": null,
-          "model_id": "286248467104",
-          "has_stock": false,
-          "is_grayout": true,
-          "promotionid": null,
-          "is_clickable": false,
-          "normal_stock": 0,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "89800000",
+          "price_before_discount": "263000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "FR-WS03-ชมพู-2",
-          "sold": 7,
-          "price": "139800000",
-          "stock": 0,
-          "itemid": 26615031912,
+          "name": "7 UK (41 EU)",
+          "sold": 139,
+          "price": "263000000",
+          "stock": 94,
+          "itemid": 1308208867,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -156,15 +126,15 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 26615031912,
-          "modelid": 286412604837,
+          "item_id": 1308208867,
+          "modelid": 1689870777,
           "name_tr": null,
-          "model_id": "286412604837",
-          "has_stock": false,
-          "is_grayout": true,
+          "model_id": "1689870777",
+          "has_stock": true,
+          "is_grayout": false,
           "promotionid": null,
-          "is_clickable": false,
-          "normal_stock": 0,
+          "is_clickable": true,
+          "normal_stock": 94,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -174,36 +144,41 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "139800000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "FR-C17-แสตนเลส-2",
-          "sold": 27,
-          "price": "135800000",
-          "stock": 0,
-          "itemid": 26615031912,
+          "name": "10 UK (44 EU)",
+          "sold": 56,
+          "price": "263000000",
+          "stock": 84,
+          "itemid": 1308208867,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              6
+              7
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 26615031912,
-          "modelid": 296248474216,
+          "item_id": 1308208867,
+          "modelid": 1689870780,
           "name_tr": null,
-          "model_id": "296248474216",
-          "has_stock": false,
-          "is_grayout": true,
+          "model_id": "1689870780",
+          "has_stock": true,
+          "is_grayout": false,
           "promotionid": null,
-          "is_clickable": false,
-          "normal_stock": 0,
+          "is_clickable": true,
+          "normal_stock": 84,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -213,18 +188,23 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "135800000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "FR-C23 แสตนเลส-2",
-          "sold": 1599,
-          "price": "129800000",
-          "stock": 0,
-          "itemid": 26615031912,
+          "name": "5 UK (39EU)",
+          "sold": 41,
+          "price": "263000000",
+          "stock": 97,
+          "itemid": 1308208867,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -234,15 +214,15 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 26615031912,
-          "modelid": 139109378675,
+          "item_id": 1308208867,
+          "modelid": 1689870775,
           "name_tr": null,
-          "model_id": "139109378675",
-          "has_stock": false,
-          "is_grayout": true,
+          "model_id": "1689870775",
+          "has_stock": true,
+          "is_grayout": false,
           "promotionid": null,
-          "is_clickable": false,
-          "normal_stock": 0,
+          "is_clickable": true,
+          "normal_stock": 97,
           "price_stocks": [
             {
               "promotion_type": 0,
@@ -252,18 +232,23 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "129800000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         },
         {
-          "name": "FR-WS03-ลาเต้-2",
-          "sold": 23,
-          "price": "139800000",
-          "stock": 0,
-          "itemid": 26615031912,
+          "name": "6 UK (40 EU)",
+          "sold": 60,
+          "price": "263000000",
+          "stock": 69,
+          "itemid": 1308208867,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -273,10 +258,186 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 26615031912,
-          "modelid": 261413136614,
+          "item_id": 1308208867,
+          "modelid": 1689870776,
           "name_tr": null,
-          "model_id": "261413136614",
+          "model_id": "1689870776",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 69,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "9 UK (43 EU)",
+          "sold": 140,
+          "price": "263000000",
+          "stock": 94,
+          "itemid": 1308208867,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1308208867,
+          "modelid": 1689870779,
+          "name_tr": null,
+          "model_id": "1689870779",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 94,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "11 UK (45 EU)",
+          "sold": 53,
+          "price": "263000000",
+          "stock": 97,
+          "itemid": 1308208867,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              8
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1308208867,
+          "modelid": 1689870781,
+          "name_tr": null,
+          "model_id": "1689870781",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 97,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "8 UK (42EU)",
+          "sold": 188,
+          "price": "263000000",
+          "stock": 71,
+          "itemid": 1308208867,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1308208867,
+          "modelid": 1689870778,
+          "name_tr": null,
+          "model_id": "1689870778",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 71,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "3 UK (37 EU)",
+          "sold": 10,
+          "price": "263000000",
+          "stock": 0,
+          "itemid": 1308208867,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1308208867,
+          "modelid": 148632999731,
+          "name_tr": null,
+          "model_id": "148632999731",
           "has_stock": false,
           "is_grayout": true,
           "promotionid": null,
@@ -291,30 +452,35 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "139800000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6459
+            ]
+          },
+          "price_before_discount": "263000000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 8991335,
+      "shopid": 77255851,
       "status": 1,
       "is_mart": false,
-      "item_id": 26615031912,
-      "shop_id": 8991335,
+      "item_id": 1308208867,
+      "shop_id": 77255851,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1117008,
+      "brand_id": 1121312,
       "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 313,
+      "cmt_count": 329,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -324,41 +490,53 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1000028,
-        1000110,
-        1001365,
-        1009116,
-        1908622,
-        700640027,
-        844931086908638,
-        844931064601283,
-        298888364,
-        2058593,
         822059879271430,
         822120593886220,
-        822120593887756,
-        843623424279161,
-        1798588,
-        2218676,
-        298923318,
-        299103340,
-        700810080,
-        998301363,
+        844931064601283,
+        844931086908638,
         1428713,
         1718087960,
-        2058592,
-        2063604,
-        298893326,
+        1908622,
+        2073655,
+        2058593,
+        1000110,
+        1001365,
+        1000028,
+        299103340,
+        1400845102,
+        2218676,
+        298923318,
+        1718388151,
+        1400845277,
+        700810080,
         2063592,
-        998286006,
-        2058612,
         2063618,
+        2058592,
         2288632,
-        2288631
+        298893326,
+        2063604,
+        2288631,
+        2058612,
+        998286006
       ],
-      "price_max": "85800000",
-      "price_min": "85800000",
+      "price_max": "263000000",
+      "price_min": "263000000",
       "attributes": [
+        {
+          "id": 100199,
+          "url": null,
+          "name": "ประเภทตัวยึดรองเท้า",
+          "type": null,
+          "value": "แบบเชือกผูก",
+          "val_id": 1666,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
         {
           "id": 100037,
           "url": null,
@@ -375,117 +553,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100121,
+          "id": 100134,
           "url": null,
-          "name": "ระยะเวลาการรับประกัน",
+          "name": "วัสดุ",
           "type": null,
-          "value": "12 เดือน",
-          "val_id": 822,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "ประเภทการประกัน",
-          "type": null,
-          "value": "ประกันจากผู้ผลิต",
-          "val_id": 2437,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101219,
-          "url": null,
-          "name": "Custom Product",
-          "type": null,
-          "value": "ไม่ใช่",
-          "val_id": 7222,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100277,
-          "url": null,
-          "name": "ประเภทหัวเตา",
-          "type": null,
-          "value": "Others",
-          "val_id": 16788,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100323,
-          "url": null,
-          "name": "แรงดันไฟฟ้านำเข้า",
-          "type": null,
-          "value": "220V",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100355,
-          "url": null,
-          "name": "การใช้พลังงาน",
-          "type": null,
-          "value": "1000W",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "ขนาด (ยาว x กว้าง x สูง)",
-          "type": null,
-          "value": "21x22x7.5",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100967,
-          "url": null,
-          "name": "หมายเลขมอก.",
-          "type": null,
-          "value": "1641-2552",
-          "val_id": 0,
+          "value": "หนัง",
+          "val_id": 1221,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -497,116 +570,104 @@
       ],
       "categories": [
         {
-          "catid": 100010,
+          "catid": 100012,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
+          "display_name": "รองเท้าผู้ชาย",
           "is_default_subcat": false
         },
         {
-          "catid": 100041,
+          "catid": 100063,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าในครัว",
+          "display_name": "รองเท้าบูท",
           "is_default_subcat": false
         },
         {
-          "catid": 100208,
-          "no_sub": false,
-          "display_name": "เครื่องครัวพิเศษ",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 100468,
+          "catid": 100257,
           "no_sub": true,
-          "display_name": "เครื่องทำวาฟเฟิล และ เครื่องทำเครป",
+          "display_name": "รองเท้านิรภัย",
           "is_default_subcat": false
         }
       ],
       "disclaimer": null,
       "is_presale": false,
       "is_preview": false,
-      "size_chart": null,
+      "size_chart": "",
       "title_type": 1,
-      "description": "Fry King (PCM) เครื่องทำวาฟเฟิลสี่เหลี่ยม รุ่น FR-C23\n\n📌รายละเอียดสินค้า\n- กำลังไฟ 1000 วัตต์\n- วาฟเฟิลสุกเร็วทั่วถึง\n- ปรับระดับความร้อนได้ตามต้องการ เพื่อความสะดวกในการใช้งาน\n- ไฟแสดงสถานะ แจ้งให้ทราบเมื่อเครื่องพร้อมใช้งาน\n- ถาดเคลือบ Non-stick ป้องกันขนมติดพิมพ์และทำความสะอาดง่าย\n- ขนาดกระทัดรัด เคลื่อนย้ายสะดวก เหมาะกับทุกพื้นที่ในครัว\n- ขนาดสินค้า 21x22x7.5 cm\n- น้ำหนัก 1.2 kg\n\n\n-----------------------------------------------------------------------------\n\nFRY KING [PCM] เครื่องทำวาฟเฟิล กลมหนา หลุมลึก รุ่น FR-C17\n\n\n📌รายละเอียดสินค้า\n- เครื่องอบขนมวาฟเฟิล แผ่นกลมหนา\n- สามารถอบได้ 4 ชิ้นต่อครั้ง ใช้เวลาอบเพียงแค่ 5-7 นาที\n- สำหรับทำวาฟเฟิลกลม ขนาด 18ซม\n- พิมพ์ขนมมีความลึกเป็นพิเศษ (หลุมลึกถึง 1.3ซม)\n- ทำให้อบขนมวาฟเฟิลได้เนื้อหนานุ่ม อร่อย-\n- สามารถปรับความร้อนในการอบได้ 7 ระดับ\n- มีไฟเตือนเมื่อขนมสุกได้ที่แล้ว\n- พิมพ์เคลือบสารกันติดอย่างดี\n- ทำความสะอาดและดูแลรักษาง่าย เคลื่อนย้ายสะดวก\n- ฝานอกทำจากวัสดุสเตนเลสสตีล\n- ได้ขนาดขนม 18 ซม.\n- กำลังไฟ 920 วัตต์\n- แรงดันไฟฟ้า 220-240V, 50H\n- รับประกัน โดยบริษัท fryking 1 ปี\n- ขนาดสินค้า : 30.2 x 13.8 x 22.6 ซม.-น้ำหนัก : 2 กก.\n- เลข มอก. 1641-2552\n\n-----------------------------------------------------------------------------\n\nFRY KING [PCM] เครื่องทำวาฟเฟิลและแซนวิช 2 in 1 รุ่น FR-C9\n\n📌รายละเอียดสินค้า\n- เครื่องทำวาฟเฟิล รูปทรงสี่เหลี่ยม เนื้อหนานุ่ม\n- เปลี่ยนใส่ถาดทำแซนวิชได้\n- สามารถอบได้ 2 ชิ้นใหญ่ต่อครั้ง\n- มีตัวล็อคที่ตัวเครื่อง\n- ด้านนอกตัวเครื่องทำจากพลาสติก ABS อย่างดี ทนความร้อน\n- ถาดพิมพ์ Non-Stick\n- มีไฟแสดงสถานะการทำงาน สีแดง-เขียว\n- ทำความสะอาดได้ง่าย สามารถถอดเปลี่ยนถาดพิมพ์ได้\n- ถาดพิมพ์ : 2 ถาด\n- กำลังไฟฟ้า : 700 W./ 220 V.-50 Hz.\n- ขนาด : 25.9 x 14 x 26 ซม.\n- น้ำหนัก : 1.5 กก.\n\n-----------------------------------------------------------------------------\nFRYKING (PCM) เครื่องทำโดนัทวาฟเฟิล ลายดอกไม้ รุ่น FR-C16\nเครื่องทำโดนัท ลายดอกไม้ สารมารถใช้ได้ทั้งแป้งวาฟเฟิล แป้งโดนัท และแป้งบ้าบิ่นทำขนมลายน่ารัก ขึ้นรูปดี กระทะเคลือเทฟลอน ขนมไม่ติดกระทะ สามารถทำขนมโดนัททีเดียวได้ถึง 6 ชิ้น พร้อมทาน\n📌รายละเอียดสินค้า\n- แรงดันไฟฟ้า 220โวลต์\n- ความถี่ 50 เฮิรตซ์\n- กำลังไฟฟ้า 1200 วัตต์\n- ขนาด 25x28x10 เซนติเมตร\n- ขนาดพิมพ์ 7x7 เซนติเมตร\n- น้ำหนัก 1.65 กิโลกรัม\n- มอก.1641-2552\n\n-----------------------------------------------------------------------------\n\nFRY KING (PCM) เตาขนมครกไฟฟ้า รุ่น FR-C19\n📌รายละเอียด\n- สำหรับทำขนมหลากหลายแบบ เช่น ขนมครกสิงคโปร์ ขนมครก ขนมไข่ ขนมบ้าบิ่นกลม ห่อหมก ทาโกยากิ\n- ขนาดถาด 30 ซม.\n- ปรับความร้อนได้\n- ถาดเคลือบ Non-Stick\n- ตัวเครื่องพลาสติก ABS\n- มีไฟแสดงสถานะ\n- สำหรับทำขนมหลากหลายแบบ\n- กำลังไฟฟ้า 1500 วัตต์\n- ตั้งอุณหภูมิได้\n- ขนาดสินค้า: 21.1*33.6*35.7 ซม. (ก*ย*ส)\n- ขนาดแพ็คเก็ต 34.2 16.5 x 34.5 ซม.\n- น้ำหนัก: 1.45 กก.\n- รับประกันฮีตเตอร์: 1ปี\n- สินค้ามอก.1641-2552\n\n-------------------------------------------------------------------\n\nFRY KING [PCM] เครื่องทำวาฟเฟิล 2 แบบ 2 in 1 รุ่น FR-WS03\n\n\nเครื่องทำวาฟเฟิล (วงกลมและ 3 หลุม) มาพร้อบถาดพิมพ์ 2 แบบ (วงกลม / 3 หลุม) เคลือบ เชรามิก NON-STICK ไม่ติดพิมพ์\nล้างง่าย ปรับอุณหภูมิได้ 7 ระดับ พร้อมฮีตเตอร์คู่บน-ล่าง กระจายความร้อนทั่วถึงมี ไฟแสดงสถานะและระบตัดไฟอัดโมมัติ\nใช้งานปลอดภัย ดีไซน์กะทัดรัดกันสมัย มีที่เก็บสายไฟ เลือกได้ 2 สี Soft Dune / Blush Rose\n\n\n📌รายละเอียด\n- ถาดพิมพ์ถอดเปลี่ยนได้ 2 แบบ : วาฟเฟิลวงกลม 17 ชม. / วาฟเฟิล 3 หลุม 0 7 ชม.\n- เคลือบเซรามิก NON-STICK : ไม่ติดพิมพ์ ล้างง่าย ลดการใช้น้ำมัน\n- ปรับอุณหภูมิ 7 ระดับ + ระบบควบคุมอัตโนมัติ : เลือกความกรอบ เนื้อสัมผัสได้ตามใจ สุกทั่วถึงทุกครั้ง\n- ฮีตเตอร์คู่บน-ล่าง : ร้อนเร็ว อบสุกไว ไม่ต้องพลิกด้าน\n- ไฟแสดงสถานะ 2 สี : ส้ม = อุ่นเครื่อง / เขียว = พร้อมใช้งาน\n- ดีไชน์กะทัดรัด : มีที่เก็บสายไฟ จัดเก็บง่าย เลือกได้ 2 สี Soft Dune และ Blush Rose\n- สินค้ารับประกัน 1 ปี\n- กำลังไฟฟ้า 950 วัตต์\n- แรงดันไฟฟ้า 220V.- 50Hz.\n- ขนาดสินค้า 20 x 27.5 x 10.5 ชม",
-      "global_sold": 1773,
+      "description": "ตัวแทนจำหน่ายอุปกรณ์เซฟตี้ PANGOLIN อย่างถูกต้อง รับประกันสินค้าใหม่สภาพดี 100%\n\nรองเท้าเซฟตี้ PANGOLIN (แพนโกลิน) รุ่น 0283U สีน้ำตาล หัวเหล็ก พื้น PU\n \nคุณสมบัติ :\nหนังวัวแท้ฟอกนิ่มพิเศษ\nฟอกนิ่มพิเศษความหนา 2.0 - 2.2 มม.\nหัวเหล็ก 200 จูล\nมาตรฐาน มอก. 523-2554\nทนน้ำมัน ทนสารเคมี ทนความร้อนได้ 160 C กันลื่นได้ดี\nค่าต้านทานไฟฟ้า >= 100,000 โอห์ม\n    \n#SafetyShoes #รองเท้าเซฟตี้ #รองเท้านิรภัย #รองเท้าเซฟตี้หัวเหล็ก #รองเท้าเซฟตี้หุ้มข้อ #Pangolin #แพงโกลิน #แพนโกลิน #0283U #รองเท้าหุ้มข้อ #รองเท้าเซฟตี้ทรงสปอร์ต  ",
+      "global_sold": 723,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 1077,
+      "liked_count": 547,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "169",
+      "normal_stock": "607",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044955,
+          "catid": 11044949,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
+          "display_name": "รองเท้าผู้ชาย",
           "is_default_subcat": false
         },
         {
-          "catid": 11045170,
-          "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าในครัวขนาดเล็ก",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 11045738,
+          "catid": 11045099,
           "no_sub": true,
-          "display_name": "อุปกรณ์ประกอบอาหารแบบพิเศษ",
+          "display_name": "รองเท้าเซฟตี้",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "PCM Enterprise",
-        "ctime": 1471406812,
-        "shopid": 8991335,
+        "name": "Wellsafe Thailand (อุปกรณ์เซฟตี้)",
+        "ctime": 1530518978,
+        "shopid": 77255851,
         "status": null,
-        "userid": 8992631,
+        "userid": 77257323,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "d7f625bde7ab218a5e48947dae6e05fb",
-          "username": "pcmenterprise",
+          "portrait": "34369b28c57c43b0f84baf05114d408d",
+          "username": "wellsafe_thailand",
           "is_seller": true,
           "hide_likes": 0,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 5,
-          "following_count": 332,
+          "following_count": 32,
           "feed_account_info": {
             "can_post_feed": true
           }
         },
         "vacation": false,
-        "item_count": 682,
+        "item_count": 133,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.725301,
+        "rating_star": 4.865164,
         "rating_normal": null,
-        "response_rate": 100,
-        "response_time": 241,
+        "response_rate": 83,
+        "response_time": 4840,
         "shop_location": null,
-        "follower_count": 23347,
+        "follower_count": 4409,
         "is_official_shop": false,
-        "last_active_time": 1797527704,
+        "last_active_time": 1797546759,
         "is_shopee_verified": true,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดกรุงเทพมหานคร",
+      "shop_location": "จังหวัดพิษณุโลก",
       "show_discount": 0,
-      "stock_display": "169",
+      "stock_display": "607",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -616,31 +677,233 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 1773,
-      "is_fashion_item": false,
-      "size_chart_info": null,
+      "historical_sold": 723,
+      "is_fashion_item": true,
+      "size_chart_info": {
+        "name": "รองเท้า",
+        "table": {
+          "unit": "cm",
+          "columns": [
+            {
+              "cells": [
+                {
+                  "cell_id": 6492,
+                  "cell_value": "3"
+                },
+                {
+                  "cell_id": 6494,
+                  "cell_value": "4"
+                },
+                {
+                  "cell_id": 6496,
+                  "cell_value": "5"
+                },
+                {
+                  "cell_id": 6498,
+                  "cell_value": "6"
+                },
+                {
+                  "cell_id": 6500,
+                  "cell_value": "7"
+                },
+                {
+                  "cell_id": 6502,
+                  "cell_value": "8"
+                },
+                {
+                  "cell_id": 6504,
+                  "cell_value": "9"
+                },
+                {
+                  "cell_id": 6506,
+                  "cell_value": "10"
+                },
+                {
+                  "cell_id": 6508,
+                  "cell_value": "11"
+                },
+                {
+                  "cell_id": 6510,
+                  "cell_value": "12"
+                }
+              ],
+              "header": {
+                "id": 841350766064134,
+                "name": "Size (UK)",
+                "type": 2,
+                "unit": "",
+                "display_name": "ไซส์ (UK)"
+              },
+              "cell_values": [
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11",
+                "12"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "cell_id": 6299,
+                  "cell_value": "37"
+                },
+                {
+                  "cell_id": 6302,
+                  "cell_value": "38"
+                },
+                {
+                  "cell_id": 6316,
+                  "cell_value": "39"
+                },
+                {
+                  "cell_id": 6290,
+                  "cell_value": "40"
+                },
+                {
+                  "cell_id": 6277,
+                  "cell_value": "41"
+                },
+                {
+                  "cell_id": 6286,
+                  "cell_value": "42"
+                },
+                {
+                  "cell_id": 6311,
+                  "cell_value": "43"
+                },
+                {
+                  "cell_id": 6275,
+                  "cell_value": "44"
+                },
+                {
+                  "cell_id": 6285,
+                  "cell_value": "45"
+                },
+                {
+                  "cell_id": 6329,
+                  "cell_value": "46"
+                }
+              ],
+              "header": {
+                "id": 841350766025775,
+                "name": "Size (EU)",
+                "type": 2,
+                "unit": "",
+                "display_name": "ไซส์ (EU)"
+              },
+              "cell_values": [
+                "37",
+                "38",
+                "39",
+                "40",
+                "41",
+                "42",
+                "43",
+                "44",
+                "45",
+                "46"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "cell_id": null,
+                  "cell_value": "22.5"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "23"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "24"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "25"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "26"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "27"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "28"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "28.5"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "29"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "29.5"
+                }
+              ],
+              "header": {
+                "id": 16,
+                "name": "Foot Length",
+                "type": 1,
+                "unit": "cm",
+                "display_name": "ความยาวฝ่าเท้า"
+              },
+              "cell_values": [
+                "22.5",
+                "23",
+                "24",
+                "25",
+                "26",
+                "27",
+                "28",
+                "28.5",
+                "29",
+                "29.5"
+              ]
+            }
+          ]
+        }
+      },
       "tier_variations": [
         {
-          "name": "สี",
+          "name": "ไซส์",
           "type": 0,
           "images": [
-            "sg-11134201-7reqp-mdv8t4339g5i10",
-            "sg-11134201-824hm-mfku4i6if1n11c",
-            "sg-11134201-7rend-m1pfpgzn88qw34",
-            "sg-11134201-824hn-me5lff02qt51a5",
-            "sg-11134201-824hh-me5lfdxn5fcw16",
-            "sg-11134201-7reng-mdv8t3hq4pyt98",
-            "sg-11134201-7repw-mdv8t0kucspua4"
+            "th-11134207-7r98u-lvgy9shti30ad7",
+            "th-11134207-7r98u-lnzqgmunjl0w8e",
+            "th-11134207-7r98y-lnzqgnxhyr1jb3",
+            "th-11134207-7r98x-lnzqgpeht75337",
+            "th-11134207-7r98o-lnzqgr2zcokn35",
+            "th-11134207-7r98r-lnzqgs4ftv8n76",
+            "th-11134207-7r98r-lnzqgtnnl2ef43",
+            "th-11134207-7r98o-lnzqgv89a81ccc",
+            "th-11134207-7r990-lnzqgwu8xdgn42",
+            "th-11134207-7ra0l-mdllq2c0vxf239"
           ],
           "name_tr": null,
           "options": [
-            "FR-C16-ดำ-2",
-            "FR-C19-ลาเต้-2",
-            "FR-C23 แสตนเลส-2",
-            "FR-WS03-ลาเต้-2",
-            "FR-WS03-ชมพู-2",
-            "FR-C9-ดำ-2",
-            "FR-C17-แสตนเลส-2"
+            "3 UK (37 EU)",
+            "4 UK (38 EU)",
+            "5 UK (39EU)",
+            "6 UK (40 EU)",
+            "7 UK (41 EU)",
+            "8 UK (42EU)",
+            "9 UK (43 EU)",
+            "10 UK (44 EU)",
+            "11 UK (45 EU)",
+            "12 UK (46EU)"
           ],
           "options_tr": null,
           "properties": null,
@@ -652,21 +915,58 @@
             "",
             "",
             "",
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            2,
             0,
-            2,
-            2,
-            2,
-            2,
-            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             2
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "th-11110105-6ke15-lnwzstbx8zfrd0",
+          "formats": [
+            {
+              "url": "https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+              "width": 720,
+              "format": 1600008,
+              "height": 1280,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 11,
+          "mms_data": "{\"vid\":\"th-11110105-6ke15-lnwzstbx8zfrd0\",\"biz\":107,\"duration\":11284,\"create_time\":1699625458,\"update_time\":1699625479,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-7r98u-lnwzt9dvudmpb9\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4\",\"url\":\"https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4\",\"width\":720,\"height\":1280,\"bitrate\":558771,\"abitrate\":12428,\"size\":796055,\"fps\":25.09091,\"duration\":11006,\"update_time\":1699625489,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":290031,\"abitrate\":13526,\"size\":425154,\"fps\":25.09091,\"duration\":11008,\"update_time\":1699625502,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16003091699625491.mp4\",\"url\":\"https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16003091699625491.mp4\",\"width\":720,\"height\":1280,\"bitrate\":438574,\"abitrate\":12428,\"size\":633537,\"fps\":25.09091,\"duration\":11006,\"update_time\":1699625505,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+          "thumb_url": "th-11110105-7r98u-lnwzt9dvudmpb9",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 960,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -694,8 +994,116 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "85800000",
-      "rich_text_description": null,
+      "price_before_discount": "263000000",
+      "rich_text_description": {
+        "paragraph_list": [
+          {
+            "text": "ตัวแทนจำหน่ายอุปกรณ์เซฟตี้ PANGOLIN อย่างถูกต้อง รับประกันสินค้าใหม่สภาพดี 100%",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "รองเท้าเซฟตี้ PANGOLIN (แพนโกลิน) รุ่น 0283U สีน้ำตาล หัวเหล็ก พื้น PU",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "คุณสมบัติ :",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "หนังวัวแท้ฟอกนิ่มพิเศษ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ฟอกนิ่มพิเศษความหนา 2.0 - 2.2 มม.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "หัวเหล็ก 200 จูล",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "มาตรฐาน มอก. 523-2554",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ทนน้ำมัน ทนสารเคมี ทนความร้อนได้ 160 C กันลื่นได้ดี",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ค่าต้านทานไฟฟ้า >= 100,000 โอห์ม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "    ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "#SafetyShoes #รองเท้าเซฟตี้ #รองเท้านิรภัย #รองเท้าเซฟตี้หัวเหล็ก #รองเท้าเซฟตี้หุ้มข้อ #Pangolin #แพงโกลิน #แพนโกลิน #0283U #รองเท้าหุ้มข้อ #รองเท้าเซฟตี้ทรงสปอร์ต  ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          }
+        ],
+        "source_language": null
+      },
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
       "is_live_streaming_price": null,
@@ -703,14 +1111,14 @@
       "is_presale_deposit_made": null,
       "presale_dday_start_time": null,
       "show_original_guarantee": null,
-      "size_tier_variation_idx": null,
+      "size_tier_variation_idx": 0,
       "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "85800000",
-      "price_min_before_discount": "85800000",
+      "price_max_before_discount": "263000000",
+      "price_min_before_discount": "263000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -730,13 +1138,75 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 313,
+    "cmt_count": 329,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
       "spend_cash_unit": 100000
     },
-    "size_info": null,
+    "size_info": {
+      "size_tip": null,
+      "size_image": "",
+      "size_table": {
+        "columns": [
+          {
+            "header": {
+              "name": "ไซส์ (UK)",
+              "unit": ""
+            },
+            "cell_values": [
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12"
+            ]
+          },
+          {
+            "header": {
+              "name": "ไซส์ (EU)",
+              "unit": ""
+            },
+            "cell_values": [
+              "37",
+              "38",
+              "39",
+              "40",
+              "41",
+              "42",
+              "43",
+              "44",
+              "45",
+              "46"
+            ]
+          },
+          {
+            "header": {
+              "name": "ความยาวฝ่าเท้า",
+              "unit": "cm"
+            },
+            "cell_values": [
+              "22.5",
+              "23",
+              "24",
+              "25",
+              "26",
+              "27",
+              "28",
+              "28.5",
+              "29",
+              "29.5"
+            ]
+          }
+        ]
+      },
+      "hide_size_banner": false
+    },
     "event_type": 0,
     "flash_sale": null,
     "size_guide": null,
@@ -772,38 +1242,38 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "PCM Enterprise",
-      "ctime": 1471406812,
-      "shopid": 8991335,
+      "name": "Wellsafe Thailand (อุปกรณ์เซฟตี้)",
+      "ctime": 1530518978,
+      "shopid": 77255851,
       "status": null,
-      "userid": 8992631,
+      "userid": 77257323,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "d7f625bde7ab218a5e48947dae6e05fb",
-        "username": "pcmenterprise",
+        "portrait": "34369b28c57c43b0f84baf05114d408d",
+        "username": "wellsafe_thailand",
         "is_seller": true,
         "hide_likes": 0,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 5,
-        "following_count": 332,
+        "following_count": 32,
         "feed_account_info": {
           "can_post_feed": true
         }
       },
       "vacation": false,
-      "item_count": 682,
+      "item_count": 133,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.725301,
+      "rating_star": 4.865164,
       "rating_normal": null,
-      "response_rate": 100,
-      "response_time": 241,
+      "response_rate": 83,
+      "response_time": 4840,
       "shop_location": null,
-      "follower_count": 23347,
+      "follower_count": 4409,
       "is_official_shop": false,
-      "last_active_time": 1797527704,
+      "last_active_time": 1797546759,
       "is_shopee_verified": true,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
@@ -852,26 +1322,54 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "th-11110105-6ke15-lnwzstbx8zfrd0",
+        "formats": [
+          {
+            "url": "https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+            "width": 720,
+            "format": 1600008,
+            "height": 1280,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 11,
+        "mms_data": "{\"vid\":\"th-11110105-6ke15-lnwzstbx8zfrd0\",\"biz\":107,\"duration\":11284,\"create_time\":1699625458,\"update_time\":1699625479,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-7r98u-lnwzt9dvudmpb9\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4\",\"url\":\"https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4\",\"width\":720,\"height\":1280,\"bitrate\":558771,\"abitrate\":12428,\"size\":796055,\"fps\":25.09091,\"duration\":11006,\"update_time\":1699625489,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":290031,\"abitrate\":13526,\"size\":425154,\"fps\":25.09091,\"duration\":11008,\"update_time\":1699625502,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16003091699625491.mp4\",\"url\":\"https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16003091699625491.mp4\",\"width\":720,\"height\":1280,\"bitrate\":438574,\"abitrate\":12428,\"size\":633537,\"fps\":25.09091,\"duration\":11006,\"update_time\":1699625505,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+        "thumb_url": "th-11110105-7r98u-lnwzt9dvudmpb9",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 960,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "sg-11134201-825at-mv1eggu8w0093f",
-        "sg-11134201-824hr-mf27vxsdl7v1b0",
-        "sg-11134201-824i8-me5lfc22xnnnd4",
-        "sg-11134201-7reqn-mdv8sww7qtwd6c",
-        "sg-11134201-7reqh-mdv8sxcv3vxn65",
-        "sg-11134201-7reog-mdv8syhneu5v94",
-        "sg-11134201-7reox-m1pfpisuku6h01",
-        "sg-11134201-7reqn-m1pfpjkvftu1c4",
-        "sg-11134201-7ren4-m1pfpk9ufa9r42"
+        "th-11134207-7r98y-lnwx3d5v11dc71",
+        "th-11134207-7r98q-lnzqe78freqv06",
+        "th-11134207-7r98v-lnwx590dqpf481",
+        "th-11134207-7r98t-lnwx5cxm018030",
+        "th-11134207-7r98t-lnwx6k7aok8721",
+        "th-11134207-7r990-lnwx601g6r1jc1",
+        "f0551f638851cc021bbf4796af7a95d9",
+        "33821e43a4ff8041d531f8b440db58a2"
       ],
       "models": [
         {
           "tier_index": [
-            0
+            9
           ],
-          "gallery_image": "sg-11134201-7reqp-mdv8t4339g5i10",
+          "gallery_image": "th-11134207-7ra0l-mdllq2c0vxf239",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7reqp-mdv8t4339g5i10",
+            "image_hash": "th-11134207-7ra0l-mdllq2c0vxf239",
             "is_aigc_image": false
           }
         },
@@ -879,19 +1377,9 @@
           "tier_index": [
             1
           ],
-          "gallery_image": "sg-11134201-824hm-mfku4i6if1n11c",
+          "gallery_image": "th-11134207-7r98u-lnzqgmunjl0w8e",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-824hm-mfku4i6if1n11c",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            5
-          ],
-          "gallery_image": "sg-11134201-7reng-mdv8t3hq4pyt98",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7reng-mdv8t3hq4pyt98",
+            "image_hash": "th-11134207-7r98u-lnzqgmunjl0w8e",
             "is_aigc_image": false
           }
         },
@@ -899,19 +1387,19 @@
           "tier_index": [
             4
           ],
-          "gallery_image": "sg-11134201-824hh-me5lfdxn5fcw16",
+          "gallery_image": "th-11134207-7r98o-lnzqgr2zcokn35",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-824hh-me5lfdxn5fcw16",
+            "image_hash": "th-11134207-7r98o-lnzqgr2zcokn35",
             "is_aigc_image": false
           }
         },
         {
           "tier_index": [
-            6
+            7
           ],
-          "gallery_image": "sg-11134201-7repw-mdv8t0kucspua4",
+          "gallery_image": "th-11134207-7r98o-lnzqgv89a81ccc",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7repw-mdv8t0kucspua4",
+            "image_hash": "th-11134207-7r98o-lnzqgv89a81ccc",
             "is_aigc_image": false
           }
         },
@@ -919,9 +1407,9 @@
           "tier_index": [
             2
           ],
-          "gallery_image": "sg-11134201-7rend-m1pfpgzn88qw34",
+          "gallery_image": "th-11134207-7r98y-lnzqgnxhyr1jb3",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rend-m1pfpgzn88qw34",
+            "image_hash": "th-11134207-7r98y-lnzqgnxhyr1jb3",
             "is_aigc_image": false
           }
         },
@@ -929,9 +1417,49 @@
           "tier_index": [
             3
           ],
-          "gallery_image": "sg-11134201-824hn-me5lff02qt51a5",
+          "gallery_image": "th-11134207-7r98x-lnzqgpeht75337",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-824hn-me5lff02qt51a5",
+            "image_hash": "th-11134207-7r98x-lnzqgpeht75337",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6
+          ],
+          "gallery_image": "th-11134207-7r98r-lnzqgtnnl2ef43",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7r98r-lnzqgtnnl2ef43",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            8
+          ],
+          "gallery_image": "th-11134207-7r990-lnzqgwu8xdgn42",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7r990-lnzqgwu8xdgn42",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5
+          ],
+          "gallery_image": "th-11134207-7r98r-lnzqgs4ftv8n76",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7r98r-lnzqgs4ftv8n76",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "th-11134207-7r98u-lvgy9shti30ad7",
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7r98u-lvgy9shti30ad7",
             "is_aigc_image": false
           }
         }
@@ -953,8 +1481,41 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "th-11110105-6ke15-lnwzstbx8zfrd0",
+            "formats": [
+              {
+                "url": "https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+                "width": 720,
+                "format": 1600008,
+                "height": 1280,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 11,
+            "mms_data": "{\"vid\":\"th-11110105-6ke15-lnwzstbx8zfrd0\",\"biz\":107,\"duration\":11284,\"create_time\":1699625458,\"update_time\":1699625479,\"serviceID\":2,\"cover\":\"https://down-zl-th.img.susercontent.com/th-11110105-7r98u-lnwzt9dvudmpb9\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4\",\"url\":\"https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4\",\"width\":720,\"height\":1280,\"bitrate\":558771,\"abitrate\":12428,\"size\":796055,\"fps\":25.09091,\"duration\":11006,\"update_time\":1699625489,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":290031,\"abitrate\":13526,\"size\":425154,\"fps\":25.09091,\"duration\":11008,\"update_time\":1699625502,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16003091699625491.mp4\",\"url\":\"https://down-aka-th.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16003091699625491.mp4\",\"width\":720,\"height\":1280,\"bitrate\":438574,\"abitrate\":12428,\"size\":633537,\"fps\":25.09091,\"duration\":11006,\"update_time\":1699625505,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.16000081699625477.mp4",
+            "thumb_url": "th-11110105-7r98u-lnwzt9dvudmpb9",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/th-11110105-6ke15-lnwzstbx8zfrd0.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 960,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "sg-11134201-825at-mv1eggu8w0093f",
+            "url": "th-11134207-7r98y-lnwx3d5v11dc71",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -964,7 +1525,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-824hr-mf27vxsdl7v1b0",
+            "url": "th-11134207-7r98q-lnzqe78freqv06",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -974,7 +1535,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-824i8-me5lfc22xnnnd4",
+            "url": "th-11134207-7r98v-lnwx590dqpf481",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -984,7 +1545,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7reqn-mdv8sww7qtwd6c",
+            "url": "th-11134207-7r98t-lnwx5cxm018030",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -994,7 +1555,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7reqh-mdv8sxcv3vxn65",
+            "url": "th-11134207-7r98t-lnwx6k7aok8721",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1004,7 +1565,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7reog-mdv8syhneu5v94",
+            "url": "th-11134207-7r990-lnwx601g6r1jc1",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1014,7 +1575,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7reox-m1pfpisuku6h01",
+            "url": "f0551f638851cc021bbf4796af7a95d9",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1024,17 +1585,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7reqn-m1pfpjkvftu1c4",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-7ren4-m1pfpk9ufa9r42",
+            "url": "33821e43a4ff8041d531f8b440db58a2",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1049,107 +1600,152 @@
       "shopee_video_req_id": null,
       "first_tier_variations": [
         {
-          "name": "FR-C16-ดำ-2",
-          "image": "sg-11134201-7reqp-mdv8t4339g5i10",
+          "name": "3 UK (37 EU)",
+          "image": "th-11134207-7r98u-lvgy9shti30ad7",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7reqp-mdv8t4339g5i10",
+          "gallery_image": "th-11134207-7r98u-lvgy9shti30ad7",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7reqp-mdv8t4339g5i10",
+            "image_hash": "th-11134207-7r98u-lvgy9shti30ad7",
             "is_aigc_image": false
           }
         },
         {
-          "name": "FR-C19-ลาเต้-2",
-          "image": "sg-11134201-824hm-mfku4i6if1n11c",
+          "name": "4 UK (38 EU)",
+          "image": "th-11134207-7r98u-lnzqgmunjl0w8e",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-824hm-mfku4i6if1n11c",
+          "gallery_image": "th-11134207-7r98u-lnzqgmunjl0w8e",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-824hm-mfku4i6if1n11c",
+            "image_hash": "th-11134207-7r98u-lnzqgmunjl0w8e",
             "is_aigc_image": false
           }
         },
         {
-          "name": "FR-C23 แสตนเลส-2",
-          "image": "sg-11134201-7rend-m1pfpgzn88qw34",
+          "name": "5 UK (39EU)",
+          "image": "th-11134207-7r98y-lnzqgnxhyr1jb3",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rend-m1pfpgzn88qw34",
+          "gallery_image": "th-11134207-7r98y-lnzqgnxhyr1jb3",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rend-m1pfpgzn88qw34",
+            "image_hash": "th-11134207-7r98y-lnzqgnxhyr1jb3",
             "is_aigc_image": false
           }
         },
         {
-          "name": "FR-WS03-ลาเต้-2",
-          "image": "sg-11134201-824hn-me5lff02qt51a5",
+          "name": "6 UK (40 EU)",
+          "image": "th-11134207-7r98x-lnzqgpeht75337",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-824hn-me5lff02qt51a5",
+          "gallery_image": "th-11134207-7r98x-lnzqgpeht75337",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-824hn-me5lff02qt51a5",
+            "image_hash": "th-11134207-7r98x-lnzqgpeht75337",
             "is_aigc_image": false
           }
         },
         {
-          "name": "FR-WS03-ชมพู-2",
-          "image": "sg-11134201-824hh-me5lfdxn5fcw16",
+          "name": "7 UK (41 EU)",
+          "image": "th-11134207-7r98o-lnzqgr2zcokn35",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-824hh-me5lfdxn5fcw16",
+          "gallery_image": "th-11134207-7r98o-lnzqgr2zcokn35",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-824hh-me5lfdxn5fcw16",
+            "image_hash": "th-11134207-7r98o-lnzqgr2zcokn35",
             "is_aigc_image": false
           }
         },
         {
-          "name": "FR-C9-ดำ-2",
-          "image": "sg-11134201-7reng-mdv8t3hq4pyt98",
+          "name": "8 UK (42EU)",
+          "image": "th-11134207-7r98r-lnzqgs4ftv8n76",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7reng-mdv8t3hq4pyt98",
+          "gallery_image": "th-11134207-7r98r-lnzqgs4ftv8n76",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7reng-mdv8t3hq4pyt98",
+            "image_hash": "th-11134207-7r98r-lnzqgs4ftv8n76",
             "is_aigc_image": false
           }
         },
         {
-          "name": "FR-C17-แสตนเลส-2",
-          "image": "sg-11134201-7repw-mdv8t0kucspua4",
+          "name": "9 UK (43 EU)",
+          "image": "th-11134207-7r98r-lnzqgtnnl2ef43",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7repw-mdv8t0kucspua4",
+          "gallery_image": "th-11134207-7r98r-lnzqgtnnl2ef43",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7repw-mdv8t0kucspua4",
+            "image_hash": "th-11134207-7r98r-lnzqgtnnl2ef43",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "10 UK (44 EU)",
+          "image": "th-11134207-7r98o-lnzqgv89a81ccc",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7r98o-lnzqgv89a81ccc",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7r98o-lnzqgv89a81ccc",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "11 UK (45 EU)",
+          "image": "th-11134207-7r990-lnzqgwu8xdgn42",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7r990-lnzqgwu8xdgn42",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7r990-lnzqgwu8xdgn42",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "12 UK (46EU)",
+          "image": "th-11134207-7ra0l-mdllq2c0vxf239",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "th-11134207-7ra0l-mdllq2c0vxf239",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "th-11134207-7ra0l-mdllq2c0vxf239",
             "is_aigc_image": false
           }
         }
@@ -1159,34 +1755,35 @@
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
       "sorted_variation_image_index_list": [
-        0,
         1,
         2,
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8,
+        0,
+        9
       ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 313,
-      "global_sold": 1773,
+      "cmt_count": 329,
+      "global_sold": 723,
       "hide_rating": false,
-      "liked_count": 1077,
+      "liked_count": 547,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 1773,
+      "historical_sold": 723,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
-      "sold_count_disclosure": {
-        "type": 1
-      },
+      "sold_count_disclosure": null,
       "historical_sold_display": null,
       "should_move_ratings_above": null,
       "hide_other_product_reviews_in_shop": false
@@ -1225,12 +1822,24 @@
           "id": 23,
           "icon": "th-11134258-7rasg-m16xwcaecpbo99",
           "type": null,
-          "title": "ความคุ้มครองอุปกรณ์อิเล็กทรอนิกส์",
+          "title": "ความคุ้มครองสินค้า",
           "insurance": null,
           "description": "เรียนรู้เพิ่มเติม",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210846274720609839",
+          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210842088935241225",
+          "insurance_drawer": {}
+        },
+        {
+          "id": 23,
+          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
+          "type": null,
+          "title": "ความคุ้มครองสินค้า",
+          "insurance": null,
+          "description": "เรียนรู้เพิ่มเติม",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=1672933236801559003",
           "insurance_drawer": {}
         }
       ]
@@ -1243,36 +1852,42 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "77200000"
+        "single_value": "236700000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "85800000"
+        "single_value": "263000000"
       }
     },
     "tier_variations": [
       {
-        "name": "สี",
+        "name": "ไซส์",
         "type": 0,
         "images": [
-          "sg-11134201-7reqp-mdv8t4339g5i10",
-          "sg-11134201-824hm-mfku4i6if1n11c",
-          "sg-11134201-7rend-m1pfpgzn88qw34",
-          "sg-11134201-824hn-me5lff02qt51a5",
-          "sg-11134201-824hh-me5lfdxn5fcw16",
-          "sg-11134201-7reng-mdv8t3hq4pyt98",
-          "sg-11134201-7repw-mdv8t0kucspua4"
+          "th-11134207-7r98u-lvgy9shti30ad7",
+          "th-11134207-7r98u-lnzqgmunjl0w8e",
+          "th-11134207-7r98y-lnzqgnxhyr1jb3",
+          "th-11134207-7r98x-lnzqgpeht75337",
+          "th-11134207-7r98o-lnzqgr2zcokn35",
+          "th-11134207-7r98r-lnzqgs4ftv8n76",
+          "th-11134207-7r98r-lnzqgtnnl2ef43",
+          "th-11134207-7r98o-lnzqgv89a81ccc",
+          "th-11134207-7r990-lnzqgwu8xdgn42",
+          "th-11134207-7ra0l-mdllq2c0vxf239"
         ],
         "options": [
-          "FR-C16-ดำ-2",
-          "FR-C19-ลาเต้-2",
-          "FR-C23 แสตนเลส-2",
-          "FR-WS03-ลาเต้-2",
-          "FR-WS03-ชมพู-2",
-          "FR-C9-ดำ-2",
-          "FR-C17-แสตนเลส-2"
+          "3 UK (37 EU)",
+          "4 UK (38 EU)",
+          "5 UK (39EU)",
+          "6 UK (40 EU)",
+          "7 UK (41 EU)",
+          "8 UK (42EU)",
+          "9 UK (43 EU)",
+          "10 UK (44 EU)",
+          "11 UK (45 EU)",
+          "12 UK (46EU)"
         ]
       }
     ],
@@ -1289,7 +1904,12 @@
         },
         {
           "id": 23,
-          "text": "ความคุ้มครองอุปกรณ์อิเล็กทรอนิกส์",
+          "text": "ความคุ้มครองสินค้า",
+          "type": null
+        },
+        {
+          "id": 23,
+          "text": "ความคุ้มครองสินค้า",
           "type": null
         }
       ]
@@ -1312,14 +1932,29 @@
       "attrs": [
         {
           "id": null,
-          "url": "/search?brands=1117008",
+          "url": "/search?brands=1121312",
           "name": "สินค้า",
           "type": 1,
-          "value": "FRY KING (ฟราย คิง)",
+          "value": "Pangolin(แพงโกลิน)",
           "val_id": null,
           "name_tr": null,
-          "brand_id": 1117008,
-          "full_url": "https://shopee.co.th/search?brands=1117008",
+          "brand_id": 1121312,
+          "full_url": "https://shopee.co.th/search?brands=1121312",
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100199,
+          "url": null,
+          "name": "ประเภทตัวยึดรองเท้า",
+          "type": 5,
+          "value": "แบบเชือกผูก",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
@@ -1341,116 +1976,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100121,
+          "id": 100134,
           "url": null,
-          "name": "ระยะเวลาการรับประกัน",
+          "name": "วัสดุ",
           "type": 5,
-          "value": "12 เดือน",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "ประเภทการประกัน",
-          "type": 5,
-          "value": "ประกันจากผู้ผลิต",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101219,
-          "url": null,
-          "name": "Custom Product",
-          "type": 5,
-          "value": "ไม่ใช่",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100277,
-          "url": null,
-          "name": "ประเภทหัวเตา",
-          "type": 5,
-          "value": "Others",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100323,
-          "url": null,
-          "name": "แรงดันไฟฟ้านำเข้า",
-          "type": 5,
-          "value": "220V",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100355,
-          "url": null,
-          "name": "การใช้พลังงาน",
-          "type": 5,
-          "value": "1000W",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100942,
-          "url": null,
-          "name": "ขนาด (ยาว x กว้าง x สูง)",
-          "type": 5,
-          "value": "21x22x7.5",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100967,
-          "url": null,
-          "name": "หมายเลขมอก.",
-          "type": 5,
-          "value": "1641-2552",
+          "value": "หนัง",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1465,7 +1995,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดกรุงเทพมหานคร",
+          "value": "จังหวัดพิษณุโลก",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1478,26 +2008,20 @@
       ],
       "categories": [
         {
-          "catid": 11044955,
+          "catid": 11044949,
           "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
+          "display_name": "รองเท้าผู้ชาย",
           "is_default_subcat": false
         },
         {
-          "catid": 11045170,
-          "no_sub": false,
-          "display_name": "เครื่องใช้ไฟฟ้าในครัวขนาดเล็ก",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 11045738,
+          "catid": 11045099,
           "no_sub": true,
-          "display_name": "อุปกรณ์ประกอบอาหารแบบพิเศษ",
+          "display_name": "รองเท้าเซฟตี้",
           "is_default_subcat": false
         }
       ],
       "related_items": [],
-      "upfront_attrs": null,
+      "upfront_attrs": [],
       "fresh_featured_attrs": null
     },
     "shop_vouchers_meta": null,
@@ -1507,7 +2031,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Fry King (PCM) เครื่องทำวาฟเฟิลสี่เหลี่ยม รุ่น FR-C23",
+          "text": "ตัวแทนจำหน่ายอุปกรณ์เซฟตี้ PANGOLIN อย่างถูกต้อง รับประกันสินค้าใหม่สภาพดี 100%",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1523,7 +2047,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "📌รายละเอียดสินค้า",
+          "text": "รองเท้าเซฟตี้ PANGOLIN (แพนโกลิน) รุ่น 0283U สีน้ำตาล หัวเหล็ก พื้น PU",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1531,7 +2055,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- กำลังไฟ 1000 วัตต์",
+          "text": " ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1539,7 +2063,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- วาฟเฟิลสุกเร็วทั่วถึง",
+          "text": "คุณสมบัติ :",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1547,7 +2071,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- ปรับระดับความร้อนได้ตามต้องการ เพื่อความสะดวกในการใช้งาน",
+          "text": "หนังวัวแท้ฟอกนิ่มพิเศษ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1555,7 +2079,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- ไฟแสดงสถานะ แจ้งให้ทราบเมื่อเครื่องพร้อมใช้งาน",
+          "text": "ฟอกนิ่มพิเศษความหนา 2.0 - 2.2 มม.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1563,7 +2087,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- ถาดเคลือบ Non-stick ป้องกันขนมติดพิมพ์และทำความสะอาดง่าย",
+          "text": "หัวเหล็ก 200 จูล",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1571,7 +2095,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- ขนาดกระทัดรัด เคลื่อนย้ายสะดวก เหมาะกับทุกพื้นที่ในครัว",
+          "text": "มาตรฐาน มอก. 523-2554",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1579,7 +2103,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- ขนาดสินค้า 21x22x7.5 cm",
+          "text": "ทนน้ำมัน ทนสารเคมี ทนความร้อนได้ 160 C กันลื่นได้ดี",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1587,7 +2111,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- น้ำหนัก 1.2 kg",
+          "text": "ค่าต้านทานไฟฟ้า >= 100,000 โอห์ม",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1595,719 +2119,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 2
-        },
-        {
-          "text": "-----------------------------------------------------------------------------",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "FRY KING [PCM] เครื่องทำวาฟเฟิล กลมหนา หลุมลึก รุ่น FR-C17",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 2
-        },
-        {
-          "text": "📌รายละเอียดสินค้า",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- เครื่องอบขนมวาฟเฟิล แผ่นกลมหนา",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สามารถอบได้ 4 ชิ้นต่อครั้ง ใช้เวลาอบเพียงแค่ 5-7 นาที",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สำหรับทำวาฟเฟิลกลม ขนาด 18ซม",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- พิมพ์ขนมมีความลึกเป็นพิเศษ (หลุมลึกถึง 1.3ซม)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ทำให้อบขนมวาฟเฟิลได้เนื้อหนานุ่ม อร่อย-",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สามารถปรับความร้อนในการอบได้ 7 ระดับ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- มีไฟเตือนเมื่อขนมสุกได้ที่แล้ว",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- พิมพ์เคลือบสารกันติดอย่างดี",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ทำความสะอาดและดูแลรักษาง่าย เคลื่อนย้ายสะดวก",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ฝานอกทำจากวัสดุสเตนเลสสตีล",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ได้ขนาดขนม 18 ซม.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- กำลังไฟ 920 วัตต์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- แรงดันไฟฟ้า 220-240V, 50H",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- รับประกัน โดยบริษัท fryking 1 ปี",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ขนาดสินค้า : 30.2 x 13.8 x 22.6 ซม.-น้ำหนัก : 2 กก.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- เลข มอก. 1641-2552",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "-----------------------------------------------------------------------------",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "FRY KING [PCM] เครื่องทำวาฟเฟิลและแซนวิช 2 in 1 รุ่น FR-C9",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "📌รายละเอียดสินค้า",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- เครื่องทำวาฟเฟิล รูปทรงสี่เหลี่ยม เนื้อหนานุ่ม",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- เปลี่ยนใส่ถาดทำแซนวิชได้",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สามารถอบได้ 2 ชิ้นใหญ่ต่อครั้ง",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- มีตัวล็อคที่ตัวเครื่อง",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ด้านนอกตัวเครื่องทำจากพลาสติก ABS อย่างดี ทนความร้อน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ถาดพิมพ์ Non-Stick",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- มีไฟแสดงสถานะการทำงาน สีแดง-เขียว",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ทำความสะอาดได้ง่าย สามารถถอดเปลี่ยนถาดพิมพ์ได้",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ถาดพิมพ์ : 2 ถาด",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- กำลังไฟฟ้า : 700 W./ 220 V.-50 Hz.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ขนาด : 25.9 x 14 x 26 ซม.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- น้ำหนัก : 1.5 กก.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "-----------------------------------------------------------------------------",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "FRYKING (PCM) เครื่องทำโดนัทวาฟเฟิล ลายดอกไม้ รุ่น FR-C16",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "เครื่องทำโดนัท ลายดอกไม้ สารมารถใช้ได้ทั้งแป้งวาฟเฟิล แป้งโดนัท และแป้งบ้าบิ่นทำขนมลายน่ารัก ขึ้นรูปดี กระทะเคลือเทฟลอน ขนมไม่ติดกระทะ สามารถทำขนมโดนัททีเดียวได้ถึง 6 ชิ้น พร้อมทาน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "📌รายละเอียดสินค้า",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- แรงดันไฟฟ้า 220โวลต์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ความถี่ 50 เฮิรตซ์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- กำลังไฟฟ้า 1200 วัตต์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ขนาด 25x28x10 เซนติเมตร",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ขนาดพิมพ์ 7x7 เซนติเมตร",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- น้ำหนัก 1.65 กิโลกรัม",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- มอก.1641-2552",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "-----------------------------------------------------------------------------",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "FRY KING (PCM) เตาขนมครกไฟฟ้า รุ่น FR-C19",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "📌รายละเอียด",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สำหรับทำขนมหลากหลายแบบ เช่น ขนมครกสิงคโปร์ ขนมครก ขนมไข่ ขนมบ้าบิ่นกลม ห่อหมก ทาโกยากิ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ขนาดถาด 30 ซม.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ปรับความร้อนได้",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ถาดเคลือบ Non-Stick",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ตัวเครื่องพลาสติก ABS",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- มีไฟแสดงสถานะ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สำหรับทำขนมหลากหลายแบบ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- กำลังไฟฟ้า 1500 วัตต์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ตั้งอุณหภูมิได้",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ขนาดสินค้า: 21.1*33.6*35.7 ซม. (ก*ย*ส)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ขนาดแพ็คเก็ต 34.2 16.5 x 34.5 ซม.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- น้ำหนัก: 1.45 กก.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- รับประกันฮีตเตอร์: 1ปี",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สินค้ามอก.1641-2552",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "-------------------------------------------------------------------",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "FRY KING [PCM] เครื่องทำวาฟเฟิล 2 แบบ 2 in 1 รุ่น FR-WS03",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 2
-        },
-        {
-          "text": "เครื่องทำวาฟเฟิล (วงกลมและ 3 หลุม) มาพร้อบถาดพิมพ์ 2 แบบ (วงกลม / 3 หลุม) เคลือบ เชรามิก NON-STICK ไม่ติดพิมพ์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "ล้างง่าย ปรับอุณหภูมิได้ 7 ระดับ พร้อมฮีตเตอร์คู่บน-ล่าง กระจายความร้อนทั่วถึงมี ไฟแสดงสถานะและระบตัดไฟอัดโมมัติ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "ใช้งานปลอดภัย ดีไซน์กะทัดรัดกันสมัย มีที่เก็บสายไฟ เลือกได้ 2 สี Soft Dune / Blush Rose",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 2
-        },
-        {
-          "text": "📌รายละเอียด",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ถาดพิมพ์ถอดเปลี่ยนได้ 2 แบบ : วาฟเฟิลวงกลม 17 ชม. / วาฟเฟิล 3 หลุม 0 7 ชม.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- เคลือบเซรามิก NON-STICK : ไม่ติดพิมพ์ ล้างง่าย ลดการใช้น้ำมัน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ปรับอุณหภูมิ 7 ระดับ + ระบบควบคุมอัตโนมัติ : เลือกความกรอบ เนื้อสัมผัสได้ตามใจ สุกทั่วถึงทุกครั้ง",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ฮีตเตอร์คู่บน-ล่าง : ร้อนเร็ว อบสุกไว ไม่ต้องพลิกด้าน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ไฟแสดงสถานะ 2 สี : ส้ม = อุ่นเครื่อง / เขียว = พร้อมใช้งาน",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- ดีไชน์กะทัดรัด : มีที่เก็บสายไฟ จัดเก็บง่าย เลือกได้ 2 สี Soft Dune และ Blush Rose",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- สินค้ารับประกัน 1 ปี",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- กำลังไฟฟ้า 950 วัตต์",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- แรงดันไฟฟ้า 220V.- 50Hz.",
+          "text": "    ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2315,7 +2127,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- ขนาดสินค้า 20 x 27.5 x 10.5 ชม",
+          "text": "#SafetyShoes #รองเท้าเซฟตี้ #รองเท้านิรภัย #รองเท้าเซฟตี้หัวเหล็ก #รองเท้าเซฟตี้หุ้มข้อ #Pangolin #แพงโกลิน #แพนโกลิน #0283U #รองเท้าหุ้มข้อ #รองเท้าเซฟตี้ทรงสปอร์ต  ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2338,16 +2150,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-17T17:16:09.114074+00:00",
-  "created_at": "2026-12-17T17:15:21",
-  "request_id": "b9b2b271-11a7-4d98-ba84-6010edcc9c19",
-  "updated_at": "2026-12-17T17:15:52",
+  "timestamp": "2026-12-17T22:52:30.844331+00:00",
+  "created_at": "2026-12-17T22:52:08",
+  "request_id": "6b2ead42-89c7-4d8b-9015-1716e682eb9b",
+  "updated_at": "2026-12-17T22:52:20",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 31.0,
+  "elapsed_time": 12.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/8991335/26615031912",
+    "url": "https://shopee.co.th/product/77255851/1308208867",
     "is_batch_scraping_shopee": true
   }
 }
