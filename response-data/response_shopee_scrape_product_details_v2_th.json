@@ -1,46 +1,60 @@
 {
   "result": {
     "item": {
-      "flag": 131072,
-      "name": "อิมพีเรียลบัตเตอร์คุกกี้กลิ่นคาราเมลผสมแมคคาเดเมียและไวท์ช็อกโกแลต 200กรัม Imperial Caramel Cookies 200g",
+      "flag": 268632064,
+      "name": "รองเท้ากีฬา รองเท้าวิ่งลําลอง ระบายอากาศได้ดี ป้องกันการลื่นไถล สีขาว แฟชั่นทันสมัย สไตล์เกาหลี สําหรับผู้ชาย",
       "brand": null,
-      "ctime": 1793021155,
-      "image": "sg-11134201-8259l-mvzqdgq7hvd43a",
+      "ctime": 1684059787,
+      "image": "sg-11134201-7qves-lgrt7tl1u04j5b",
       "liked": false,
-      "price": "8400000",
-      "stock": "29",
-      "title": "อิมพีเรียลบัตเตอร์คุกกี้กลิ่นคาราเมลผสมแมคคาเดเมียและไวท์ช็อกโกแลต 200กรัม Imperial Caramel Cookies 200g",
-      "cat_id": 100629,
+      "price": "14900000",
+      "stock": "1096",
+      "title": "รองเท้ากีฬา รองเท้าวิ่งลําลอง ระบายอากาศได้ดี ป้องกันการลื่นไถล สีขาว แฟชั่นทันสมัย สไตล์เกาหลี สําหรับผู้ชาย",
+      "cat_id": 100012,
       "images": [
-        "sg-11134201-8259l-mvzqdgq7hvd43a"
+        "sg-11134201-7qves-lgrt7tl1u04j5b",
+        "sg-11134201-7qvdl-lgru51idqo1b7d",
+        "sg-11134201-7qvdj-lgru51idqo6y8b",
+        "cn-11134207-7r98o-lz2qy4dd831v31",
+        "cn-11134207-7r98o-lz2qyfbd7iib01",
+        "cn-11134207-7r98o-lz2qz37s8ejm3b",
+        "cn-11134207-7r98o-lz2qzbwhismra8",
+        "sg-11134201-7rdwi-lz2r0bkbc27gc1",
+        "cn-11134207-7r98o-lz2r0mrqxp5uee"
       ],
-      "itemid": 53019920479,
+      "itemid": 23967877228,
       "models": [
         {
-          "name": "",
-          "sold": 3,
-          "price": "8400000",
-          "stock": 29,
-          "itemid": 53019920479,
+          "name": "สีฟ้า,40",
+          "sold": 397,
+          "price": "18900000",
+          "stock": 44,
+          "itemid": 23967877228,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              1,
+              1
             ],
             "is_pre_order": false,
-            "estimated_days": 2
+            "estimated_days": 1
           },
-          "item_id": 53019920479,
-          "modelid": 416663360732,
+          "item_id": 23967877228,
+          "modelid": 137580885985,
           "name_tr": null,
-          "model_id": "416663360732",
+          "model_id": "137580885985",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 29,
+          "normal_stock": 44,
           "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -49,35 +63,887 @@
           ],
           "promotion_id": null,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "8400000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6290
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีดํา,44",
+          "sold": 489,
+          "price": "18900000",
+          "stock": 34,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885978,
+          "name_tr": null,
+          "model_id": "137580885978",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 34,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6275
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีขาว,42",
+          "sold": 2266,
+          "price": "18900000",
+          "stock": 169,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885981,
+          "name_tr": null,
+          "model_id": "137580885981",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 169,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6286
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีดํา,42",
+          "sold": 743,
+          "price": "18900000",
+          "stock": 71,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885990,
+          "name_tr": null,
+          "model_id": "137580885990",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 71,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6286
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีฟ้า,44",
+          "sold": 343,
+          "price": "18900000",
+          "stock": 23,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885989,
+          "name_tr": null,
+          "model_id": "137580885989",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 23,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6275
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีขาว,39",
+          "sold": 842,
+          "price": "18900000",
+          "stock": 82,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885993,
+          "name_tr": null,
+          "model_id": "137580885993",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 82,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6316
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีขาว,40",
+          "sold": 1296,
+          "price": "18900000",
+          "stock": 115,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885994,
+          "name_tr": null,
+          "model_id": "137580885994",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 115,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6290
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีฟ้า,41",
+          "sold": 470,
+          "price": "18900000",
+          "stock": 25,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885991,
+          "name_tr": null,
+          "model_id": "137580885991",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 25,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6277
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีฟ้า,39",
+          "sold": 234,
+          "price": "18900000",
+          "stock": 36,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885992,
+          "name_tr": null,
+          "model_id": "137580885992",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 36,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6316
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีขาว,44",
+          "sold": 1141,
+          "price": "18900000",
+          "stock": 101,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885988,
+          "name_tr": null,
+          "model_id": "137580885988",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 101,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6275
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีขาว,41",
+          "sold": 1451,
+          "price": "18900000",
+          "stock": 81,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885987,
+          "name_tr": null,
+          "model_id": "137580885987",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 81,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6277
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีดํา,39",
+          "sold": 331,
+          "price": "14900000",
+          "stock": 26,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885986,
+          "name_tr": null,
+          "model_id": "137580885986",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 26,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6316
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีขาว,43",
+          "sold": 1636,
+          "price": "18900000",
+          "stock": 90,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885979,
+          "name_tr": null,
+          "model_id": "137580885979",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 90,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6311
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีดํา,43",
+          "sold": 575,
+          "price": "18900000",
+          "stock": 61,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885982,
+          "name_tr": null,
+          "model_id": "137580885982",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 61,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6311
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีฟ้า,43",
+          "sold": 743,
+          "price": "18900000",
+          "stock": 79,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885984,
+          "name_tr": null,
+          "model_id": "137580885984",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 79,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6311
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีฟ้า,42",
+          "sold": 718,
+          "price": "18900000",
+          "stock": 58,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885977,
+          "name_tr": null,
+          "model_id": "137580885977",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 58,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6286
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีดํา,41",
+          "sold": 436,
+          "price": "18900000",
+          "stock": 40,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885983,
+          "name_tr": null,
+          "model_id": "137580885983",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 40,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6277
+            ]
+          },
+          "price_before_discount": "43400000",
+          "is_lowest_price_at_shopee": null,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": null
+        },
+        {
+          "name": "สีดํา,40",
+          "sold": 368,
+          "price": "18900000",
+          "stock": 55,
+          "itemid": 23967877228,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 1
+          },
+          "item_id": 23967877228,
+          "modelid": 137580885980,
+          "name_tr": null,
+          "model_id": "137580885980",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": null,
+          "is_clickable": true,
+          "normal_stock": 55,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": null,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6290
+            ]
+          },
+          "price_before_discount": "43400000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 1827986356,
+      "shopid": 886170897,
       "status": 1,
       "is_mart": false,
-      "item_id": 53019920479,
-      "shop_id": 1827986356,
+      "item_id": 23967877228,
+      "shop_id": 886170897,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
       "brand_id": 0,
+      "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
-      "cb_option": 0,
-      "cmt_count": 1,
+      "cb_option": 1,
+      "cmt_count": 3879,
       "coin_info": {
-        "coin_earn_items": [
-          {
-            "coin_earn": 0
-          }
-        ],
+        "coin_earn_items": [],
         "coin_earn_label": null,
         "spend_cash_unit": 100000
       },
@@ -85,30 +951,63 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1000028,
-        2058593,
         844931064601283,
+        844931086908638,
+        1428713,
+        1718087960,
+        700640027,
+        1908622,
+        1000028,
+        1000110,
+        1001365,
+        2073655,
+        2058593,
+        2158743,
+        298983407,
+        2213645,
+        2213586,
+        299073362,
+        700810080,
+        822059879273478,
+        1948020500716556,
+        298933337,
+        998286037,
         822059879271430,
-        298923404,
-        2108629,
-        2383661,
-        299253377,
-        299283320,
-        999176004,
+        831435736676373,
+        822120593886220,
+        822120593887756,
+        4199820314396172,
+        814381247166470,
+        700960097,
+        1978602,
+        298803386,
+        700960099,
+        1718067928,
+        2383619,
+        998236066,
+        2348664,
+        298923318,
+        298628334,
+        2063592,
         298893326,
-        2288632,
-        2063618
+        998286006,
+        2288631,
+        2063604,
+        2058592,
+        2063618,
+        2058612,
+        2288632
       ],
-      "price_max": "8400000",
-      "price_min": "8400000",
+      "price_max": "18900000",
+      "price_min": "14900000",
       "attributes": [
         {
-          "id": 101535,
+          "id": 100134,
           "url": null,
-          "name": "ประเภทของการผลิต",
+          "name": "วัสดุ",
           "type": null,
-          "value": "ผลิตในโรงงาน",
-          "val_id": 13623,
+          "value": "ผ้าแคนวาส",
+          "val_id": 1129,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -118,12 +1017,27 @@
           "item_attribute_type": null
         },
         {
-          "id": 100963,
+          "id": 100155,
           "url": null,
-          "name": "หมายเลขใบอนุญาต/อย.",
+          "name": "โอกาส",
           "type": null,
-          "value": "ระบุตามบรรจุภัณฑ์",
-          "val_id": 0,
+          "value": "ไม่เป็นทางการ",
+          "val_id": 1387,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100207,
+          "url": null,
+          "name": "ความสูงรองเท้า",
+          "type": null,
+          "value": "ข้อต่ำ",
+          "val_id": 1737,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -135,135 +1049,301 @@
       ],
       "categories": [
         {
-          "catid": 100629,
+          "catid": 100012,
           "no_sub": false,
-          "display_name": "อาหารและเครื่องดื่ม",
+          "display_name": "รองเท้าผู้ชาย",
           "is_default_subcat": false
         },
         {
-          "catid": 100646,
-          "no_sub": false,
-          "display_name": "ขนมขบเคี้ยว",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 100787,
+          "catid": 100064,
           "no_sub": true,
-          "display_name": "บิสกิต, คุกกี้, เวเฟอร์",
+          "display_name": "รองเท้าผ้าใบ",
           "is_default_subcat": false
         }
       ],
       "disclaimer": null,
       "is_presale": false,
       "is_preview": false,
-      "size_chart": null,
+      "size_chart": "",
       "title_type": 1,
-      "description": "อิมพีเรียลบัตเตอร์คุกกี้กลิ่นคาราเมลผสมแมคคาเดเมียและไวท์ช็อกโกแลต 200กรัม Imperial Caramel Cookies 200g",
-      "global_sold": 3,
+      "description": "📱 ติดตามเราเพื่อรับข้อเสนอเพิ่มเติม 🌼\n🥳 สต็อกสำเร็จรูป\n🤩  สีที่สามารถสั่งซื้อได้หมายความว่ามีสินค้าในสต็อก\n\n👇 คู่มือการวัด 👇\nขนาด 39 = ความยาวเท้า 24.5 ซม\nขนาด 40 = ความยาวเท้า 25.0 ซม\nขนาด 41 = ความยาวเท้า 25.5 ซม\nขนาด 42 = ความยาวเท้า 26.0 ซม\nขนาด 43 = ความยาวเท้า 26.5 ซม\nขนาด 44 = ความยาวเท้า 27.0 ซม\n\n👉 หากเท้ากว้างหรืออ้วนขึ้น ให้เลือกไซส์ที่ใหญ่ขึ้น\n👉 รายการที่มีรูปถ่ายจริง แต่อาจยังมีความแตกต่างของสีระหว่างภาพถ่ายและของจริงเนื่องจากการสะท้อนสีของจอแสดงผลพื้นหลัง ฯลฯ โปรดทราบว่า ☑️\n\n📩 หากมีคำถามใด ๆ กรุณาพูดคุยกับฉันและเราจะตอบกลับโดยเร็วที่สุด 🥰\n\nบันทึกย่อ:\n🚫 ไม่มีราคา / ไม่มีใบเสร็จรับเงิน\n🚫  หากรายละเอียดการจัดส่งไม่ถูกต้องสีผิดขนาดรายการหรือปริมาณไม่ถูกต้องโปรดยกเลิกคำสั่งซื้อภายใน 15 นาที\n🚫  ไม่สามารถยกเลิกหลังจากยังคงใช้หมายเลขติดตาม\n\n\n\n\n\n\n\n\n\nรูปแบบสีทึบ: รูปแบบสีทึบ\nกีฬาที่ใช้บังคับ: บาสเก็ตบอล\nประเภทแหล่งที่มา: สินค้าเฉพาะจุด\nหมวดหมู่สินค้า: รองเท้าคริกเก็ต\nความสูงด้านบน: ส่วนบนสูง: ส่วนบนสูง\nส้นสูง: แบน\nขนาด: 39,40,41,42,43,44\nเทคโนโลยี แต่เพียงผู้เดียว: รองเท้ากาว\nความลึกของการเปิด: ปากสูง (สูงกว่า 11 ซม.)\nวัสดุ แต่เพียงผู้เดียว: PU\nองค์ประกอบยอดนิยม: ด้ายเย็บผ้า\nวิธีปิดเครื่อง: การผูกเชือก\nวัสดุพื้นรองเท้า: ผ้าฝ้าย\nสถานการณ์ที่เกี่ยวข้อง: งานเลี้ยงงานแต่งงาน\nเวลาจัดส่งที่เร็วที่สุด: รุ่นทั่วไป\nวัสดุด้านบน: หนังสังเคราะห์\nวิธีสวมใส่: แขนเสื้อ / รองเท้าหุ้มส้น\nสไตล์: สบาย ๆ",
+      "global_sold": 14479,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 0,
+      "liked_count": 1860,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "29",
+      "normal_stock": "1096",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044943,
+          "catid": 11044949,
           "no_sub": false,
-          "display_name": "อาหารและเครื่องดื่ม",
+          "display_name": "รองเท้าผู้ชาย",
           "is_default_subcat": false
         },
         {
-          "catid": 11045055,
+          "catid": 11045022,
           "no_sub": false,
-          "display_name": "ขนม",
+          "display_name": "รองเท้าผ้าใบ",
           "is_default_subcat": false
         },
         {
-          "catid": 11045393,
+          "catid": 11046661,
           "no_sub": true,
-          "display_name": "บิสกิต, คุ้กกี้, เวเฟอร์",
+          "display_name": "Low- Top Sneakers",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "Tops Chantaburi",
-        "ctime": 1778733107,
-        "shopid": 1827986356,
+        "name": "zongxiang.th",
+        "ctime": 1666165686,
+        "shopid": 886170897,
         "status": null,
-        "userid": 6484332427,
+        "userid": 886212383,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "th-11134216-81ztd-mtuomv24xds8a9",
-          "username": "spm_533",
+          "portrait": "cn-11134216-820l4-mm7o6ri1ymm854",
+          "username": "zongxiang.th",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 2
+          "following_count": 2,
+          "feed_account_info": {
+            "can_post_feed": true
+          }
         },
         "vacation": false,
-        "item_count": 16154,
+        "item_count": 214,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.974026,
+        "rating_star": 4.751132,
         "rating_normal": null,
-        "response_rate": null,
-        "response_time": null,
+        "response_rate": 93,
+        "response_time": 13668,
         "shop_location": null,
-        "follower_count": 67,
-        "is_official_shop": true,
-        "last_active_time": 1797611059,
+        "follower_count": 3726,
+        "is_official_shop": false,
+        "last_active_time": 1797637191,
         "is_shopee_verified": false,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "จังหวัดจันทบุรี",
-      "show_discount": 0,
-      "stock_display": "29",
+      "shop_location": "จังหวัดสมุทรสาคร",
+      "show_discount": 66,
+      "stock_display": "1096",
       "description_tr": null,
       "discount_stock": null,
-      "estimated_days": 2,
+      "estimated_days": 1,
       "invoice_option": null,
       "is_super_vitem": null,
       "is_unavailable": false,
       "item_has_video": false,
-      "badge_icon_type": 0,
+      "badge_icon_type": 9,
       "coin_earn_label": null,
-      "historical_sold": 3,
-      "is_fashion_item": false,
-      "size_chart_info": null,
+      "historical_sold": 14479,
+      "is_fashion_item": true,
+      "size_chart_info": {
+        "name": "男鞋尺码表",
+        "table": {
+          "unit": "cm",
+          "columns": [
+            {
+              "cells": [
+                {
+                  "cell_id": 6390,
+                  "cell_value": "7"
+                },
+                {
+                  "cell_id": 6391,
+                  "cell_value": "7.5"
+                },
+                {
+                  "cell_id": 6392,
+                  "cell_value": "8"
+                },
+                {
+                  "cell_id": 6393,
+                  "cell_value": "8.5"
+                },
+                {
+                  "cell_id": 6394,
+                  "cell_value": "9"
+                },
+                {
+                  "cell_id": 6395,
+                  "cell_value": "9.5"
+                }
+              ],
+              "header": {
+                "id": 841350765989888,
+                "name": "Size (US)",
+                "type": 2,
+                "unit": "",
+                "display_name": "ไซส์ (US)"
+              },
+              "cell_values": [
+                "7",
+                "7.5",
+                "8",
+                "8.5",
+                "9",
+                "9.5"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "cell_id": 6316,
+                  "cell_value": "39"
+                },
+                {
+                  "cell_id": 6290,
+                  "cell_value": "40"
+                },
+                {
+                  "cell_id": 6277,
+                  "cell_value": "41"
+                },
+                {
+                  "cell_id": 6286,
+                  "cell_value": "42"
+                },
+                {
+                  "cell_id": 6311,
+                  "cell_value": "43"
+                },
+                {
+                  "cell_id": 6275,
+                  "cell_value": "44"
+                }
+              ],
+              "header": {
+                "id": 841350766025775,
+                "name": "Size (EU)",
+                "type": 2,
+                "unit": "",
+                "display_name": "ไซส์ (EU)"
+              },
+              "cell_values": [
+                "39",
+                "40",
+                "41",
+                "42",
+                "43",
+                "44"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "cell_id": null,
+                  "cell_value": "24.5"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "25"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "25.5"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "26"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "26.5"
+                },
+                {
+                  "cell_id": null,
+                  "cell_value": "27"
+                }
+              ],
+              "header": {
+                "id": 16,
+                "name": "Foot Length",
+                "type": 1,
+                "unit": "cm",
+                "display_name": "ความยาวฝ่าเท้า"
+              },
+              "cell_values": [
+                "24.5",
+                "25",
+                "25.5",
+                "26",
+                "26.5",
+                "27"
+              ]
+            }
+          ]
+        }
+      },
       "tier_variations": [
         {
-          "name": "",
+          "name": "สี",
           "type": 0,
-          "images": null,
+          "images": [
+            "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "sg-11134201-7qvcx-lgru51fluq77c0"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "สีขาว",
+            "สีฟ้า",
+            "สีดํา"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": [
-            ""
-          ],
+          "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "ขนาด",
+          "type": 0,
+          "images": null,
+          "name_tr": null,
+          "options": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44"
+          ],
+          "options_tr": null,
+          "properties": null,
+          "summed_stocks": null,
+          "selling_points": null,
+          "selling_points_tr": null,
+          "display_indicators": [
+            0,
+            0,
+            0,
+            0,
+            0,
             0
           ]
         }
@@ -273,7 +1353,7 @@
       "bundle_deal_info": null,
       "complaint_policy": null,
       "is_free_shipping": false,
-      "is_official_shop": true,
+      "is_official_shop": false,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
@@ -287,20 +1367,364 @@
       "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": false,
+      "is_partial_fulfilled": true,
       "is_prescription_item": false,
-      "is_service_by_shopee": false,
+      "is_service_by_shopee": true,
       "max_quantity_display": null,
       "selected_real_models": null,
       "welcome_package_type": null,
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "8400000",
+      "price_before_discount": "43400000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": "อิมพีเรียลบัตเตอร์คุกกี้กลิ่นคาราเมลผสมแมคคาเดเมียและไวท์ช็อกโกแลต 200กรัม Imperial Caramel Cookies 200g",
+            "text": "📱 ติดตามเราเพื่อรับข้อเสนอเพิ่มเติม 🌼",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "🥳 สต็อกสำเร็จรูป",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "🤩  สีที่สามารถสั่งซื้อได้หมายความว่ามีสินค้าในสต็อก",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "👇 คู่มือการวัด 👇",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด 39 = ความยาวเท้า 24.5 ซม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด 40 = ความยาวเท้า 25.0 ซม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด 41 = ความยาวเท้า 25.5 ซม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด 42 = ความยาวเท้า 26.0 ซม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด 43 = ความยาวเท้า 26.5 ซม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด 44 = ความยาวเท้า 27.0 ซม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "👉 หากเท้ากว้างหรืออ้วนขึ้น ให้เลือกไซส์ที่ใหญ่ขึ้น",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "👉 รายการที่มีรูปถ่ายจริง แต่อาจยังมีความแตกต่างของสีระหว่างภาพถ่ายและของจริงเนื่องจากการสะท้อนสีของจอแสดงผลพื้นหลัง ฯลฯ โปรดทราบว่า ☑️",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "📩 หากมีคำถามใด ๆ กรุณาพูดคุยกับฉันและเราจะตอบกลับโดยเร็วที่สุด 🥰",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "บันทึกย่อ:",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "🚫 ไม่มีราคา / ไม่มีใบเสร็จรับเงิน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "🚫  หากรายละเอียดการจัดส่งไม่ถูกต้องสีผิดขนาดรายการหรือปริมาณไม่ถูกต้องโปรดยกเลิกคำสั่งซื้อภายใน 15 นาที",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "🚫  ไม่สามารถยกเลิกหลังจากยังคงใช้หมายเลขติดตาม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.51,
+            "img_id": "cn-11134208-7r98o-lz2r4ntcoihufa",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.565,
+            "img_id": "cn-11134208-7r98o-lz2r4ntcpx2a6a",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.572,
+            "img_id": "cn-11134208-7r98o-lz2r4ntcrbmq70",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 2
+          },
+          {
+            "text": "รูปแบบสีทึบ: รูปแบบสีทึบ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "กีฬาที่ใช้บังคับ: บาสเก็ตบอล",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ประเภทแหล่งที่มา: สินค้าเฉพาะจุด",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "หมวดหมู่สินค้า: รองเท้าคริกเก็ต",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ความสูงด้านบน: ส่วนบนสูง: ส่วนบนสูง",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ส้นสูง: แบน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด: 39,40,41,42,43,44",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "เทคโนโลยี แต่เพียงผู้เดียว: รองเท้ากาว",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ความลึกของการเปิด: ปากสูง (สูงกว่า 11 ซม.)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "วัสดุ แต่เพียงผู้เดียว: PU",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "องค์ประกอบยอดนิยม: ด้ายเย็บผ้า",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "วิธีปิดเครื่อง: การผูกเชือก",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "วัสดุพื้นรองเท้า: ผ้าฝ้าย",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "สถานการณ์ที่เกี่ยวข้อง: งานเลี้ยงงานแต่งงาน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "เวลาจัดส่งที่เร็วที่สุด: รุ่นทั่วไป",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "วัสดุด้านบน: หนังสังเคราะห์",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "วิธีสวมใส่: แขนเสื้อ / รองเท้าหุ้มส้น",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "สไตล์: สบาย ๆ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -317,21 +1741,21 @@
       "is_presale_deposit_made": null,
       "presale_dday_start_time": null,
       "show_original_guarantee": null,
-      "size_tier_variation_idx": null,
+      "size_tier_variation_idx": 1,
       "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "8400000",
-      "price_min_before_discount": "8400000",
+      "price_max_before_discount": "43400000",
+      "price_min_before_discount": "43400000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
       "show_shopee_verified_label": false,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -344,17 +1768,63 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 1,
+    "cmt_count": 3879,
     "coin_info": {
-      "coin_earn_items": [
-        {
-          "coin_earn": 0
-        }
-      ],
+      "coin_earn_items": [],
       "coin_earn_label": null,
       "spend_cash_unit": 100000
     },
-    "size_info": null,
+    "size_info": {
+      "size_tip": 3,
+      "size_image": "",
+      "size_table": {
+        "columns": [
+          {
+            "header": {
+              "name": "ไซส์ (US)",
+              "unit": ""
+            },
+            "cell_values": [
+              "7",
+              "7.5",
+              "8",
+              "8.5",
+              "9",
+              "9.5"
+            ]
+          },
+          {
+            "header": {
+              "name": "ไซส์ (EU)",
+              "unit": ""
+            },
+            "cell_values": [
+              "39",
+              "40",
+              "41",
+              "42",
+              "43",
+              "44"
+            ]
+          },
+          {
+            "header": {
+              "name": "ความยาวฝ่าเท้า",
+              "unit": "cm"
+            },
+            "cell_values": [
+              "24.5",
+              "25",
+              "25.5",
+              "26",
+              "26.5",
+              "27"
+            ]
+          }
+        ]
+      },
+      "hide_size_banner": false
+    },
     "event_type": 0,
     "flash_sale": null,
     "size_guide": null,
@@ -375,44 +1845,79 @@
       "show_shopee_verified_label": false,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
-    "bottom_banner": null,
+    "bottom_banner": {
+      "shopee_vip": null,
+      "live_stream": null,
+      "deep_discount": null,
+      "exclusive_price": {
+        "skin": {
+          "text": "VIP Price | สมัครสมาชิก VIP ซื้อได้ในราคา {promotion_price}",
+          "url_link": "https://u.shopee.co.th/share-shopee-vip"
+        },
+        "price": {
+          "range_max": -1,
+          "range_min": -1,
+          "price_mask": null,
+          "single_value": 14100000
+        },
+        "model_id": 137580885986,
+        "promotion_id": 526742515565226,
+        "promotion_price": {
+          "range_max": -1,
+          "range_min": -1,
+          "price_mask": null,
+          "single_value": 14100000
+        }
+      },
+      "flash_sale_preview": null,
+      "membership_exclusive": null,
+      "platform_exclusive_sku": null
+    },
     "deep_discount": null,
     "designer_info": null,
     "product_price": null,
     "shipping_info": null,
-    "shipping_meta": null,
+    "shipping_meta": {
+      "show_cod": null,
+      "show_mart": false,
+      "show_next_day_delivery": false,
+      "show_fufilled_by_shopee": null
+    },
     "shop_detailed": {
-      "name": "Tops Chantaburi",
-      "ctime": 1778733107,
-      "shopid": 1827986356,
+      "name": "zongxiang.th",
+      "ctime": 1666165686,
+      "shopid": 886170897,
       "status": null,
-      "userid": 6484332427,
+      "userid": 886212383,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "th-11134216-81ztd-mtuomv24xds8a9",
-        "username": "spm_533",
+        "portrait": "cn-11134216-820l4-mm7o6ri1ymm854",
+        "username": "zongxiang.th",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 2
+        "following_count": 2,
+        "feed_account_info": {
+          "can_post_feed": true
+        }
       },
       "vacation": false,
-      "item_count": 16154,
+      "item_count": 214,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.974026,
+      "rating_star": 4.751132,
       "rating_normal": null,
-      "response_rate": null,
-      "response_time": null,
+      "response_rate": 93,
+      "response_time": 13668,
       "shop_location": null,
-      "follower_count": 67,
-      "is_official_shop": true,
-      "last_active_time": 1797611059,
+      "follower_count": 3726,
+      "is_official_shop": false,
+      "last_active_time": 1797637191,
       "is_shopee_verified": false,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
@@ -463,12 +1968,219 @@
     "product_images": {
       "video": null,
       "images": [
-        "sg-11134201-8259l-mvzqdgq7hvd43a"
+        "sg-11134201-7qves-lgrt7tl1u04j5b",
+        "sg-11134201-7qvdl-lgru51idqo1b7d",
+        "sg-11134201-7qvdj-lgru51idqo6y8b",
+        "cn-11134207-7r98o-lz2qy4dd831v31",
+        "cn-11134207-7r98o-lz2qyfbd7iib01",
+        "cn-11134207-7r98o-lz2qz37s8ejm3b",
+        "cn-11134207-7r98o-lz2qzbwhismra8",
+        "sg-11134201-7rdwi-lz2r0bkbc27gc1",
+        "cn-11134207-7r98o-lz2r0mrqxp5uee"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            1,
+            1
+          ],
+          "gallery_image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            5
+          ],
+          "gallery_image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvcx-lgru51fluq77c0",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            3
+          ],
+          "gallery_image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            3
+          ],
+          "gallery_image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvcx-lgru51fluq77c0",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            5
+          ],
+          "gallery_image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            0
+          ],
+          "gallery_image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            1
+          ],
+          "gallery_image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            2
+          ],
+          "gallery_image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            0
+          ],
+          "gallery_image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            5
+          ],
+          "gallery_image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            2
+          ],
+          "gallery_image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            0
+          ],
+          "gallery_image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvcx-lgru51fluq77c0",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            4
+          ],
+          "gallery_image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            4
+          ],
+          "gallery_image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvcx-lgru51fluq77c0",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            4
+          ],
+          "gallery_image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            3
+          ],
+          "gallery_image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            2
+          ],
+          "gallery_image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvcx-lgru51fluq77c0",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            1
+          ],
+          "gallery_image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvcx-lgru51fluq77c0",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
-        "image": "th-11134258-7r98z-lza9foqma7b568",
+        "image": "th-11134258-7r98z-lza9f5c8o71l63",
         "description": "",
         "is_pre_order": null,
         "preview_end_time": null
@@ -484,7 +2196,87 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "sg-11134201-8259l-mvzqdgq7hvd43a",
+            "url": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-7qvdj-lgru51idqo6y8b",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7r98o-lz2qy4dd831v31",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7r98o-lz2qyfbd7iib01",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7r98o-lz2qz37s8ejm3b",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7r98o-lz2qzbwhismra8",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-7rdwi-lz2r0bkbc27gc1",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "cn-11134207-7r98o-lz2r0mrqxp5uee",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -497,30 +2289,82 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "สีขาว",
+          "image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qves-lgrt7tl1u04j5b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "สีฟ้า",
+          "image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvdl-lgru51idqo1b7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "สีดํา",
+          "image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-7qvcx-lgru51fluq77c0",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-7qvcx-lgru51fluq77c0",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 1,
-      "global_sold": 3,
+      "cmt_count": 3879,
+      "global_sold": 14479,
       "hide_rating": false,
-      "liked_count": 0,
+      "liked_count": 1860,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 3,
+      "historical_sold": 14479,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
-      "sold_count_disclosure": null,
+      "sold_count_disclosure": {
+        "type": 1
+      },
       "historical_sold_display": null,
       "should_move_ratings_above": null,
       "hide_other_product_reviews_in_shop": false
@@ -538,46 +2382,60 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
       "services": [
         {
-          "id": 25,
-          "icon": "th-11134258-7rasl-m16xwcf45stwc2",
+          "id": 24,
+          "icon": "th-11134258-81zto-monhqxmbk9hrfc",
           "type": null,
-          "title": "คืนเงิน/สินค้าฟรีใน 15 วัน",
+          "title": "คลังเทอร์โบ",
           "insurance": null,
-          "description": "กรณีที่ได้รับสินค้าผิด/มีตำหนิเพียงแจ้งเรื่องภายใน 15 วันหลังจากที่ได้รับสินค้าและหากคำขอเป็นไปตามเงื่อนไขที่บริษัทฯ กำหนด ลูกค้าจะได้รับเงินคืนเต็มจำนวน รับประกันการช้อปได้อย่างสบายใจและไม่มีค่าใช้จ่ายเพิ่มเติม",
+          "description": "แพ็กและจัดส่งจากคลังช้อปปี้พาร์ทเนอร์  | ส่งไวกว่าจากคลังใกล้บ้านคุณ | มั่นใจในทุกประสบการณ์การจัดส่ง",
           "free_return": null,
           "product_type": 0,
           "redirection_url": "",
           "insurance_drawer": null
         },
         {
-          "id": 26,
-          "icon": "th-11134258-7rasj-m16xwciq0it0a1",
+          "id": 22,
+          "icon": "th-11134258-7rasi-m16xwc9aebsk37",
           "type": null,
-          "title": "ของแท้ 100%",
+          "title": "เก็บเงินปลายทาง",
           "insurance": null,
-          "description": "Shopee รับประกันว่าสินค้าใน Shopee Mall ทุกชิ้นเป็นของแท้ 100% หากคุณได้รับสินค้าปลอม Shopee การันตีคืนเงินเป็น 2 เท่า ของราคาสินค้าที่คุณจ่าย",
+          "description": "ชำระเงินค่าสินค้าเมื่อคำสั่งซื้อจัดส่งถึงคุณ ระบบจะใช้ระยะเวลาในการอนุมัติคำสั่งซื้อเก็บเงินปลายทางภายใน 30 นาที",
           "free_return": null,
           "product_type": 0,
           "redirection_url": "",
           "insurance_drawer": null
         },
         {
-          "id": 27,
-          "icon": "th-11134258-7rasj-m2t5xiu87kibf8",
+          "id": 23,
+          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
           "type": null,
-          "title": "ดีลพิเศษแบรนด์ชั้นนำ",
+          "title": "ความคุ้มครองสินค้า",
           "insurance": null,
-          "description": "ช้อปสนุกกับดีลพิเศษจากแบรนด์ชั้นนำที่ Shopee Mall",
+          "description": "เรียนรู้เพิ่มเติม",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "",
-          "insurance_drawer": null
+          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210842088935241225",
+          "insurance_drawer": {}
+        },
+        {
+          "id": 23,
+          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
+          "type": null,
+          "title": "ความคุ้มครองสินค้า",
+          "insurance": null,
+          "description": "เรียนรู้เพิ่มเติม",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=1672933236801559003",
+          "insurance_drawer": {}
         }
       ]
     },
@@ -589,21 +2447,40 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "8100000"
+        "single_value": "13400000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "8400000"
+        "single_value": "43400000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "สี",
+        "type": 0,
+        "images": [
+          "sg-11134201-7qves-lgrt7tl1u04j5b",
+          "sg-11134201-7qvdl-lgru51idqo1b7d",
+          "sg-11134201-7qvcx-lgru51fluq77c0"
+        ],
+        "options": [
+          "สีขาว",
+          "สีฟ้า",
+          "สีดํา"
+        ]
+      },
+      {
+        "name": "ขนาด",
         "type": 0,
         "options": [
-          ""
+          "39",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44"
         ]
       }
     ],
@@ -614,18 +2491,23 @@
     "service_entrance": {
       "services": [
         {
-          "id": 25,
-          "text": "คืนเงิน/สินค้าฟรีใน 15 วัน",
+          "id": 24,
+          "text": "คลังเทอร์โบ",
           "type": null
         },
         {
-          "id": 26,
-          "text": "ของแท้ 100%",
+          "id": 22,
+          "text": "เก็บเงินปลายทาง",
           "type": null
         },
         {
-          "id": 27,
-          "text": "ดีลพิเศษแบรนด์ชั้นนำ",
+          "id": 23,
+          "text": "ความคุ้มครองสินค้า",
+          "type": null
+        },
+        {
+          "id": 23,
+          "text": "ความคุ้มครองสินค้า",
           "type": null
         }
       ]
@@ -647,11 +2529,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": 101535,
+          "id": 100134,
           "url": null,
-          "name": "ประเภทของการผลิต",
+          "name": "วัสดุ",
           "type": 5,
-          "value": "ผลิตในโรงงาน",
+          "value": "ผ้าแคนวาส",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -662,11 +2544,26 @@
           "item_attribute_type": null
         },
         {
-          "id": 100963,
+          "id": 100155,
           "url": null,
-          "name": "หมายเลขใบอนุญาต/อย.",
+          "name": "โอกาส",
           "type": 5,
-          "value": "ระบุตามบรรจุภัณฑ์",
+          "value": "ไม่เป็นทางการ",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100207,
+          "url": null,
+          "name": "ความสูงรองเท้า",
+          "type": 5,
+          "value": "ข้อต่ำ",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -681,7 +2578,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดจันทบุรี",
+          "value": "จังหวัดสมุทรสาคร",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -694,21 +2591,21 @@
       ],
       "categories": [
         {
-          "catid": 11044943,
+          "catid": 11044949,
           "no_sub": false,
-          "display_name": "อาหารและเครื่องดื่ม",
+          "display_name": "รองเท้าผู้ชาย",
           "is_default_subcat": false
         },
         {
-          "catid": 11045055,
+          "catid": 11045022,
           "no_sub": false,
-          "display_name": "ขนม",
+          "display_name": "รองเท้าผ้าใบ",
           "is_default_subcat": false
         },
         {
-          "catid": 11045393,
+          "catid": 11046661,
           "no_sub": true,
-          "display_name": "บิสกิต, คุ้กกี้, เวเฟอร์",
+          "display_name": "Low- Top Sneakers",
           "is_default_subcat": false
         }
       ],
@@ -723,7 +2620,351 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "อิมพีเรียลบัตเตอร์คุกกี้กลิ่นคาราเมลผสมแมคคาเดเมียและไวท์ช็อกโกแลต 200กรัม Imperial Caramel Cookies 200g",
+          "text": "📱 ติดตามเราเพื่อรับข้อเสนอเพิ่มเติม 🌼",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🥳 สต็อกสำเร็จรูป",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🤩  สีที่สามารถสั่งซื้อได้หมายความว่ามีสินค้าในสต็อก",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "👇 คู่มือการวัด 👇",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาด 39 = ความยาวเท้า 24.5 ซม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาด 40 = ความยาวเท้า 25.0 ซม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาด 41 = ความยาวเท้า 25.5 ซม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาด 42 = ความยาวเท้า 26.0 ซม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาด 43 = ความยาวเท้า 26.5 ซม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาด 44 = ความยาวเท้า 27.0 ซม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "👉 หากเท้ากว้างหรืออ้วนขึ้น ให้เลือกไซส์ที่ใหญ่ขึ้น",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "👉 รายการที่มีรูปถ่ายจริง แต่อาจยังมีความแตกต่างของสีระหว่างภาพถ่ายและของจริงเนื่องจากการสะท้อนสีของจอแสดงผลพื้นหลัง ฯลฯ โปรดทราบว่า ☑️",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "📩 หากมีคำถามใด ๆ กรุณาพูดคุยกับฉันและเราจะตอบกลับโดยเร็วที่สุด 🥰",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "บันทึกย่อ:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🚫 ไม่มีราคา / ไม่มีใบเสร็จรับเงิน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🚫  หากรายละเอียดการจัดส่งไม่ถูกต้องสีผิดขนาดรายการหรือปริมาณไม่ถูกต้องโปรดยกเลิกคำสั่งซื้อภายใน 15 นาที",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "🚫  ไม่สามารถยกเลิกหลังจากยังคงใช้หมายเลขติดตาม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.51,
+          "img_id": "cn-11134208-7r98o-lz2r4ntcoihufa",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.565,
+          "img_id": "cn-11134208-7r98o-lz2r4ntcpx2a6a",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.572,
+          "img_id": "cn-11134208-7r98o-lz2r4ntcrbmq70",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 2
+        },
+        {
+          "text": "รูปแบบสีทึบ: รูปแบบสีทึบ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "กีฬาที่ใช้บังคับ: บาสเก็ตบอล",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ประเภทแหล่งที่มา: สินค้าเฉพาะจุด",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "หมวดหมู่สินค้า: รองเท้าคริกเก็ต",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ความสูงด้านบน: ส่วนบนสูง: ส่วนบนสูง",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ส้นสูง: แบน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาด: 39,40,41,42,43,44",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "เทคโนโลยี แต่เพียงผู้เดียว: รองเท้ากาว",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ความลึกของการเปิด: ปากสูง (สูงกว่า 11 ซม.)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "วัสดุ แต่เพียงผู้เดียว: PU",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "องค์ประกอบยอดนิยม: ด้ายเย็บผ้า",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "วิธีปิดเครื่อง: การผูกเชือก",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "วัสดุพื้นรองเท้า: ผ้าฝ้าย",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "สถานการณ์ที่เกี่ยวข้อง: งานเลี้ยงงานแต่งงาน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "เวลาจัดส่งที่เร็วที่สุด: รุ่นทั่วไป",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "วัสดุด้านบน: หนังสังเคราะห์",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "วิธีสวมใส่: แขนเสื้อ / รองเท้าหุ้มส้น",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "สไตล์: สบาย ๆ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -746,16 +2987,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-18T16:25:57.105549+00:00",
-  "created_at": "2026-12-18T16:25:34",
-  "request_id": "2b61779c-1ebe-488b-8598-667ce9e88014",
-  "updated_at": "2026-12-18T16:25:38",
+  "timestamp": "2026-12-18T23:52:54.864591+00:00",
+  "created_at": "2026-12-18T23:52:39",
+  "request_id": "1693a7e4-1a14-4ef4-9c2f-eef00f29e9a0",
+  "updated_at": "2026-12-18T23:52:47",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 4.0,
+  "elapsed_time": 8.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/1827986356/53019920479",
+    "url": "https://shopee.co.th/product/886170897/23967877228",
     "is_batch_scraping_shopee": true
   }
 }
