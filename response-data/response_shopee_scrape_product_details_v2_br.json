@@ -2,30 +2,31 @@
   "result": {
     "item": {
       "flag": 131072,
-      "name": "Sofá com Porta Copos Retrátil e Reclinável Pop 2,05m Velosuede Vermelho - NETSOFAS",
+      "name": "Aspirador de Pó Portátil Sem Fio USB Limpeza Manual Uso Doméstico",
       "brand": null,
-      "ctime": 1716578701,
-      "image": "sg-11134201-7rd3w-lvox4ktbeejg2c",
+      "ctime": 1781762766,
+      "image": "sg-11134201-824j2-mplv2rui8utq86",
       "liked": false,
-      "price": "129995000",
-      "stock": "799",
-      "title": "Sofá com Porta Copos Retrátil e Reclinável Pop 2,05m Velosuede Vermelho - NETSOFAS",
-      "cat_id": 100636,
+      "price": "7349000",
+      "stock": "976",
+      "title": "Aspirador de Pó Portátil Sem Fio USB Limpeza Manual Uso Doméstico",
+      "cat_id": 100010,
       "images": [
-        "sg-11134201-7rd3w-lvox4ktbeejg2c",
-        "sg-11134201-7rd5h-lvox4l2r0llw4c",
-        "sg-11134201-7rd3k-lvox4lb2of9x28",
-        "sg-11134201-7rd5c-lvox4kpzja7d10",
-        "sg-11134201-7rd5n-lvox4krnguas25"
+        "sg-11134201-824j2-mplv2rui8utq86",
+        "sg-11134201-824i5-mplv2r74ds7gd4",
+        "sg-11134201-824ie-mplv2qlhf47h15",
+        "sg-11134201-824io-mplv2qphv6kv07",
+        "sg-11134201-824it-mplv2qtll72le2",
+        "sg-11134201-824jg-mplv2qut4su817"
       ],
-      "itemid": 22597568641,
+      "itemid": 58262746157,
       "models": [
         {
-          "name": "",
-          "sold": 83,
-          "price": "129995000",
-          "stock": 799,
-          "itemid": 22597568641,
+          "name": "1 Unidade",
+          "sold": 40,
+          "price": "7349000",
+          "stock": 976,
+          "itemid": 58262746157,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -35,16 +36,21 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 22597568641,
-          "modelid": 209595558159,
+          "item_id": 58262746157,
+          "modelid": 238808511526,
           "name_tr": null,
-          "model_id": "209595558159",
+          "model_id": "238808511526",
           "has_stock": true,
           "is_grayout": false,
           "promotionid": null,
           "is_clickable": true,
-          "normal_stock": 799,
+          "normal_stock": 976,
           "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
@@ -54,17 +60,17 @@
           "promotion_id": null,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "129995000",
+          "price_before_discount": "14998000",
           "is_lowest_price_at_shopee": null,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": null
         }
       ],
-      "shopid": 916172870,
+      "shopid": 987393610,
       "status": 1,
       "is_mart": false,
-      "item_id": 22597568641,
-      "shop_id": 916172870,
+      "item_id": 58262746157,
+      "shop_id": 987393610,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
@@ -75,13 +81,9 @@
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 50,
+      "cmt_count": 23,
       "coin_info": {
-        "coin_earn_items": [
-          {
-            "coin_earn": 500
-          }
-        ],
+        "coin_earn_items": [],
         "coin_earn_label": null,
         "spend_cash_unit": 1000
       },
@@ -89,47 +91,59 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        298513406,
-        844931064601283,
-        1000022,
-        1113944,
-        700065053,
-        822062091122182,
-        997961055,
         1823833,
-        298643352,
-        299033489,
-        2203642,
-        595433038,
-        299048468,
         1823810,
-        700605236,
-        1718387984,
         298818315,
-        700970273,
+        298513406,
+        1718387984,
+        998291046,
+        844931064601283,
         1718388139,
-        298738374
+        1718087960,
+        1428713,
+        700065053,
+        700065054,
+        822062091122182,
+        595473041,
+        835343123222554,
+        647826546
       ],
-      "price_max": "129995000",
-      "price_min": "129995000",
-      "attributes": null,
+      "price_max": "7349000",
+      "price_min": "7349000",
+      "attributes": [
+        {
+          "id": 100413,
+          "url": null,
+          "name": "Condição",
+          "type": null,
+          "value": "Novo",
+          "val_id": 2497,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        }
+      ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100010,
           "no_sub": false,
-          "display_name": "Casa e Decoração",
+          "display_name": "Eletrodomésticos",
           "is_default_subcat": false
         },
         {
-          "catid": 100713,
+          "catid": 100038,
           "no_sub": false,
-          "display_name": "Móveis",
+          "display_name": "Eletrodomésticos Pequenos",
           "is_default_subcat": false
         },
         {
-          "catid": 101172,
+          "catid": 100177,
           "no_sub": true,
-          "display_name": "Sofás",
+          "display_name": "Aspiradores de Pó e Utensílios de Cuidados com o Piso",
           "is_default_subcat": false
         }
       ],
@@ -138,83 +152,83 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "Exclusividade com requinte NETSOFAS.\n\nÉ na sala de estar onde a maior parte dos momentos de lazer da família acontece. Seja curtindo um filminho, jogando aquele lançamento dos games ou recebendo amigos para um café, por isso é essencial ter um sofá para acomodar todos bem. Espaçoso, bem estruturado e com um design para deixar o lar-style perfeito, o modelo POP tem assento retrátil com porta copos nos braços, o que faz dele uma peça ótima para oferecer aquele aconchego extra. Revestido velosuede, sendo ideal para te inspirar e dar aquela mãozinha na hora de criar o ambiente dos sonhos.\n \nInformações técnicas:\nMaterial da estrutura: Madeira Maciça de Eucalipto 100% de reflorestamento, produto ecologicamente correto.\nEnchimento do Assento: Espuma D-28, Percinta Elástica.\nEnchimento do Encosto: Percinta Elástica, Flocos de Espuma e Fibra de Poliéster Siliconada.\nFixação da Estrutura: Grampos galvanizados antiferrugem.\nRevestimento / Tecido: Velosuede.\nChaise: Não Possui.\n \nMedidas:\nAltura aproximada: 100cm (fechado) e 86cm (aberto).\nLargura aproximada: 205cm.\nProfundidade aproximada: 87cm (fechado), 138cm (aberto)\nPeso aproximado: 53,10kg.\nNecessita Montagem: Sim.\nNecessita Montador Especializado: Não. A montagem do produto pode ser feita facilmente seguindo o manual de instruções que acompanha a embalagem do produto. Não é necessário técnico especializado.\nCapacidade em KG por Lugar: Aproximadamente 100kg\n \nPorta Copos: Sofá possui quatro porta copos fixos (dois em cada braço). As dimensões do porta copo são aproximadamente 10cm x 5cm\nGarantia: 90 dias contra defeito de fabricação. *a contar da data do recebimento da mercadoria.\nLimpeza: Aspirar o Produto para eliminar a poeira, utilizar um pano levemente umedecido com água e sabão neutro, seguido de pano seco. Não limpar com escovas ou produtos abrasivos.\nRecomendações de Manutenção: Usar em local seco, não molhar. Evitar exposição ao sol, para que o produto não sofra alterações na cor.\n \nATENÇÃO!\nA tonalidade do produto pode sofrer variações entre a imagem de exibição e o item físico.\n \nImagens meramente ilustrativas.\nNão nos responsabilizamos pela montagem/instalação dos produtos.\nOs objetos que ambientam as fotos não acompanham o produto.\nVerifique as dimensões do produto e certifique-se que o percurso que ele fará até o local de uso permite sua passagem. Nós não nos responsabilizamos por transporte de produtos, caso não caibam em elevadores, acima de três lances de escada e não cabendo na passagem das escadas, por içamentos ou desmontagens de produtos. Quaisquer despesas deste tipo ficam a cargo do cliente.\nReservamo-nos o direito de possíveis erros de digitação. Anúncio sujeito a alteração sem aviso prévio.\nAntes da entrega, nossos produtos passam por um rigoroso controle de qualidade para que cheguem até o cliente em perfeitas condições, entretanto, em casos de desacordo com o proposto, o comprador deverá contatar o nosso SAC e/ou a loja aonde a compra foi efetuada.\nSofá com Porta Copos. Possuem porta copos fixos no braço. As dimensões do porta copo são aproximadamente 10cm x 5cm\nO prazo para solucionar os problemas identificados é de até 30 dias úteis, contados a partir da data do posicionamento do SAC com o comprador.",
-      "global_sold": 83,
+      "description": "Aspirador de pó portátil sem fio e recarregável via USB, indicado para limpeza do dia a dia em casa, escritório e carro. Leve e compacto, pode ser operado com uma só mão. Acompanha bocal longo para frestas e bocal com escova, facilitando a remoção de poeira, cinzas, lama seca, pequenas folhas, pedaços de papel e pelos de animais em cantos e superfícies delicadas.\n\nRecursos principais\n\nUso doméstico portátil: design compacto, fácil de guardar e transportar.\n\nSem fio e recarregável: praticidade para alcançar diversos ambientes; recarga via USB.\n\nLimpeza direcionada: bocal para frestas e bocal com escova para diferentes superfícies.\n\nRuído abaixo de 70 dB, pensado para uso confortável no dia a dia.\n\nCapacidade do reservatório de 0,8 L para limpezas rápidas.\n\nEspecificações técnicas\n\nVoltagem do carregamento: Bivolt\n\nPotência: 120 W\n\nCor: Branco\n\nNível de ruído: < 70 dB\n\nMaterial: ABS\n\nPeso do produto: 1,1 kg\n\nTensão da bateria: 7,4 V\n\nCapacidade do reservatório: 0,8 L\n\nDimensões: 375 × 120 × 90 mm\n\nConector de recarga: USB\n\nAtendimento\nEm caso de dúvidas, entre em contato com a nossa equipe de suporte.",
+      "global_sold": 40,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 2294,
+      "liked_count": 39,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "799",
+      "normal_stock": "976",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11059983,
+          "catid": 11059984,
           "no_sub": false,
-          "display_name": "Casa e Construção",
+          "display_name": "Eletrodomésticos",
           "is_default_subcat": false
         },
         {
-          "catid": 11060110,
+          "catid": 11060130,
           "no_sub": false,
-          "display_name": "Móveis",
+          "display_name": "Eletrodomésticos Pequenos",
           "is_default_subcat": false
         },
         {
-          "catid": 11061718,
+          "catid": 11061859,
           "no_sub": true,
-          "display_name": "Sofás",
+          "display_name": "Aspiradores de Pó e Utensílios de Cuidados com o Piso",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
       "shop_detailed": {
-        "name": "NETSOFÁS",
-        "ctime": 1670436945,
-        "shopid": 916172870,
+        "name": "ZSZ_SHOP",
+        "ctime": 1681733728,
+        "shopid": 987393610,
         "status": null,
-        "userid": 916245336,
+        "userid": 987550507,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "538ae940761f4da48b09de838cf7d212",
-          "username": "netsofas",
+          "portrait": "a60bdf212d7fc5406506c95dacdc4543",
+          "username": "zsz_br",
           "is_seller": true,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 2
+          "following_count": 5
         },
         "vacation": false,
-        "item_count": 1170,
+        "item_count": 430,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.787398,
+        "rating_star": 4.728872,
         "rating_normal": null,
         "response_rate": 100,
-        "response_time": 823,
+        "response_time": 13,
         "shop_location": null,
-        "follower_count": 54229,
-        "is_official_shop": true,
-        "last_active_time": 1797785882,
-        "is_shopee_verified": false,
+        "follower_count": 38303,
+        "is_official_shop": false,
+        "last_active_time": 1797809578,
+        "is_shopee_verified": true,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
       "shop_location": "São Paulo",
-      "show_discount": 0,
-      "stock_display": "799",
+      "show_discount": 51,
+      "stock_display": "976",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -224,65 +238,38 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 83,
+      "historical_sold": 40,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "Quantidade",
           "type": 0,
-          "images": null,
+          "images": [
+            "sg-11134201-824gt-mplv2si7qh3j56"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "1 Unidade"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": null,
+          "selling_points": [
+            ""
+          ],
           "selling_points_tr": null,
           "display_indicators": [
             0
           ]
         }
       ],
-      "video_info_list": [
-        {
-          "vid": "br-11110105-6kfkq-m0aoabh8dxa5ff",
-          "formats": [
-            {
-              "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-              "defn": "V720P",
-              "path": "api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-              "width": 1290,
-              "format": 1600008,
-              "height": 720,
-              "profile": "MP4"
-            }
-          ],
-          "version": 2,
-          "duration": 26,
-          "mms_data": "{\"vid\":\"br-11110105-6kfkq-m0aoabh8dxa5ff\",\"biz\":107,\"duration\":25681,\"create_time\":1726604511,\"update_time\":1726604528,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-7r98o-m0aobjkbx5d450\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4\",\"width\":1290,\"height\":720,\"bitrate\":874600,\"abitrate\":128315,\"size\":3237804,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604541,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.default.mp4\",\"width\":968,\"height\":540,\"bitrate\":408779,\"abitrate\":64346,\"size\":1539545,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604556,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16003091726604542.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16003091726604542.mp4\",\"width\":1290,\"height\":720,\"bitrate\":371389,\"abitrate\":128315,\"size\":1628036,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604580,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-          "thumb_url": "br-11110105-7r98o-m0aobjkbx5d450",
-          "item_cover": null,
-          "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.default.mp4",
-            "defn": "V540P",
-            "path": "",
-            "width": 968,
-            "format": 1600323,
-            "height": 540,
-            "profile": "MP4"
-          },
-          "is_aigc_item_cover": null
-        }
-      ],
+      "video_info_list": [],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
       "is_free_shipping": false,
-      "is_official_shop": true,
+      "is_official_shop": false,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
@@ -305,7 +292,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "129995000",
+      "price_before_discount": "14998000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -320,15 +307,15 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "129995000",
-      "price_min_before_discount": "129995000",
+      "price_max_before_discount": "14998000",
+      "price_min_before_discount": "14998000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -341,13 +328,9 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 50,
+    "cmt_count": 23,
     "coin_info": {
-      "coin_earn_items": [
-        {
-          "coin_earn": 500
-        }
-      ],
+      "coin_earn_items": [],
       "coin_earn_label": null,
       "spend_cash_unit": 1000
     },
@@ -360,7 +343,9 @@
     "live_stream": null,
     "button_group": {
       "shop_opt": null,
-      "buy_with_voucher": null,
+      "buy_with_voucher": {
+        "price": null
+      },
       "ineligible_user_platform_exclusive_sku": null
     },
     "detail_level": 1,
@@ -369,10 +354,10 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -382,35 +367,35 @@
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "NETSOFÁS",
-      "ctime": 1670436945,
-      "shopid": 916172870,
+      "name": "ZSZ_SHOP",
+      "ctime": 1681733728,
+      "shopid": 987393610,
       "status": null,
-      "userid": 916245336,
+      "userid": 987550507,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "538ae940761f4da48b09de838cf7d212",
-        "username": "netsofas",
+        "portrait": "a60bdf212d7fc5406506c95dacdc4543",
+        "username": "zsz_br",
         "is_seller": true,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 2
+        "following_count": 5
       },
       "vacation": false,
-      "item_count": 1170,
+      "item_count": 430,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.787398,
+      "rating_star": 4.728872,
       "rating_normal": null,
       "response_rate": 100,
-      "response_time": 823,
+      "response_time": 13,
       "shop_location": null,
-      "follower_count": 54229,
-      "is_official_shop": true,
-      "last_active_time": 1797785882,
-      "is_shopee_verified": false,
+      "follower_count": 38303,
+      "is_official_shop": false,
+      "last_active_time": 1797809578,
+      "is_shopee_verified": true,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
@@ -458,44 +443,27 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": {
-        "vid": "br-11110105-6kfkq-m0aoabh8dxa5ff",
-        "formats": [
-          {
-            "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-            "defn": "V720P",
-            "path": "api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-            "width": 1290,
-            "format": 1600008,
-            "height": 720,
-            "profile": "MP4"
-          }
-        ],
-        "version": 2,
-        "duration": 26,
-        "mms_data": "{\"vid\":\"br-11110105-6kfkq-m0aoabh8dxa5ff\",\"biz\":107,\"duration\":25681,\"create_time\":1726604511,\"update_time\":1726604528,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-7r98o-m0aobjkbx5d450\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4\",\"width\":1290,\"height\":720,\"bitrate\":874600,\"abitrate\":128315,\"size\":3237804,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604541,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.default.mp4\",\"width\":968,\"height\":540,\"bitrate\":408779,\"abitrate\":64346,\"size\":1539545,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604556,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16003091726604542.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16003091726604542.mp4\",\"width\":1290,\"height\":720,\"bitrate\":371389,\"abitrate\":128315,\"size\":1628036,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604580,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-        "thumb_url": "br-11110105-7r98o-m0aobjkbx5d450",
-        "item_cover": null,
-        "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.default.mp4",
-          "defn": "V540P",
-          "path": "",
-          "width": 968,
-          "format": 1600323,
-          "height": 540,
-          "profile": "MP4"
-        },
-        "is_aigc_item_cover": null
-      },
+      "video": null,
       "images": [
-        "sg-11134201-7rd3w-lvox4ktbeejg2c",
-        "sg-11134201-7rd5h-lvox4l2r0llw4c",
-        "sg-11134201-7rd3k-lvox4lb2of9x28",
-        "sg-11134201-7rd5c-lvox4kpzja7d10",
-        "sg-11134201-7rd5n-lvox4krnguas25"
+        "sg-11134201-824j2-mplv2rui8utq86",
+        "sg-11134201-824i5-mplv2r74ds7gd4",
+        "sg-11134201-824ie-mplv2qlhf47h15",
+        "sg-11134201-824io-mplv2qphv6kv07",
+        "sg-11134201-824it-mplv2qtll72le2",
+        "sg-11134201-824jg-mplv2qut4su817"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "sg-11134201-824gt-mplv2si7qh3j56",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-824gt-mplv2si7qh3j56",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": null,
       "skincam": null,
       "beautycam": null,
@@ -507,41 +475,8 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
-          "image": null,
-          "video": {
-            "vid": "br-11110105-6kfkq-m0aoabh8dxa5ff",
-            "formats": [
-              {
-                "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-                "defn": "V720P",
-                "path": "api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-                "width": 1290,
-                "format": 1600008,
-                "height": 720,
-                "profile": "MP4"
-              }
-            ],
-            "version": 2,
-            "duration": 26,
-            "mms_data": "{\"vid\":\"br-11110105-6kfkq-m0aoabh8dxa5ff\",\"biz\":107,\"duration\":25681,\"create_time\":1726604511,\"update_time\":1726604528,\"serviceID\":2,\"cover\":\"https://down-zl-br.img.susercontent.com/br-11110105-7r98o-m0aobjkbx5d450\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4\",\"width\":1290,\"height\":720,\"bitrate\":874600,\"abitrate\":128315,\"size\":3237804,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604541,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.default.mp4\",\"width\":968,\"height\":540,\"bitrate\":408779,\"abitrate\":64346,\"size\":1539545,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604556,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16003091726604542.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16003091726604542.mp4\",\"width\":1290,\"height\":720,\"bitrate\":371389,\"abitrate\":128315,\"size\":1628036,\"fps\":25.039,\"duration\":25681,\"update_time\":1726604580,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.16000081726604518.mp4",
-            "thumb_url": "br-11110105-7r98o-m0aobjkbx5d450",
-            "item_cover": null,
-            "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/br-11110105-6kfkq-m0aoabh8dxa5ff.default.mp4",
-              "defn": "V540P",
-              "path": "",
-              "width": 968,
-              "format": 1600323,
-              "height": 540,
-              "profile": "MP4"
-            },
-            "is_aigc_item_cover": null
-          }
-        },
-        {
           "image": {
-            "url": "sg-11134201-7rd3w-lvox4ktbeejg2c",
+            "url": "sg-11134201-824j2-mplv2rui8utq86",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -551,7 +486,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd5h-lvox4l2r0llw4c",
+            "url": "sg-11134201-824i5-mplv2r74ds7gd4",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -561,7 +496,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd3k-lvox4lb2of9x28",
+            "url": "sg-11134201-824ie-mplv2qlhf47h15",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -571,7 +506,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd5c-lvox4kpzja7d10",
+            "url": "sg-11134201-824io-mplv2qphv6kv07",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -581,7 +516,17 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd5n-lvox4krnguas25",
+            "url": "sg-11134201-824it-mplv2qtll72le2",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134201-824jg-mplv2qut4su817",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -594,7 +539,23 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "1 Unidade",
+          "image": "sg-11134201-824gt-mplv2si7qh3j56",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-824gt-mplv2si7qh3j56",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-824gt-mplv2si7qh3j56",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
@@ -603,14 +564,14 @@
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 50,
-      "global_sold": 83,
+      "cmt_count": 23,
+      "global_sold": 40,
       "hide_rating": false,
-      "liked_count": 2294,
+      "liked_count": 39,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 83,
+      "historical_sold": 40,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -635,7 +596,9 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -649,28 +612,41 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "119596000"
+        "single_value": "7349000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "129995000"
+        "single_value": "14998000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "Quantidade",
         "type": 0,
+        "images": [
+          "sg-11134201-824gt-mplv2si7qh3j56"
+        ],
         "options": [
-          ""
+          "1 Unidade"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": null,
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": []
     },
@@ -691,6 +667,21 @@
     "product_attributes": {
       "attrs": [
         {
+          "id": 100413,
+          "url": null,
+          "name": "Condição",
+          "type": 5,
+          "value": "Novo",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
           "id": null,
           "url": null,
           "name": "Envio de",
@@ -708,26 +699,26 @@
       ],
       "categories": [
         {
-          "catid": 11059983,
+          "catid": 11059984,
           "no_sub": false,
-          "display_name": "Casa e Construção",
+          "display_name": "Eletrodomésticos",
           "is_default_subcat": false
         },
         {
-          "catid": 11060110,
+          "catid": 11060130,
           "no_sub": false,
-          "display_name": "Móveis",
+          "display_name": "Eletrodomésticos Pequenos",
           "is_default_subcat": false
         },
         {
-          "catid": 11061718,
+          "catid": 11061859,
           "no_sub": true,
-          "display_name": "Sofás",
+          "display_name": "Aspiradores de Pó e Utensílios de Cuidados com o Piso",
           "is_default_subcat": false
         }
       ],
       "related_items": [],
-      "upfront_attrs": [],
+      "upfront_attrs": null,
       "fresh_featured_attrs": null
     },
     "shop_vouchers_meta": null,
@@ -737,7 +728,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Exclusividade com requinte NETSOFAS.",
+          "text": "Aspirador de pó portátil sem fio e recarregável via USB, indicado para limpeza do dia a dia em casa, escritório e carro. Leve e compacto, pode ser operado com uma só mão. Acompanha bocal longo para frestas e bocal com escova, facilitando a remoção de poeira, cinzas, lama seca, pequenas folhas, pedaços de papel e pelos de animais em cantos e superfícies delicadas.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -753,7 +744,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "É na sala de estar onde a maior parte dos momentos de lazer da família acontece. Seja curtindo um filminho, jogando aquele lançamento dos games ou recebendo amigos para um café, por isso é essencial ter um sofá para acomodar todos bem. Espaçoso, bem estruturado e com um design para deixar o lar-style perfeito, o modelo POP tem assento retrátil com porta copos nos braços, o que faz dele uma peça ótima para oferecer aquele aconchego extra. Revestido velosuede, sendo ideal para te inspirar e dar aquela mãozinha na hora de criar o ambiente dos sonhos.",
+          "text": "Recursos principais",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -761,7 +752,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": " ",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Uso doméstico portátil: design compacto, fácil de guardar e transportar.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -769,7 +768,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Informações técnicas:",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Sem fio e recarregável: praticidade para alcançar diversos ambientes; recarga via USB.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -777,7 +784,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Material da estrutura: Madeira Maciça de Eucalipto 100% de reflorestamento, produto ecologicamente correto.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Limpeza direcionada: bocal para frestas e bocal com escova para diferentes superfícies.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -785,7 +800,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Enchimento do Assento: Espuma D-28, Percinta Elástica.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Ruído abaixo de 70 dB, pensado para uso confortável no dia a dia.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -793,7 +816,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Enchimento do Encosto: Percinta Elástica, Flocos de Espuma e Fibra de Poliéster Siliconada.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Capacidade do reservatório de 0,8 L para limpezas rápidas.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -801,7 +832,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Fixação da Estrutura: Grampos galvanizados antiferrugem.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Especificações técnicas",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -809,7 +848,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Revestimento / Tecido: Velosuede.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Voltagem do carregamento: Bivolt",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -817,7 +864,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Chaise: Não Possui.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Potência: 120 W",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -825,7 +880,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": " ",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Cor: Branco",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -833,7 +896,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Medidas:",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Nível de ruído: < 70 dB",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -841,7 +912,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Altura aproximada: 100cm (fechado) e 86cm (aberto).",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Material: ABS",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -849,7 +928,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Largura aproximada: 205cm.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Peso do produto: 1,1 kg",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -857,7 +944,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Profundidade aproximada: 87cm (fechado), 138cm (aberto)",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Tensão da bateria: 7,4 V",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -865,7 +960,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Peso aproximado: 53,10kg.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Capacidade do reservatório: 0,8 L",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -873,7 +976,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Necessita Montagem: Sim.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Dimensões: 375 × 120 × 90 mm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -881,7 +992,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Necessita Montador Especializado: Não. A montagem do produto pode ser feita facilmente seguindo o manual de instruções que acompanha a embalagem do produto. Não é necessário técnico especializado.",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Conector de recarga: USB",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -889,7 +1008,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Capacidade em KG por Lugar: Aproximadamente 100kg",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Atendimento",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -897,135 +1024,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": " ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Porta Copos: Sofá possui quatro porta copos fixos (dois em cada braço). As dimensões do porta copo são aproximadamente 10cm x 5cm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Garantia: 90 dias contra defeito de fabricação. *a contar da data do recebimento da mercadoria.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Limpeza: Aspirar o Produto para eliminar a poeira, utilizar um pano levemente umedecido com água e sabão neutro, seguido de pano seco. Não limpar com escovas ou produtos abrasivos.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Recomendações de Manutenção: Usar em local seco, não molhar. Evitar exposição ao sol, para que o produto não sofra alterações na cor.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": " ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "ATENÇÃO!",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "A tonalidade do produto pode sofrer variações entre a imagem de exibição e o item físico.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": " ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Imagens meramente ilustrativas.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Não nos responsabilizamos pela montagem/instalação dos produtos.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Os objetos que ambientam as fotos não acompanham o produto.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Verifique as dimensões do produto e certifique-se que o percurso que ele fará até o local de uso permite sua passagem. Nós não nos responsabilizamos por transporte de produtos, caso não caibam em elevadores, acima de três lances de escada e não cabendo na passagem das escadas, por içamentos ou desmontagens de produtos. Quaisquer despesas deste tipo ficam a cargo do cliente.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Reservamo-nos o direito de possíveis erros de digitação. Anúncio sujeito a alteração sem aviso prévio.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Antes da entrega, nossos produtos passam por um rigoroso controle de qualidade para que cheguem até o cliente em perfeitas condições, entretanto, em casos de desacordo com o proposto, o comprador deverá contatar o nosso SAC e/ou a loja aonde a compra foi efetuada.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Sofá com Porta Copos. Possuem porta copos fixos no braço. As dimensões do porta copo são aproximadamente 10cm x 5cm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "O prazo para solucionar os problemas identificados é de até 30 dias úteis, contados a partir da data do posicionamento do SAC com o comprador.",
+          "text": "Em caso de dúvidas, entre em contato com a nossa equipe de suporte.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1048,16 +1047,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-20T17:16:53.916521+00:00",
-  "created_at": "2026-12-20T17:16:11",
-  "request_id": "1c57edd3-060d-4000-8ab5-80c627db43de",
-  "updated_at": "2026-12-20T17:16:14",
+  "timestamp": "2026-12-20T23:37:16.301883+00:00",
+  "created_at": "2026-12-20T23:37:00",
+  "request_id": "c0ecbc64-9e2e-4210-8fc0-4ae87703be88",
+  "updated_at": "2026-12-20T23:37:05",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 3.0,
+  "elapsed_time": 5.0,
   "request_data": {
-    "url": "https://shopee.com.br/product/916172870/22597568641",
+    "url": "https://shopee.com.br/product/987393610/58262746157",
     "is_batch_scraping_shopee": true
   }
 }
