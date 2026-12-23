@@ -1,88 +1,49 @@
 {
   "result": {
     "item": {
-      "flag": 65536,
-      "name": "SEDAP KEROPOK LEKOR KEPING (50 pcs)",
-      "brand": null,
-      "ctime": 1624294985,
-      "image": "2ea419cb6719a0bd3553debea3d10cda",
+      "flag": 196608,
+      "name": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
+      "brand": "Spritzer",
+      "ctime": 1752563981,
+      "image": "my-11134207-820ld-mr9njbwbeakm88",
       "liked": false,
-      "price": "900000",
-      "stock": "9732",
-      "title": "SEDAP KEROPOK LEKOR KEPING (50 pcs)",
+      "price": null,
+      "stock": null,
+      "title": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
       "cat_id": 100629,
       "images": [
-        "2ea419cb6719a0bd3553debea3d10cda",
-        "sg-11134201-825ae-mqlov9f6ws237c",
-        "d62cf0afd86de26d0a2c0ece3ff7bc38",
-        "sg-11134201-8259v-mqlove1wsy6l17"
+        "my-11134207-820ld-mr9njbwbeakm88"
       ],
-      "itemid": 9969575171,
-      "models": [
-        {
-          "name": "50 PCS",
-          "sold": 14897,
-          "price": "900000",
-          "stock": 9732,
-          "itemid": 9969575171,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 1
-          },
-          "item_id": 9969575171,
-          "modelid": 93571964437,
-          "name_tr": null,
-          "model_id": "93571964437",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": null,
-          "is_clickable": true,
-          "normal_stock": 9732,
-          "price_stocks": [
-            {
-              "promotion_type": 324,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            },
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": null,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "900000",
-          "is_lowest_price_at_shopee": null,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": null
-        }
-      ],
-      "shopid": 3851831,
+      "itemid": 41608553522,
+      "models": null,
+      "shopid": 98642838,
       "status": 1,
       "is_mart": false,
-      "item_id": 9969575171,
-      "shop_id": 3851831,
+      "item_id": 41608553522,
+      "shop_id": 98642838,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 0,
+      "brand_id": 1011420,
       "cod_flag": null,
       "currency": "MYR",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 3164,
+      "cmt_count": null,
       "coin_info": {
         "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
           {
             "coin_earn": 0
           }
@@ -95,59 +56,40 @@
       "item_type": 0,
       "label_ids": [
         1000084,
-        1143716,
-        1119699,
         1000114,
-        1428713,
-        1718087960,
-        2108630,
-        844931086908638,
-        1004885,
+        1383588,
+        1143716,
         1006343,
+        1718087960,
+        1428713,
+        844931086908638,
+        844931064601283,
         1118580,
         700025130,
+        1119699,
+        700805080,
         700695014,
         1073699,
         1118579,
-        2298802,
-        2103651,
-        2143613,
-        701020052,
-        298803386,
-        700960097,
-        298623321,
-        1958617,
-        839709477894685,
-        1400970001,
-        701860096,
-        1400085400,
-        1115143,
+        1004885,
+        1718162964,
+        1073792,
+        1400025202,
+        2298656,
         822059822081036,
-        298803373,
-        1400095066,
         827294065223694,
         827294065221646,
-        2298656,
+        298803373,
+        1400095066,
+        700815066,
+        1400835184,
+        700960097,
+        2278629,
         998031039
       ],
-      "price_max": "900000",
-      "price_min": "900000",
+      "price_max": null,
+      "price_min": null,
       "attributes": [
-        {
-          "id": 100253,
-          "url": null,
-          "name": "Food Type",
-          "type": null,
-          "value": "Traditional",
-          "val_id": 257,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
         {
           "id": 100037,
           "url": null,
@@ -164,11 +106,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 100095,
+          "id": 100033,
           "url": null,
-          "name": "Weight",
+          "name": "Fruit Type",
           "type": null,
-          "value": "650g",
+          "value": "Fruit Fusion, Grape, Lemon, Mango apple",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100061,
+          "url": null,
+          "name": "Expiry Date",
+          "type": null,
+          "value": "30-03-2027",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": true,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100248,
+          "url": null,
+          "name": "Volume",
+          "type": null,
+          "value": "450ml",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -187,21 +159,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 100646,
+          "catid": 100651,
           "no_sub": false,
-          "display_name": "Snacks",
+          "display_name": "Beverages",
           "is_default_subcat": false
         },
         {
-          "catid": 100795,
-          "no_sub": false,
-          "display_name": "Dried Snacks",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 101578,
+          "catid": 100829,
           "no_sub": true,
-          "display_name": "Others",
+          "display_name": "Juice & Juice Vinegar",
           "is_default_subcat": false
         }
       ],
@@ -210,22 +176,22 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "KEROPOK LEKOR KEPING RANGGUP\n( 50 pcs ) 1 PACKET\n\n\nMakluman, \nTiada sebarang refund. \n\nMelainkan hanya untuk produk yang tersalah hantar atau tidak dihantar sahaja. \n\nJika berlaku kelewatan di sebabkan courier hingga menyebabkn kerosakan pda keropok,Maaf kami tidak bertanggungjawab. Oleh itu risiko ini ditanggung oleh buyer/pembeli",
-      "global_sold": 14931,
+      "description": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion\nDalam Sekotak : ( 24’s x 450ml )\n\nEXP DATE:\nGrape 11.9.2027\nMango Apple 5/2027\nFruit Fusion 6/2027\nLemon 3/2027",
+      "global_sold": null,
       "item_rating": {
         "rating_star": null,
         "rating_count": [],
         "total_rating_count": null
       },
       "item_status": "normal",
-      "liked_count": 3482,
+      "liked_count": null,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "9732",
+      "normal_stock": null,
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
@@ -238,59 +204,22 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11000010,
+          "catid": 11000079,
           "no_sub": false,
-          "display_name": "Snacks",
+          "display_name": "Beverages",
           "is_default_subcat": false
         },
         {
-          "catid": 11000021,
+          "catid": 11000082,
           "no_sub": true,
-          "display_name": "Savoury Snacks",
+          "display_name": "Juice, Nutritional Drinks & Organic Drinks",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
-      "shop_detailed": {
-        "name": "keropoklekor_kl",
-        "ctime": 1457367965,
-        "shopid": 3851831,
-        "status": null,
-        "userid": 3853114,
-        "account": {
-          "fbid": "",
-          "status": 1,
-          "portrait": "9f032d81e3bc4468ecd21d88a7de4a37",
-          "username": "keropoklekor_kl",
-          "is_seller": true,
-          "email_verified": true,
-          "phone_verified": true,
-          "total_avg_star": 5,
-          "following_count": 322,
-          "feed_account_info": {
-            "is_kol": false,
-            "can_post_feed": true
-          }
-        },
-        "vacation": false,
-        "item_count": 14,
-        "rating_bad": null,
-        "rating_good": null,
-        "rating_star": 4.851787,
-        "rating_normal": null,
-        "response_rate": 62,
-        "response_time": 6728,
-        "shop_location": null,
-        "follower_count": 1235,
-        "is_official_shop": false,
-        "last_active_time": 1797986937,
-        "is_shopee_verified": false,
-        "is_preferred_plus_seller": false,
-        "show_official_shop_label": null
-      },
-      "shop_location": "W.P. Kuala Lumpur",
+      "shop_location": "Perak",
       "show_discount": 0,
-      "stock_display": "9732",
+      "stock_display": null,
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 1,
@@ -300,26 +229,40 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 14931,
+      "historical_sold": null,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "KEROPOK NIPIS",
+          "name": "Tinge 450ml",
           "type": 0,
-          "images": null,
+          "images": [
+            "my-11134207-820l4-mr9nj8q4vrb5e1",
+            "my-11134207-820lb-mr9nj6l45j4500",
+            "my-11134207-820lh-mr9nj3k6ajnw15",
+            "my-11134207-820lb-mr9niyylhfyfab"
+          ],
           "name_tr": null,
           "options": [
-            "50 PCS"
+            "Grape 450ml",
+            "Lemon 450ml",
+            "Mango Apple 450ml",
+            "Fruit Fusion 450ml"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
             0
           ]
         }
@@ -335,7 +278,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 1,
+      "min_purchase_limit": 4,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -352,8 +295,76 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "900000",
-      "rich_text_description": null,
+      "price_before_discount": null,
+      "rich_text_description": {
+        "paragraph_list": [
+          {
+            "text": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Dalam Sekotak : ( 24’s x 450ml )",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "EXP DATE:",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Grape 11.9.2027",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Mango Apple 5/2027",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Fruit Fusion 6/2027",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Lemon 3/2027",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          }
+        ],
+        "source_language": null
+      },
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
       "is_live_streaming_price": null,
@@ -367,8 +378,8 @@
       "is_preferred_plus_seller": null,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "900000",
-      "price_min_before_discount": "900000",
+      "price_max_before_discount": null,
+      "price_min_before_discount": null,
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -382,15 +393,40 @@
       "is_non_cc_installment_payment_eligible": false,
       "display_description_disclosure_rsku_redirection": null
     },
-    "account": {},
+    "account": {
+      "user_id": null,
+      "is_new_user": null,
+      "adult_consent": null,
+      "birth_timestamp": null,
+      "default_address": {
+        "city": "KL City",
+        "town": "",
+        "state": "Kuala Lumpur",
+        "region": null,
+        "address": null,
+        "district": "",
+        "latitude": null,
+        "zip_code": "",
+        "longitude": null,
+        "vn_data_version": ""
+      }
+    },
     "age_gate": {
       "kyc": null,
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 3164,
     "coin_info": {
       "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
         {
           "coin_earn": 0
         }
@@ -434,41 +470,52 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "keropoklekor_kl",
-      "ctime": 1457367965,
-      "shopid": 3851831,
+      "name": null,
+      "ctime": null,
+      "place": null,
+      "banner": null,
+      "is_3pf": null,
+      "is_scs": null,
+      "shopid": null,
       "status": null,
-      "userid": 3853114,
-      "account": {
-        "fbid": "",
-        "status": 1,
-        "portrait": "9f032d81e3bc4468ecd21d88a7de4a37",
-        "username": "keropoklekor_kl",
-        "is_seller": true,
-        "email_verified": true,
-        "phone_verified": true,
-        "total_avg_star": 5,
-        "following_count": 322,
-        "feed_account_info": {
-          "is_kol": false,
-          "can_post_feed": true
-        }
-      },
-      "vacation": false,
-      "item_count": 14,
+      "userid": null,
+      "account": null,
+      "is_mart": false,
+      "vacation": null,
+      "is_outlet": null,
+      "item_count": null,
       "rating_bad": null,
+      "sold_total": null,
+      "is_high_end": null,
+      "is_pharmacy": false,
+      "outlet_shop": null,
       "rating_good": null,
-      "rating_star": 4.851787,
+      "rating_star": null,
+      "session_info": null,
       "rating_normal": null,
-      "response_rate": 62,
-      "response_time": 6728,
+      "response_rate": null,
+      "response_time": null,
+      "session_infos": null,
       "shop_location": null,
-      "follower_count": 1235,
+      "follower_count": null,
+      "is_smeter_shop": null,
+      "is_instant_mart": false,
+      "vacation_status": null,
+      "authorized_brand": null,
+      "display_fbs_logo": null,
+      "fbs_display_type": null,
       "is_official_shop": false,
-      "last_active_time": 1797986937,
-      "is_shopee_verified": false,
-      "is_preferred_plus_seller": false,
-      "show_official_shop_label": null
+      "is_shopee_choice": false,
+      "last_active_time": null,
+      "shop_location_tr": null,
+      "favorite_shop_info": null,
+      "is_chatroom_online": null,
+      "is_shopee_verified": null,
+      "sold_total_display": null,
+      "is_individual_seller": null,
+      "is_preferred_plus_seller": null,
+      "show_official_shop_label": null,
+      "display_shopee_choice_tick": null
     },
     "shop_vouchers": null,
     "teaser_banner": null,
@@ -516,12 +563,50 @@
     "product_images": {
       "video": null,
       "images": [
-        "2ea419cb6719a0bd3553debea3d10cda",
-        "sg-11134201-825ae-mqlov9f6ws237c",
-        "d62cf0afd86de26d0a2c0ece3ff7bc38",
-        "sg-11134201-8259v-mqlove1wsy6l17"
+        "my-11134207-820ld-mr9njbwbeakm88"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "my-11134207-820lb-mr9nj6l45j4500",
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820lb-mr9nj6l45j4500",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "my-11134207-820lh-mr9nj3k6ajnw15",
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820lh-mr9nj3k6ajnw15",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "my-11134207-820lb-mr9niyylhfyfab",
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820lb-mr9niyylhfyfab",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "my-11134207-820l4-mr9nj8q4vrb5e1",
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820l4-mr9nj8q4vrb5e1",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
         "image": "my-11134258-820li-mwhx0e0x8zr6c9",
@@ -540,37 +625,7 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "2ea419cb6719a0bd3553debea3d10cda",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-825ae-mqlov9f6ws237c",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "d62cf0afd86de26d0a2c0ece3ff7bc38",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-8259v-mqlove1wsy6l17",
+            "url": "my-11134207-820ld-mr9njbwbeakm88",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -583,23 +638,89 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "Grape 450ml",
+          "image": "my-11134207-820l4-mr9nj8q4vrb5e1",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "my-11134207-820l4-mr9nj8q4vrb5e1",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820l4-mr9nj8q4vrb5e1",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Lemon 450ml",
+          "image": "my-11134207-820lb-mr9nj6l45j4500",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "my-11134207-820lb-mr9nj6l45j4500",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820lb-mr9nj6l45j4500",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Mango Apple 450ml",
+          "image": "my-11134207-820lh-mr9nj3k6ajnw15",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "my-11134207-820lh-mr9nj3k6ajnw15",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820lh-mr9nj3k6ajnw15",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Fruit Fusion 450ml",
+          "image": "my-11134207-820lb-mr9niyylhfyfab",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "my-11134207-820lb-mr9niyylhfyfab",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "my-11134207-820lb-mr9niyylhfyfab",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2,
+        3
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 3164,
-      "global_sold": 14931,
+      "cmt_count": null,
+      "global_sold": null,
       "hide_rating": false,
-      "liked_count": 3482,
+      "liked_count": null,
       "rating_star": null,
       "hide_reviews": false,
       "rating_count": null,
-      "historical_sold": 14931,
+      "historical_sold": null,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
@@ -660,29 +781,7 @@
     "tax_disclaimer": null,
     "bcrs_disclaimer": null,
     "exclusive_price": null,
-    "price_breakdown": {
-      "price": {
-        "range_max": -1,
-        "range_min": -1,
-        "price_mask": null,
-        "single_value": "900000"
-      },
-      "price_before_discount": {
-        "range_max": -1,
-        "range_min": -1,
-        "price_mask": null,
-        "single_value": "900000"
-      }
-    },
-    "tier_variations": [
-      {
-        "name": "KEROPOK NIPIS",
-        "type": 0,
-        "options": [
-          "50 PCS"
-        ]
-      }
-    ],
+    "price_breakdown": null,
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
@@ -728,15 +827,30 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": 100253,
+          "id": null,
           "url": null,
-          "name": "Food Type",
-          "type": 5,
-          "value": "Traditional",
+          "name": "Minimum Order",
+          "type": 4,
+          "value": "4",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": null,
+          "url": "/search?brands=1011420",
+          "name": "Brand",
+          "type": 1,
+          "value": "Spritzer",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": 1011420,
+          "full_url": "https://shopee.com.my/search?brands=1011420",
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
@@ -758,11 +872,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 100095,
+          "id": 100033,
           "url": null,
-          "name": "Weight",
+          "name": "Fruit Type",
           "type": 5,
-          "value": "650g",
+          "value": "Fruit Fusion, Grape, Lemon, Mango apple",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100061,
+          "url": null,
+          "name": "Expiry Date",
+          "type": 5,
+          "value": "30-03-2027",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100248,
+          "url": null,
+          "name": "Volume",
+          "type": 5,
+          "value": "450ml",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -777,7 +921,7 @@
           "url": null,
           "name": "Ships From",
           "type": 6,
-          "value": "W.P. Kuala Lumpur",
+          "value": "Perak",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -796,15 +940,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11000010,
+          "catid": 11000079,
           "no_sub": false,
-          "display_name": "Snacks",
+          "display_name": "Beverages",
           "is_default_subcat": false
         },
         {
-          "catid": 11000021,
+          "catid": 11000082,
           "no_sub": true,
-          "display_name": "Savoury Snacks",
+          "display_name": "Juice, Nutritional Drinks & Organic Drinks",
           "is_default_subcat": false
         }
       ],
@@ -819,7 +963,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "KEROPOK LEKOR KEPING RANGGUP",
+          "text": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -827,31 +971,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "( 50 pcs ) 1 PACKET",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 2
-        },
-        {
-          "text": "Makluman, ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Tiada sebarang refund. ",
+          "text": "Dalam Sekotak : ( 24’s x 450ml )",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -867,7 +987,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Melainkan hanya untuk produk yang tersalah hantar atau tidak dihantar sahaja. ",
+          "text": "EXP DATE:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -875,15 +995,31 @@
           "empty_paragraph_count": null
         },
         {
-          "text": null,
-          "type": 10001,
+          "text": "Grape 11.9.2027",
+          "type": 0,
           "ratio": null,
           "img_id": null,
           "description_type": 1,
-          "empty_paragraph_count": 1
+          "empty_paragraph_count": null
         },
         {
-          "text": "Jika berlaku kelewatan di sebabkan courier hingga menyebabkn kerosakan pda keropok,Maaf kami tidak bertanggungjawab. Oleh itu risiko ini ditanggung oleh buyer/pembeli",
+          "text": "Mango Apple 5/2027",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Fruit Fusion 6/2027",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Lemon 3/2027",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -891,7 +1027,7 @@
           "empty_paragraph_count": null
         }
       ],
-      "source_language": "ms"
+      "source_language": "en"
     },
     "size_recommendation": null,
     "membership_exclusive": null,
@@ -906,16 +1042,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-23T01:08:16.626393+00:00",
-  "created_at": "2026-12-23T01:01:55",
-  "request_id": "201a8124-0ae9-4154-963a-f2ca66906f19",
-  "updated_at": "2026-12-23T01:02:03",
+  "timestamp": "2026-12-23T17:03:12.704423+00:00",
+  "created_at": "2026-12-23T17:02:51",
+  "request_id": "fc308cbf-836a-4d97-8556-2a5edf072b84",
+  "updated_at": "2026-12-23T17:02:54",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 8.0,
+  "elapsed_time": 3.0,
   "request_data": {
-    "url": "https://shopee.com.my/product/3851831/9969575171",
+    "url": "https://shopee.com.my/product/98642838/41608553522",
     "is_batch_scraping_shopee": true
   }
 }
