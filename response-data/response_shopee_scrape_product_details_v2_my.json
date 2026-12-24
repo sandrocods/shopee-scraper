@@ -1,31 +1,33 @@
 {
   "result": {
     "item": {
-      "flag": 196608,
-      "name": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
-      "brand": "Spritzer",
-      "ctime": 1752563981,
-      "image": "my-11134207-820ld-mr9njbwbeakm88",
+      "flag": 268632064,
+      "name": "Panasonic Bayu 5 56\" 5 Blades Ceiling Fan F-M14JH (Black)",
+      "brand": null,
+      "ctime": 1592978926,
+      "image": "sg-11134301-7rdyj-mdo8mpd6qgnoda",
       "liked": false,
       "price": null,
       "stock": null,
-      "title": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
-      "cat_id": 100629,
+      "title": "Panasonic Bayu 5 56\" 5 Blades Ceiling Fan F-M14JH (Black)",
+      "cat_id": 100010,
       "images": [
-        "my-11134207-820ld-mr9njbwbeakm88"
+        "sg-11134301-7rdyj-mdo8mpd6qgnoda",
+        "sg-11134301-7rdww-mdo8mpdgonyi92",
+        "sg-11134301-7rdvp-mdo8mpe0nw2h3b"
       ],
-      "itemid": 41608553522,
+      "itemid": 4339390066,
       "models": null,
-      "shopid": 98642838,
+      "shopid": 95885329,
       "status": 1,
       "is_mart": false,
-      "item_id": 41608553522,
-      "shop_id": 98642838,
+      "item_id": 4339390066,
+      "shop_id": 95885329,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1011420,
+      "brand_id": 0,
       "cod_flag": null,
       "currency": "MYR",
       "is_adult": false,
@@ -35,15 +37,6 @@
       "cmt_count": null,
       "coin_info": {
         "coin_earn_items": [
-          {
-            "coin_earn": 0
-          },
-          {
-            "coin_earn": 0
-          },
-          {
-            "coin_earn": 0
-          },
           {
             "coin_earn": 0
           }
@@ -56,92 +49,57 @@
       "item_type": 0,
       "label_ids": [
         1000084,
-        1000114,
-        1383588,
         1143716,
-        1006343,
-        1718087960,
-        1428713,
-        844931086908638,
+        700190083,
+        814381247159302,
         844931064601283,
+        844931086908638,
+        1523620,
+        298628334,
+        298668347,
+        1000114,
+        700805080,
+        298933337,
+        1006343,
         1118580,
         700025130,
-        1119699,
-        700805080,
         700695014,
         1073699,
         1118579,
-        1004885,
+        700925031,
         1718162964,
-        1073792,
-        1400025202,
-        2298656,
-        822059822081036,
-        827294065223694,
-        827294065221646,
-        298803373,
-        1400095066,
-        700815066,
-        1400835184,
         700960097,
-        2278629,
+        2298802,
+        2103651,
+        2143613,
+        1718087960,
+        1428713,
+        1400025181,
+        997731055,
+        822059822081036,
+        700830051,
+        1400705086,
+        834540134599683,
+        2098601,
+        700815002,
+        1400085402,
+        1068776,
+        1978602,
+        298803386,
+        1718552948,
+        1400970015,
         998031039
       ],
       "price_max": null,
       "price_min": null,
       "attributes": [
         {
-          "id": 100037,
+          "id": 100291,
           "url": null,
-          "name": "Country of Origin",
+          "name": "Fan Type",
           "type": null,
-          "value": "Malaysia",
-          "val_id": 74,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100033,
-          "url": null,
-          "name": "Fruit Type",
-          "type": null,
-          "value": "Fruit Fusion, Grape, Lemon, Mango apple",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100061,
-          "url": null,
-          "name": "Expiry Date",
-          "type": null,
-          "value": "30-03-2027",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": true,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100248,
-          "url": null,
-          "name": "Volume",
-          "type": null,
-          "value": "450ml",
-          "val_id": 0,
+          "value": "Wall & Ceiling Fans",
+          "val_id": 2160,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -153,21 +111,27 @@
       ],
       "categories": [
         {
-          "catid": 100629,
+          "catid": 100010,
           "no_sub": false,
-          "display_name": "Food & Beverage",
+          "display_name": "Home Appliances",
           "is_default_subcat": false
         },
         {
-          "catid": 100651,
+          "catid": 100039,
           "no_sub": false,
-          "display_name": "Beverages",
+          "display_name": "Large Household Appliances",
           "is_default_subcat": false
         },
         {
-          "catid": 100829,
+          "catid": 100181,
+          "no_sub": false,
+          "display_name": "Cooling",
+          "is_default_subcat": false
+        },
+        {
+          "catid": 100466,
           "no_sub": true,
-          "display_name": "Juice & Juice Vinegar",
+          "display_name": "Fans",
           "is_default_subcat": false
         }
       ],
@@ -176,7 +140,7 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion\nDalam Sekotak : ( 24’s x 450ml )\n\nEXP DATE:\nGrape 11.9.2027\nMango Apple 5/2027\nFruit Fusion 6/2027\nLemon 3/2027",
+      "description": "Brand & Model\n Panasonic Bayu DC Motor Ceiling Fan 56 inch\n Model: F-M14JHVBKH\n Modern 5-blade design with energy-saving DC motor\n\nMotor Type\n Equipped with advanced DC motor technology\n Consumes less power compared to conventional AC motor fans\n Smooth, quiet, and long-lasting performance\n Enhanced energy efficiency reduces electricity costs\n\nBlade Design\n 56 inch fan span for wide air coverage\n 5 aerodynamically designed blades for strong airflow\n Balanced design minimizes wobbling and noise during operation\n Durable material for long-term usage\n\nSpeed & Airflow Control\n Multiple speed settings to suit different cooling needs\n Precise control of airflow for maximum comfort\n Smooth speed transition with DC motor technology\n\nRemote Control Function\n Comes with ergonomic remote control for convenience\n Easily adjust fan speed, timer, and mode without getting up\n Simple and user-friendly operation\n\nTimer Function\n Programmable timer allows auto shut-off after selected time\n Energy-saving feature for nighttime use or when away\n\nSafety Features\n Equipped with safety wire for additional protection\n Built-in thermal fuse to prevent overheating\n Sturdy construction for long-term safe operation\n\nQuiet Operation\n Low noise motor suitable for bedrooms, living rooms, and study areas\n DC motor ensures smooth rotation with minimal sound\n\nEnergy Efficiency\n Consumes significantly less electricity compared to traditional AC fans\n Ideal for households looking to save energy and reduce bills\n\nDesign & Finish\n Stylish black housing with elegant blade design\n Blends seamlessly with modern home interiors\n Sleek appearance suitable for living rooms, bedrooms, dining areas, and offices\n\nInstallation & Mounting\n Standard ceiling mounting design\n Easy installation process with clear instructions\n Suitable for most standard ceiling heights\n\nDurability\n Panasonic trusted quality ensures reliable performance\n DC motor designed for longer lifespan compared to conventional motors\n Blades made from durable material to resist warping or bending\n\nComfort Features\n Wide air circulation covers large spaces\n Consistent airflow distribution ensures uniform cooling\n Ideal for Malaysia’s hot and humid climate\n\nKey Benefits\n DC motor technology for energy-saving and quiet operation\n 56 inch wide coverage with 5-blade design\n Remote control for convenient operation\n Multiple speed and timer settings\n Safety features including thermal fuse and safety wire\n Stylish, modern design suitable for any room\n\nDimensions\nBlade span: 56 inches (1400 mm)\nHeight (from ceiling to bottom of fan): 355 mm\n\nSpecifications\nMotor type: DC Motor (energy saving, quiet operation)\nNumber of blades: 5\nMaterial: High-quality, durable ABS blades\nPower consumption:\n • Low speed – approx. 4W\n • High speed – approx. 38W\nFan speed (RPM):\n • Low – around 100 RPM\n • High – around 200 RPM\nAir delivery: approx. 220 m³/min\nAir velocity: approx. 164 m/min\nControl: Remote control with multiple speed settings & timer\nSafety: Safety wire and cut-off safety switch\nColors: Black finish (F-M14JHVBKH model)",
       "global_sold": null,
       "item_rating": {
         "rating_star": null,
@@ -198,27 +162,27 @@
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11000003,
+          "catid": 11000824,
           "no_sub": false,
-          "display_name": "Groceries & Pets",
+          "display_name": "Home Appliances",
           "is_default_subcat": false
         },
         {
-          "catid": 11000079,
+          "catid": 11000825,
           "no_sub": false,
-          "display_name": "Beverages",
+          "display_name": "Cooling & Heating",
           "is_default_subcat": false
         },
         {
-          "catid": 11000082,
+          "catid": 11000829,
           "no_sub": true,
-          "display_name": "Juice, Nutritional Drinks & Organic Drinks",
+          "display_name": "Fans",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": null,
-      "shop_location": "Perak",
-      "show_discount": 0,
+      "shop_location": "Selangor",
+      "show_discount": 14,
       "stock_display": null,
       "description_tr": null,
       "discount_stock": null,
@@ -227,42 +191,28 @@
       "is_super_vitem": null,
       "is_unavailable": false,
       "item_has_video": false,
-      "badge_icon_type": 0,
+      "badge_icon_type": 8,
       "coin_earn_label": null,
       "historical_sold": null,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "Tinge 450ml",
+          "name": "default",
           "type": 0,
-          "images": [
-            "my-11134207-820l4-mr9nj8q4vrb5e1",
-            "my-11134207-820lb-mr9nj6l45j4500",
-            "my-11134207-820lh-mr9nj3k6ajnw15",
-            "my-11134207-820lb-mr9niyylhfyfab"
-          ],
+          "images": null,
           "name_tr": null,
           "options": [
-            "Grape 450ml",
-            "Lemon 450ml",
-            "Mango Apple 450ml",
-            "Fruit Fusion 450ml"
+            "default"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
-            "",
-            "",
-            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
-            0,
-            0,
-            0,
             0
           ]
         }
@@ -272,13 +222,13 @@
       "bundle_deal_info": null,
       "complaint_policy": null,
       "is_free_shipping": false,
-      "is_official_shop": false,
+      "is_official_shop": true,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 4,
+      "min_purchase_limit": 0,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -288,7 +238,7 @@
       "hidden_price_display": null,
       "is_partial_fulfilled": false,
       "is_prescription_item": false,
-      "is_service_by_shopee": false,
+      "is_service_by_shopee": true,
       "max_quantity_display": null,
       "selected_real_models": null,
       "welcome_package_type": null,
@@ -299,7 +249,7 @@
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
+            "text": "Brand & Model",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -307,7 +257,23 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Dalam Sekotak : ( 24’s x 450ml )",
+            "text": " Panasonic Bayu DC Motor Ceiling Fan 56 inch",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Model: F-M14JHVBKH",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Modern 5-blade design with energy-saving DC motor",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -323,7 +289,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "EXP DATE:",
+            "text": "Motor Type",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -331,7 +297,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Grape 11.9.2027",
+            "text": " Equipped with advanced DC motor technology",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -339,7 +305,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Mango Apple 5/2027",
+            "text": " Consumes less power compared to conventional AC motor fans",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -347,7 +313,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Fruit Fusion 6/2027",
+            "text": " Smooth, quiet, and long-lasting performance",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -355,7 +321,655 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Lemon 3/2027",
+            "text": " Enhanced energy efficiency reduces electricity costs",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Blade Design",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " 56 inch fan span for wide air coverage",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " 5 aerodynamically designed blades for strong airflow",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Balanced design minimizes wobbling and noise during operation",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Durable material for long-term usage",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Speed & Airflow Control",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Multiple speed settings to suit different cooling needs",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Precise control of airflow for maximum comfort",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Smooth speed transition with DC motor technology",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Remote Control Function",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Comes with ergonomic remote control for convenience",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Easily adjust fan speed, timer, and mode without getting up",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Simple and user-friendly operation",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Timer Function",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Programmable timer allows auto shut-off after selected time",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Energy-saving feature for nighttime use or when away",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Safety Features",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Equipped with safety wire for additional protection",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Built-in thermal fuse to prevent overheating",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Sturdy construction for long-term safe operation",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Quiet Operation",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Low noise motor suitable for bedrooms, living rooms, and study areas",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " DC motor ensures smooth rotation with minimal sound",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Energy Efficiency",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Consumes significantly less electricity compared to traditional AC fans",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Ideal for households looking to save energy and reduce bills",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Design & Finish",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Stylish black housing with elegant blade design",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Blends seamlessly with modern home interiors",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Sleek appearance suitable for living rooms, bedrooms, dining areas, and offices",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Installation & Mounting",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Standard ceiling mounting design",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Easy installation process with clear instructions",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Suitable for most standard ceiling heights",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Durability",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Panasonic trusted quality ensures reliable performance",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " DC motor designed for longer lifespan compared to conventional motors",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Blades made from durable material to resist warping or bending",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Comfort Features",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Wide air circulation covers large spaces",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Consistent airflow distribution ensures uniform cooling",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Ideal for Malaysia’s hot and humid climate",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Key Benefits",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " DC motor technology for energy-saving and quiet operation",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " 56 inch wide coverage with 5-blade design",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Remote control for convenient operation",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Multiple speed and timer settings",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Safety features including thermal fuse and safety wire",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " Stylish, modern design suitable for any room",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Dimensions",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Blade span: 56 inches (1400 mm)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Height (from ceiling to bottom of fan): 355 mm",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "Specifications",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Motor type: DC Motor (energy saving, quiet operation)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Number of blades: 5",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Material: High-quality, durable ABS blades",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Power consumption:",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " • Low speed – approx. 4W",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " • High speed – approx. 38W",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Fan speed (RPM):",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " • Low – around 100 RPM",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": " • High – around 200 RPM",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Air delivery: approx. 220 m³/min",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Air velocity: approx. 164 m/min",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Control: Remote control with multiple speed settings & timer",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Safety: Safety wire and cut-off safety switch",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Colors: Black finish (F-M14JHVBKH model)",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -386,7 +1000,7 @@
       "show_shopee_verified_label": false,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": false,
+      "show_official_shop_label_in_title": true,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": null,
       "has_model_with_available_shopee_stock": null,
@@ -420,15 +1034,6 @@
       "coin_earn_items": [
         {
           "coin_earn": 0
-        },
-        {
-          "coin_earn": 0
-        },
-        {
-          "coin_earn": 0
-        },
-        {
-          "coin_earn": 0
         }
       ],
       "coin_earn_label": null,
@@ -455,7 +1060,7 @@
       "show_shopee_verified_label": false,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": false,
+      "show_official_shop_label_in_title": true,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -504,7 +1109,7 @@
       "authorized_brand": null,
       "display_fbs_logo": null,
       "fbs_display_type": null,
-      "is_official_shop": false,
+      "is_official_shop": true,
       "is_shopee_choice": false,
       "last_active_time": null,
       "shop_location_tr": null,
@@ -563,50 +1168,11 @@
     "product_images": {
       "video": null,
       "images": [
-        "my-11134207-820ld-mr9njbwbeakm88"
+        "sg-11134301-7rdyj-mdo8mpd6qgnoda",
+        "sg-11134301-7rdww-mdo8mpdgonyi92",
+        "sg-11134301-7rdvp-mdo8mpe0nw2h3b"
       ],
-      "models": [
-        {
-          "tier_index": [
-            1
-          ],
-          "gallery_image": "my-11134207-820lb-mr9nj6l45j4500",
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820lb-mr9nj6l45j4500",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            2
-          ],
-          "gallery_image": "my-11134207-820lh-mr9nj3k6ajnw15",
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820lh-mr9nj3k6ajnw15",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            3
-          ],
-          "gallery_image": "my-11134207-820lb-mr9niyylhfyfab",
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820lb-mr9niyylhfyfab",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            0
-          ],
-          "gallery_image": "my-11134207-820l4-mr9nj8q4vrb5e1",
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820l4-mr9nj8q4vrb5e1",
-            "is_aigc_image": false
-          }
-        }
-      ],
+      "models": null,
       "overlay": {
         "type": 0,
         "image": "my-11134258-820li-mwhx0e0x8zr6c9",
@@ -625,7 +1191,27 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "my-11134207-820ld-mr9njbwbeakm88",
+            "url": "sg-11134301-7rdyj-mdo8mpd6qgnoda",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134301-7rdww-mdo8mpdgonyi92",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "sg-11134301-7rdvp-mdo8mpe0nw2h3b",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -638,78 +1224,12 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": [
-        {
-          "name": "Grape 450ml",
-          "image": "my-11134207-820l4-mr9nj8q4vrb5e1",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "my-11134207-820l4-mr9nj8q4vrb5e1",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820l4-mr9nj8q4vrb5e1",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Lemon 450ml",
-          "image": "my-11134207-820lb-mr9nj6l45j4500",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "my-11134207-820lb-mr9nj6l45j4500",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820lb-mr9nj6l45j4500",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Mango Apple 450ml",
-          "image": "my-11134207-820lh-mr9nj3k6ajnw15",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "my-11134207-820lh-mr9nj3k6ajnw15",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820lh-mr9nj3k6ajnw15",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "Fruit Fusion 450ml",
-          "image": "my-11134207-820lb-mr9niyylhfyfab",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "my-11134207-820lb-mr9niyylhfyfab",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "my-11134207-820lb-mr9niyylhfyfab",
-            "is_aigc_image": false
-          }
-        }
-      ],
+      "first_tier_variations": null,
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": [
-        0,
-        1,
-        2,
-        3
-      ]
+      "sorted_variation_image_index_list": []
     },
     "product_review": {
       "liked": false,
@@ -724,7 +1244,7 @@
       "hide_buyer_gallery": false,
       "sold_count_display": null,
       "total_rating_count": null,
-      "display_global_sold": false,
+      "display_global_sold": true,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
       "sold_count_disclosure": {
@@ -747,34 +1267,84 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
       "services": [
         {
-          "id": 33,
-          "icon": "tw-11134258-7rasj-m16woho4ibx4c6",
+          "id": 42,
+          "icon": "tw-11134258-7rasf-m16woi6pr4k803",
           "type": null,
-          "title": "15-Day Free Returns",
+          "title": "15 Days Free Returns*",
           "insurance": null,
-          "description": "Request for a free return within 15 days and get a full refund*. Applicable to selected items. Electronic Category products must remain SEALED (i.e., the seal is not broken, been tampered with, or altered). Exclusion Applied. View T&C here.",
+          "description": "Enjoy 15 Days Free Returns* at zero cost within 15 days of receiving your order and get a full refund. View T&C here.",
           "free_return": null,
           "product_type": 0,
           "redirection_url": "https://help.shopee.com.my/portal/4/article/146067",
           "insurance_drawer": null
         },
         {
-          "id": 36,
-          "icon": "tw-11134258-7rasc-m16wohqmdacn1e",
+          "id": 43,
+          "icon": "tw-11134258-7rash-m16woi8xmhlz70",
           "type": null,
-          "title": "Cash on Delivery",
+          "title": "100% Authentic",
           "insurance": null,
-          "description": "1. Shopee offers Cash On Delivery (COD) in Malaysia for Doorstep Delivery or orders under RM500.  2. You order will be assigned to Shopee Supported Logistics partners for delivery.  3. Pay cash to the courier upon parcel delivery.  4. Do note that the amount payable will be rounded to the nearest 5 cents.  5. A reminder to beware of fraudulent behaviors, you do not need to make any payments directly to seller for Cash On Delivery orders.",
+          "description": "Shopee assures that all Shopee Mall products are 100% authentic. If you receive non-authentic product from one of our authorized Shopee Mall sellers, Shopee will reimburse up to 8x the amount you paid for the product. Shop with confidence with our 100% Authenticity Guarantee.",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://help.shopee.com.my/portal/4/article/78852-%5BShopee-Mall-Return%5D-I-received-a-fake-item-from-a-Shopee-Mall-seller%2C-how-do-I-claim-my-8x-money-back?previousPage=search%20results%20page",
+          "insurance_drawer": null
+        },
+        {
+          "id": 44,
+          "icon": "tw-11134258-7rasa-m16woi7to3iw58",
+          "type": null,
+          "title": "Free Shipping",
+          "insurance": null,
+          "description": "Enjoy Free Shipping with a minimum spend for products purchased from Shopee Mall with our Free Shipping vouchers.",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://shopee.com.my/m/free-shipping-deals",
+          "insurance_drawer": null
+        },
+        {
+          "id": 45,
+          "icon": "tw-11134258-7rasf-m16woibzi09k05",
+          "type": null,
+          "title": "Fulfilled by Shopee",
+          "insurance": null,
+          "description": "Fulfilled by Shopee is an exclusive service where you can enjoy fast delivery and reliable quality.",
           "free_return": null,
           "product_type": 0,
           "redirection_url": "",
           "insurance_drawer": null
+        },
+        {
+          "id": 46,
+          "icon": "tw-11134258-7rasf-m16woi29w7vcd0",
+          "type": null,
+          "title": "Cash on Delivery",
+          "insurance": null,
+          "description": "1. Shopee offers Cash On Delivery (COD) in Malaysia for Doorstep Delivery or orders under RM500.  2. You order will be assigned to Shopee Supported Logistics partners for delivery.  3. Pay cash to the courier upon parcel delivery.  4. Do note that the amount payable will be rounded to the nearest 5 cents.  5. A reminder to beware of fraudulent behaviors, you do not need to make any payments directly to seller for Cash On Delivery orders.",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "",
+          "insurance_drawer": null
+        },
+        {
+          "id": 48,
+          "icon": "my-11134258-820lb-mh61x5t76az2a0",
+          "type": null,
+          "title": "Extended Care",
+          "insurance": null,
+          "description": "Subscribe to this exclusive membership for additional service packages & 12 months of extended warranty coverage. Exclusively available for Malaysian customers.",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://protection.shopee.com.my/ec/ec-pdp.html?from=pdp&locale=EN&product_id=1753020014929152042",
+          "insurance_drawer": {}
         }
       ]
     },
@@ -785,27 +1355,37 @@
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": null,
-    "promotion_drawer": {
-      "shop_vouchers": null,
-      "package_promotion": {
-        "add_on_deal": null,
-        "bundle_deal": null
-      },
-      "platform_vouchers": null,
-      "spl_zero_interest": null,
-      "lowest_price_indicator": null,
-      "affiliate_extra_commission": null
-    },
+    "promotion_drawer": null,
     "service_entrance": {
       "services": [
         {
-          "id": 33,
-          "text": "15-Day Free Returns",
+          "id": 42,
+          "text": "15 Days Free Returns*",
           "type": null
         },
         {
-          "id": 36,
+          "id": 43,
+          "text": "100% Authentic",
+          "type": null
+        },
+        {
+          "id": 44,
+          "text": "Free Shipping",
+          "type": null
+        },
+        {
+          "id": 45,
+          "text": "Fulfilled by Shopee",
+          "type": null
+        },
+        {
+          "id": 46,
           "text": "Cash on Delivery",
+          "type": null
+        },
+        {
+          "id": 48,
+          "text": "Extended Care",
           "type": null
         }
       ]
@@ -827,86 +1407,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
+          "id": 100291,
           "url": null,
-          "name": "Minimum Order",
-          "type": 4,
-          "value": "4",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": null,
-          "url": "/search?brands=1011420",
-          "name": "Brand",
-          "type": 1,
-          "value": "Spritzer",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 1011420,
-          "full_url": "https://shopee.com.my/search?brands=1011420",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "Country of Origin",
+          "name": "Fan Type",
           "type": 5,
-          "value": "Malaysia",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100033,
-          "url": null,
-          "name": "Fruit Type",
-          "type": 5,
-          "value": "Fruit Fusion, Grape, Lemon, Mango apple",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100061,
-          "url": null,
-          "name": "Expiry Date",
-          "type": 5,
-          "value": "30-03-2027",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100248,
-          "url": null,
-          "name": "Volume",
-          "type": 5,
-          "value": "450ml",
+          "value": "Wall & Ceiling Fans",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -921,7 +1426,7 @@
           "url": null,
           "name": "Ships From",
           "type": 6,
-          "value": "Perak",
+          "value": "Selangor",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -934,21 +1439,21 @@
       ],
       "categories": [
         {
-          "catid": 11000003,
+          "catid": 11000824,
           "no_sub": false,
-          "display_name": "Groceries & Pets",
+          "display_name": "Home Appliances",
           "is_default_subcat": false
         },
         {
-          "catid": 11000079,
+          "catid": 11000825,
           "no_sub": false,
-          "display_name": "Beverages",
+          "display_name": "Cooling & Heating",
           "is_default_subcat": false
         },
         {
-          "catid": 11000082,
+          "catid": 11000829,
           "no_sub": true,
-          "display_name": "Juice, Nutritional Drinks & Organic Drinks",
+          "display_name": "Fans",
           "is_default_subcat": false
         }
       ],
@@ -963,7 +1468,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "(Unit) Tinge Fruit Drink 450ml Grape / Lemon / Mango Apple / Fruit Fusion",
+          "text": "Brand & Model",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -971,7 +1476,23 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Dalam Sekotak : ( 24’s x 450ml )",
+          "text": " Panasonic Bayu DC Motor Ceiling Fan 56 inch",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Model: F-M14JHVBKH",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Modern 5-blade design with energy-saving DC motor",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -987,7 +1508,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "EXP DATE:",
+          "text": "Motor Type",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -995,7 +1516,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Grape 11.9.2027",
+          "text": " Equipped with advanced DC motor technology",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1003,7 +1524,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Mango Apple 5/2027",
+          "text": " Consumes less power compared to conventional AC motor fans",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1011,7 +1532,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Fruit Fusion 6/2027",
+          "text": " Smooth, quiet, and long-lasting performance",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1019,7 +1540,655 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Lemon 3/2027",
+          "text": " Enhanced energy efficiency reduces electricity costs",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Blade Design",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " 56 inch fan span for wide air coverage",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " 5 aerodynamically designed blades for strong airflow",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Balanced design minimizes wobbling and noise during operation",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Durable material for long-term usage",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Speed & Airflow Control",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Multiple speed settings to suit different cooling needs",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Precise control of airflow for maximum comfort",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Smooth speed transition with DC motor technology",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Remote Control Function",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Comes with ergonomic remote control for convenience",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Easily adjust fan speed, timer, and mode without getting up",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Simple and user-friendly operation",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Timer Function",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Programmable timer allows auto shut-off after selected time",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Energy-saving feature for nighttime use or when away",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Safety Features",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Equipped with safety wire for additional protection",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Built-in thermal fuse to prevent overheating",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Sturdy construction for long-term safe operation",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Quiet Operation",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Low noise motor suitable for bedrooms, living rooms, and study areas",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " DC motor ensures smooth rotation with minimal sound",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Energy Efficiency",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Consumes significantly less electricity compared to traditional AC fans",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Ideal for households looking to save energy and reduce bills",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Design & Finish",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Stylish black housing with elegant blade design",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Blends seamlessly with modern home interiors",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Sleek appearance suitable for living rooms, bedrooms, dining areas, and offices",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Installation & Mounting",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Standard ceiling mounting design",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Easy installation process with clear instructions",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Suitable for most standard ceiling heights",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Durability",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Panasonic trusted quality ensures reliable performance",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " DC motor designed for longer lifespan compared to conventional motors",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Blades made from durable material to resist warping or bending",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Comfort Features",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Wide air circulation covers large spaces",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Consistent airflow distribution ensures uniform cooling",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Ideal for Malaysia’s hot and humid climate",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Key Benefits",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " DC motor technology for energy-saving and quiet operation",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " 56 inch wide coverage with 5-blade design",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Remote control for convenient operation",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Multiple speed and timer settings",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Safety features including thermal fuse and safety wire",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " Stylish, modern design suitable for any room",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Dimensions",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Blade span: 56 inches (1400 mm)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Height (from ceiling to bottom of fan): 355 mm",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Specifications",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Motor type: DC Motor (energy saving, quiet operation)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Number of blades: 5",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Material: High-quality, durable ABS blades",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Power consumption:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " • Low speed – approx. 4W",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " • High speed – approx. 38W",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Fan speed (RPM):",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " • Low – around 100 RPM",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": " • High – around 200 RPM",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Air delivery: approx. 220 m³/min",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Air velocity: approx. 164 m/min",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Control: Remote control with multiple speed settings & timer",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Safety: Safety wire and cut-off safety switch",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Colors: Black finish (F-M14JHVBKH model)",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1042,16 +2211,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-23T17:03:12.704423+00:00",
-  "created_at": "2026-12-23T17:02:51",
-  "request_id": "fc308cbf-836a-4d97-8556-2a5edf072b84",
-  "updated_at": "2026-12-23T17:02:54",
+  "timestamp": "2026-12-23T22:26:00.564935+00:00",
+  "created_at": "2026-12-23T22:25:39",
+  "request_id": "68e63f46-3de1-4116-ba53-cd0a2144dece",
+  "updated_at": "2026-12-23T22:25:42",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 3.0,
   "request_data": {
-    "url": "https://shopee.com.my/product/98642838/41608553522",
+    "url": "https://shopee.com.my/product/95885329/4339390066",
     "is_batch_scraping_shopee": true
   }
 }
