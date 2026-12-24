@@ -1,39 +1,87 @@
 {
   "result": {
     "item": {
-      "flag": 655360,
-      "name": "พร้อมส่ง ชุดลำโพง คาราโอเกะ ได้ทั้งชุด เบส 15 BV หลางโรงแรม 12 ไม้อัด 4x4 เสียงดัง เบสหนัก ครบชุดพร้อมเปิด",
-      "brand": "Nakachi(นากาชิ)",
-      "ctime": 1764002463,
-      "image": "th-11134207-81ztm-mhggtwq7m1hf29",
+      "flag": 196608,
+      "name": "COMPRO รุ่นHCP-B24Plus หม้อกระทะไฟฟ้าเอนกประสงค์ สีเขียว จุ1.5ลิตร กำลังไฟฟ้า 450W",
+      "brand": "Compro(คอมโปร)",
+      "ctime": 1770199017,
+      "image": "th-11134207-81ztk-mkaskln4bw9099",
       "liked": false,
-      "price": null,
-      "stock": null,
-      "title": "พร้อมส่ง ชุดลำโพง คาราโอเกะ ได้ทั้งชุด เบส 15 BV หลางโรงแรม 12 ไม้อัด 4x4 เสียงดัง เบสหนัก ครบชุดพร้อมเปิด",
-      "cat_id": 100535,
+      "price": "20900000",
+      "stock": "233",
+      "title": "COMPRO รุ่นHCP-B24Plus หม้อกระทะไฟฟ้าเอนกประสงค์ สีเขียว จุ1.5ลิตร กำลังไฟฟ้า 450W",
+      "cat_id": 100010,
       "images": [
-        "th-11134207-81ztm-mhggtwq7m1hf29",
-        "th-11134207-81ztd-mv7pxagw11xib3",
-        "th-11134207-81ztc-mv7pxai9z0uab1"
+        "th-11134207-81ztk-mkaskln4bw9099",
+        "th-11134207-81ztd-mkarfk39924n4c",
+        "th-11134207-81zth-mkarfoq8z8xsc3",
+        "th-11134207-81zto-mkarfqhxfgud89",
+        "th-11134207-81ztq-mkarfmemmm8083"
       ],
-      "itemid": 46952053693,
-      "models": null,
-      "shopid": 448836364,
+      "itemid": 56355804925,
+      "models": [
+        {
+          "name": "",
+          "sold": 106,
+          "price": "20900000",
+          "stock": 233,
+          "itemid": 56355804925,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 56355804925,
+          "modelid": 400525628113,
+          "name_tr": null,
+          "model_id": "400525628113",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 520543032258627,
+          "is_clickable": true,
+          "normal_stock": 233,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 520543032258627,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "35900000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        }
+      ],
+      "shopid": 87156490,
       "status": 1,
       "is_mart": false,
-      "item_id": 46952053693,
-      "shop_id": 448836364,
+      "item_id": 56355804925,
+      "shop_id": 87156490,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 3893071,
+      "brand_id": 1116994,
+      "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": null,
+      "cmt_count": 16,
       "coin_info": {
         "coin_earn_items": [
           {
@@ -47,55 +95,48 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        844931046478970,
-        1000028,
-        298888364,
-        837903335771681,
-        700640027,
-        298938367,
-        1001365,
-        700765086,
-        1000110,
-        2058593,
-        1908622,
-        2103586,
-        2098592,
-        2108635,
         1718087960,
         1428713,
         844931064601283,
+        844931086908638,
         822059879271430,
-        822120593837580,
+        822120593886220,
+        822120593887756,
+        1000110,
+        1000028,
+        1001365,
+        2058593,
+        1049107,
+        299048420,
+        998236066,
         2218676,
-        701025034,
-        701860081,
-        999176004,
+        843623424279161,
+        998301363,
+        700960097,
+        298923318,
+        1798588,
         298628334,
-        298898340,
+        298893326,
+        2288631,
+        2063604,
         2288632,
-        2058583,
+        2058612,
         2058592,
         998286006,
-        2288631,
-        298893326,
-        2058582,
-        2058612,
-        2063604,
-        701860082,
-        2063587,
-        2063618,
-        2063592
+        2063592,
+        2063618
       ],
-      "price_max": null,
-      "price_min": null,
+      "pack_size": "",
+      "price_max": "20900000",
+      "price_min": "20900000",
       "attributes": [
         {
-          "id": 100516,
+          "id": 100370,
           "url": null,
-          "name": "อุปกรณ์รองรับเครื่องเสียง",
+          "name": "ประเภทการประกัน",
           "type": null,
-          "value": "อื่นๆ",
-          "val_id": 2903,
+          "value": "ประกันจากผู้ผลิต",
+          "val_id": 2437,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -105,12 +146,42 @@
           "item_attribute_type": null
         },
         {
-          "id": 100552,
+          "id": 100134,
           "url": null,
-          "name": "ประเภทของลำโพง",
+          "name": "วัสดุ",
           "type": null,
-          "value": "ลำโพงกลางแจ้ง",
-          "val_id": 3166,
+          "value": "พลาสตืก, เคลือบ NON STICK",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100942,
+          "url": null,
+          "name": "ขนาด (ยาว x กว้าง x สูง)",
+          "type": null,
+          "value": " 21.9 x 18 x 14",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101029,
+          "url": null,
+          "name": "ขนาดบรรจุ",
+          "type": null,
+          "value": "1.5L",
+          "val_id": 0,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -122,21 +193,21 @@
       ],
       "categories": [
         {
-          "catid": 100535,
+          "catid": 100010,
           "no_sub": false,
-          "display_name": "เครื่องเสียง",
+          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
           "is_default_subcat": false
         },
         {
-          "catid": 100582,
+          "catid": 100041,
           "no_sub": false,
-          "display_name": "เครื่องเสียงภายในบ้าน",
+          "display_name": "เครื่องใช้ไฟฟ้าในครัว",
           "is_default_subcat": false
         },
         {
-          "catid": 100625,
+          "catid": 100212,
           "no_sub": true,
-          "display_name": "ลำโพง",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
@@ -145,44 +216,88 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "1 ชุดที่กดสั่งซื้อเข้ามา จะได้อะไรบ้าง ??\n\n-เบส15” จำนวน 4 ใบ\n-เสียงกลางโรงแรม 12” จำนวน 4 ใบ\n-เพาเวอร์ รุ่น nk-165 =2 คร\n-ปรีบลูทูธ=1 คร\n-ไมค์ลอยคู่=1 ชุด\n-ปลั๊กไฟ=1 คร\n-ตู้แล็ค=1ใบ\n💕แถมเสา4ต้น \n💕แถมสายสเปคค่อน(2เมตร) 8เส้น\n\ninbox สอบถามเพิ่มเติมได้เลยค่ะ \n\n💢 สำคัญ 💢\n\nเมื่อลูกค้าทำรายการสั่งซื้อแล้ว โปรดแจ้งเบอร์ติดต่ออีกครั้ง ทางกล่องข้อความ \n\nเนื่องจากทางร้านมีความจำเป็นจะต้องแพ็คสินค้าแยกเพื่อลดความเสียหายค่ะ 🙏🏻\n\n🚨บริการจัดส่งทั่วประเทศ ค่าจัดส่งเหมาจ่ายตามระบบ 🚨\n\n✅จัดส่งสินค้ามุกวันจันทร์-วันเสาร์✅\n❌หยุดวันอาทิตย์ และนักขัตฤกษ์❌\n👉🏻 Standard Delivery\n👉🏻 ขนส่ง Best Express\n👉🏻 ขนส่ง Nim Express\n👉🏻 พื้นที่กรุงเทพ ปริมณฑล บริษัทจัดส่งเอง\n\n💥ระยะเวลาการจัดส่ง 2-3 วัน โดยประมาณ ขึ้นอยู่กับพื้นที่ปลายทางค่ะ\n✳️ หากเป็นช่วงแคมเปญ / เทศกาล / วันหยุดยาว ระยะเวลาการจัดส่งอาจมีความล่าช้ากว่าปกติค่ะ ✳️",
-      "global_sold": null,
+      "description": "หม้อกระทะไฟฟ้าเอนกประสงค์จุ1.5ลิตรCOMPRO\nรุ่นHCP-B24Plusกำลังไฟฟ้า 450W\n\nชื่อรุ่นสินค้า : CP-B24 Plus\nประเภทสินค้า :เครื่องใช้ไฟฟ้า\nยี่ห้อสินค้า : Compro\n\nจุดเด่นสินค้า : หม้อไฟฟ้าเอนกประสงค์ เหมาะกับการใช้งาน ต้ม/ ผัด/ ทอด  และวิธีปรุงอาหารอื่นๆ \n\nขนาดความจุถึง 1.5ลิตร เหมาะกับทุกครัวเรือน\nหม้อภายนอกทำจากวัตถุดิบพลาสติก  PP เกรดA\nหม้อภายในเคลือบสาร non  stick ป้องกันการติดพื้นผิว   ล้างทำความสะอาดง่าย\nใช้งานง่าย สะดวก  ร้อนเร็ว  เหมาะกับชีวิตที่เร่งรีบและทันสมัย\nมีไฟแสดงสถานะการทำงาน หูจับไม่ร้อนมือสามารถพับได้  \nปุ่มปรับอุณหภูมิ แบบเปิด/ปิด\nฝาปิดเป็นพลาสติก แข็งแรงทนทาน   \nทำความสะอาดง่าย\n\nมอก.1509/2547\n\nก าลังไฟ 450 W แรงดันไฟฟ้า 220-240  ความถี่ 50 Hz\nวิธีใช้ : ใช้ประกอบอาหาร   ผัด ทอด ต้ม\nขนาดสินค้า ( ซม.) : กว้าง 21.9 ลึก/หนา 18 ยาว/สูง 14\nขนาดบรรจุภัณฑ์ ( ซม.) : กว้าง 18.56 ลึก/หนา 15.7 ยาว/สูง 19.7\nน้ำหนักสินค้า (กรัม) : 0.52กิโลกรัม\nน้ำหนักรวมสินค้าและบรรจุภัณฑ์ (กรัม) : 0.61 กิโลกรัม",
+      "global_sold": 106,
       "item_rating": {
-        "rating_star": null,
-        "rating_count": [],
-        "total_rating_count": null
+        "rating_star": 4.75,
+        "rating_count": [
+          16,
+          1,
+          0,
+          0,
+          0,
+          15
+        ],
+        "total_rating_count": 16
       },
       "item_status": "normal",
-      "liked_count": null,
+      "liked_count": 61,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": null,
+      "normal_stock": "233",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11044946,
+          "catid": 11044955,
           "no_sub": false,
-          "display_name": "อุปกรณ์อิเล็กทรอนิกส์",
+          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
           "is_default_subcat": false
         },
         {
-          "catid": 11045081,
+          "catid": 11045029,
           "no_sub": true,
-          "display_name": "ลำโพง",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
-      "is_hide_stock": null,
+      "is_hide_stock": false,
+      "shop_detailed": {
+        "name": "COMPRO OFFICIAL STORE",
+        "ctime": 1535688520,
+        "shopid": 87156490,
+        "status": null,
+        "userid": 87157967,
+        "account": {
+          "fbid": "2339353156080914",
+          "status": 1,
+          "portrait": "th-11134216-7ra0i-md9w1cdq7hpiae",
+          "username": "compro1995",
+          "is_seller": true,
+          "hide_likes": 0,
+          "email_verified": true,
+          "phone_verified": true,
+          "total_avg_star": 5,
+          "following_count": 4,
+          "feed_account_info": {
+            "can_post_feed": true
+          }
+        },
+        "vacation": false,
+        "item_count": 121,
+        "rating_bad": null,
+        "rating_good": null,
+        "rating_star": 4.738045,
+        "rating_normal": null,
+        "response_rate": 67,
+        "response_time": 7106,
+        "shop_location": null,
+        "follower_count": 3249,
+        "is_official_shop": true,
+        "last_active_time": 1798120813,
+        "is_shopee_verified": false,
+        "is_preferred_plus_seller": false,
+        "show_official_shop_label": null
+      },
       "shop_location": "จังหวัดกรุงเทพมหานคร",
-      "show_discount": 0,
-      "stock_display": null,
+      "show_discount": 42,
+      "stock_display": "233",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -192,7 +307,7 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": null,
+      "historical_sold": 106,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
@@ -238,17 +353,25 @@
       "is_partial_fulfilled": false,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
-      "max_quantity_display": null,
+      "max_quantity_display": "สินค้าพร้อมส่ง",
       "selected_real_models": null,
       "welcome_package_type": null,
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": null,
+      "price_before_discount": "35900000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": "1 ชุดที่กดสั่งซื้อเข้ามา จะได้อะไรบ้าง ??",
+            "text": "หม้อกระทะไฟฟ้าเอนกประสงค์จุ1.5ลิตรCOMPRO",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "รุ่นHCP-B24Plusกำลังไฟฟ้า 450W",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -264,7 +387,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "-เบส15” จำนวน 4 ใบ",
+            "text": "ชื่อรุ่นสินค้า : CP-B24 Plus",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -272,7 +395,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-เสียงกลางโรงแรม 12” จำนวน 4 ใบ",
+            "text": "ประเภทสินค้า :เครื่องใช้ไฟฟ้า",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -280,55 +403,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "-เพาเวอร์ รุ่น nk-165 =2 คร",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ปรีบลูทูธ=1 คร",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ไมค์ลอยคู่=1 ชุด",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ปลั๊กไฟ=1 คร",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "-ตู้แล็ค=1ใบ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "💕แถมเสา4ต้น ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "💕แถมสายสเปคค่อน(2เมตร) 8เส้น",
+            "text": "ยี่ห้อสินค้า : Compro",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -344,7 +419,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "inbox สอบถามเพิ่มเติมได้เลยค่ะ ",
+            "text": "จุดเด่นสินค้า : หม้อไฟฟ้าเอนกประสงค์ เหมาะกับการใช้งาน ต้ม/ ผัด/ ทอด  และวิธีปรุงอาหารอื่นๆ ",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -360,7 +435,63 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "💢 สำคัญ 💢",
+            "text": "ขนาดความจุถึง 1.5ลิตร เหมาะกับทุกครัวเรือน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "หม้อภายนอกทำจากวัตถุดิบพลาสติก  PP เกรดA",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "หม้อภายในเคลือบสาร non  stick ป้องกันการติดพื้นผิว   ล้างทำความสะอาดง่าย",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ใช้งานง่าย สะดวก  ร้อนเร็ว  เหมาะกับชีวิตที่เร่งรีบและทันสมัย",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "มีไฟแสดงสถานะการทำงาน หูจับไม่ร้อนมือสามารถพับได้  ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ปุ่มปรับอุณหภูมิ แบบเปิด/ปิด",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ฝาปิดเป็นพลาสติก แข็งแรงทนทาน   ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ทำความสะอาดง่าย",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -376,7 +507,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "เมื่อลูกค้าทำรายการสั่งซื้อแล้ว โปรดแจ้งเบอร์ติดต่ออีกครั้ง ทางกล่องข้อความ ",
+            "text": "มอก.1509/2547",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -392,7 +523,47 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "เนื่องจากทางร้านมีความจำเป็นจะต้องแพ็คสินค้าแยกเพื่อลดความเสียหายค่ะ 🙏🏻",
+            "text": "ก าลังไฟ 450 W แรงดันไฟฟ้า 220-240  ความถี่ 50 Hz",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "วิธีใช้ : ใช้ประกอบอาหาร   ผัด ทอด ต้ม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาดสินค้า ( ซม.) : กว้าง 21.9 ลึก/หนา 18 ยาว/สูง 14",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาดบรรจุภัณฑ์ ( ซม.) : กว้าง 18.56 ลึก/หนา 15.7 ยาว/สูง 19.7",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "น้ำหนักสินค้า (กรัม) : 0.52กิโลกรัม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "น้ำหนักรวมสินค้าและบรรจุภัณฑ์ (กรัม) : 0.61 กิโลกรัม",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -401,97 +572,25 @@
           },
           {
             "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "🚨บริการจัดส่งทั่วประเทศ ค่าจัดส่งเหมาจ่ายตามระบบ 🚨",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81ztj-mkatf11l8wlibc",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "✅จัดส่งสินค้ามุกวันจันทร์-วันเสาร์✅",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "❌หยุดวันอาทิตย์ และนักขัตฤกษ์❌",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "👉🏻 Standard Delivery",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "👉🏻 ขนส่ง Best Express",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "👉🏻 ขนส่ง Nim Express",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "👉🏻 พื้นที่กรุงเทพ ปริมณฑล บริษัทจัดส่งเอง",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81zto-mkatf11lab5y65",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
             "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "💥ระยะเวลาการจัดส่ง 2-3 วัน โดยประมาณ ขึ้นอยู่กับพื้นที่ปลายทางค่ะ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "✳️ หากเป็นช่วงแคมเปญ / เทศกาล / วันหยุดยาว ระยะเวลาการจัดส่งอาจมีความล่าช้ากว่าปกติค่ะ ✳️",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81ztc-mkatf11lbpqe68",
             "description_type": 1,
             "empty_paragraph_count": null
           }
@@ -508,11 +607,11 @@
       "size_tier_variation_idx": null,
       "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
-      "is_preferred_plus_seller": null,
+      "is_preferred_plus_seller": false,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": null,
-      "price_min_before_discount": null,
+      "price_max_before_discount": "35900000",
+      "price_min_before_discount": "35900000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -521,34 +620,18 @@
       "current_promotion_reserved_stock": null,
       "show_official_shop_label_in_title": true,
       "is_cc_installment_payment_eligible": false,
-      "current_promotion_has_reserve_stock": null,
-      "has_model_with_available_shopee_stock": null,
+      "current_promotion_has_reserve_stock": false,
+      "has_model_with_available_shopee_stock": false,
       "is_non_cc_installment_payment_eligible": false,
       "display_description_disclosure_rsku_redirection": null
     },
-    "account": {
-      "user_id": null,
-      "is_new_user": null,
-      "adult_consent": null,
-      "birth_timestamp": null,
-      "default_address": {
-        "city": "เขตพระนคร",
-        "town": "",
-        "state": "จังหวัดกรุงเทพมหานคร",
-        "region": null,
-        "address": null,
-        "district": "",
-        "latitude": null,
-        "zip_code": "",
-        "longitude": null,
-        "vn_data_version": ""
-      }
-    },
+    "account": {},
     "age_gate": {
       "kyc": null,
       "adult_consent": null
     },
     "trade_in": null,
+    "cmt_count": 16,
     "coin_info": {
       "coin_earn_items": [
         {
@@ -585,56 +668,95 @@
     "bottom_banner": null,
     "deep_discount": null,
     "designer_info": null,
-    "product_price": null,
+    "product_price": {
+      "price": {
+        "range_max": "19400000",
+        "range_min": "19400000",
+        "price_mask": null,
+        "single_value": -1
+      },
+      "labels": null,
+      "discount": 46,
+      "pack_size": "",
+      "hide_price": false,
+      "price_model": {
+        "price_max_model_id": null,
+        "price_min_model_id": null,
+        "price_single_model_id": 400525628113
+      },
+      "discount_text": null,
+      "hide_discount": false,
+      "presale_price": null,
+      "price_subtext": null,
+      "has_final_price": true,
+      "price_promotion": {
+        "price_max_promotion_id": null,
+        "price_min_promotion_id": null,
+        "price_max_promotion_type": null,
+        "price_min_promotion_type": null,
+        "price_single_promotion_id": 520543032258627,
+        "price_single_promotion_type": 301
+      },
+      "final_price_info": null,
+      "installment_info": null,
+      "lowest_past_price": null,
+      "price_subtext_type": null,
+      "final_price_vouchers": null,
+      "spl_installment_info": null,
+      "instalment_cta_action": null,
+      "price_before_discount": {
+        "range_max": "35900000",
+        "range_min": "35900000",
+        "price_mask": null,
+        "single_value": -1
+      },
+      "spl_installment_banner": null,
+      "show_final_price_indicator": null,
+      "show_non_logged_in_price_indicator": false
+    },
     "shipping_info": null,
-    "shipping_meta": null,
+    "shipping_meta": {
+      "show_cod": null,
+      "show_mart": false,
+      "show_next_day_delivery": false,
+      "show_fufilled_by_shopee": null
+    },
     "shop_detailed": {
-      "name": null,
-      "ctime": null,
-      "place": null,
-      "banner": null,
-      "is_3pf": null,
-      "is_scs": null,
-      "shopid": null,
+      "name": "COMPRO OFFICIAL STORE",
+      "ctime": 1535688520,
+      "shopid": 87156490,
       "status": null,
-      "userid": null,
-      "account": null,
-      "is_mart": false,
-      "vacation": null,
-      "is_outlet": null,
-      "item_count": null,
+      "userid": 87157967,
+      "account": {
+        "fbid": "2339353156080914",
+        "status": 1,
+        "portrait": "th-11134216-7ra0i-md9w1cdq7hpiae",
+        "username": "compro1995",
+        "is_seller": true,
+        "hide_likes": 0,
+        "email_verified": true,
+        "phone_verified": true,
+        "total_avg_star": 5,
+        "following_count": 4,
+        "feed_account_info": {
+          "can_post_feed": true
+        }
+      },
+      "vacation": false,
+      "item_count": 121,
       "rating_bad": null,
-      "sold_total": null,
-      "is_high_end": null,
-      "is_pharmacy": false,
-      "outlet_shop": null,
       "rating_good": null,
-      "rating_star": null,
-      "session_info": null,
+      "rating_star": 4.738045,
       "rating_normal": null,
-      "response_rate": null,
-      "response_time": null,
-      "session_infos": null,
+      "response_rate": 67,
+      "response_time": 7106,
       "shop_location": null,
-      "follower_count": null,
-      "is_smeter_shop": null,
-      "is_instant_mart": false,
-      "vacation_status": null,
-      "authorized_brand": null,
-      "display_fbs_logo": null,
-      "fbs_display_type": null,
+      "follower_count": 3249,
       "is_official_shop": true,
-      "is_shopee_choice": false,
-      "last_active_time": null,
-      "shop_location_tr": null,
-      "favorite_shop_info": null,
-      "is_chatroom_online": null,
-      "is_shopee_verified": null,
-      "sold_total_display": null,
-      "is_individual_seller": null,
-      "is_preferred_plus_seller": null,
-      "show_official_shop_label": null,
-      "display_shopee_choice_tick": null
+      "last_active_time": 1798120813,
+      "is_shopee_verified": false,
+      "is_preferred_plus_seller": false,
+      "show_official_shop_label": null
     },
     "shop_vouchers": null,
     "teaser_banner": null,
@@ -682,14 +804,16 @@
     "product_images": {
       "video": null,
       "images": [
-        "th-11134207-81ztm-mhggtwq7m1hf29",
-        "th-11134207-81ztd-mv7pxagw11xib3",
-        "th-11134207-81ztc-mv7pxai9z0uab1"
+        "th-11134207-81ztk-mkaskln4bw9099",
+        "th-11134207-81ztd-mkarfk39924n4c",
+        "th-11134207-81zth-mkarfoq8z8xsc3",
+        "th-11134207-81zto-mkarfqhxfgud89",
+        "th-11134207-81ztq-mkarfmemmm8083"
       ],
       "models": null,
       "overlay": {
         "type": 0,
-        "image": "th-11134258-7r98w-lyvy1w3untz57a",
+        "image": "th-11134258-7r98z-lza9f5c8o71l63",
         "description": "",
         "is_pre_order": null,
         "preview_end_time": null
@@ -705,7 +829,7 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "th-11134207-81ztm-mhggtwq7m1hf29",
+            "url": "th-11134207-81ztk-mkaskln4bw9099",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -715,7 +839,7 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztd-mv7pxagw11xib3",
+            "url": "th-11134207-81ztd-mkarfk39924n4c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -725,7 +849,27 @@
         },
         {
           "image": {
-            "url": "th-11134207-81ztc-mv7pxai9z0uab1",
+            "url": "th-11134207-81zth-mkarfoq8z8xsc3",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81zto-mkarfqhxfgud89",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztq-mkarfmemmm8083",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -747,17 +891,24 @@
     },
     "product_review": {
       "liked": false,
-      "cmt_count": null,
-      "global_sold": null,
+      "cmt_count": 16,
+      "global_sold": 106,
       "hide_rating": false,
-      "liked_count": null,
-      "rating_star": null,
+      "liked_count": 61,
+      "rating_star": 4.75,
       "hide_reviews": false,
-      "rating_count": null,
-      "historical_sold": null,
+      "rating_count": [
+        16,
+        1,
+        0,
+        0,
+        0,
+        15
+      ],
+      "historical_sold": 106,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": null,
+      "total_rating_count": 16,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
@@ -779,8 +930,9 @@
       }
     },
     "removed_fields": [
-      "item.bundle_deal_info",
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -822,37 +974,743 @@
           "insurance_drawer": null
         },
         {
-          "id": 30,
-          "icon": "th-11134258-7rasd-m16xwchw1qno49",
+          "id": 29,
+          "icon": "th-11134258-7rash-m16xwce07fasde",
           "type": null,
-          "title": "ความคุ้มครองอุปกรณ์อิเล็กทรอนิกส์",
+          "title": "เก็บเงินปลายทาง",
           "insurance": null,
-          "description": "เรียนรู้เพิ่มเติม",
+          "description": "ชำระเงินค่าสินค้าเมื่อคำสั่งซื้อจัดส่งถึงคุณ ระบบจะใช้ระยะเวลาในการอนุมัติคำสั่งซื้อเก็บเงินปลายทางภายใน 30 นาที",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210846274720609839",
-          "insurance_drawer": {}
+          "redirection_url": "",
+          "insurance_drawer": null
         }
       ]
     },
     "tax_disclaimer": null,
     "bcrs_disclaimer": null,
     "exclusive_price": null,
-    "price_breakdown": null,
+    "price_breakdown": {
+      "price": {
+        "range_max": -1,
+        "range_min": -1,
+        "price_mask": null,
+        "single_value": "19400000"
+      },
+      "price_before_discount": {
+        "range_max": -1,
+        "range_min": -1,
+        "price_mask": null,
+        "single_value": "35900000"
+      }
+    },
+    "tier_variations": [
+      {
+        "name": "",
+        "type": 0,
+        "options": [
+          ""
+        ]
+      }
+    ],
     "age_gate_control": null,
     "featured_voucher": null,
-    "product_shipping": null,
-    "promotion_drawer": {
-      "shop_vouchers": null,
-      "package_promotion": {
-        "add_on_deal": null,
-        "bundle_deal": null
+    "product_shipping": {
+      "model_id": 400525628113,
+      "free_return": null,
+      "free_shipping": {
+        "has_fss": true,
+        "min_spend": null
       },
-      "platform_vouchers": null,
-      "spl_zero_interest": null,
-      "lowest_price_indicator": null,
-      "affiliate_extra_commission": null
+      "pre_order_text": "",
+      "has_free_return": null,
+      "delivery_address": {
+        "city": "เขตพระนคร",
+        "town": null,
+        "state": "จังหวัดกรุงเทพมหานคร",
+        "region": null,
+        "address": null,
+        "district": null,
+        "latitude": 13.7573251,
+        "zip_code": null,
+        "longitude": 100.4951406,
+        "vn_data_version": null
+      },
+      "show_shipping_to": true,
+      "shipping_fee_info": {
+        "price": {
+          "range_max": -1,
+          "range_min": -1,
+          "price_mask": null,
+          "single_value": 0
+        },
+        "warning": null,
+        "ship_from_location": "จังหวัดกรุงเทพมหานคร",
+        "shipping_icon_type": 0
+      },
+      "shipping_info_text": {
+        "edt_to": null,
+        "edt_from": null,
+        "shipping_fee": null,
+        "text_template": null,
+        "formatted_text": {
+          "edt": {
+            "format": null,
+            "template": "{label_get_by+label_fast_edt_tomorrow}",
+            "attributes": [
+              {
+                "key": "label_get_by+label_fast_edt_tomorrow",
+                "url": null,
+                "type": 1,
+                "value": {
+                  "value_int": null,
+                  "value_str": "วันพรุ่งนี้"
+                },
+                "format": [
+                  1,
+                  2
+                ],
+                "text_color": null,
+                "text_hex_color": "#26aa99"
+              }
+            ],
+            "text_color": null,
+            "text_hex_color": null
+          },
+          "warning": null,
+          "shipping_fee": {
+            "format": null,
+            "template": "ส่งฟรี",
+            "attributes": null,
+            "text_color": null,
+            "text_hex_color": null
+          },
+          "fbs_description": null,
+          "late_delivery_compensation": {
+            "format": null,
+            "template": "รับโค้ดส่วนลด {compensation_amount} หากได้รับสินค้าล่าช้า",
+            "attributes": [
+              {
+                "key": "compensation_amount",
+                "url": null,
+                "type": 2,
+                "value": {
+                  "value_int": 3000000,
+                  "value_str": null
+                },
+                "format": null,
+                "text_color": null,
+                "text_hex_color": null
+              }
+            ],
+            "text_color": null,
+            "text_hex_color": null
+          },
+          "display_edt_text_first_line": true,
+          "scheduled_delivery_description": null,
+          "should_wrap_edt_text_by_attribute": true
+        },
+        "instant_pause_type": null,
+        "highlight_free_shipping": false,
+        "show_shipping_fee_suffix": true
+      },
+      "disable_shipping_drawer": null,
+      "ungrouped_channel_infos": [
+        {
+          "name": "Express Delivery - ส่งด่วน",
+          "price": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 0
+          },
+          "warning": null,
+          "rule_type": 0,
+          "xdd_value": null,
+          "channel_id": 7002,
+          "display_text": {
+            "direct_delivery": null,
+            "fulfilled_by_shopee": null,
+            "spx_instant_delivery": null,
+            "late_delivery_compensation": null
+          },
+          "sdv_available": false,
+          "is_xdd_channel": false,
+          "is_sst_included": false,
+          "edt_tracking_info": "{\"edt_min\":1,\"edt_max\":1,\"edt_min_hours\":27,\"edt_max_hours\":27,\"edt_min_minutes\":1596,\"edt_max_minutes\":1596,\"edt_display_identifier\":1161,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+          "hide_shipping_fee": null,
+          "service_type_info": "express",
+          "subscription_icon": 0,
+          "shipping_icon_type": null,
+          "channel_delivery_info": {
+            "has_edt": true,
+            "edt_text": "จะได้รับภายในวันพรุ่งนี้",
+            "show_edt": true,
+            "sla_message": "",
+            "display_mode": "edt_by_date",
+            "delay_message": "กรุณาเช็คหมุดที่อยู่ให้ถูกต้อง เพื่อป้องกันการจัดส่งผิดพลาด หรือสินค้าตีกลับ",
+            "formatted_edt_text": [
+              {
+                "format": null,
+                "template": "{label_get_by+label_fast_edt_tomorrow}",
+                "attributes": [
+                  {
+                    "key": "label_get_by+label_fast_edt_tomorrow",
+                    "url": null,
+                    "type": 1,
+                    "value": {
+                      "value_int": null,
+                      "value_str": "วันพรุ่งนี้"
+                    },
+                    "format": [
+                      1,
+                      2
+                    ],
+                    "text_color": null,
+                    "text_hex_color": "#26aa99"
+                  }
+                ],
+                "text_color": null,
+                "text_hex_color": null
+              }
+            ],
+            "show_edt_as_header": true,
+            "is_fastest_edt_channel": true,
+            "formatted_pre_order_text": null,
+            "estimated_delivery_date_to": 1798217940,
+            "estimated_delivery_time_max": 1,
+            "estimated_delivery_time_min": 1,
+            "estimated_delivery_date_from": 1798217940,
+            "formatted_fbs_description_text": null
+          },
+          "is_integrated_channel": true,
+          "price_before_discount": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 8200000
+          },
+          "show_shopee_plus_icon": false,
+          "channel_promotion_infos": [],
+          "late_delivery_compensation": {
+            "text": null,
+            "type": 1,
+            "amount": 3000000,
+            "coin_cap": 0,
+            "max_coins_cap": null,
+            "is_guaranteed_edt": true,
+            "compensation_amount": null
+          },
+          "lowest_bpsf_promotion_rule": null
+        },
+        {
+          "name": "Standard Delivery Bulky - ส่งสินค้าขนาดใหญ่",
+          "price": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 0
+          },
+          "warning": null,
+          "rule_type": 0,
+          "xdd_value": null,
+          "channel_id": 7001,
+          "display_text": {
+            "direct_delivery": null,
+            "fulfilled_by_shopee": null,
+            "spx_instant_delivery": null,
+            "late_delivery_compensation": null
+          },
+          "sdv_available": false,
+          "is_xdd_channel": false,
+          "is_sst_included": false,
+          "edt_tracking_info": "{\"edt_min\":2,\"edt_max\":4,\"edt_min_hours\":48,\"edt_max_hours\":96,\"edt_min_minutes\":2880,\"edt_max_minutes\":5760,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+          "hide_shipping_fee": null,
+          "service_type_info": "standard",
+          "subscription_icon": 0,
+          "shipping_icon_type": null,
+          "channel_delivery_info": {
+            "has_edt": true,
+            "edt_text": "จะได้รับภายใน 26 ธ.ค. - 28 ธ.ค.",
+            "show_edt": true,
+            "sla_message": "",
+            "display_mode": "edt_by_date",
+            "delay_message": null,
+            "formatted_edt_text": [
+              {
+                "format": null,
+                "template": "{label_get_by++label_date_range_placeholder_underscore}",
+                "attributes": [
+                  {
+                    "key": "label_get_by++label_date_range_placeholder_underscore",
+                    "url": null,
+                    "type": 1,
+                    "value": {
+                      "value_int": null,
+                      "value_str": "26 ธ.ค. - 28 ธ.ค."
+                    },
+                    "format": [
+                      1
+                    ],
+                    "text_color": null,
+                    "text_hex_color": "#000000de"
+                  }
+                ],
+                "text_color": null,
+                "text_hex_color": null
+              }
+            ],
+            "show_edt_as_header": true,
+            "is_fastest_edt_channel": false,
+            "formatted_pre_order_text": null,
+            "estimated_delivery_date_to": 1798467785,
+            "estimated_delivery_time_max": 4,
+            "estimated_delivery_time_min": 2,
+            "estimated_delivery_date_from": 1798294985,
+            "formatted_fbs_description_text": null
+          },
+          "is_integrated_channel": true,
+          "price_before_discount": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 10000000
+          },
+          "show_shopee_plus_icon": false,
+          "channel_promotion_infos": [],
+          "late_delivery_compensation": null,
+          "lowest_bpsf_promotion_rule": null
+        },
+        {
+          "name": "Standard Delivery - ส่งธรรมดาในประเทศ",
+          "price": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 0
+          },
+          "warning": null,
+          "rule_type": 0,
+          "xdd_value": null,
+          "channel_id": 7000,
+          "display_text": {
+            "direct_delivery": null,
+            "fulfilled_by_shopee": null,
+            "spx_instant_delivery": null,
+            "late_delivery_compensation": null
+          },
+          "sdv_available": false,
+          "is_xdd_channel": false,
+          "is_sst_included": false,
+          "edt_tracking_info": "{\"edt_min\":4,\"edt_max\":6,\"edt_min_hours\":99,\"edt_max_hours\":147,\"edt_min_minutes\":5917,\"edt_max_minutes\":8797,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+          "hide_shipping_fee": null,
+          "service_type_info": "standard",
+          "subscription_icon": 0,
+          "shipping_icon_type": null,
+          "channel_delivery_info": {
+            "has_edt": true,
+            "edt_text": "จะได้รับภายใน 28 ธ.ค. - 30 ธ.ค.",
+            "show_edt": true,
+            "sla_message": "",
+            "display_mode": "edt_by_date",
+            "delay_message": null,
+            "formatted_edt_text": [
+              {
+                "format": null,
+                "template": "{label_get_by++label_date_range_placeholder_underscore}",
+                "attributes": [
+                  {
+                    "key": "label_get_by++label_date_range_placeholder_underscore",
+                    "url": null,
+                    "type": 1,
+                    "value": {
+                      "value_int": null,
+                      "value_str": "28 ธ.ค. - 30 ธ.ค."
+                    },
+                    "format": [
+                      1
+                    ],
+                    "text_color": null,
+                    "text_hex_color": "#000000de"
+                  }
+                ],
+                "text_color": null,
+                "text_hex_color": null
+              }
+            ],
+            "show_edt_as_header": true,
+            "is_fastest_edt_channel": false,
+            "formatted_pre_order_text": null,
+            "estimated_delivery_date_to": 1798649990,
+            "estimated_delivery_time_max": 6,
+            "estimated_delivery_time_min": 4,
+            "estimated_delivery_date_from": 1798477190,
+            "formatted_fbs_description_text": null
+          },
+          "is_integrated_channel": true,
+          "price_before_discount": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 2900000
+          },
+          "show_shopee_plus_icon": false,
+          "channel_promotion_infos": [],
+          "late_delivery_compensation": {
+            "text": null,
+            "type": 1,
+            "amount": 3000000,
+            "coin_cap": 0,
+            "max_coins_cap": null,
+            "is_guaranteed_edt": true,
+            "compensation_amount": null
+          },
+          "lowest_bpsf_promotion_rule": null
+        },
+        {
+          "name": "Instant Delivery - ส่งทันที",
+          "price": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 0
+          },
+          "warning": {
+            "type": "exceed_channel_limit",
+            "warning_msg": "ช่องทางการจัดส่งนี้มีผู้ใช้งานจำนวนมากในขณะนี้ กรุณาลองอีกครั้งภายหลัง",
+            "formatted_warning_msg": null
+          },
+          "rule_type": 0,
+          "xdd_value": null,
+          "channel_id": 70126,
+          "display_text": {
+            "direct_delivery": null,
+            "fulfilled_by_shopee": null,
+            "spx_instant_delivery": null,
+            "late_delivery_compensation": null
+          },
+          "sdv_available": false,
+          "is_xdd_channel": false,
+          "is_sst_included": false,
+          "edt_tracking_info": null,
+          "hide_shipping_fee": null,
+          "service_type_info": "instant",
+          "subscription_icon": 0,
+          "shipping_icon_type": null,
+          "channel_delivery_info": {
+            "has_edt": false,
+            "edt_text": null,
+            "show_edt": null,
+            "sla_message": "",
+            "display_mode": null,
+            "delay_message": null,
+            "formatted_edt_text": null,
+            "show_edt_as_header": false,
+            "is_fastest_edt_channel": false,
+            "formatted_pre_order_text": null,
+            "estimated_delivery_date_to": null,
+            "estimated_delivery_time_max": null,
+            "estimated_delivery_time_min": null,
+            "estimated_delivery_date_from": null,
+            "formatted_fbs_description_text": null
+          },
+          "is_integrated_channel": true,
+          "price_before_discount": null,
+          "show_shopee_plus_icon": false,
+          "channel_promotion_infos": null,
+          "late_delivery_compensation": null,
+          "lowest_bpsf_promotion_rule": null
+        }
+      ],
+      "formatted_pre_order_text": null,
+      "is_item_with_price_range": false,
+      "show_grouped_channel_first": false,
+      "also_available_channel_name": "",
+      "pre_selected_shipping_channel": {
+        "name": "Express Delivery - ส่งด่วน",
+        "price": {
+          "range_max": -1,
+          "range_min": -1,
+          "price_mask": "",
+          "single_value": 0
+        },
+        "warning": {
+          "type": "",
+          "warning_msg": "",
+          "formatted_warning_msg": null
+        },
+        "rule_type": 0,
+        "xdd_value": 0,
+        "channel_id": 7002,
+        "display_text": {
+          "direct_delivery": null,
+          "fulfilled_by_shopee": null,
+          "spx_instant_delivery": null,
+          "late_delivery_compensation": {
+            "text": "รับโค้ดส่วนลด {compensation_amount} หากได้รับสินค้าล่าช้า",
+            "gdt_max": null,
+            "coins_amount": null,
+            "max_coins_cap": null,
+            "compensation_amount": {
+              "value": 3000000
+            },
+            "coin_interval_in_minutes": null
+          }
+        },
+        "sdv_available": false,
+        "is_xdd_channel": false,
+        "is_sst_included": false,
+        "edt_tracking_info": "{\"edt_min\":1,\"edt_max\":1,\"edt_min_hours\":27,\"edt_max_hours\":27,\"edt_min_minutes\":1596,\"edt_max_minutes\":1596,\"edt_display_identifier\":1157,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+        "hide_shipping_fee": null,
+        "service_type_info": "express",
+        "subscription_icon": 0,
+        "shipping_icon_type": null,
+        "channel_delivery_info": {
+          "has_edt": true,
+          "edt_text": "จะได้รับภายในวันพรุ่งนี้",
+          "show_edt": true,
+          "sla_message": "",
+          "display_mode": "edt_by_date",
+          "delay_message": "กรุณาเช็คหมุดที่อยู่ให้ถูกต้อง เพื่อป้องกันการจัดส่งผิดพลาด หรือสินค้าตีกลับ",
+          "formatted_edt_text": [
+            {
+              "format": [],
+              "template": "{label_get_by+label_fast_edt_tomorrow}",
+              "attributes": [
+                {
+                  "key": "label_get_by+label_fast_edt_tomorrow",
+                  "url": null,
+                  "type": 1,
+                  "value": {
+                    "value_int": null,
+                    "value_str": "วันพรุ่งนี้"
+                  },
+                  "format": [
+                    1,
+                    2
+                  ],
+                  "text_color": null,
+                  "text_hex_color": "#26aa99"
+                }
+              ],
+              "text_color": null,
+              "text_hex_color": null
+            }
+          ],
+          "show_edt_as_header": true,
+          "is_fastest_edt_channel": true,
+          "formatted_pre_order_text": null,
+          "estimated_delivery_date_to": 1798217940,
+          "estimated_delivery_time_max": 1,
+          "estimated_delivery_time_min": 1,
+          "estimated_delivery_date_from": 1798217940,
+          "formatted_fbs_description_text": null
+        },
+        "is_integrated_channel": true,
+        "price_before_discount": {
+          "range_max": -1,
+          "range_min": -1,
+          "price_mask": null,
+          "single_value": 8200000
+        },
+        "show_shopee_plus_icon": false,
+        "channel_promotion_infos": [],
+        "late_delivery_compensation": {
+          "text": "",
+          "type": 1,
+          "amount": 3000000,
+          "coin_cap": 0,
+          "max_coins_cap": null,
+          "is_guaranteed_edt": true,
+          "compensation_amount": {
+            "value": 3000000
+          }
+        },
+        "lowest_bpsf_promotion_rule": null
+      },
+      "also_available_channel_icon_type": null,
+      "grouped_channel_infos_by_service_type": [
+        {
+          "name": "รับสินค้าด้วยตัวเอง",
+          "channel_infos": [
+            {
+              "name": "SPX Locker Collection Point - รับสินค้าที่ตู้ล็อกเกอร์",
+              "price": {
+                "range_max": -1,
+                "range_min": -1,
+                "price_mask": null,
+                "single_value": 0
+              },
+              "warning": null,
+              "rule_type": 0,
+              "xdd_value": null,
+              "channel_id": 70074,
+              "display_text": {
+                "direct_delivery": null,
+                "fulfilled_by_shopee": null,
+                "spx_instant_delivery": null,
+                "late_delivery_compensation": null
+              },
+              "sdv_available": false,
+              "is_xdd_channel": false,
+              "is_sst_included": false,
+              "edt_tracking_info": "{\"edt_min\":4,\"edt_max\":6,\"edt_min_hours\":99,\"edt_max_hours\":147,\"edt_min_minutes\":5917,\"edt_max_minutes\":8797,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+              "hide_shipping_fee": null,
+              "service_type_info": "self_collection",
+              "subscription_icon": 0,
+              "shipping_icon_type": null,
+              "channel_delivery_info": {
+                "has_edt": true,
+                "edt_text": "จะได้รับภายใน 28 ธ.ค. - 30 ธ.ค.",
+                "show_edt": true,
+                "sla_message": "",
+                "display_mode": "edt_by_date",
+                "delay_message": "แจ้งเตือน: โปรดเข้ารับพัสดุ ณ จุดรับสินค้า",
+                "formatted_edt_text": [
+                  {
+                    "format": null,
+                    "template": "{label_get_by++label_date_range_placeholder_underscore}",
+                    "attributes": [
+                      {
+                        "key": "label_get_by++label_date_range_placeholder_underscore",
+                        "url": null,
+                        "type": 1,
+                        "value": {
+                          "value_int": null,
+                          "value_str": "28 ธ.ค. - 30 ธ.ค."
+                        },
+                        "format": [
+                          1
+                        ],
+                        "text_color": null,
+                        "text_hex_color": "#000000de"
+                      }
+                    ],
+                    "text_color": null,
+                    "text_hex_color": null
+                  }
+                ],
+                "show_edt_as_header": true,
+                "is_fastest_edt_channel": false,
+                "formatted_pre_order_text": null,
+                "estimated_delivery_date_to": 1798649990,
+                "estimated_delivery_time_max": 6,
+                "estimated_delivery_time_min": 4,
+                "estimated_delivery_date_from": 1798477190,
+                "formatted_fbs_description_text": null
+              },
+              "is_integrated_channel": true,
+              "price_before_discount": null,
+              "show_shopee_plus_icon": false,
+              "channel_promotion_infos": null,
+              "late_delivery_compensation": {
+                "text": null,
+                "type": 1,
+                "amount": 3000000,
+                "coin_cap": 0,
+                "max_coins_cap": null,
+                "is_guaranteed_edt": true,
+                "compensation_amount": null
+              },
+              "lowest_bpsf_promotion_rule": null
+            },
+            {
+              "name": "SPX Self Collection Point - รับสินค้าที่จุดบริการ",
+              "price": {
+                "range_max": -1,
+                "range_min": -1,
+                "price_mask": null,
+                "single_value": 0
+              },
+              "warning": null,
+              "rule_type": 0,
+              "xdd_value": null,
+              "channel_id": 70036,
+              "display_text": {
+                "direct_delivery": null,
+                "fulfilled_by_shopee": null,
+                "spx_instant_delivery": null,
+                "late_delivery_compensation": null
+              },
+              "sdv_available": false,
+              "is_xdd_channel": false,
+              "is_sst_included": false,
+              "edt_tracking_info": "{\"edt_min\":4,\"edt_max\":6,\"edt_min_hours\":99,\"edt_max_hours\":147,\"edt_min_minutes\":5917,\"edt_max_minutes\":8797,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+              "hide_shipping_fee": null,
+              "service_type_info": "self_collection",
+              "subscription_icon": 0,
+              "shipping_icon_type": null,
+              "channel_delivery_info": {
+                "has_edt": true,
+                "edt_text": "จะได้รับภายใน 28 ธ.ค. - 30 ธ.ค.",
+                "show_edt": true,
+                "sla_message": "",
+                "display_mode": "edt_by_date",
+                "delay_message": "แจ้งเตือน: โปรดเข้ารับพัสดุ ณ จุดรับสินค้า",
+                "formatted_edt_text": [
+                  {
+                    "format": null,
+                    "template": "{label_get_by++label_date_range_placeholder_underscore}",
+                    "attributes": [
+                      {
+                        "key": "label_get_by++label_date_range_placeholder_underscore",
+                        "url": null,
+                        "type": 1,
+                        "value": {
+                          "value_int": null,
+                          "value_str": "28 ธ.ค. - 30 ธ.ค."
+                        },
+                        "format": [
+                          1
+                        ],
+                        "text_color": null,
+                        "text_hex_color": "#000000de"
+                      }
+                    ],
+                    "text_color": null,
+                    "text_hex_color": null
+                  }
+                ],
+                "show_edt_as_header": true,
+                "is_fastest_edt_channel": false,
+                "formatted_pre_order_text": null,
+                "estimated_delivery_date_to": 1798649990,
+                "estimated_delivery_time_max": 6,
+                "estimated_delivery_time_min": 4,
+                "estimated_delivery_date_from": 1798477190,
+                "formatted_fbs_description_text": null
+              },
+              "is_integrated_channel": true,
+              "price_before_discount": null,
+              "show_shopee_plus_icon": false,
+              "channel_promotion_infos": null,
+              "late_delivery_compensation": {
+                "text": null,
+                "type": 1,
+                "amount": 3000000,
+                "coin_cap": 0,
+                "max_coins_cap": null,
+                "is_guaranteed_edt": true,
+                "compensation_amount": null
+              },
+              "lowest_bpsf_promotion_rule": null
+            }
+          ]
+        }
+      ],
+      "selected_late_delivery_compensation_for_drawer": {
+        "text": "รับโค้ดส่วนลด {compensation_amount} หากได้รับสินค้าล่าช้า",
+        "type": null,
+        "amount": null,
+        "coin_cap": null,
+        "max_coins_cap": null,
+        "is_guaranteed_edt": null,
+        "compensation_amount": {
+          "value": 3000000
+        }
+      }
     },
+    "promotion_drawer": null,
     "service_entrance": {
       "services": [
         {
@@ -871,8 +1729,8 @@
           "type": null
         },
         {
-          "id": 30,
-          "text": "ความคุ้มครองอุปกรณ์อิเล็กทรอนิกส์",
+          "id": 29,
+          "text": "เก็บเงินปลายทาง",
           "type": null
         }
       ]
@@ -895,25 +1753,25 @@
       "attrs": [
         {
           "id": null,
-          "url": "/search?brands=3893071",
+          "url": "/search?brands=1116994",
           "name": "สินค้า",
           "type": 1,
-          "value": "Nakachi(นากาชิ)",
+          "value": "Compro(คอมโปร)",
           "val_id": null,
           "name_tr": null,
-          "brand_id": 3893071,
-          "full_url": "https://shopee.co.th/search?brands=3893071",
+          "brand_id": 1116994,
+          "full_url": "https://shopee.co.th/search?brands=1116994",
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
           "item_attribute_type": null
         },
         {
-          "id": 100516,
+          "id": 100370,
           "url": null,
-          "name": "อุปกรณ์รองรับเครื่องเสียง",
+          "name": "ประเภทการประกัน",
           "type": 5,
-          "value": "อื่นๆ",
+          "value": "ประกันจากผู้ผลิต",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -924,11 +1782,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 100552,
+          "id": 100134,
           "url": null,
-          "name": "ประเภทของลำโพง",
+          "name": "วัสดุ",
           "type": 5,
-          "value": "ลำโพงกลางแจ้ง",
+          "value": "พลาสตืก, เคลือบ NON STICK",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100942,
+          "url": null,
+          "name": "ขนาด (ยาว x กว้าง x สูง)",
+          "type": 5,
+          "value": " 21.9 x 18 x 14",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101029,
+          "url": null,
+          "name": "ขนาดบรรจุ",
+          "type": 5,
+          "value": "1.5L",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -956,15 +1844,15 @@
       ],
       "categories": [
         {
-          "catid": 11044946,
+          "catid": 11044955,
           "no_sub": false,
-          "display_name": "อุปกรณ์อิเล็กทรอนิกส์",
+          "display_name": "เครื่องใช้ไฟฟ้าภายในบ้าน",
           "is_default_subcat": false
         },
         {
-          "catid": 11045081,
+          "catid": 11045029,
           "no_sub": true,
-          "display_name": "ลำโพง",
+          "display_name": "อื่นๆ",
           "is_default_subcat": false
         }
       ],
@@ -979,7 +1867,15 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "1 ชุดที่กดสั่งซื้อเข้ามา จะได้อะไรบ้าง ??",
+          "text": "หม้อกระทะไฟฟ้าเอนกประสงค์จุ1.5ลิตรCOMPRO",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "รุ่นHCP-B24Plusกำลังไฟฟ้า 450W",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -995,7 +1891,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "-เบส15” จำนวน 4 ใบ",
+          "text": "ชื่อรุ่นสินค้า : CP-B24 Plus",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1003,7 +1899,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-เสียงกลางโรงแรม 12” จำนวน 4 ใบ",
+          "text": "ประเภทสินค้า :เครื่องใช้ไฟฟ้า",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1011,55 +1907,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "-เพาเวอร์ รุ่น nk-165 =2 คร",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ปรีบลูทูธ=1 คร",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ไมค์ลอยคู่=1 ชุด",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ปลั๊กไฟ=1 คร",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "-ตู้แล็ค=1ใบ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "💕แถมเสา4ต้น ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "💕แถมสายสเปคค่อน(2เมตร) 8เส้น",
+          "text": "ยี่ห้อสินค้า : Compro",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1075,7 +1923,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "inbox สอบถามเพิ่มเติมได้เลยค่ะ ",
+          "text": "จุดเด่นสินค้า : หม้อไฟฟ้าเอนกประสงค์ เหมาะกับการใช้งาน ต้ม/ ผัด/ ทอด  และวิธีปรุงอาหารอื่นๆ ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1091,7 +1939,63 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "💢 สำคัญ 💢",
+          "text": "ขนาดความจุถึง 1.5ลิตร เหมาะกับทุกครัวเรือน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "หม้อภายนอกทำจากวัตถุดิบพลาสติก  PP เกรดA",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "หม้อภายในเคลือบสาร non  stick ป้องกันการติดพื้นผิว   ล้างทำความสะอาดง่าย",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ใช้งานง่าย สะดวก  ร้อนเร็ว  เหมาะกับชีวิตที่เร่งรีบและทันสมัย",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "มีไฟแสดงสถานะการทำงาน หูจับไม่ร้อนมือสามารถพับได้  ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ปุ่มปรับอุณหภูมิ แบบเปิด/ปิด",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ฝาปิดเป็นพลาสติก แข็งแรงทนทาน   ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ทำความสะอาดง่าย",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1107,7 +2011,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "เมื่อลูกค้าทำรายการสั่งซื้อแล้ว โปรดแจ้งเบอร์ติดต่ออีกครั้ง ทางกล่องข้อความ ",
+          "text": "มอก.1509/2547",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1123,7 +2027,47 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "เนื่องจากทางร้านมีความจำเป็นจะต้องแพ็คสินค้าแยกเพื่อลดความเสียหายค่ะ 🙏🏻",
+          "text": "ก าลังไฟ 450 W แรงดันไฟฟ้า 220-240  ความถี่ 50 Hz",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "วิธีใช้ : ใช้ประกอบอาหาร   ผัด ทอด ต้ม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาดสินค้า ( ซม.) : กว้าง 21.9 ลึก/หนา 18 ยาว/สูง 14",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ขนาดบรรจุภัณฑ์ ( ซม.) : กว้าง 18.56 ลึก/หนา 15.7 ยาว/สูง 19.7",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "น้ำหนักสินค้า (กรัม) : 0.52กิโลกรัม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "น้ำหนักรวมสินค้าและบรรจุภัณฑ์ (กรัม) : 0.61 กิโลกรัม",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1132,97 +2076,25 @@
         },
         {
           "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "🚨บริการจัดส่งทั่วประเทศ ค่าจัดส่งเหมาจ่ายตามระบบ 🚨",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81ztj-mkatf11l8wlibc",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "✅จัดส่งสินค้ามุกวันจันทร์-วันเสาร์✅",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "❌หยุดวันอาทิตย์ และนักขัตฤกษ์❌",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "👉🏻 Standard Delivery",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "👉🏻 ขนส่ง Best Express",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "👉🏻 ขนส่ง Nim Express",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "👉🏻 พื้นที่กรุงเทพ ปริมณฑล บริษัทจัดส่งเอง",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81zto-mkatf11lab5y65",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
           "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "💥ระยะเวลาการจัดส่ง 2-3 วัน โดยประมาณ ขึ้นอยู่กับพื้นที่ปลายทางค่ะ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "✳️ หากเป็นช่วงแคมเปญ / เทศกาล / วันหยุดยาว ระยะเวลาการจัดส่งอาจมีความล่าช้ากว่าปกติค่ะ ✳️",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81ztc-mkatf11lbpqe68",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -1242,16 +2114,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-24T04:30:15.222879+00:00",
-  "created_at": "2026-12-24T04:23:37",
-  "request_id": "30d6af22-fc37-43d8-a31d-59694cc61a7f",
-  "updated_at": "2026-12-24T04:23:44",
+  "timestamp": "2026-12-24T14:23:21.550240+00:00",
+  "created_at": "2026-12-24T14:23:00",
+  "request_id": "50287458-ec13-49b0-8cc3-901943e6546d",
+  "updated_at": "2026-12-24T14:23:07",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/448836364/46952053693",
+    "url": "https://shopee.co.th/product/87156490/56355804925",
     "is_batch_scraping_shopee": true
   }
 }
