@@ -2,51 +2,56 @@
   "result": {
     "item": {
       "flag": 131072,
-      "name": "SEA HORSE P-COR4L-4-5PV Coral Foam Pillow Neck Support Cervical Pillow",
-      "brand": "Seahorse",
-      "ctime": 1779438949,
-      "image": "sg-11134207-823rb-mojgs9r79ibxcc",
+      "name": "Lara Pants Basic Drawstring Linen Pants QD2489",
+      "brand": null,
+      "ctime": 1778405583,
+      "image": "vn-11134207-81ztc-mo2m5uu2heypaf",
       "liked": false,
-      "price": "990000",
-      "stock": "44",
-      "title": "SEA HORSE P-COR4L-4-5PV Coral Foam Pillow Neck Support Cervical Pillow",
-      "cat_id": 100636,
+      "price": "3493000",
+      "stock": "113",
+      "title": "Lara Pants Basic Drawstring Linen Pants QD2489",
+      "cat_id": 100017,
       "images": [
-        "sg-11134207-823rb-mojgs9r79ibxcc",
-        "sg-11134207-823qz-mojgt841s7whfe",
-        "sg-11134207-823rd-mojgt8ijumf555",
-        "sg-11134207-823pl-mojgtfs2hrm7e9",
-        "sg-11134207-823pz-mojgtltmjqq752"
+        "vn-11134207-81ztc-mo2m5uu2heypaf",
+        "vn-11134207-81ztc-mo2m6fj9vxfke2",
+        "vn-11134207-81ztc-mo2e0h30jqbmb0",
+        "vn-11134207-81ztc-mo2e0h32ozk473",
+        "vn-11134207-81ztc-mo2e0h2ylhxh35",
+        "vn-11134207-81ztc-mo2e0h32qe4kb4",
+        "vn-11134207-81ztc-mo2e0h3542rl10",
+        "vn-11134207-81ztc-mo2e0h2wq2o355",
+        "vn-11134207-81ztc-mo2e1xjmqa6ab1"
       ],
-      "itemid": 50310953472,
+      "itemid": 42380753940,
       "models": [
         {
-          "name": "4-4.5 inch",
-          "sold": 826,
-          "price": "990000",
-          "stock": 44,
-          "itemid": 50310953472,
+          "name": "Black,M",
+          "sold": 1,
+          "price": "3493000",
+          "stock": 9,
+          "itemid": 42380753940,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              0,
+              1
             ],
             "is_pre_order": false,
-            "estimated_days": 1
+            "estimated_days": 2
           },
-          "item_id": 50310953472,
-          "modelid": 360955953455,
+          "item_id": 42380753940,
+          "modelid": 297605832297,
           "name_tr": null,
-          "model_id": "360955953455",
+          "model_id": "297605832297",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 536960527647074,
+          "promotionid": 534339796484576,
           "is_clickable": true,
-          "normal_stock": 44,
+          "normal_stock": 9,
           "price_stocks": [
             {
-              "promotion_type": 301,
+              "promotion_type": 201,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             },
@@ -56,33 +61,432 @@
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 536960527647074,
+          "promotion_id": 534339796484576,
           "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "2200000",
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Stripe,M",
+          "sold": 3,
+          "price": "3761000",
+          "stock": 0,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832301,
+          "name_tr": null,
+          "model_id": "297605832301",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Black,L",
+          "sold": 1,
+          "price": "3761000",
+          "stock": 0,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832294,
+          "name_tr": null,
+          "model_id": "297605832294",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6271
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Black,S",
+          "sold": 4,
+          "price": "3761000",
+          "stock": 0,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832298,
+          "name_tr": null,
+          "model_id": "297605832298",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6264
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Ice cream,S",
+          "sold": 2,
+          "price": "3493000",
+          "stock": 48,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832300,
+          "name_tr": null,
+          "model_id": "297605832300",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 534339796484576,
+          "is_clickable": true,
+          "normal_stock": 48,
+          "price_stocks": [
+            {
+              "promotion_type": 201,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 534339796484576,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6264
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Ice cream,L",
+          "sold": 2,
+          "price": "3761000",
+          "stock": 0,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832299,
+          "name_tr": null,
+          "model_id": "297605832299",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6271
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Stripe,L",
+          "sold": 1,
+          "price": "3761000",
+          "stock": 0,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832302,
+          "name_tr": null,
+          "model_id": "297605832302",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6271
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Ice cream,M",
+          "sold": 5,
+          "price": "3493000",
+          "stock": 56,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832295,
+          "name_tr": null,
+          "model_id": "297605832295",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 534339796484576,
+          "is_clickable": true,
+          "normal_stock": 56,
+          "price_stocks": [
+            {
+              "promotion_type": 201,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 534339796484576,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6270
+            ]
+          },
+          "price_before_discount": "3761000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Stripe,S",
+          "sold": 1,
+          "price": "3761000",
+          "stock": 0,
+          "itemid": 42380753940,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 42380753940,
+          "modelid": 297605832296,
+          "name_tr": null,
+          "model_id": "297605832296",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": {
+            "labels": null,
+            "size_attr_value_id": [
+              6264
+            ]
+          },
+          "price_before_discount": "3761000",
           "is_lowest_price_at_shopee": false,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         }
       ],
-      "shopid": 83541083,
+      "shopid": 991654977,
       "status": 1,
       "is_mart": false,
-      "item_id": 50310953472,
-      "shop_id": 83541083,
+      "item_id": 42380753940,
+      "shop_id": 991654977,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1002564,
+      "brand_id": 0,
       "currency": "SGD",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
-      "cb_option": 0,
-      "cmt_count": 260,
+      "cb_option": 1,
+      "cmt_count": 2,
       "coin_info": {
         "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
           {
             "coin_earn": 0
           }
@@ -94,26 +498,156 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
+        1000024,
+        1993633,
         1007622,
+        1818665,
+        2018639,
+        700630038,
+        998146050,
+        1718087960,
+        1428713,
         844931064601283,
+        298533321,
+        822059735009803,
+        2203594,
+        831089214819342,
+        1943630,
         1119699,
-        1688617,
-        843079680351338,
-        298788312,
-        998031006,
-        822059734999051
+        1400895028,
+        2108629
       ],
       "pack_size": "",
-      "price_max": "990000",
-      "price_min": "990000",
+      "price_max": "3493000",
+      "price_min": "3493000",
       "attributes": [
         {
-          "id": 100391,
+          "id": 100162,
           "url": null,
-          "name": "Bundle Set",
+          "name": "Pattern",
+          "type": null,
+          "value": "Striped",
+          "val_id": 1495,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100169,
+          "url": null,
+          "name": "Style",
+          "type": null,
+          "value": "Boho, Korean, Retro, Sexy, Street Style",
+          "val_id": 1520,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100161,
+          "url": null,
+          "name": "Petite",
           "type": null,
           "value": "No",
-          "val_id": 2527,
+          "val_id": 1446,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "Region of Origin",
+          "type": null,
+          "value": "Vietnam",
+          "val_id": 136,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100171,
+          "url": null,
+          "name": "Waist Height",
+          "type": null,
+          "value": "Mid Waist",
+          "val_id": 1534,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100142,
+          "url": null,
+          "name": "Bottoms Fit Type",
+          "type": null,
+          "value": "Wide Leg",
+          "val_id": 1361,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100143,
+          "url": null,
+          "name": "Bottoms Length",
+          "type": null,
+          "value": "Full Length",
+          "val_id": 1328,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100155,
+          "url": null,
+          "name": "Occasion",
+          "type": null,
+          "value": "Casual",
+          "val_id": 1387,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101004,
+          "url": null,
+          "name": "Plus Size",
+          "type": null,
+          "value": "No",
+          "val_id": 5488,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -138,12 +672,27 @@
           "item_attribute_type": null
         },
         {
-          "id": 101306,
+          "id": 100144,
           "url": null,
-          "name": "Quantity per Pack",
+          "name": "Bottoms Style",
           "type": null,
-          "value": "1",
-          "val_id": 11855,
+          "value": "Pants",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100134,
+          "url": null,
+          "name": "Material",
+          "type": null,
+          "value": "Linen powder",
+          "val_id": 0,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -155,151 +704,223 @@
       ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100017,
           "no_sub": false,
-          "display_name": "Home & Living",
+          "display_name": "Women Clothes",
           "is_default_subcat": false
         },
         {
-          "catid": 100710,
+          "catid": 100100,
           "no_sub": false,
-          "display_name": "Bedding",
+          "display_name": "Pants & Leggings",
           "is_default_subcat": false
         },
         {
-          "catid": 101147,
+          "catid": 100358,
           "no_sub": true,
-          "display_name": "Pillows",
+          "display_name": "Pants",
           "is_default_subcat": false
         }
       ],
       "disclaimer": null,
       "is_presale": false,
       "is_preview": false,
-      "size_chart": null,
+      "size_chart": "vn-11134207-81ztc-mo2eadz80buob3",
       "title_type": 1,
-      "description": "Wavy Type Foam Pillow\nProduct Model:  P-COR4L-4-5PV \nProduct Size: 34.5cm x 60 cm\nheight: 4-4.25 inches\n\nPRODUCT DESCRIPTION:\nPillow fabric subjected to change without prior notice.\n* Medium hardness, made of high-density high-quality foam, basic durable foam pillow. \n* Good support for the head and neck, durable and not easy to deform. \n*  Pillow cloth use high-grade pillow fabric, which is soft to touch and comfortable.\n*  Please take note: \n   Pillow cloth fabric pattern are subject to change without notice.\n*  Pillow cloth without zipper head, pillowcase can't be removed.\n \n\nDelivery time\n*Normally will take 2-5 days to deliver by logistic company after shipped-out..\n\n* Color/Quality of the Products\nAll products are taken as it is, but due to camera technology, lighting and other factors, actual products may vary slightly different from photo. Actual products shall prevail. And please take note: Pillow cloth fabric pattern are subject to change without notice.\n\n* Delivery Confirmation:\nWe arrange pre-shipment inspection to provide quality control before shipped out. \nPlease inspect the products in person upon receiving, please check carefully  the outer packaging before signing.\nDo not sign if during inspection you found a number of  pieces not in place or if there is a transport damaged to the products, please ask us for help immediately instead. ",
-      "global_sold": 826,
+      "description": "✔️ 100% real photos taken by Vibes team\n Model info: 160cm - 47kg\n\n💁🏻‍♀️ WASHING INSTRUCTIONS: Recommended by hand with cold water.\nDo not soak/wash with harsh cleaning chemicals.\nIron at a moderate temperature depending on the product material.\n\n⛔️ Note:\nThe color of the item may be slightly different from the actual item due to the light but the quality is still guaranteed.\nThe size chart is for reference only, depending on the proportion of the body and different fabric, there will be a certain difference.\n\n\nThe product has no price tags and labels intact.\nUsed products have body odor or use strong detergents, and improper machine washing.\nProducts are purchased in the Sale program.\n\n\n\n\n♥️ TO GUARANTEE CUSTOMERS' RIGHTS PLEASE FOLLOW THE 2 NOTES BELOW: \n✔️ The package was not received intact when the postman delivered the order.\n\n✔️ Customers record the video when opening the package to easily solve the cases where the product is defective or missing from VIBES!!",
+      "global_sold": 20,
       "item_rating": {
-        "rating_star": 4.881226053639847,
+        "rating_star": 5,
         "rating_count": [
-          261,
-          1,
-          1,
-          4,
-          16,
-          239
+          10,
+          0,
+          0,
+          0,
+          0,
+          10
         ],
-        "total_rating_count": 261
+        "total_rating_count": 10
       },
       "item_status": "normal",
-      "liked_count": 97,
-      "long_images": null,
+      "liked_count": 44,
+      "long_images": [
+        "vn-11134207-81ztc-mo2m65mihxxgc3",
+        "vn-11134207-81ztc-mo2m6v79ogskcb",
+        "vn-11134207-81ztc-mo2e2d9bnvuu84",
+        "vn-11134207-81ztc-mo2e2d93pc0009",
+        "vn-11134207-81ztc-mo2e2d97q0hv98",
+        "vn-11134207-81ztc-mo2e2d99sglh3d",
+        "vn-11134207-81ztc-mo2e2d98faq02f",
+        "vn-11134207-81ztc-mo2e2d99r211e5",
+        "vn-11134207-81ztc-mo2e2d939vr8b6"
+      ],
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "44",
+      "normal_stock": "113",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11000001,
+          "catid": 11012819,
           "no_sub": false,
-          "display_name": "Home & Living",
+          "display_name": "Women's Apparel",
           "is_default_subcat": false
         },
         {
-          "catid": 11011220,
+          "catid": 11012923,
           "no_sub": false,
-          "display_name": "Beddings",
+          "display_name": "Pants & Leggings",
           "is_default_subcat": false
         },
         {
-          "catid": 11011224,
+          "catid": 11012924,
           "no_sub": true,
-          "display_name": "Pillow & Bolsters",
+          "display_name": "Wide-legged Pants",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": false,
       "shop_detailed": {
-        "name": "SEA HORSE ",
-        "ctime": 1533783566,
-        "shopid": 83541083,
+        "name": "VIBES.fromyouth",
+        "ctime": 1682482195,
+        "shopid": 991654977,
         "status": null,
-        "userid": 83542560,
+        "userid": 991816608,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "3584688851071527e5ee34ca1fd907d9",
-          "username": "seahorse.",
+          "portrait": "sg-11134216-7rdve-lz64r08y9hgq68",
+          "username": "vibesfromyouthmc.sg",
           "is_seller": true,
-          "hide_likes": 1,
           "email_verified": true,
           "phone_verified": true,
           "total_avg_star": 0,
-          "following_count": 3,
-          "feed_account_info": {
-            "can_post_feed": true
-          }
+          "following_count": 1
         },
         "vacation": false,
-        "item_count": 58,
+        "item_count": 646,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.856116,
+        "rating_star": 4.876792,
         "rating_normal": null,
-        "response_rate": 86,
-        "response_time": 8393,
+        "response_rate": 100,
+        "response_time": null,
         "shop_location": null,
-        "follower_count": 19415,
+        "follower_count": 19623,
         "is_official_shop": false,
-        "last_active_time": 1798174793,
-        "is_shopee_verified": false,
+        "last_active_time": 1798193490,
+        "is_shopee_verified": true,
         "is_preferred_plus_seller": false,
         "show_official_shop_label": null
       },
-      "shop_location": "SG",
-      "show_discount": 55,
-      "stock_display": "44",
+      "shop_location": "Vietnam",
+      "show_discount": 7,
+      "stock_display": "113",
       "description_tr": null,
       "discount_stock": null,
-      "estimated_days": 1,
+      "estimated_days": 2,
       "invoice_option": null,
       "is_super_vitem": null,
       "is_unavailable": false,
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 826,
-      "is_fashion_item": false,
+      "historical_sold": 20,
+      "is_fashion_item": true,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "Height",
+          "name": "Color",
           "type": 0,
-          "images": null,
+          "images": [
+            "vn-11134207-81ztc-mo2ea0hy7caw57",
+            "vn-11134207-81ztc-mo2ea2zqdhjce6",
+            "vn-11134207-81ztc-mo2ed65yytjade"
+          ],
           "name_tr": null,
           "options": [
-            "4-4.5 inch"
+            "Black",
+            "Ice cream",
+            "Stripe"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
-            0
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "name": "Size",
+          "type": 0,
+          "images": null,
+          "name_tr": null,
+          "options": [
+            "S",
+            "M",
+            "L"
+          ],
+          "options_tr": null,
+          "properties": null,
+          "summed_stocks": null,
+          "selling_points": [
+            "",
+            "",
+            ""
+          ],
+          "selling_points_tr": null,
+          "display_indicators": [
+            0,
+            0,
+            2
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "vn-11110105-6va0j-mo2egwl9fc3p5e",
+          "formats": [
+            {
+              "url": "https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+              "width": 720,
+              "format": 1600008,
+              "height": 1280,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 20,
+          "mms_data": "{\"vid\":\"vn-11110105-6va0j-mo2egwl9fc3p5e\",\"biz\":107,\"duration\":20433,\"create_time\":1778405446,\"update_time\":1778405450,\"serviceID\":2,\"cover\":\"https://down-zl-sg.img.susercontent.com/vn-11110105-6va0j-mo2egwl9fc3p5e_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4\",\"width\":720,\"height\":1280,\"bitrate\":1133155,\"abitrate\":125391,\"size\":3170449,\"fps\":25,\"duration\":20040,\"update_time\":1778405465,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":495034,\"abitrate\":32612,\"size\":1339825,\"fps\":25,\"duration\":20040,\"update_time\":1778405472,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16003091778405466.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16003091778405466.mp4\",\"width\":720,\"height\":1280,\"bitrate\":814385,\"abitrate\":125391,\"size\":2374751,\"fps\":25,\"duration\":20040,\"update_time\":1778405495,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+          "thumb_url": "vn-11110105-6va0j-mo2egwl9fc3p5e_cover",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 960,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -310,8 +931,8 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 1,
-      "shipping_icon_type": 0,
+      "min_purchase_limit": 0,
+      "shipping_icon_type": 1,
       "social_proof_label": null,
       "should_show_amp_tag": true,
       "show_recycling_info": null,
@@ -321,17 +942,17 @@
       "is_partial_fulfilled": false,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
-      "max_quantity_display": "44",
+      "max_quantity_display": "IN STOCK",
       "selected_real_models": null,
       "welcome_package_type": null,
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "2200000",
+      "price_before_discount": "3761000",
       "rich_text_description": {
         "paragraph_list": [
           {
-            "text": "Wavy Type Foam Pillow",
+            "text": "✔️ 100% real photos taken by Vibes team",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -339,23 +960,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Product Model:  P-COR4L-4-5PV ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Product Size: 34.5cm x 60 cm",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "height: 4-4.25 inches",
+            "text": " Model info: 160cm - 47kg",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -371,7 +976,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "PRODUCT DESCRIPTION:",
+            "text": "💁🏻‍♀️ WASHING INSTRUCTIONS: Recommended by hand with cold water.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -379,7 +984,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "Pillow fabric subjected to change without prior notice.",
+            "text": "Do not soak/wash with harsh cleaning chemicals.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -387,55 +992,7 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "* Medium hardness, made of high-density high-quality foam, basic durable foam pillow. ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "* Good support for the head and neck, durable and not easy to deform. ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "*  Pillow cloth use high-grade pillow fabric, which is soft to touch and comfortable.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "*  Please take note: ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "   Pillow cloth fabric pattern are subject to change without notice.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "*  Pillow cloth without zipper head, pillowcase can't be removed.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": " ",
+            "text": "Iron at a moderate temperature depending on the product material.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -451,7 +1008,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "Delivery time",
+            "text": "⛔️ Note:",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -459,7 +1016,71 @@
             "empty_paragraph_count": null
           },
           {
-            "text": "*Normally will take 2-5 days to deliver by logistic company after shipped-out..",
+            "text": "The color of the item may be slightly different from the actual item due to the light but the quality is still guaranteed.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "The size chart is for reference only, depending on the proportion of the body and different fabric, there will be a certain difference.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 2
+          },
+          {
+            "text": "The product has no price tags and labels intact.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Used products have body odor or use strong detergents, and improper machine washing.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "Products are purchased in the Sale program.",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 4
+          },
+          {
+            "text": "♥️ TO GUARANTEE CUSTOMERS' RIGHTS PLEASE FOLLOW THE 2 NOTES BELOW: ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "✔️ The package was not received intact when the postman delivered the order.",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -475,55 +1096,7 @@
             "empty_paragraph_count": 1
           },
           {
-            "text": "* Color/Quality of the Products",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "All products are taken as it is, but due to camera technology, lighting and other factors, actual products may vary slightly different from photo. Actual products shall prevail. And please take note: Pillow cloth fabric pattern are subject to change without notice.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": null,
-            "type": 10001,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": 1
-          },
-          {
-            "text": "* Delivery Confirmation:",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "We arrange pre-shipment inspection to provide quality control before shipped out. ",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Please inspect the products in person upon receiving, please check carefully  the outer packaging before signing.",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "Do not sign if during inspection you found a number of  pieces not in place or if there is a transport damaged to the products, please ask us for help immediately instead. ",
+            "text": "✔️ Customers record the video when opening the package to easily solve the cases where the product is defective or missing from VIBES!!",
             "type": 0,
             "ratio": null,
             "img_id": null,
@@ -540,18 +1113,18 @@
       "is_presale_deposit_made": null,
       "presale_dday_start_time": null,
       "show_original_guarantee": null,
-      "size_tier_variation_idx": null,
+      "size_tier_variation_idx": 1,
       "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
       "is_preferred_plus_seller": false,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "2200000",
-      "price_min_before_discount": "2200000",
+      "price_max_before_discount": "3761000",
+      "price_min_before_discount": "3761000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
       "show_official_shop_label_in_title": false,
@@ -567,9 +1140,33 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 260,
+    "cmt_count": 2,
     "coin_info": {
       "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
         {
           "coin_earn": 0
         }
@@ -581,12 +1178,38 @@
     "event_type": 0,
     "flash_sale": null,
     "size_guide": null,
-    "top_banner": null,
+    "top_banner": {
+      "flash_sale": null,
+      "shopee_vip": null,
+      "live_stream": null,
+      "deep_discount": {
+        "skin": {
+          "end_time": 1798387199,
+          "main_color": "#EE4D2D",
+          "branding_icon": "sg-11134258-825a1-mwp4pj6ig0eo3b?150-54?150-54?150-54?150-54?150-54?150-54",
+          "branding_text": "LOWEST PRICE",
+          "secondary_color": "#FF7337"
+        },
+        "is_lpp": false,
+        "model_id": 297605832295,
+        "promotion_id": 534339796484576
+      },
+      "exclusive_price": null,
+      "welcome_package": null,
+      "vip_savings_banner": null,
+      "banner_display_type": null,
+      "recommended_voucher": null,
+      "membership_exclusive": null,
+      "platform_exclusive_sku": null,
+      "recommended_shop_voucher": null
+    },
     "free_return": null,
     "live_stream": null,
     "button_group": {
       "shop_opt": null,
-      "buy_with_voucher": null,
+      "buy_with_voucher": {
+        "price": null
+      },
       "ineligible_user_platform_exclusive_sku": null
     },
     "detail_level": 1,
@@ -595,7 +1218,7 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
       "show_official_shop_label_in_title": false,
@@ -606,22 +1229,22 @@
     "designer_info": null,
     "product_price": {
       "price": {
-        "range_max": "990000",
-        "range_min": "990000",
+        "range_max": "3493000",
+        "range_min": "3493000",
         "price_mask": null,
         "single_value": -1
       },
       "labels": null,
-      "discount": 55,
+      "discount": 7,
       "pack_size": "",
       "hide_price": false,
       "price_model": {
         "price_max_model_id": null,
         "price_min_model_id": null,
-        "price_single_model_id": 360955953455
+        "price_single_model_id": 297605832295
       },
       "discount_text": null,
-      "hide_discount": false,
+      "hide_discount": true,
       "presale_price": null,
       "price_subtext": null,
       "has_final_price": true,
@@ -630,62 +1253,89 @@
         "price_min_promotion_id": null,
         "price_max_promotion_type": null,
         "price_min_promotion_type": null,
-        "price_single_promotion_id": 536960527647074,
-        "price_single_promotion_type": 301
+        "price_single_promotion_id": 534339796484576,
+        "price_single_promotion_type": 201
       },
-      "final_price_info": null,
+      "final_price_info": {
+        "model_id": 297605832295,
+        "hint_text": "After Voucher",
+        "smart_bundle": null,
+        "final_price_vouchers": {
+          "ads_voucher": null,
+          "shop_voucher": null,
+          "platform_voucher": {
+            "groups": [
+              "BAU new user voucher"
+            ],
+            "promotion_id": 1083016027054084,
+            "voucher_code": "NUZVOUCH123",
+            "voucher_discount": 10000,
+            "voucher_discount_type": 0,
+            "is_auto_claimed_just_now": null
+          }
+        },
+        "final_price_icon_type": 1,
+        "payment_channel_discount": null,
+        "show_final_price_indicator": true
+      },
       "installment_info": null,
       "lowest_past_price": null,
       "price_subtext_type": null,
-      "final_price_vouchers": null,
+      "final_price_vouchers": [
+        {
+          "groups": [
+            "BAU new user voucher"
+          ],
+          "promotion_id": 1083016027054084,
+          "voucher_code": "NUZVOUCH123",
+          "voucher_type": 2,
+          "is_auto_claimed_just_now": null
+        }
+      ],
       "spl_installment_info": null,
       "instalment_cta_action": null,
       "price_before_discount": {
-        "range_max": "2200000",
-        "range_min": "2200000",
+        "range_max": "3761000",
+        "range_min": "3761000",
         "price_mask": null,
         "single_value": -1
       },
       "spl_installment_banner": null,
-      "show_final_price_indicator": null,
+      "show_final_price_indicator": true,
       "show_non_logged_in_price_indicator": false
     },
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "SEA HORSE ",
-      "ctime": 1533783566,
-      "shopid": 83541083,
+      "name": "VIBES.fromyouth",
+      "ctime": 1682482195,
+      "shopid": 991654977,
       "status": null,
-      "userid": 83542560,
+      "userid": 991816608,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "3584688851071527e5ee34ca1fd907d9",
-        "username": "seahorse.",
+        "portrait": "sg-11134216-7rdve-lz64r08y9hgq68",
+        "username": "vibesfromyouthmc.sg",
         "is_seller": true,
-        "hide_likes": 1,
         "email_verified": true,
         "phone_verified": true,
         "total_avg_star": 0,
-        "following_count": 3,
-        "feed_account_info": {
-          "can_post_feed": true
-        }
+        "following_count": 1
       },
       "vacation": false,
-      "item_count": 58,
+      "item_count": 646,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.856116,
+      "rating_star": 4.876792,
       "rating_normal": null,
-      "response_rate": 86,
-      "response_time": 8393,
+      "response_rate": 100,
+      "response_time": null,
       "shop_location": null,
-      "follower_count": 19415,
+      "follower_count": 19623,
       "is_official_shop": false,
-      "last_active_time": 1798174793,
-      "is_shopee_verified": false,
+      "last_active_time": 1798193490,
+      "is_shopee_verified": true,
       "is_preferred_plus_seller": false,
       "show_official_shop_label": null
     },
@@ -733,18 +1383,151 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "vn-11110105-6va0j-mo2egwl9fc3p5e",
+        "formats": [
+          {
+            "url": "https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+            "width": 720,
+            "format": 1600008,
+            "height": 1280,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 20,
+        "mms_data": "{\"vid\":\"vn-11110105-6va0j-mo2egwl9fc3p5e\",\"biz\":107,\"duration\":20433,\"create_time\":1778405446,\"update_time\":1778405450,\"serviceID\":2,\"cover\":\"https://down-zl-sg.img.susercontent.com/vn-11110105-6va0j-mo2egwl9fc3p5e_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4\",\"width\":720,\"height\":1280,\"bitrate\":1133155,\"abitrate\":125391,\"size\":3170449,\"fps\":25,\"duration\":20040,\"update_time\":1778405465,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":495034,\"abitrate\":32612,\"size\":1339825,\"fps\":25,\"duration\":20040,\"update_time\":1778405472,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16003091778405466.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16003091778405466.mp4\",\"width\":720,\"height\":1280,\"bitrate\":814385,\"abitrate\":125391,\"size\":2374751,\"fps\":25,\"duration\":20040,\"update_time\":1778405495,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+        "thumb_url": "vn-11110105-6va0j-mo2egwl9fc3p5e_cover",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 960,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "sg-11134207-823rb-mojgs9r79ibxcc",
-        "sg-11134207-823qz-mojgt841s7whfe",
-        "sg-11134207-823rd-mojgt8ijumf555",
-        "sg-11134207-823pl-mojgtfs2hrm7e9",
-        "sg-11134207-823pz-mojgtltmjqq752"
+        "vn-11134207-81ztc-mo2m5uu2heypaf",
+        "vn-11134207-81ztc-mo2m6fj9vxfke2",
+        "vn-11134207-81ztc-mo2e0h30jqbmb0",
+        "vn-11134207-81ztc-mo2e0h32ozk473",
+        "vn-11134207-81ztc-mo2e0h2ylhxh35",
+        "vn-11134207-81ztc-mo2e0h32qe4kb4",
+        "vn-11134207-81ztc-mo2e0h3542rl10",
+        "vn-11134207-81ztc-mo2e0h2wq2o355",
+        "vn-11134207-81ztc-mo2e1xjmqa6ab1"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            0,
+            1
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ea0hy7caw57",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea0hy7caw57",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            1
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ed65yytjade",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ed65yytjade",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            2
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ea0hy7caw57",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea0hy7caw57",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0,
+            0
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ea0hy7caw57",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea0hy7caw57",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            0
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            2
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            2
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ed65yytjade",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ed65yytjade",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1,
+            1
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2,
+            0
+          ],
+          "gallery_image": "vn-11134207-81ztc-mo2ed65yytjade",
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ed65yytjade",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
-        "image": "sg-11134258-822ze-mo55dwdmzzet42",
+        "image": "sg-11134258-822x1-mo58ebrvwc1ucf",
         "description": "",
         "is_pre_order": null,
         "preview_end_time": null
@@ -753,14 +1536,57 @@
       "beautycam": null,
       "try_it_on": null,
       "cover_image": null,
-      "long_images": null,
-      "has_long_image": false,
+      "long_images": [
+        "vn-11134207-81ztc-mo2m65mihxxgc3",
+        "vn-11134207-81ztc-mo2m6v79ogskcb",
+        "vn-11134207-81ztc-mo2e2d9bnvuu84",
+        "vn-11134207-81ztc-mo2e2d93pc0009",
+        "vn-11134207-81ztc-mo2e2d97q0hv98",
+        "vn-11134207-81ztc-mo2e2d99sglh3d",
+        "vn-11134207-81ztc-mo2e2d98faq02f",
+        "vn-11134207-81ztc-mo2e2d99r211e5",
+        "vn-11134207-81ztc-mo2e2d939vr8b6"
+      ],
+      "has_long_image": true,
       "makeup_preview": null,
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "vn-11110105-6va0j-mo2egwl9fc3p5e",
+            "formats": [
+              {
+                "url": "https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+                "width": 720,
+                "format": 1600008,
+                "height": 1280,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 20,
+            "mms_data": "{\"vid\":\"vn-11110105-6va0j-mo2egwl9fc3p5e\",\"biz\":107,\"duration\":20433,\"create_time\":1778405446,\"update_time\":1778405450,\"serviceID\":2,\"cover\":\"https://down-zl-sg.img.susercontent.com/vn-11110105-6va0j-mo2egwl9fc3p5e_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4\",\"width\":720,\"height\":1280,\"bitrate\":1133155,\"abitrate\":125391,\"size\":3170449,\"fps\":25,\"duration\":20040,\"update_time\":1778405465,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":495034,\"abitrate\":32612,\"size\":1339825,\"fps\":25,\"duration\":20040,\"update_time\":1778405472,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16003091778405466.mp4\",\"url\":\"https://down-aka-sg.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16003091778405466.mp4\",\"width\":720,\"height\":1280,\"bitrate\":814385,\"abitrate\":125391,\"size\":2374751,\"fps\":25,\"duration\":20040,\"update_time\":1778405495,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.16000081778405449.mp4",
+            "thumb_url": "vn-11110105-6va0j-mo2egwl9fc3p5e_cover",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/vn-11110105-6va0j-mo2egwl9fc3p5e.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 960,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "sg-11134207-823rb-mojgs9r79ibxcc",
+            "url": "vn-11134207-81ztc-mo2m65mihxxgc3",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -770,7 +1596,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-823qz-mojgt841s7whfe",
+            "url": "vn-11134207-81ztc-mo2m6v79ogskcb",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -780,7 +1606,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-823rd-mojgt8ijumf555",
+            "url": "vn-11134207-81ztc-mo2e2d9bnvuu84",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -790,7 +1616,7 @@
         },
         {
           "image": {
-            "url": "sg-11134207-823pl-mojgtfs2hrm7e9",
+            "url": "vn-11134207-81ztc-mo2e2d93pc0009",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -800,7 +1626,47 @@
         },
         {
           "image": {
-            "url": "sg-11134207-823pz-mojgtltmjqq752",
+            "url": "vn-11134207-81ztc-mo2e2d97q0hv98",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "vn-11134207-81ztc-mo2e2d99sglh3d",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "vn-11134207-81ztc-mo2e2d98faq02f",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "vn-11134207-81ztc-mo2e2d99r211e5",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "vn-11134207-81ztc-mo2e2d939vr8b6",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -813,33 +1679,83 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "Black",
+          "image": "vn-11134207-81ztc-mo2ea0hy7caw57",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "vn-11134207-81ztc-mo2ea0hy7caw57",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea0hy7caw57",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Ice cream",
+          "image": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ea2zqdhjce6",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Stripe",
+          "image": "vn-11134207-81ztc-mo2ed65yytjade",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "vn-11134207-81ztc-mo2ed65yytjade",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "vn-11134207-81ztc-mo2ed65yytjade",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 260,
-      "global_sold": 826,
+      "cmt_count": 2,
+      "global_sold": 20,
       "hide_rating": false,
-      "liked_count": 97,
-      "rating_star": 4.881226053639847,
+      "liked_count": 44,
+      "rating_star": 5,
       "hide_reviews": false,
       "rating_count": [
-        261,
-        1,
-        1,
-        4,
-        16,
-        239
+        10,
+        0,
+        0,
+        0,
+        0,
+        10
       ],
-      "historical_sold": 826,
+      "historical_sold": 20,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": 261,
+      "total_rating_count": 10,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
@@ -864,8 +1780,7 @@
     },
     "removed_fields": [
       "product_price.price",
-      "product_price.price_before_discount",
-      "product_price.discount"
+      "product_price.price_before_discount"
     ],
     "return_on_spot": null,
     "service_drawer": {
@@ -881,18 +1796,6 @@
           "product_type": 0,
           "redirection_url": "https://shopee.sg/pdp-com",
           "insurance_drawer": null
-        },
-        {
-          "id": 35,
-          "icon": "tw-11134258-7rasg-m16w5hnfg6ooc8",
-          "type": null,
-          "title": "Damage Protection",
-          "insurance": null,
-          "description": "Protects your new item for 6 months from date of delivery, covering total loss as a result of Accidental & Liquid damage.",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://protection.shopee.sg/ec/ec-pdp.html?from=pdp&locale=EN&product_id=2130931189274438190",
-          "insurance_drawer": {}
         }
       ]
     },
@@ -904,30 +1807,49 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "990000"
+        "single_value": "3493000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "2200000"
+        "single_value": "3761000"
       }
     },
     "tier_variations": [
       {
-        "name": "Height",
+        "name": "Color",
+        "type": 0,
+        "images": [
+          "vn-11134207-81ztc-mo2ea0hy7caw57",
+          "vn-11134207-81ztc-mo2ea2zqdhjce6",
+          "vn-11134207-81ztc-mo2ed65yytjade"
+        ],
+        "options": [
+          "Black",
+          "Ice cream",
+          "Stripe"
+        ]
+      },
+      {
+        "name": "Size",
         "type": 0,
         "options": [
-          "4-4.5 inch"
+          "S",
+          "M",
+          "L"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": {
-      "model_id": 360955953455,
+      "model_id": 297605832295,
       "free_return": null,
-      "free_shipping": null,
+      "free_shipping": {
+        "has_fss": false,
+        "min_spend": null
+      },
       "pre_order_text": "",
       "has_free_return": null,
       "delivery_address": {
@@ -945,14 +1867,14 @@
       "show_shipping_to": false,
       "shipping_fee_info": {
         "price": {
-          "range_max": -1,
-          "range_min": -1,
+          "range_max": 199000,
+          "range_min": 0,
           "price_mask": null,
-          "single_value": 199000
+          "single_value": -1
         },
         "warning": null,
-        "ship_from_location": "SG",
-        "shipping_icon_type": 0
+        "ship_from_location": "Vietnam",
+        "shipping_icon_type": 1
       },
       "shipping_info_text": {
         "edt_to": null,
@@ -962,15 +1884,15 @@
         "formatted_text": {
           "edt": {
             "format": null,
-            "template": "{label_get_by++label_date_placeholder_underscore}",
+            "template": "{label_get_by++label_date_range_placeholder_underscore}",
             "attributes": [
               {
-                "key": "label_get_by++label_date_placeholder_underscore",
+                "key": "label_get_by++label_date_range_placeholder_underscore",
                 "url": null,
                 "type": 1,
                 "value": {
                   "value_int": null,
-                  "value_str": "Get by 30 Dec"
+                  "value_str": "Get by 31 Dec - 4 Jan"
                 },
                 "format": [
                   1,
@@ -995,7 +1917,7 @@
                 "url": null,
                 "type": 2,
                 "value": {
-                  "value_int": 200000,
+                  "value_int": 150000,
                   "value_str": null
                 },
                 "format": null,
@@ -1015,96 +1937,13 @@
         "show_shipping_fee_suffix": false
       },
       "disable_shipping_drawer": null,
-      "ungrouped_channel_infos": [
-        {
-          "name": "Doorstep Delivery",
-          "price": {
-            "range_max": -1,
-            "range_min": -1,
-            "price_mask": null,
-            "single_value": 199000
-          },
-          "warning": null,
-          "rule_type": 0,
-          "xdd_value": null,
-          "channel_id": 1000,
-          "display_text": {
-            "direct_delivery": null,
-            "fulfilled_by_shopee": null,
-            "spx_instant_delivery": null,
-            "late_delivery_compensation": null
-          },
-          "sdv_available": false,
-          "is_xdd_channel": false,
-          "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":5,\"edt_max\":5,\"edt_min_hours\":120,\"edt_max_hours\":120,\"edt_min_minutes\":7200,\"edt_max_minutes\":7200,\"edt_display_identifier\":32905,\"buyer_address_hash\":\"RQLcHR8\",\"is_cache_edt\":false}",
-          "hide_shipping_fee": null,
-          "service_type_info": "Standard",
-          "subscription_icon": 0,
-          "shipping_icon_type": null,
-          "channel_delivery_info": {
-            "has_edt": true,
-            "edt_text": "Guaranteed to get by 30 Dec",
-            "show_edt": true,
-            "sla_message": "",
-            "display_mode": "edt_by_date",
-            "delay_message": null,
-            "formatted_edt_text": [
-              {
-                "format": null,
-                "template": "{label_get_by++label_date_placeholder_underscore}",
-                "attributes": [
-                  {
-                    "key": "label_get_by++label_date_placeholder_underscore",
-                    "url": null,
-                    "type": 1,
-                    "value": {
-                      "value_int": null,
-                      "value_str": "Get by 30 Dec"
-                    },
-                    "format": [
-                      1,
-                      2
-                    ],
-                    "text_color": null,
-                    "text_hex_color": "#26aa99"
-                  }
-                ],
-                "text_color": null,
-                "text_hex_color": null
-              }
-            ],
-            "show_edt_as_header": true,
-            "is_fastest_edt_channel": true,
-            "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1798608279,
-            "estimated_delivery_time_max": 5,
-            "estimated_delivery_time_min": 5,
-            "estimated_delivery_date_from": 1798608279,
-            "formatted_fbs_description_text": null
-          },
-          "is_integrated_channel": true,
-          "price_before_discount": null,
-          "show_shopee_plus_icon": false,
-          "channel_promotion_infos": [],
-          "late_delivery_compensation": {
-            "text": null,
-            "type": 1,
-            "amount": 200000,
-            "coin_cap": 0,
-            "max_coins_cap": null,
-            "is_guaranteed_edt": true,
-            "compensation_amount": null
-          },
-          "lowest_bpsf_promotion_rule": null
-        }
-      ],
+      "ungrouped_channel_infos": [],
       "formatted_pre_order_text": null,
       "is_item_with_price_range": false,
       "show_grouped_channel_first": false,
-      "also_available_channel_name": null,
+      "also_available_channel_name": "",
       "pre_selected_shipping_channel": {
-        "name": "Doorstep Delivery",
+        "name": "Standard Doorstep Delivery (International)",
         "price": {
           "range_max": -1,
           "range_min": -1,
@@ -1118,7 +1957,7 @@
         },
         "rule_type": 0,
         "xdd_value": 0,
-        "channel_id": 1000,
+        "channel_id": 18056,
         "display_text": {
           "direct_delivery": null,
           "fulfilled_by_shopee": null,
@@ -1129,7 +1968,7 @@
             "coins_amount": null,
             "max_coins_cap": null,
             "compensation_amount": {
-              "value": 200000
+              "value": 150000
             },
             "coin_interval_in_minutes": null
           }
@@ -1137,14 +1976,14 @@
         "sdv_available": false,
         "is_xdd_channel": false,
         "is_sst_included": false,
-        "edt_tracking_info": "{\"edt_min\":5,\"edt_max\":5,\"edt_min_hours\":120,\"edt_max_hours\":120,\"edt_min_minutes\":7200,\"edt_max_minutes\":7200,\"edt_display_identifier\":32901,\"buyer_address_hash\":\"RQLcHR8\",\"is_cache_edt\":false}",
+        "edt_tracking_info": "{\"edt_min\":6,\"edt_max\":10,\"edt_min_hours\":138,\"edt_max_hours\":224,\"edt_min_minutes\":8224,\"edt_max_minutes\":13433,\"edt_display_identifier\":65669,\"buyer_address_hash\":\"RQLcHR8\",\"is_cache_edt\":false}",
         "hide_shipping_fee": null,
-        "service_type_info": "Standard",
+        "service_type_info": "",
         "subscription_icon": 0,
         "shipping_icon_type": null,
         "channel_delivery_info": {
           "has_edt": true,
-          "edt_text": "Guaranteed to get by 30 Dec",
+          "edt_text": "Guaranteed to get by 31 Dec - 4 Jan",
           "show_edt": true,
           "sla_message": "",
           "display_mode": "edt_by_date",
@@ -1152,15 +1991,15 @@
           "formatted_edt_text": [
             {
               "format": [],
-              "template": "{label_get_by++label_date_placeholder_underscore}",
+              "template": "{label_get_by++label_date_range_placeholder_underscore}",
               "attributes": [
                 {
-                  "key": "label_get_by++label_date_placeholder_underscore",
+                  "key": "label_get_by++label_date_range_placeholder_underscore",
                   "url": null,
                   "type": 1,
                   "value": {
                     "value_int": null,
-                    "value_str": "Get by 30 Dec"
+                    "value_str": "Get by 31 Dec - 4 Jan"
                   },
                   "format": [
                     1,
@@ -1177,10 +2016,10 @@
           "show_edt_as_header": true,
           "is_fastest_edt_channel": true,
           "formatted_pre_order_text": null,
-          "estimated_delivery_date_to": 1798608279,
-          "estimated_delivery_time_max": 5,
-          "estimated_delivery_time_min": 5,
-          "estimated_delivery_date_from": 1798608279,
+          "estimated_delivery_date_to": 1799000216,
+          "estimated_delivery_time_max": 10,
+          "estimated_delivery_time_min": 6,
+          "estimated_delivery_date_from": 1798687664,
           "formatted_fbs_description_text": null
         },
         "is_integrated_channel": true,
@@ -1190,18 +2029,269 @@
         "late_delivery_compensation": {
           "text": "",
           "type": 1,
-          "amount": 200000,
+          "amount": 150000,
           "coin_cap": 0,
           "max_coins_cap": null,
           "is_guaranteed_edt": true,
           "compensation_amount": {
-            "value": 200000
+            "value": 150000
           }
         },
         "lowest_bpsf_promotion_rule": null
       },
       "also_available_channel_icon_type": null,
-      "grouped_channel_infos_by_service_type": [],
+      "grouped_channel_infos_by_service_type": [
+        {
+          "name": "",
+          "channel_infos": [
+            {
+              "name": "Standard Doorstep Delivery (International)",
+              "price": {
+                "range_max": -1,
+                "range_min": -1,
+                "price_mask": null,
+                "single_value": 199000
+              },
+              "warning": null,
+              "rule_type": 0,
+              "xdd_value": null,
+              "channel_id": 18056,
+              "display_text": {
+                "direct_delivery": null,
+                "fulfilled_by_shopee": null,
+                "spx_instant_delivery": null,
+                "late_delivery_compensation": null
+              },
+              "sdv_available": false,
+              "is_xdd_channel": false,
+              "is_sst_included": false,
+              "edt_tracking_info": "{\"edt_min\":6,\"edt_max\":10,\"edt_min_hours\":138,\"edt_max_hours\":224,\"edt_min_minutes\":8224,\"edt_max_minutes\":13433,\"edt_display_identifier\":65673,\"buyer_address_hash\":\"RQLcHR8\",\"is_cache_edt\":false}",
+              "hide_shipping_fee": null,
+              "service_type_info": "",
+              "subscription_icon": 0,
+              "shipping_icon_type": null,
+              "channel_delivery_info": {
+                "has_edt": true,
+                "edt_text": "Guaranteed to get by 31 Dec - 4 Jan",
+                "show_edt": true,
+                "sla_message": "",
+                "display_mode": "edt_by_date",
+                "delay_message": null,
+                "formatted_edt_text": [
+                  {
+                    "format": null,
+                    "template": "{label_get_by++label_date_range_placeholder_underscore}",
+                    "attributes": [
+                      {
+                        "key": "label_get_by++label_date_range_placeholder_underscore",
+                        "url": null,
+                        "type": 1,
+                        "value": {
+                          "value_int": null,
+                          "value_str": "Get by 31 Dec - 4 Jan"
+                        },
+                        "format": [
+                          1,
+                          2
+                        ],
+                        "text_color": null,
+                        "text_hex_color": "#26aa99"
+                      }
+                    ],
+                    "text_color": null,
+                    "text_hex_color": null
+                  }
+                ],
+                "show_edt_as_header": true,
+                "is_fastest_edt_channel": true,
+                "formatted_pre_order_text": null,
+                "estimated_delivery_date_to": 1799000216,
+                "estimated_delivery_time_max": 10,
+                "estimated_delivery_time_min": 6,
+                "estimated_delivery_date_from": 1798687664,
+                "formatted_fbs_description_text": null
+              },
+              "is_integrated_channel": true,
+              "price_before_discount": null,
+              "show_shopee_plus_icon": false,
+              "channel_promotion_infos": [],
+              "late_delivery_compensation": {
+                "text": null,
+                "type": 1,
+                "amount": 150000,
+                "coin_cap": 0,
+                "max_coins_cap": null,
+                "is_guaranteed_edt": true,
+                "compensation_amount": null
+              },
+              "lowest_bpsf_promotion_rule": null
+            }
+          ]
+        },
+        {
+          "name": "Self Collection",
+          "channel_infos": [
+            {
+              "name": "Collection Points",
+              "price": {
+                "range_max": -1,
+                "range_min": -1,
+                "price_mask": null,
+                "single_value": 0
+              },
+              "warning": null,
+              "rule_type": 0,
+              "xdd_value": null,
+              "channel_id": 18069,
+              "display_text": {
+                "direct_delivery": null,
+                "fulfilled_by_shopee": null,
+                "spx_instant_delivery": null,
+                "late_delivery_compensation": null
+              },
+              "sdv_available": false,
+              "is_xdd_channel": false,
+              "is_sst_included": false,
+              "edt_tracking_info": "{\"edt_min\":14,\"edt_max\":14,\"edt_min_hours\":336,\"edt_max_hours\":336,\"edt_min_minutes\":20160,\"edt_max_minutes\":20160,\"edt_display_identifier\":32777,\"buyer_address_hash\":\"RQLcHR8\",\"is_cache_edt\":false}",
+              "hide_shipping_fee": null,
+              "service_type_info": "self_collection",
+              "subscription_icon": 0,
+              "shipping_icon_type": null,
+              "channel_delivery_info": {
+                "has_edt": true,
+                "edt_text": "Guaranteed to get by 8 Jan",
+                "show_edt": true,
+                "sla_message": "",
+                "display_mode": "edt_by_date",
+                "delay_message": null,
+                "formatted_edt_text": [
+                  {
+                    "format": null,
+                    "template": "{label_get_by++label_date_placeholder_underscore}",
+                    "attributes": [
+                      {
+                        "key": "label_get_by++label_date_placeholder_underscore",
+                        "url": null,
+                        "type": 1,
+                        "value": {
+                          "value_int": null,
+                          "value_str": "Get by 8 Jan"
+                        },
+                        "format": null,
+                        "text_color": null,
+                        "text_hex_color": "#000000de"
+                      }
+                    ],
+                    "text_color": null,
+                    "text_hex_color": null
+                  }
+                ],
+                "show_edt_as_header": true,
+                "is_fastest_edt_channel": false,
+                "formatted_pre_order_text": null,
+                "estimated_delivery_date_to": 1799403849,
+                "estimated_delivery_time_max": 14,
+                "estimated_delivery_time_min": 14,
+                "estimated_delivery_date_from": 1799403849,
+                "formatted_fbs_description_text": null
+              },
+              "is_integrated_channel": true,
+              "price_before_discount": null,
+              "show_shopee_plus_icon": false,
+              "channel_promotion_infos": null,
+              "late_delivery_compensation": {
+                "text": null,
+                "type": 1,
+                "amount": 100000,
+                "coin_cap": 0,
+                "max_coins_cap": null,
+                "is_guaranteed_edt": true,
+                "compensation_amount": null
+              },
+              "lowest_bpsf_promotion_rule": null
+            },
+            {
+              "name": "SPX Express Lockers",
+              "price": {
+                "range_max": -1,
+                "range_min": -1,
+                "price_mask": null,
+                "single_value": 0
+              },
+              "warning": null,
+              "rule_type": 0,
+              "xdd_value": null,
+              "channel_id": 18107,
+              "display_text": {
+                "direct_delivery": null,
+                "fulfilled_by_shopee": null,
+                "spx_instant_delivery": null,
+                "late_delivery_compensation": null
+              },
+              "sdv_available": false,
+              "is_xdd_channel": false,
+              "is_sst_included": false,
+              "edt_tracking_info": "{\"edt_min\":14,\"edt_max\":14,\"edt_min_hours\":336,\"edt_max_hours\":336,\"edt_min_minutes\":20160,\"edt_max_minutes\":20160,\"edt_display_identifier\":32777,\"buyer_address_hash\":\"RQLcHR8\",\"is_cache_edt\":false}",
+              "hide_shipping_fee": null,
+              "service_type_info": "self_collection",
+              "subscription_icon": 0,
+              "shipping_icon_type": null,
+              "channel_delivery_info": {
+                "has_edt": true,
+                "edt_text": "Guaranteed to get by 8 Jan",
+                "show_edt": true,
+                "sla_message": "",
+                "display_mode": "edt_by_date",
+                "delay_message": null,
+                "formatted_edt_text": [
+                  {
+                    "format": null,
+                    "template": "{label_get_by++label_date_placeholder_underscore}",
+                    "attributes": [
+                      {
+                        "key": "label_get_by++label_date_placeholder_underscore",
+                        "url": null,
+                        "type": 1,
+                        "value": {
+                          "value_int": null,
+                          "value_str": "Get by 8 Jan"
+                        },
+                        "format": null,
+                        "text_color": null,
+                        "text_hex_color": "#000000de"
+                      }
+                    ],
+                    "text_color": null,
+                    "text_hex_color": null
+                  }
+                ],
+                "show_edt_as_header": true,
+                "is_fastest_edt_channel": false,
+                "formatted_pre_order_text": null,
+                "estimated_delivery_date_to": 1799403849,
+                "estimated_delivery_time_max": 14,
+                "estimated_delivery_time_min": 14,
+                "estimated_delivery_date_from": 1799403849,
+                "formatted_fbs_description_text": null
+              },
+              "is_integrated_channel": true,
+              "price_before_discount": null,
+              "show_shopee_plus_icon": false,
+              "channel_promotion_infos": null,
+              "late_delivery_compensation": {
+                "text": null,
+                "type": 1,
+                "amount": 100000,
+                "coin_cap": 0,
+                "max_coins_cap": null,
+                "is_guaranteed_edt": true,
+                "compensation_amount": null
+              },
+              "lowest_bpsf_promotion_rule": null
+            }
+          ]
+        }
+      ],
       "selected_late_delivery_compensation_for_drawer": {
         "text": "Get up to {compensation_amount} discount voucher if your order arrives late.",
         "type": null,
@@ -1210,7 +2300,7 @@
         "max_coins_cap": null,
         "is_guaranteed_edt": null,
         "compensation_amount": {
-          "value": 200000
+          "value": 150000
         }
       }
     },
@@ -1220,11 +2310,6 @@
         {
           "id": 32,
           "text": "15-Day Free Returns",
-          "type": null
-        },
-        {
-          "id": 35,
-          "text": "Damage Protection",
           "type": null
         }
       ]
@@ -1246,24 +2331,129 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=1002564",
-          "name": "Brand",
-          "type": 1,
-          "value": "Seahorse",
+          "id": 100162,
+          "url": null,
+          "name": "Pattern",
+          "type": 5,
+          "value": "Striped",
           "val_id": null,
           "name_tr": null,
-          "brand_id": 1002564,
-          "full_url": "https://shopee.sg/search?brands=1002564",
+          "brand_id": null,
+          "full_url": null,
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
           "item_attribute_type": null
         },
         {
-          "id": 100391,
+          "id": 100169,
           "url": null,
-          "name": "Bundle Set",
+          "name": "Style",
+          "type": 5,
+          "value": "Boho, Korean, Retro, Sexy, Street Style",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100161,
+          "url": null,
+          "name": "Petite",
+          "type": 5,
+          "value": "No",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "Region of Origin",
+          "type": 5,
+          "value": "Vietnam",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100171,
+          "url": null,
+          "name": "Waist Height",
+          "type": 5,
+          "value": "Mid Waist",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100142,
+          "url": null,
+          "name": "Bottoms Fit Type",
+          "type": 5,
+          "value": "Wide Leg",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100143,
+          "url": null,
+          "name": "Bottoms Length",
+          "type": 5,
+          "value": "Full Length",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100155,
+          "url": null,
+          "name": "Occasion",
+          "type": 5,
+          "value": "Casual",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101004,
+          "url": null,
+          "name": "Plus Size",
           "type": 5,
           "value": "No",
           "val_id": null,
@@ -1291,11 +2481,26 @@
           "item_attribute_type": null
         },
         {
-          "id": 101306,
+          "id": 100144,
           "url": null,
-          "name": "Quantity per Pack",
+          "name": "Bottoms Style",
           "type": 5,
-          "value": "1",
+          "value": "Pants",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100134,
+          "url": null,
+          "name": "Material",
+          "type": 5,
+          "value": "Linen powder",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1310,7 +2515,7 @@
           "url": null,
           "name": "Ships From",
           "type": 6,
-          "value": "SG",
+          "value": "Vietnam",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1323,21 +2528,21 @@
       ],
       "categories": [
         {
-          "catid": 11000001,
+          "catid": 11012819,
           "no_sub": false,
-          "display_name": "Home & Living",
+          "display_name": "Women's Apparel",
           "is_default_subcat": false
         },
         {
-          "catid": 11011220,
+          "catid": 11012923,
           "no_sub": false,
-          "display_name": "Beddings",
+          "display_name": "Pants & Leggings",
           "is_default_subcat": false
         },
         {
-          "catid": 11011224,
+          "catid": 11012924,
           "no_sub": true,
-          "display_name": "Pillow & Bolsters",
+          "display_name": "Wide-legged Pants",
           "is_default_subcat": false
         }
       ],
@@ -1352,7 +2557,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Wavy Type Foam Pillow",
+          "text": "✔️ 100% real photos taken by Vibes team",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1360,23 +2565,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Product Model:  P-COR4L-4-5PV ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Product Size: 34.5cm x 60 cm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "height: 4-4.25 inches",
+          "text": " Model info: 160cm - 47kg",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1392,7 +2581,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "PRODUCT DESCRIPTION:",
+          "text": "💁🏻‍♀️ WASHING INSTRUCTIONS: Recommended by hand with cold water.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1400,7 +2589,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Pillow fabric subjected to change without prior notice.",
+          "text": "Do not soak/wash with harsh cleaning chemicals.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1408,55 +2597,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "* Medium hardness, made of high-density high-quality foam, basic durable foam pillow. ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "* Good support for the head and neck, durable and not easy to deform. ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "*  Pillow cloth use high-grade pillow fabric, which is soft to touch and comfortable.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "*  Please take note: ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "   Pillow cloth fabric pattern are subject to change without notice.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "*  Pillow cloth without zipper head, pillowcase can't be removed.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": " ",
+          "text": "Iron at a moderate temperature depending on the product material.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1472,7 +2613,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Delivery time",
+          "text": "⛔️ Note:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1480,7 +2621,71 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "*Normally will take 2-5 days to deliver by logistic company after shipped-out..",
+          "text": "The color of the item may be slightly different from the actual item due to the light but the quality is still guaranteed.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "The size chart is for reference only, depending on the proportion of the body and different fabric, there will be a certain difference.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 2
+        },
+        {
+          "text": "The product has no price tags and labels intact.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Used products have body odor or use strong detergents, and improper machine washing.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Products are purchased in the Sale program.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 4
+        },
+        {
+          "text": "♥️ TO GUARANTEE CUSTOMERS' RIGHTS PLEASE FOLLOW THE 2 NOTES BELOW: ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "✔️ The package was not received intact when the postman delivered the order.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1496,55 +2701,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "* Color/Quality of the Products",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "All products are taken as it is, but due to camera technology, lighting and other factors, actual products may vary slightly different from photo. Actual products shall prevail. And please take note: Pillow cloth fabric pattern are subject to change without notice.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "* Delivery Confirmation:",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "We arrange pre-shipment inspection to provide quality control before shipped out. ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Please inspect the products in person upon receiving, please check carefully  the outer packaging before signing.",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Do not sign if during inspection you found a number of  pieces not in place or if there is a transport damaged to the products, please ask us for help immediately instead. ",
+          "text": "✔️ Customers record the video when opening the package to easily solve the cases where the product is defective or missing from VIBES!!",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1567,16 +2724,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-25T05:24:53.898737+00:00",
-  "created_at": "2026-12-25T05:24:37",
-  "request_id": "6f3e077f-d8bb-4ec9-91d4-bb4bfd04cc37",
-  "updated_at": "2026-12-25T05:24:41",
+  "timestamp": "2026-12-25T10:24:15.743236+00:00",
+  "created_at": "2026-12-25T10:24:05",
+  "request_id": "fcf2985d-9718-4157-86de-2569b53b5d5d",
+  "updated_at": "2026-12-25T10:24:12",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 4.0,
+  "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.sg/product/83541083/50310953472",
+    "url": "https://shopee.sg/product/991654977/42380753940",
     "is_batch_scraping_shopee": true
   }
 }
