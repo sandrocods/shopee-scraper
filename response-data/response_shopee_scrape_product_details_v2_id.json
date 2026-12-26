@@ -2,1004 +2,512 @@
   "result": {
     "item": {
       "flag": 196608,
-      "name": "(SJ) Kacamata Baca Lensa Plus +1.0 s.d +4.0 Anti Radiasi Pria Wanita",
-      "brand": null,
-      "ctime": 1740993203,
-      "image": "id-11134207-822wi-mmbdsk5k47pd5e",
+      "name": "Kasyalia - Sadie Oversized Sweater",
+      "brand": "KASYALIA",
+      "ctime": 1698802785,
+      "image": "sg-11134201-825b3-mvwwzfbd064g4a",
       "liked": false,
-      "price": "928600000",
-      "stock": "15585",
-      "title": "(SJ) Kacamata Baca Lensa Plus +1.0 s.d +4.0 Anti Radiasi Pria Wanita",
-      "cat_id": 100009,
+      "price": "18900000000",
+      "stock": "730",
+      "title": "Kasyalia - Sadie Oversized Sweater",
+      "cat_id": 100017,
       "images": [
-        "id-11134207-822wi-mmbdsk5k47pd5e",
-        "id-11134207-81ztj-meo77zhed79j53",
-        "sg-11134201-7rd3v-m6wdb475n1p00e",
-        "sg-11134201-7rd45-m6wdb4dtdb02f6",
-        "sg-11134201-7rd3w-m6wdb4ij6eia43",
-        "sg-11134201-7rd4f-m6wdb4o2wvle2e",
-        "sg-11134201-7rd5q-m6wdb4s8qqehd1"
+        "sg-11134201-825b3-mvwwzfbd064g4a",
+        "sg-11134201-8259w-mvwwzg91kwsp26",
+        "sg-11134201-825b3-mvwwzghb68lecb",
+        "sg-11134201-825ab-mvwwzgq49xxc64",
+        "sg-11134201-825an-mvwwzh0t2s5dea",
+        "sg-11134201-82585-mvwwzhbt42rsb5"
       ],
-      "itemid": 25292132430,
+      "itemid": 21785911032,
       "models": [
         {
-          "name": "Auto Focus,Hitam Emas",
-          "sold": 0,
-          "price": "928600000",
-          "stock": 0,
-          "itemid": 25292132430,
+          "name": "Espresso",
+          "sold": 2469,
+          "price": "23900000000",
+          "stock": 69,
+          "itemid": 21785911032,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0,
+              8
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 119531191153,
+          "name_tr": null,
+          "model_id": "119531191153",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 69,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Rich Brown",
+          "sold": 6411,
+          "price": "18900000000",
+          "stock": 55,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 185376450273,
+          "name_tr": null,
+          "model_id": "185376450273",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 10000017650,
+          "is_clickable": true,
+          "normal_stock": 55,
+          "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 10000017650,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Camel",
+          "sold": 3631,
+          "price": "19208000000",
+          "stock": 28,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 194713820660,
+          "name_tr": null,
+          "model_id": "194713820660",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 10000017650,
+          "is_clickable": true,
+          "normal_stock": 28,
+          "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 10000017650,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Midnight Blue",
+          "sold": 2214,
+          "price": "23192000000",
+          "stock": 70,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 265279628553,
+          "name_tr": null,
+          "model_id": "265279628553",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 10000017650,
+          "is_clickable": true,
+          "normal_stock": 70,
+          "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 10000017650,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Almond",
+          "sold": 1086,
+          "price": "23900000000",
+          "stock": 63,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              9
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 380100680703,
+          "name_tr": null,
+          "model_id": "380100680703",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 63,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Dark Misty",
+          "sold": 26113,
+          "price": "23183100000",
+          "stock": 100,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 215141327206,
+          "name_tr": null,
+          "model_id": "215141327206",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 10000017650,
+          "is_clickable": true,
+          "normal_stock": 100,
+          "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 10000017650,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Burgundy",
+          "sold": 1227,
+          "price": "22900000000",
+          "stock": 37,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              7
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 265279628554,
+          "name_tr": null,
+          "model_id": "265279628554",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 10000017650,
+          "is_clickable": true,
+          "normal_stock": 37,
+          "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 10000017650,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Red",
+          "sold": 159,
+          "price": "23900000000",
+          "stock": 61,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              10
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21785911032,
+          "modelid": 288112498718,
+          "name_tr": null,
+          "model_id": "288112498718",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 61,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Misty",
+          "sold": 16246,
+          "price": "23183000000",
+          "stock": 94,
+          "itemid": 21785911032,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
               0
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 25292132430,
-          "modelid": 139262841563,
+          "item_id": 21785911032,
+          "modelid": 194713820658,
           "name_tr": null,
-          "model_id": "139262841563",
-          "has_stock": false,
-          "is_grayout": true,
-          "promotionid": 0,
-          "is_clickable": false,
-          "normal_stock": 0,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+3.0,Hitam Emas",
-          "sold": 377,
-          "price": "928600000",
-          "stock": 1106,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              9,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183882,
-          "name_tr": null,
-          "model_id": "159046183882",
+          "model_id": "194713820658",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 0,
+          "promotionid": 10000017650,
           "is_clickable": true,
-          "normal_stock": 1106,
+          "normal_stock": 94,
           "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 0,
+          "promotion_id": 10000017650,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         },
         {
-          "name": "+2.5,Hitam Emas",
-          "sold": 490,
-          "price": "928600000",
-          "stock": 946,
-          "itemid": 25292132430,
+          "name": "Black",
+          "sold": 6053,
+          "price": "23252000000",
+          "stock": 48,
+          "itemid": 21785911032,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              7,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183878,
-          "name_tr": null,
-          "model_id": "159046183878",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 946,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.25,Hitam Emas",
-          "sold": 604,
-          "price": "928600000",
-          "stock": 718,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              2,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183868,
-          "name_tr": null,
-          "model_id": "159046183868",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 718,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+2.75,Hitam Silver",
-          "sold": 790,
-          "price": "928600000",
-          "stock": 494,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              8,
               1
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 25292132430,
-          "modelid": 159046183881,
+          "item_id": 21785911032,
+          "modelid": 194713820659,
           "name_tr": null,
-          "model_id": "159046183881",
+          "model_id": "194713820659",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 0,
+          "promotionid": 10000017650,
           "is_clickable": true,
-          "normal_stock": 494,
+          "normal_stock": 48,
           "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 0,
+          "promotion_id": 10000017650,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         },
         {
-          "name": "+2.5,Hitam Silver",
-          "sold": 816,
-          "price": "928600000",
-          "stock": 699,
-          "itemid": 25292132430,
+          "name": "Off-white",
+          "sold": 6584,
+          "price": "19502000000",
+          "stock": 105,
+          "itemid": 21785911032,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              7,
-              1
+              3
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 25292132430,
-          "modelid": 159046183879,
+          "item_id": 21785911032,
+          "modelid": 215141327205,
           "name_tr": null,
-          "model_id": "159046183879",
+          "model_id": "215141327205",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 0,
+          "promotionid": 10000017650,
           "is_clickable": true,
-          "normal_stock": 699,
+          "normal_stock": 105,
           "price_stocks": [
+            {
+              "promotion_type": 324,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 0,
+          "promotion_id": 10000017650,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+2.75,Hitam Emas",
-          "sold": 452,
-          "price": "928600000",
-          "stock": 1149,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              8,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183880,
-          "name_tr": null,
-          "model_id": "159046183880",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 1149,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+4.0,Hitam Silver",
-          "sold": 270,
-          "price": "904500000",
-          "stock": 978,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              11,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 139262841562,
-          "name_tr": null,
-          "model_id": "139262841562",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 978,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "904500000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.5,Hitam Silver",
-          "sold": 862,
-          "price": "928600000",
-          "stock": 863,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              3,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183871,
-          "name_tr": null,
-          "model_id": "159046183871",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 863,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+2.25,Hitam Silver",
-          "sold": 695,
-          "price": "928600000",
-          "stock": 807,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              6,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183877,
-          "name_tr": null,
-          "model_id": "159046183877",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 807,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+2.0,Hitam Emas",
-          "sold": 621,
-          "price": "928600000",
-          "stock": 430,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              5,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183874,
-          "name_tr": null,
-          "model_id": "159046183874",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 430,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+2.0,Hitam Silver",
-          "sold": 839,
-          "price": "928600000",
-          "stock": 398,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              5,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183875,
-          "name_tr": null,
-          "model_id": "159046183875",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 398,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+3.0,Hitam Silver",
-          "sold": 747,
-          "price": "928600000",
-          "stock": 710,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              9,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183883,
-          "name_tr": null,
-          "model_id": "159046183883",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 710,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.75,Hitam Silver",
-          "sold": 858,
-          "price": "928600000",
-          "stock": 348,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              4,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183873,
-          "name_tr": null,
-          "model_id": "159046183873",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 348,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.5,Hitam Emas",
-          "sold": 708,
-          "price": "928600000",
-          "stock": 792,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              3,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183870,
-          "name_tr": null,
-          "model_id": "159046183870",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 792,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.75,Hitam Emas",
-          "sold": 708,
-          "price": "928600000",
-          "stock": 401,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              4,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183872,
-          "name_tr": null,
-          "model_id": "159046183872",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 401,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.0,Hitam Emas",
-          "sold": 480,
-          "price": "928600000",
-          "stock": 734,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              1,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 139262841565,
-          "name_tr": null,
-          "model_id": "139262841565",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 734,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.25,Hitam Silver",
-          "sold": 823,
-          "price": "928600000",
-          "stock": 560,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              2,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183869,
-          "name_tr": null,
-          "model_id": "159046183869",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 560,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+4.0,Hitam Emas",
-          "sold": 177,
-          "price": "904500000",
-          "stock": 425,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              11,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 139262841561,
-          "name_tr": null,
-          "model_id": "139262841561",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 425,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "904500000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+3.5,Hitam Emas",
-          "sold": 213,
-          "price": "904500000",
-          "stock": 732,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              10,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183884,
-          "name_tr": null,
-          "model_id": "159046183884",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 732,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "904500000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+1.0,Hitam Silver",
-          "sold": 829,
-          "price": "928600000",
-          "stock": 681,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              1,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183867,
-          "name_tr": null,
-          "model_id": "159046183867",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 681,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+2.25,Hitam Emas",
-          "sold": 478,
-          "price": "928600000",
-          "stock": 785,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              6,
-              0
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183876,
-          "name_tr": null,
-          "model_id": "159046183876",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 785,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "Auto Focus,Hitam Silver",
-          "sold": 0,
-          "price": "928600000",
-          "stock": 0,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              0,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 139262841564,
-          "name_tr": null,
-          "model_id": "139262841564",
-          "has_stock": false,
-          "is_grayout": true,
-          "promotionid": 0,
-          "is_clickable": false,
-          "normal_stock": 0,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "928600000",
-          "is_lowest_price_at_shopee": false,
-          "current_promotion_reserved_stock": null,
-          "current_promotion_has_reserve_stock": false
-        },
-        {
-          "name": "+3.5,Hitam Silver",
-          "sold": 379,
-          "price": "904500000",
-          "stock": 829,
-          "itemid": 25292132430,
-          "status": 1,
-          "extinfo": {
-            "sku_image": "",
-            "tier_index": [
-              10,
-              1
-            ],
-            "is_pre_order": false,
-            "estimated_days": 2
-          },
-          "item_id": 25292132430,
-          "modelid": 159046183885,
-          "name_tr": null,
-          "model_id": "159046183885",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 0,
-          "is_clickable": true,
-          "normal_stock": 829,
-          "price_stocks": [
-            {
-              "promotion_type": 0,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            }
-          ],
-          "promotion_id": 0,
-          "has_gimmick_tag": false,
-          "key_measurement": null,
-          "price_before_discount": "904500000",
-          "is_lowest_price_at_shopee": false,
+          "price_before_discount": "23900000000",
+          "is_lowest_price_at_shopee": true,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         }
       ],
-      "shopid": 935256205,
+      "shopid": 94569940,
       "status": 1,
       "is_mart": false,
-      "item_id": 25292132430,
-      "shop_id": 935256205,
+      "item_id": 21785911032,
+      "shop_id": 94569940,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 0,
+      "brand_id": 3246395,
       "cod_flag": null,
       "currency": "IDR",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 719,
+      "cmt_count": 22894,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -1009,45 +517,62 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
+        700190019,
+        1400285055,
         844931064601283,
-        844931086908638,
-        298463379,
-        1059152,
-        1059154,
+        1015914,
+        700190087,
+        1000668,
+        1213641,
+        1000031,
+        298458395,
+        1718087960,
+        1428713,
+        1718093079,
+        1918643,
+        1049112,
         822059908662278,
         825465608499232,
         825465608497696,
-        1119699,
         2018619,
-        1428713,
-        1718087960,
-        1400285055,
-        1015914,
-        700190087,
-        2023641,
+        700700063,
         298933384,
-        700810080,
-        299138386,
-        1718093079,
-        1718413078,
-        1718413129,
+        2023641,
+        298983361,
+        2048661,
+        2048660,
+        2068629,
+        1049127,
+        2143613,
+        299103323,
+        298623321,
+        1993623,
+        844931086908638,
+        700960097,
         1718413083,
-        1400845212,
-        299138663,
+        2283908,
         2383576,
-        1718088045
+        701025014,
+        299108387,
+        298938357,
+        2103651,
+        700765096,
+        1718447999,
+        1400970037,
+        1400970038,
+        2098629
       ],
       "pack_size": "",
-      "price_max": "928600000",
-      "price_min": "904500000",
+      "price_max": "23900000000",
+      "price_min": "18900000000",
       "attributes": [
         {
-          "id": 100037,
+          "id": 100134,
           "url": null,
-          "name": "Asal Produk",
+          "name": "Bahan",
           "type": null,
-          "value": "Lainnya",
-          "val_id": 93,
+          "value": "Rajut",
+          "val_id": 1243,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -1057,12 +582,132 @@
           "item_attribute_type": null
         },
         {
-          "id": 100022,
+          "id": 100162,
           "url": null,
-          "name": "Jenis Kelamin",
+          "name": "Motif",
           "type": null,
-          "value": "Unisex",
-          "val_id": 674,
+          "value": "Polos",
+          "val_id": 1463,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100169,
+          "url": null,
+          "name": "Gaya",
+          "type": null,
+          "value": "Minimalis",
+          "val_id": 1549,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100161,
+          "url": null,
+          "name": "Kecil",
+          "type": null,
+          "value": "Tidak",
+          "val_id": 1446,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "Asal Produk",
+          "type": null,
+          "value": "Indonesia",
+          "val_id": 68,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100168,
+          "url": null,
+          "name": "Panjang Lengan",
+          "type": null,
+          "value": "Lengan Panjang",
+          "val_id": 1480,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100156,
+          "url": null,
+          "name": "Panjang Luaran",
+          "type": null,
+          "value": "Panjang",
+          "val_id": 1409,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100163,
+          "url": null,
+          "name": "Musim",
+          "type": null,
+          "value": "Musim Dingin",
+          "val_id": 1472,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101004,
+          "url": null,
+          "name": "Ukuran Jumbo",
+          "type": null,
+          "value": "Ya",
+          "val_id": 5487,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100170,
+          "url": null,
+          "name": "Panjang Atasan",
+          "type": null,
+          "value": "Panjang",
+          "val_id": 1503,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -1076,38 +721,8 @@
           "url": null,
           "name": "Produk Custom",
           "type": null,
-          "value": "Tidak",
-          "val_id": 7222,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100134,
-          "url": null,
-          "name": "Bahan",
-          "type": null,
-          "value": "-",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100204,
-          "url": null,
-          "name": "Jenis Kulit",
-          "type": null,
-          "value": "-",
-          "val_id": 0,
+          "value": "Ya",
+          "val_id": 7221,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -1119,21 +734,15 @@
       ],
       "categories": [
         {
-          "catid": 100009,
+          "catid": 100017,
           "no_sub": false,
-          "display_name": "Aksesoris Fashion",
+          "display_name": "Pakaian Wanita",
           "is_default_subcat": false
         },
         {
-          "catid": 100030,
-          "no_sub": false,
-          "display_name": "Kacamata & Aksesoris",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 100152,
+          "catid": 100108,
           "no_sub": true,
-          "display_name": "Frame & Lensa Kacamata",
+          "display_name": "Sweater & Cardigan",
           "is_default_subcat": false
         }
       ],
@@ -1142,90 +751,89 @@
       "is_preview": false,
       "size_chart": "",
       "title_type": 1,
-      "description": "Reading Glasses\nUnisex (Untuk Pria dan Wanita)\nKacamata Baca Lensa Plus ( + ) / Kacamata Rabun Dekat\nDibuat Dengan Bahan Berkualitas\nMaterial Frame PC\nMeminimalkan Radiasi Kompter / HP\nFashionable\nKacamata Baca Plus (+) Pria / Wanita Autofokus, +1.00, +1.25, +1.50, +1.75, +2.25, +2.00,+2.50, +2.75.+3.00, +4.00\nLensa Autofokus Bisa untuk Ukuran +1.0 s/d +2.0\n\nLebar Frame: 137mm\nPanjang Engsel: 141mm\nLebar Nosepad: 18mm\nLebar Lensa: 57mm\nTinggi Lensa: 40mm\nBerat:20g\n\nIsi paket: 1 x Kacamata (Free Bubble Wrap)\n\nNB: Pengukuran secara manual memungkinkan terdapat selisih beberapa mm\n\nKebijakan pengembelian barang:\nHarap rekam sebelum dan saat membuka kemasan barang\nOngkos kirim pengembalian barang ditanggung pembeli\n\nMembeli sama dengan SETUJU!!",
-      "global_sold": 13216,
+      "description": "SADIE OVERSIZED SWEATER - KASYALIA\nAvailable in 10 Colours\nAnd 2 Seasonal Colours: Midnight Blue & Burgundy\n\nMaterial: Acrylic Knit\nAll size fit to L\nLingkar Dada 120 cm\nPanjang Baju Depan 50 cm\nPanjang Baju Belakang 60 cm\n\n\n*please allow 1-2 cm difference due to mass production",
+      "global_sold": 72454,
       "item_rating": {
-        "rating_star": 4.872044506258693,
+        "rating_star": 4.940694598515232,
         "rating_count": [
-          719,
-          3,
-          2,
-          17,
-          40,
-          657
+          23438,
+          15,
+          18,
+          115,
+          1046,
+          22244
         ],
-        "total_rating_count": 719
+        "total_rating_count": 23438
       },
       "item_status": "normal",
-      "liked_count": 77,
+      "liked_count": 272761,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "15585",
+      "normal_stock": "730",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11042921,
+          "catid": 11042745,
           "no_sub": false,
-          "display_name": "Aksesoris Fashion",
+          "display_name": "Pakaian Wanita",
           "is_default_subcat": false
         },
         {
-          "catid": 11042952,
-          "no_sub": false,
-          "display_name": "Kacamata & Aksesoris",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 11042954,
+          "catid": 11042787,
           "no_sub": true,
-          "display_name": "Frame & Lensa Kacamata",
+          "display_name": "Sweater & Cardigan",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": false,
       "shop_detailed": {
-        "name": "SejahteraStore_",
-        "ctime": 1673322088,
-        "shopid": 935256205,
+        "name": "KASYALIA ",
+        "ctime": 1538746822,
+        "shopid": 94569940,
         "status": null,
-        "userid": 935350657,
+        "userid": 94571418,
         "account": {
           "fbid": "",
           "status": 1,
-          "portrait": "id-11134216-81ztm-meplgk9vdddy3b",
-          "username": "sejahterastore_",
+          "portrait": "id-11134216-7r98z-lskqim8r2uah1f",
+          "username": "kasyalia__",
           "is_seller": true,
+          "hide_likes": 1,
           "email_verified": true,
           "phone_verified": true,
-          "total_avg_star": 0,
-          "following_count": 0
+          "total_avg_star": 5,
+          "following_count": 1,
+          "feed_account_info": {
+            "is_kol": false,
+            "can_post_feed": true
+          }
         },
         "vacation": false,
-        "item_count": 127,
+        "item_count": 48,
         "rating_bad": null,
         "rating_good": null,
-        "rating_star": 4.84643,
+        "rating_star": 4.9153,
         "rating_normal": null,
-        "response_rate": 100,
-        "response_time": 290,
+        "response_rate": 67,
+        "response_time": 15628,
         "shop_location": null,
-        "follower_count": 2361,
+        "follower_count": 98789,
         "is_official_shop": false,
-        "last_active_time": 1798211219,
+        "last_active_time": 1798228500,
         "is_shopee_verified": true,
         "is_preferred_plus_seller": true,
         "show_official_shop_label": null
       },
-      "shop_location": "KOTA JAKARTA BARAT",
+      "shop_location": "KOTA BANDUNG",
       "show_discount": 0,
-      "stock_display": "15585",
+      "stock_display": "730",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -1235,99 +843,246 @@
       "item_has_video": true,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 13216,
+      "historical_sold": 72454,
       "is_fashion_item": true,
-      "size_chart_info": null,
-      "tier_variations": [
-        {
-          "name": "Ukuran",
-          "type": 0,
-          "images": [
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "sg-11134201-7rd3v-m6wdb475n1p00e"
-          ],
-          "name_tr": null,
-          "options": [
-            "Auto Focus",
-            "+1.0",
-            "+1.25",
-            "+1.5",
-            "+1.75",
-            "+2.0",
-            "+2.25",
-            "+2.5",
-            "+2.75",
-            "+3.0",
-            "+3.5",
-            "+4.0"
-          ],
-          "options_tr": null,
-          "properties": null,
-          "summed_stocks": null,
-          "selling_points": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ],
-          "selling_points_tr": null,
-          "display_indicators": [
-            2,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+      "size_chart_info": {
+        "name": "Sadie Oversized Sweater - Size Chart",
+        "table": {
+          "unit": "cm",
+          "columns": [
+            {
+              "cells": [
+                {
+                  "cell_id": 6272,
+                  "cell_value": "All Size"
+                }
+              ],
+              "header": {
+                "id": 841350766059029,
+                "name": "Size (INT)",
+                "type": 2,
+                "unit": "",
+                "display_name": "INT"
+              },
+              "cell_values": [
+                "All Size"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "cell_id": null,
+                  "cell_value": "50"
+                }
+              ],
+              "header": {
+                "id": 31,
+                "name": "Top Length",
+                "type": 1,
+                "unit": "cm",
+                "display_name": "Panjang Atasan"
+              },
+              "cell_values": [
+                "50"
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "cell_id": null,
+                  "cell_value": "120"
+                }
+              ],
+              "header": {
+                "id": 8,
+                "name": "Bust",
+                "type": 1,
+                "unit": "cm",
+                "display_name": "Lingkar Dada"
+              },
+              "cell_values": [
+                "120"
+              ]
+            }
           ]
-        },
+        }
+      },
+      "tier_variations": [
         {
           "name": "Warna",
           "type": 0,
-          "images": null,
+          "images": [
+            "sg-11134201-8259y-mvwwzhmf6jnk41",
+            "sg-11134201-825av-mvwwzht8dgch4c",
+            "sg-11134201-825ag-mvwwzhzyznk71b",
+            "sg-11134201-825af-mvwwzi6pevi876",
+            "sg-11134201-8257s-mvwwzicbbytldd",
+            "sg-11134201-825ax-mvwwzijcpurt34",
+            "sg-11134201-825b4-mvwwziwxupza57",
+            "sg-11134201-8259z-mvwwzj6fun7kbd",
+            "sg-11134201-8259r-mvwwzjekzu9t0a",
+            "sg-11134201-825a7-mvwwzjkmivwm80",
+            "sg-11134201-825al-mvwwzjqoy5fp66"
+          ],
           "name_tr": null,
           "options": [
-            "Hitam Emas",
-            "Hitam Silver"
+            "Misty",
+            "Black",
+            "Camel",
+            "Off-white",
+            "Dark Misty",
+            "Rich Brown",
+            "Midnight Blue",
+            "Burgundy",
+            "Espresso",
+            "Almond",
+            "Red"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
             "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             0,
             0
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "id-11110105-6ke1e-luvk7849q1m908",
+          "formats": [
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4",
+              "defn": "V360P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4",
+              "width": 360,
+              "format": 1600408,
+              "height": 640,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4",
+              "defn": "V540P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4",
+              "width": 540,
+              "format": 1600671,
+              "height": 960,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4",
+              "defn": "V540P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4",
+              "width": 540,
+              "format": 1600673,
+              "height": 960,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4",
+              "defn": "V540P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4",
+              "width": 540,
+              "format": 1600409,
+              "height": 960,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4",
+              "width": 720,
+              "format": 1600324,
+              "height": 1280,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4",
+              "width": 720,
+              "format": 1600325,
+              "height": 1280,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4",
+              "width": 720,
+              "format": 1600410,
+              "height": 1280,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4",
+              "width": 720,
+              "format": 1600411,
+              "height": 1280,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4",
+              "defn": "V1080P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4",
+              "width": 1080,
+              "format": 1600558,
+              "height": 1920,
+              "profile": "MP4"
+            },
+            {
+              "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4",
+              "defn": "V1080P",
+              "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4",
+              "width": 1080,
+              "format": 1600568,
+              "height": 1920,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 10,
+          "mms_data": "{\"vid\":\"id-11110105-6ke1e-luvk7849q1m908\",\"biz\":107,\"duration\":10366,\"create_time\":1714793381,\"update_time\":1730366204,\"serviceID\":2,\"cover\":\"https://down-ws-id.img.susercontent.com/id-11110105-7r990-luvk7gp37vgh51\",\"cover_list\":[],\"formats\":[{\"format\":1600408,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4\",\"width\":360,\"height\":640,\"bitrate\":206290,\"abitrate\":32720,\"size\":307663,\"fps\":25,\"duration\":10039,\"update_time\":1774303746,\"codec\":\"H264\"},{\"format\":1600671,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4\",\"width\":540,\"height\":960,\"bitrate\":321219,\"abitrate\":32720,\"size\":451899,\"fps\":25,\"duration\":10039,\"update_time\":1773703308,\"codec\":\"H264\"},{\"format\":1600673,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4\",\"width\":540,\"height\":960,\"bitrate\":570859,\"abitrate\":32720,\"size\":765198,\"fps\":25,\"duration\":10039,\"update_time\":1774183309,\"codec\":\"H264\"},{\"format\":1600409,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4\",\"width\":540,\"height\":960,\"bitrate\":347376,\"abitrate\":32720,\"size\":484726,\"fps\":25,\"duration\":10039,\"update_time\":1774303749,\"codec\":\"H264\"},{\"format\":1600324,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":767860,\"abitrate\":128461,\"size\":1166279,\"fps\":25.0969,\"duration\":10368,\"update_time\":1714820437,\"codec\":\"H264\"},{\"format\":1600325,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4\",\"width\":720,\"height\":1280,\"bitrate\":1120082,\"abitrate\":128461,\"size\":1620646,\"fps\":25.0969,\"duration\":10368,\"update_time\":1714820436,\"codec\":\"H264\"},{\"format\":1600410,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4\",\"width\":720,\"height\":1280,\"bitrate\":584450,\"abitrate\":48926,\"size\":802526,\"fps\":25,\"duration\":10039,\"update_time\":1774303750,\"codec\":\"H264\"},{\"format\":1600411,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4\",\"width\":720,\"height\":1280,\"bitrate\":845894,\"abitrate\":48926,\"size\":1133335,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H264\"},{\"format\":1600558,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":2100509,\"abitrate\":65071,\"size\":2726985,\"fps\":30.001,\"duration\":10032,\"update_time\":1773703328,\"codec\":\"H264\"},{\"format\":1600568,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":1950071,\"abitrate\":65071,\"size\":2538310,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303759,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":486560,\"abitrate\":128658,\"size\":778458,\"fps\":25.1,\"duration\":10027,\"update_time\":1714793415,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600315,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003151773703297.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003151773703297.mp4\",\"width\":360,\"height\":640,\"bitrate\":178815,\"abitrate\":32720,\"size\":275772,\"fps\":25,\"duration\":10039,\"update_time\":1773703302,\"codec\":\"H265\"},{\"format\":1600412,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004121774303738.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004121774303738.mp4\",\"width\":360,\"height\":640,\"bitrate\":138754,\"abitrate\":32720,\"size\":225496,\"fps\":25,\"duration\":10039,\"update_time\":1774303742,\"codec\":\"H265\"},{\"format\":1600316,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003161714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003161714820426.mp4\",\"width\":540,\"height\":960,\"bitrate\":369563,\"abitrate\":128745,\"size\":656120,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820438,\"codec\":\"H265\"},{\"format\":1600413,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004131774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004131774303742.mp4\",\"width\":540,\"height\":960,\"bitrate\":207320,\"abitrate\":32720,\"size\":311547,\"fps\":25,\"duration\":10039,\"update_time\":1774303750,\"codec\":\"H265\"},{\"format\":1600317,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003171714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003171714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":476313,\"abitrate\":128745,\"size\":793830,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820448,\"codec\":\"H265\"},{\"format\":1600318,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003181714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003181714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":668726,\"abitrate\":128745,\"size\":1042043,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820445,\"codec\":\"H265\"},{\"format\":1600741,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007411774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007411774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":274332,\"abitrate\":48926,\"size\":419142,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303754,\"codec\":\"H265\"},{\"format\":1600742,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007421774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007421774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":258809,\"abitrate\":48926,\"size\":399675,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H265\"},{\"format\":1600414,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004141774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004141774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":312000,\"abitrate\":48926,\"size\":466381,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H265\"},{\"format\":1600415,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004151774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004151774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":310027,\"abitrate\":48926,\"size\":463908,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303754,\"codec\":\"H265\"},{\"format\":1600743,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007431774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007431774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":278583,\"abitrate\":48926,\"size\":424473,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303752,\"codec\":\"H265\"},{\"format\":1600744,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007441774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007441774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":264341,\"abitrate\":48926,\"size\":406612,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303752,\"codec\":\"H265\"},{\"format\":1600562,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005621773703303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005621773703303.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":675230,\"abitrate\":65071,\"size\":942116,\"fps\":30.001,\"duration\":10032,\"update_time\":1773703324,\"codec\":\"H265\"},{\"format\":1600569,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005691774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005691774303744.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":654973,\"abitrate\":65071,\"size\":916712,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303762,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16000081714793383.mp4",
+          "thumb_url": "id-11110105-7r990-luvk7gp37vgh51",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 960,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -1338,7 +1093,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 2,
+      "min_purchase_limit": 0,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -1355,7 +1110,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "904500000",
+      "price_before_discount": "23900000000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -1370,8 +1125,8 @@
       "is_preferred_plus_seller": true,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "928600000",
-      "price_min_before_discount": "904500000",
+      "price_max_before_discount": "23900000000",
+      "price_min_before_discount": "23900000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -1391,13 +1146,48 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 719,
+    "cmt_count": 22894,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
       "spend_cash_unit": 100000
     },
-    "size_info": null,
+    "size_info": {
+      "size_tip": null,
+      "size_image": "",
+      "size_table": {
+        "columns": [
+          {
+            "header": {
+              "name": "INT",
+              "unit": ""
+            },
+            "cell_values": [
+              "All Size"
+            ]
+          },
+          {
+            "header": {
+              "name": "Panjang Atasan",
+              "unit": "cm"
+            },
+            "cell_values": [
+              "50"
+            ]
+          },
+          {
+            "header": {
+              "name": "Lingkar Dada",
+              "unit": "cm"
+            },
+            "cell_values": [
+              "120"
+            ]
+          }
+        ]
+      },
+      "hide_size_banner": false
+    },
     "event_type": 0,
     "flash_sale": null,
     "size_guide": null,
@@ -1426,8 +1216,8 @@
     "designer_info": null,
     "product_price": {
       "price": {
-        "range_max": "928600000",
-        "range_min": "904500000",
+        "range_max": "18600000000",
+        "range_min": "13900000000",
         "price_mask": null,
         "single_value": -1
       },
@@ -1436,8 +1226,8 @@
       "pack_size": "",
       "hide_price": false,
       "price_model": {
-        "price_max_model_id": 159046183880,
-        "price_min_model_id": 159046183884,
+        "price_max_model_id": 288112498718,
+        "price_min_model_id": 185376450273,
         "price_single_model_id": null
       },
       "discount_text": null,
@@ -1447,9 +1237,9 @@
       "has_final_price": true,
       "price_promotion": {
         "price_max_promotion_id": 0,
-        "price_min_promotion_id": 0,
+        "price_min_promotion_id": 10000017650,
         "price_max_promotion_type": 0,
-        "price_min_promotion_type": 0,
+        "price_min_promotion_type": 324,
         "price_single_promotion_id": null,
         "price_single_promotion_type": null
       },
@@ -1461,8 +1251,8 @@
       "spl_installment_info": null,
       "instalment_cta_action": null,
       "price_before_discount": {
-        "range_max": "928600000",
-        "range_min": "904500000",
+        "range_max": "23900000000",
+        "range_min": "23900000000",
         "price_mask": null,
         "single_value": -1
       },
@@ -1478,34 +1268,39 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "SejahteraStore_",
-      "ctime": 1673322088,
-      "shopid": 935256205,
+      "name": "KASYALIA ",
+      "ctime": 1538746822,
+      "shopid": 94569940,
       "status": null,
-      "userid": 935350657,
+      "userid": 94571418,
       "account": {
         "fbid": "",
         "status": 1,
-        "portrait": "id-11134216-81ztm-meplgk9vdddy3b",
-        "username": "sejahterastore_",
+        "portrait": "id-11134216-7r98z-lskqim8r2uah1f",
+        "username": "kasyalia__",
         "is_seller": true,
+        "hide_likes": 1,
         "email_verified": true,
         "phone_verified": true,
-        "total_avg_star": 0,
-        "following_count": 0
+        "total_avg_star": 5,
+        "following_count": 1,
+        "feed_account_info": {
+          "is_kol": false,
+          "can_post_feed": true
+        }
       },
       "vacation": false,
-      "item_count": 127,
+      "item_count": 48,
       "rating_bad": null,
       "rating_good": null,
-      "rating_star": 4.84643,
+      "rating_star": 4.9153,
       "rating_normal": null,
-      "response_rate": 100,
-      "response_time": 290,
+      "response_rate": 67,
+      "response_time": 15628,
       "shop_location": null,
-      "follower_count": 2361,
+      "follower_count": 98789,
       "is_official_shop": false,
-      "last_active_time": 1798211219,
+      "last_active_time": 1798228500,
       "is_shopee_verified": true,
       "is_preferred_plus_seller": true,
       "show_official_shop_label": null
@@ -1554,278 +1349,233 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "id-11110105-6ke1e-luvk7849q1m908",
+        "formats": [
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4",
+            "defn": "V360P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4",
+            "width": 360,
+            "format": 1600408,
+            "height": 640,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4",
+            "defn": "V540P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4",
+            "width": 540,
+            "format": 1600671,
+            "height": 960,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4",
+            "defn": "V540P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4",
+            "width": 540,
+            "format": 1600673,
+            "height": 960,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4",
+            "defn": "V540P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4",
+            "width": 540,
+            "format": 1600409,
+            "height": 960,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4",
+            "width": 720,
+            "format": 1600324,
+            "height": 1280,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4",
+            "width": 720,
+            "format": 1600325,
+            "height": 1280,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4",
+            "width": 720,
+            "format": 1600410,
+            "height": 1280,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4",
+            "width": 720,
+            "format": 1600411,
+            "height": 1280,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4",
+            "defn": "V1080P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4",
+            "width": 1080,
+            "format": 1600558,
+            "height": 1920,
+            "profile": "MP4"
+          },
+          {
+            "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4",
+            "defn": "V1080P",
+            "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4",
+            "width": 1080,
+            "format": 1600568,
+            "height": 1920,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 10,
+        "mms_data": "{\"vid\":\"id-11110105-6ke1e-luvk7849q1m908\",\"biz\":107,\"duration\":10366,\"create_time\":1714793381,\"update_time\":1730366204,\"serviceID\":2,\"cover\":\"https://down-ws-id.img.susercontent.com/id-11110105-7r990-luvk7gp37vgh51\",\"cover_list\":[],\"formats\":[{\"format\":1600408,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4\",\"width\":360,\"height\":640,\"bitrate\":206290,\"abitrate\":32720,\"size\":307663,\"fps\":25,\"duration\":10039,\"update_time\":1774303746,\"codec\":\"H264\"},{\"format\":1600671,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4\",\"width\":540,\"height\":960,\"bitrate\":321219,\"abitrate\":32720,\"size\":451899,\"fps\":25,\"duration\":10039,\"update_time\":1773703308,\"codec\":\"H264\"},{\"format\":1600673,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4\",\"width\":540,\"height\":960,\"bitrate\":570859,\"abitrate\":32720,\"size\":765198,\"fps\":25,\"duration\":10039,\"update_time\":1774183309,\"codec\":\"H264\"},{\"format\":1600409,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4\",\"width\":540,\"height\":960,\"bitrate\":347376,\"abitrate\":32720,\"size\":484726,\"fps\":25,\"duration\":10039,\"update_time\":1774303749,\"codec\":\"H264\"},{\"format\":1600324,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":767860,\"abitrate\":128461,\"size\":1166279,\"fps\":25.0969,\"duration\":10368,\"update_time\":1714820437,\"codec\":\"H264\"},{\"format\":1600325,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4\",\"width\":720,\"height\":1280,\"bitrate\":1120082,\"abitrate\":128461,\"size\":1620646,\"fps\":25.0969,\"duration\":10368,\"update_time\":1714820436,\"codec\":\"H264\"},{\"format\":1600410,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4\",\"width\":720,\"height\":1280,\"bitrate\":584450,\"abitrate\":48926,\"size\":802526,\"fps\":25,\"duration\":10039,\"update_time\":1774303750,\"codec\":\"H264\"},{\"format\":1600411,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4\",\"width\":720,\"height\":1280,\"bitrate\":845894,\"abitrate\":48926,\"size\":1133335,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H264\"},{\"format\":1600558,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":2100509,\"abitrate\":65071,\"size\":2726985,\"fps\":30.001,\"duration\":10032,\"update_time\":1773703328,\"codec\":\"H264\"},{\"format\":1600568,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":1950071,\"abitrate\":65071,\"size\":2538310,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303759,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":486560,\"abitrate\":128658,\"size\":778458,\"fps\":25.1,\"duration\":10027,\"update_time\":1714793415,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600315,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003151773703297.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003151773703297.mp4\",\"width\":360,\"height\":640,\"bitrate\":178815,\"abitrate\":32720,\"size\":275772,\"fps\":25,\"duration\":10039,\"update_time\":1773703302,\"codec\":\"H265\"},{\"format\":1600412,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004121774303738.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004121774303738.mp4\",\"width\":360,\"height\":640,\"bitrate\":138754,\"abitrate\":32720,\"size\":225496,\"fps\":25,\"duration\":10039,\"update_time\":1774303742,\"codec\":\"H265\"},{\"format\":1600316,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003161714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003161714820426.mp4\",\"width\":540,\"height\":960,\"bitrate\":369563,\"abitrate\":128745,\"size\":656120,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820438,\"codec\":\"H265\"},{\"format\":1600413,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004131774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004131774303742.mp4\",\"width\":540,\"height\":960,\"bitrate\":207320,\"abitrate\":32720,\"size\":311547,\"fps\":25,\"duration\":10039,\"update_time\":1774303750,\"codec\":\"H265\"},{\"format\":1600317,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003171714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003171714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":476313,\"abitrate\":128745,\"size\":793830,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820448,\"codec\":\"H265\"},{\"format\":1600318,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003181714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003181714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":668726,\"abitrate\":128745,\"size\":1042043,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820445,\"codec\":\"H265\"},{\"format\":1600741,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007411774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007411774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":274332,\"abitrate\":48926,\"size\":419142,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303754,\"codec\":\"H265\"},{\"format\":1600742,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007421774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007421774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":258809,\"abitrate\":48926,\"size\":399675,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H265\"},{\"format\":1600414,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004141774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004141774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":312000,\"abitrate\":48926,\"size\":466381,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H265\"},{\"format\":1600415,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004151774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004151774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":310027,\"abitrate\":48926,\"size\":463908,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303754,\"codec\":\"H265\"},{\"format\":1600743,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007431774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007431774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":278583,\"abitrate\":48926,\"size\":424473,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303752,\"codec\":\"H265\"},{\"format\":1600744,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007441774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007441774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":264341,\"abitrate\":48926,\"size\":406612,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303752,\"codec\":\"H265\"},{\"format\":1600562,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005621773703303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005621773703303.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":675230,\"abitrate\":65071,\"size\":942116,\"fps\":30.001,\"duration\":10032,\"update_time\":1773703324,\"codec\":\"H265\"},{\"format\":1600569,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005691774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005691774303744.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":654973,\"abitrate\":65071,\"size\":916712,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303762,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16000081714793383.mp4",
+        "thumb_url": "id-11110105-7r990-luvk7gp37vgh51",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 960,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "id-11134207-822wi-mmbdsk5k47pd5e",
-        "id-11134207-81ztj-meo77zhed79j53",
-        "sg-11134201-7rd3v-m6wdb475n1p00e",
-        "sg-11134201-7rd45-m6wdb4dtdb02f6",
-        "sg-11134201-7rd3w-m6wdb4ij6eia43",
-        "sg-11134201-7rd4f-m6wdb4o2wvle2e",
-        "sg-11134201-7rd5q-m6wdb4s8qqehd1"
+        "sg-11134201-825b3-mvwwzfbd064g4a",
+        "sg-11134201-8259w-mvwwzg91kwsp26",
+        "sg-11134201-825b3-mvwwzghb68lecb",
+        "sg-11134201-825ab-mvwwzgq49xxc64",
+        "sg-11134201-825an-mvwwzh0t2s5dea",
+        "sg-11134201-82585-mvwwzhbt42rsb5"
       ],
       "models": [
         {
           "tier_index": [
-            0,
+            8
+          ],
+          "gallery_image": "sg-11134201-8259r-mvwwzjekzu9t0a",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-8259r-mvwwzjekzu9t0a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            5
+          ],
+          "gallery_image": "sg-11134201-825ax-mvwwzijcpurt34",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-825ax-mvwwzijcpurt34",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "sg-11134201-825ag-mvwwzhzyznk71b",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-825ag-mvwwzhzyznk71b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6
+          ],
+          "gallery_image": "sg-11134201-825b4-mvwwziwxupza57",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-825b4-mvwwziwxupza57",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            9
+          ],
+          "gallery_image": "sg-11134201-825a7-mvwwzjkmivwm80",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-825a7-mvwwzjkmivwm80",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4
+          ],
+          "gallery_image": "sg-11134201-8257s-mvwwzicbbytldd",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-8257s-mvwwzicbbytldd",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            7
+          ],
+          "gallery_image": "sg-11134201-8259z-mvwwzj6fun7kbd",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-8259z-mvwwzj6fun7kbd",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            10
+          ],
+          "gallery_image": "sg-11134201-825al-mvwwzjqoy5fp66",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-825al-mvwwzjqoy5fp66",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
             0
           ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-8259y-mvwwzhmf6jnk41",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-8259y-mvwwzhmf6jnk41",
             "is_aigc_image": false
           }
         },
         {
           "tier_index": [
-            9,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            7,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            2,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            8,
             1
           ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825av-mvwwzht8dgch4c",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825av-mvwwzht8dgch4c",
             "is_aigc_image": false
           }
         },
         {
           "tier_index": [
-            7,
-            1
+            3
           ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825af-mvwwzi6pevi876",
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            8,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            11,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            3,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            6,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            5,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            5,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            9,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            4,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            3,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            4,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            1,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            2,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            11,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            10,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            1,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            6,
-            0
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            0,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "tier_index": [
-            10,
-            1
-          ],
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825af-mvwwzi6pevi876",
             "is_aigc_image": false
           }
         }
@@ -1841,8 +1591,122 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "id-11110105-6ke1e-luvk7849q1m908",
+            "formats": [
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4",
+                "defn": "V360P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4",
+                "width": 360,
+                "format": 1600408,
+                "height": 640,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4",
+                "defn": "V540P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4",
+                "width": 540,
+                "format": 1600671,
+                "height": 960,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4",
+                "defn": "V540P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4",
+                "width": 540,
+                "format": 1600673,
+                "height": 960,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4",
+                "defn": "V540P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4",
+                "width": 540,
+                "format": 1600409,
+                "height": 960,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4",
+                "width": 720,
+                "format": 1600324,
+                "height": 1280,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4",
+                "width": 720,
+                "format": 1600325,
+                "height": 1280,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4",
+                "width": 720,
+                "format": 1600410,
+                "height": 1280,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4",
+                "width": 720,
+                "format": 1600411,
+                "height": 1280,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4",
+                "defn": "V1080P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4",
+                "width": 1080,
+                "format": 1600558,
+                "height": 1920,
+                "profile": "MP4"
+              },
+              {
+                "url": "https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4",
+                "defn": "V1080P",
+                "path": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4",
+                "width": 1080,
+                "format": 1600568,
+                "height": 1920,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 10,
+            "mms_data": "{\"vid\":\"id-11110105-6ke1e-luvk7849q1m908\",\"biz\":107,\"duration\":10366,\"create_time\":1714793381,\"update_time\":1730366204,\"serviceID\":2,\"cover\":\"https://down-ws-id.img.susercontent.com/id-11110105-7r990-luvk7gp37vgh51\",\"cover_list\":[],\"formats\":[{\"format\":1600408,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004081774303744.mp4\",\"width\":360,\"height\":640,\"bitrate\":206290,\"abitrate\":32720,\"size\":307663,\"fps\":25,\"duration\":10039,\"update_time\":1774303746,\"codec\":\"H264\"},{\"format\":1600671,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006711773703303.mp4\",\"width\":540,\"height\":960,\"bitrate\":321219,\"abitrate\":32720,\"size\":451899,\"fps\":25,\"duration\":10039,\"update_time\":1773703308,\"codec\":\"H264\"},{\"format\":1600673,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16006731774183303.mp4\",\"width\":540,\"height\":960,\"bitrate\":570859,\"abitrate\":32720,\"size\":765198,\"fps\":25,\"duration\":10039,\"update_time\":1774183309,\"codec\":\"H264\"},{\"format\":1600409,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004091774303744.mp4\",\"width\":540,\"height\":960,\"bitrate\":347376,\"abitrate\":32720,\"size\":484726,\"fps\":25,\"duration\":10039,\"update_time\":1774303749,\"codec\":\"H264\"},{\"format\":1600324,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003241714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":767860,\"abitrate\":128461,\"size\":1166279,\"fps\":25.0969,\"duration\":10368,\"update_time\":1714820437,\"codec\":\"H264\"},{\"format\":1600325,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003251714820425.mp4\",\"width\":720,\"height\":1280,\"bitrate\":1120082,\"abitrate\":128461,\"size\":1620646,\"fps\":25.0969,\"duration\":10368,\"update_time\":1714820436,\"codec\":\"H264\"},{\"format\":1600410,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004101774303742.mp4\",\"width\":720,\"height\":1280,\"bitrate\":584450,\"abitrate\":48926,\"size\":802526,\"fps\":25,\"duration\":10039,\"update_time\":1774303750,\"codec\":\"H264\"},{\"format\":1600411,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004111774303742.mp4\",\"width\":720,\"height\":1280,\"bitrate\":845894,\"abitrate\":48926,\"size\":1133335,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H264\"},{\"format\":1600558,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005581773703302.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":2100509,\"abitrate\":65071,\"size\":2726985,\"fps\":30.001,\"duration\":10032,\"update_time\":1773703328,\"codec\":\"H264\"},{\"format\":1600568,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005681774303742.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":1950071,\"abitrate\":65071,\"size\":2538310,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303759,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.default.mp4\",\"width\":540,\"height\":960,\"bitrate\":486560,\"abitrate\":128658,\"size\":778458,\"fps\":25.1,\"duration\":10027,\"update_time\":1714793415,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600315,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003151773703297.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003151773703297.mp4\",\"width\":360,\"height\":640,\"bitrate\":178815,\"abitrate\":32720,\"size\":275772,\"fps\":25,\"duration\":10039,\"update_time\":1773703302,\"codec\":\"H265\"},{\"format\":1600412,\"defn\":\"V360P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004121774303738.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004121774303738.mp4\",\"width\":360,\"height\":640,\"bitrate\":138754,\"abitrate\":32720,\"size\":225496,\"fps\":25,\"duration\":10039,\"update_time\":1774303742,\"codec\":\"H265\"},{\"format\":1600316,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003161714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003161714820426.mp4\",\"width\":540,\"height\":960,\"bitrate\":369563,\"abitrate\":128745,\"size\":656120,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820438,\"codec\":\"H265\"},{\"format\":1600413,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004131774303742.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004131774303742.mp4\",\"width\":540,\"height\":960,\"bitrate\":207320,\"abitrate\":32720,\"size\":311547,\"fps\":25,\"duration\":10039,\"update_time\":1774303750,\"codec\":\"H265\"},{\"format\":1600317,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003171714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003171714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":476313,\"abitrate\":128745,\"size\":793830,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820448,\"codec\":\"H265\"},{\"format\":1600318,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003181714820426.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16003181714820426.mp4\",\"width\":720,\"height\":1280,\"bitrate\":668726,\"abitrate\":128745,\"size\":1042043,\"fps\":25.0969,\"duration\":10357,\"update_time\":1714820445,\"codec\":\"H265\"},{\"format\":1600741,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007411774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007411774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":274332,\"abitrate\":48926,\"size\":419142,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303754,\"codec\":\"H265\"},{\"format\":1600742,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007421774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007421774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":258809,\"abitrate\":48926,\"size\":399675,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H265\"},{\"format\":1600414,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004141774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004141774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":312000,\"abitrate\":48926,\"size\":466381,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303753,\"codec\":\"H265\"},{\"format\":1600415,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004151774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16004151774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":310027,\"abitrate\":48926,\"size\":463908,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303754,\"codec\":\"H265\"},{\"format\":1600743,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007431774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007431774303744.mp4\",\"width\":720,\"height\":1280,\"bitrate\":278583,\"abitrate\":48926,\"size\":424473,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303752,\"codec\":\"H265\"},{\"format\":1600744,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007441774303743.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16007441774303743.mp4\",\"width\":720,\"height\":1280,\"bitrate\":264341,\"abitrate\":48926,\"size\":406612,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303752,\"codec\":\"H265\"},{\"format\":1600562,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005621773703303.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005621773703303.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":675230,\"abitrate\":65071,\"size\":942116,\"fps\":30.001,\"duration\":10032,\"update_time\":1773703324,\"codec\":\"H265\"},{\"format\":1600569,\"defn\":\"V1080P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005691774303744.mp4\",\"url\":\"https://down-aka-id.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16005691774303744.mp4\",\"width\":1080,\"height\":1920,\"bitrate\":654973,\"abitrate\":65071,\"size\":916712,\"fps\":30.001,\"duration\":10032,\"update_time\":1774303762,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.16000081714793383.mp4",
+            "thumb_url": "id-11110105-7r990-luvk7gp37vgh51",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110105/mms/id-11110105-6ke1e-luvk7849q1m908.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 960,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "id-11134207-822wi-mmbdsk5k47pd5e",
+            "url": "sg-11134201-825b3-mvwwzfbd064g4a",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1852,7 +1716,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-81ztj-meo77zhed79j53",
+            "url": "sg-11134201-8259w-mvwwzg91kwsp26",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1862,7 +1726,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "url": "sg-11134201-825b3-mvwwzghb68lecb",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1872,7 +1736,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd45-m6wdb4dtdb02f6",
+            "url": "sg-11134201-825ab-mvwwzgq49xxc64",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1882,7 +1746,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd3w-m6wdb4ij6eia43",
+            "url": "sg-11134201-825an-mvwwzh0t2s5dea",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1892,17 +1756,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rd4f-m6wdb4o2wvle2e",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-7rd5q-m6wdb4s8qqehd1",
+            "url": "sg-11134201-82585-mvwwzhbt42rsb5",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1917,182 +1771,167 @@
       "shopee_video_req_id": null,
       "first_tier_variations": [
         {
-          "name": "Auto Focus",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Misty",
+          "image": "sg-11134201-8259y-mvwwzhmf6jnk41",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-8259y-mvwwzhmf6jnk41",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-8259y-mvwwzhmf6jnk41",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+1.0",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Black",
+          "image": "sg-11134201-825av-mvwwzht8dgch4c",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825av-mvwwzht8dgch4c",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825av-mvwwzht8dgch4c",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+1.25",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Camel",
+          "image": "sg-11134201-825ag-mvwwzhzyznk71b",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825ag-mvwwzhzyznk71b",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825ag-mvwwzhzyznk71b",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+1.5",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Off-white",
+          "image": "sg-11134201-825af-mvwwzi6pevi876",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825af-mvwwzi6pevi876",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825af-mvwwzi6pevi876",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+1.75",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Dark Misty",
+          "image": "sg-11134201-8257s-mvwwzicbbytldd",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-8257s-mvwwzicbbytldd",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-8257s-mvwwzicbbytldd",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+2.0",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Rich Brown",
+          "image": "sg-11134201-825ax-mvwwzijcpurt34",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825ax-mvwwzijcpurt34",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825ax-mvwwzijcpurt34",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+2.25",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Midnight Blue",
+          "image": "sg-11134201-825b4-mvwwziwxupza57",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825b4-mvwwziwxupza57",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825b4-mvwwziwxupza57",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+2.5",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Burgundy",
+          "image": "sg-11134201-8259z-mvwwzj6fun7kbd",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-8259z-mvwwzj6fun7kbd",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-8259z-mvwwzj6fun7kbd",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+2.75",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Espresso",
+          "image": "sg-11134201-8259r-mvwwzjekzu9t0a",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-8259r-mvwwzjekzu9t0a",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-8259r-mvwwzjekzu9t0a",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+3.0",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Almond",
+          "image": "sg-11134201-825a7-mvwwzjkmivwm80",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825a7-mvwwzjkmivwm80",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825a7-mvwwzjkmivwm80",
             "is_aigc_image": false
           }
         },
         {
-          "name": "+3.5",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "name": "Red",
+          "image": "sg-11134201-825al-mvwwzjqoy5fp66",
           "name_tr": null,
           "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
+          "gallery_image": "sg-11134201-825al-mvwwzjqoy5fp66",
           "selling_point": "",
           "selling_point_tr": null,
           "display_indicator": 0,
           "show_find_similar": null,
           "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
-            "is_aigc_image": false
-          }
-        },
-        {
-          "name": "+4.0",
-          "image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "name_tr": null,
-          "summed_stock": null,
-          "gallery_image": "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "selling_point": "",
-          "selling_point_tr": null,
-          "display_indicator": 0,
-          "show_find_similar": null,
-          "gallery_image_info": {
-            "image_hash": "sg-11134201-7rd3v-m6wdb475n1p00e",
+            "image_hash": "sg-11134201-825al-mvwwzjqoy5fp66",
             "is_aigc_image": false
           }
         }
@@ -2102,6 +1941,7 @@
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
       "sorted_variation_image_index_list": [
+        0,
         1,
         2,
         3,
@@ -2111,37 +1951,33 @@
         7,
         8,
         9,
-        10,
-        11,
-        0
+        10
       ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 719,
-      "global_sold": 13216,
+      "cmt_count": 22894,
+      "global_sold": 72454,
       "hide_rating": false,
-      "liked_count": 77,
-      "rating_star": 4.872044506258693,
+      "liked_count": 272761,
+      "rating_star": 4.940694598515232,
       "hide_reviews": false,
       "rating_count": [
-        719,
-        3,
-        2,
-        17,
-        40,
-        657
+        23438,
+        15,
+        18,
+        115,
+        1046,
+        22244
       ],
-      "historical_sold": 13216,
+      "historical_sold": 72454,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": 719,
+      "total_rating_count": 23438,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
-      "sold_count_disclosure": {
-        "type": 1
-      },
+      "sold_count_disclosure": null,
       "historical_sold_display": null,
       "should_move_ratings_above": null,
       "hide_other_product_reviews_in_shop": false
@@ -2159,23 +1995,14 @@
       }
     },
     "removed_fields": [
-      "product_price.price"
+      "product_price.price",
+      "product_price.price_before_discount",
+      "product_price.discount",
+      "product_price.discount_text"
     ],
     "return_on_spot": null,
     "service_drawer": {
       "services": [
-        {
-          "id": 17,
-          "icon": "id-11134258-7rash-m16tjwf7wn427e",
-          "type": null,
-          "title": "Bebas Pengembalian",
-          "insurance": null,
-          "description": "Kamu dapat mengajukan Pengembalian Dana jika berubah pikiran setelah membeli produk ini.",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://shopee.co.id/m/bebas-pengembalian",
-          "insurance_drawer": null
-        },
         {
           "id": 19,
           "icon": "id-11134258-7rase-m16tlztnkelmf6",
@@ -2210,61 +2037,51 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "928600000"
+        "single_value": "13900000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "928600000"
+        "single_value": "23900000000"
       }
     },
     "tier_variations": [
       {
-        "name": "Ukuran",
-        "type": 0,
-        "images": [
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e",
-          "sg-11134201-7rd3v-m6wdb475n1p00e"
-        ],
-        "options": [
-          "Auto Focus",
-          "+1.0",
-          "+1.25",
-          "+1.5",
-          "+1.75",
-          "+2.0",
-          "+2.25",
-          "+2.5",
-          "+2.75",
-          "+3.0",
-          "+3.5",
-          "+4.0"
-        ]
-      },
-      {
         "name": "Warna",
         "type": 0,
+        "images": [
+          "sg-11134201-8259y-mvwwzhmf6jnk41",
+          "sg-11134201-825av-mvwwzht8dgch4c",
+          "sg-11134201-825ag-mvwwzhzyznk71b",
+          "sg-11134201-825af-mvwwzi6pevi876",
+          "sg-11134201-8257s-mvwwzicbbytldd",
+          "sg-11134201-825ax-mvwwzijcpurt34",
+          "sg-11134201-825b4-mvwwziwxupza57",
+          "sg-11134201-8259z-mvwwzj6fun7kbd",
+          "sg-11134201-8259r-mvwwzjekzu9t0a",
+          "sg-11134201-825a7-mvwwzjkmivwm80",
+          "sg-11134201-825al-mvwwzjqoy5fp66"
+        ],
         "options": [
-          "Hitam Emas",
-          "Hitam Silver"
+          "Misty",
+          "Black",
+          "Camel",
+          "Off-white",
+          "Dark Misty",
+          "Rich Brown",
+          "Midnight Blue",
+          "Burgundy",
+          "Espresso",
+          "Almond",
+          "Red"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": {
-      "model_id": 139262841561,
+      "model_id": 119531191153,
       "free_return": null,
       "free_shipping": {
         "has_fss": true,
@@ -2293,7 +2110,7 @@
           "single_value": 0
         },
         "warning": null,
-        "ship_from_location": "KOTA JAKARTA BARAT",
+        "ship_from_location": "KOTA BANDUNG",
         "shipping_icon_type": 0
       },
       "shipping_info_text": {
@@ -2304,15 +2121,15 @@
         "formatted_text": {
           "edt": {
             "format": null,
-            "template": "{label_get_by++label_date_placeholder_underscore}",
+            "template": "{label_get_by++label_date_range_placeholder_underscore}",
             "attributes": [
               {
-                "key": "label_get_by++label_date_placeholder_underscore",
+                "key": "label_get_by++label_date_range_placeholder_underscore",
                 "url": null,
                 "type": 1,
                 "value": {
                   "value_int": null,
-                  "value_str": "29 Des"
+                  "value_str": "28 - 31 Des"
                 },
                 "format": [
                   1,
@@ -2379,14 +2196,14 @@
           "sdv_available": false,
           "is_xdd_channel": false,
           "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":4,\"edt_max\":4,\"edt_min_hours\":96,\"edt_max_hours\":96,\"edt_min_minutes\":5760,\"edt_max_minutes\":5760,\"edt_display_identifier\":32905,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
+          "edt_tracking_info": "{\"edt_min\":2,\"edt_max\":5,\"edt_min_hours\":48,\"edt_max_hours\":120,\"edt_min_minutes\":2880,\"edt_max_minutes\":7200,\"edt_display_identifier\":65673,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
           "hide_shipping_fee": null,
           "service_type_info": "regular",
           "subscription_icon": 0,
           "shipping_icon_type": null,
           "channel_delivery_info": {
             "has_edt": true,
-            "edt_text": "Garansi tiba 29 Desember",
+            "edt_text": "Garansi tiba 28 - 31 Desember",
             "show_edt": true,
             "sla_message": "",
             "display_mode": "edt_by_date",
@@ -2394,15 +2211,15 @@
             "formatted_edt_text": [
               {
                 "format": null,
-                "template": "{label_get_by++label_date_placeholder_underscore}",
+                "template": "{label_get_by++label_date_range_placeholder_underscore}",
                 "attributes": [
                   {
-                    "key": "label_get_by++label_date_placeholder_underscore",
+                    "key": "label_get_by++label_date_range_placeholder_underscore",
                     "url": null,
                     "type": 1,
                     "value": {
                       "value_int": null,
-                      "value_str": "29 Des"
+                      "value_str": "28 - 31 Des"
                     },
                     "format": [
                       1,
@@ -2419,10 +2236,10 @@
             "show_edt_as_header": true,
             "is_fastest_edt_channel": true,
             "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1798557800,
-            "estimated_delivery_time_max": 4,
-            "estimated_delivery_time_min": 4,
-            "estimated_delivery_date_from": 1798557800,
+            "estimated_delivery_date_to": 1798662190,
+            "estimated_delivery_time_max": 5,
+            "estimated_delivery_time_min": 2,
+            "estimated_delivery_date_from": 1798402990,
             "formatted_fbs_description_text": null
           },
           "is_integrated_channel": true,
@@ -2466,7 +2283,7 @@
           "sdv_available": false,
           "is_xdd_channel": false,
           "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":3,\"edt_max\":6,\"edt_min_hours\":72,\"edt_max_hours\":144,\"edt_min_minutes\":4320,\"edt_max_minutes\":8640,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
+          "edt_tracking_info": "{\"edt_min\":2,\"edt_max\":5,\"edt_min_hours\":48,\"edt_max_hours\":120,\"edt_min_minutes\":2880,\"edt_max_minutes\":7200,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
           "hide_shipping_fee": null,
           "service_type_info": "regular",
           "subscription_icon": 0,
@@ -2505,10 +2322,10 @@
             "show_edt_as_header": true,
             "is_fastest_edt_channel": false,
             "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1798730600,
-            "estimated_delivery_time_max": 6,
-            "estimated_delivery_time_min": 3,
-            "estimated_delivery_date_from": 1798471400,
+            "estimated_delivery_date_to": 1798662190,
+            "estimated_delivery_time_max": 5,
+            "estimated_delivery_time_min": 2,
+            "estimated_delivery_date_from": 1798402990,
             "formatted_fbs_description_text": null
           },
           "is_integrated_channel": true,
@@ -2570,14 +2387,14 @@
         "sdv_available": false,
         "is_xdd_channel": false,
         "is_sst_included": false,
-        "edt_tracking_info": "{\"edt_min\":4,\"edt_max\":4,\"edt_min_hours\":96,\"edt_max_hours\":96,\"edt_min_minutes\":5760,\"edt_max_minutes\":5760,\"edt_display_identifier\":32901,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
+        "edt_tracking_info": "{\"edt_min\":2,\"edt_max\":5,\"edt_min_hours\":48,\"edt_max_hours\":120,\"edt_min_minutes\":2880,\"edt_max_minutes\":7200,\"edt_display_identifier\":65669,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
         "hide_shipping_fee": null,
         "service_type_info": "regular",
         "subscription_icon": 0,
         "shipping_icon_type": null,
         "channel_delivery_info": {
           "has_edt": true,
-          "edt_text": "Garansi tiba 29 Desember",
+          "edt_text": "Garansi tiba 28 - 31 Desember",
           "show_edt": true,
           "sla_message": "",
           "display_mode": "edt_by_date",
@@ -2585,15 +2402,15 @@
           "formatted_edt_text": [
             {
               "format": [],
-              "template": "{label_get_by++label_date_placeholder_underscore}",
+              "template": "{label_get_by++label_date_range_placeholder_underscore}",
               "attributes": [
                 {
-                  "key": "label_get_by++label_date_placeholder_underscore",
+                  "key": "label_get_by++label_date_range_placeholder_underscore",
                   "url": null,
                   "type": 1,
                   "value": {
                     "value_int": null,
-                    "value_str": "29 Des"
+                    "value_str": "28 - 31 Des"
                   },
                   "format": [
                     1,
@@ -2610,10 +2427,10 @@
           "show_edt_as_header": true,
           "is_fastest_edt_channel": true,
           "formatted_pre_order_text": null,
-          "estimated_delivery_date_to": 1798557800,
-          "estimated_delivery_time_max": 4,
-          "estimated_delivery_time_min": 4,
-          "estimated_delivery_date_from": 1798557800,
+          "estimated_delivery_date_to": 1798662190,
+          "estimated_delivery_time_max": 5,
+          "estimated_delivery_time_min": 2,
+          "estimated_delivery_date_from": 1798402990,
           "formatted_fbs_description_text": null
         },
         "is_integrated_channel": true,
@@ -2652,14 +2469,350 @@
         }
       }
     },
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": [
+        {
+          "title": null,
+          "action": null,
+          "shop_id": 94569940,
+          "coin_cap": null,
+          "disabled": null,
+          "end_time": 1798477140,
+          "icon_url": null,
+          "use_link": null,
+          "use_type": 0,
+          "icon_hash": "id-11134216-7r98z-lskqim8r2uah1f",
+          "icon_text": "KASYALIA ",
+          "min_spend": 19900000000,
+          "shop_logo": "id-11134216-7r98z-lskqim8r2uah1f",
+          "shop_name": "KASYALIA ",
+          "signature": "f615ef8beac5db8c497bd6dc6fee2b2e4a18433be93ae8b4fb743256c6c6621d",
+          "coin_value": null,
+          "created_by": null,
+          "error_code": 9,
+          "fixed_flag": null,
+          "fully_used": false,
+          "left_count": null,
+          "quota_type": 1,
+          "reward_cap": 0,
+          "shop_count": null,
+          "start_time": 1798125240,
+          "used_count": null,
+          "used_price": 300000000,
+          "valid_days": 0,
+          "coin_earned": null,
+          "description": "Versi aplikasimu tidak mendukung untuk mengakses halaman ini. Mohon update ke versi terbaru untuk mengakses halaman ini.",
+          "has_expired": null,
+          "promotionid": 1582642345295872,
+          "reason_code": null,
+          "reward_type": 0,
+          "spm_channel": [],
+          "usage_limit": null,
+          "collect_time": 0,
+          "discount_cap": 0,
+          "reward_value": 300000000,
+          "voucher_code": "KASYMAKS",
+          "current_spend": null,
+          "fully_claimed": false,
+          "is_applicable": null,
+          "new_user_only": null,
+          "platform_type": null,
+          "product_limit": false,
+          "sub_icon_text": null,
+          "branding_color": null,
+          "claim_end_time": 1798477140,
+          "discount_value": 300000000,
+          "display_labels": null,
+          "fully_redeemed": null,
+          "opv_extra_info": null,
+          "valid_duration": {
+            "type": 0,
+            "value_in_secs": 0
+          },
+          "coin_percentage": null,
+          "customised_flag": null,
+          "invalid_message": null,
+          "percentage_used": 19,
+          "small_icon_list": null,
+          "ui_display_type": null,
+          "activation_popup": null,
+          "claim_start_time": 0,
+          "display_template": null,
+          "dp_category_name": null,
+          "is_shop_official": false,
+          "shop_order_count": 0,
+          "customised_labels": [],
+          "distribution_time": 0,
+          "fsv_error_message": null,
+          "is_claimed_before": false,
+          "is_shop_preferred": true,
+          "min_item_quantity": null,
+          "reward_percentage": 0,
+          "voucher_wallet_id": null,
+          "wallet_redeemable": false,
+          "distributed_labels": [],
+          "external_error_msg": null,
+          "is_customised_icon": null,
+          "partner_extra_info": null,
+          "percentage_claimed": 0,
+          "shopee_wallet_only": false,
+          "sku_opv_extra_info": null,
+          "discount_percentage": 0,
+          "external_error_code": null,
+          "now_food_extra_info": null,
+          "reminder_pn_setting": 10,
+          "voucher_market_type": 1,
+          "customised_mall_name": null,
+          "invalid_message_code": null,
+          "usage_limit_per_user": 1,
+          "voucher_landing_page": null,
+          "activation_popup_info": null,
+          "airpay_opv_extra_info": null,
+          "customer_reference_id": "SHOP-CC0CD8F09A20A2280000001141551415",
+          "remaining_usage_limit": 1,
+          "exclusive_channel_type": null,
+          "detail_multi_reward_info": null,
+          "fsv_voucher_card_ui_info": null,
+          "has_pre_excluded_products": null,
+          "is_activation_popup_voucher": null,
+          "voucher_external_market_type": null,
+          "customised_product_scope_tags": null,
+          "reward_percentage_with_decimal": 0,
+          "customised_product_scope_tag_image_hash": null,
+          "customised_product_scope_tag_image_description": null
+        },
+        {
+          "title": null,
+          "action": null,
+          "shop_id": 94569940,
+          "coin_cap": null,
+          "disabled": null,
+          "end_time": 1798477140,
+          "icon_url": null,
+          "use_link": null,
+          "use_type": 0,
+          "icon_hash": "id-11134216-7r98z-lskqim8r2uah1f",
+          "icon_text": "KASYALIA ",
+          "min_spend": 19900000000,
+          "shop_logo": "id-11134216-7r98z-lskqim8r2uah1f",
+          "shop_name": "KASYALIA ",
+          "signature": "0318d4645dcac00aeca281dd88783b5380d078edb52c7958fd80711194368132",
+          "coin_value": null,
+          "created_by": null,
+          "error_code": 9,
+          "fixed_flag": null,
+          "fully_used": false,
+          "left_count": null,
+          "quota_type": 1,
+          "reward_cap": 0,
+          "shop_count": null,
+          "start_time": 1798125900,
+          "used_count": null,
+          "used_price": 300000000,
+          "valid_days": 0,
+          "coin_earned": null,
+          "description": "Versi aplikasimu tidak mendukung untuk mengakses halaman ini. Mohon update ke versi terbaru untuk mengakses halaman ini.",
+          "has_expired": null,
+          "promotionid": 1582646850371584,
+          "reason_code": null,
+          "reward_type": 0,
+          "spm_channel": [],
+          "usage_limit": null,
+          "collect_time": 0,
+          "discount_cap": 0,
+          "reward_value": 300000000,
+          "voucher_code": "KASYKMASO",
+          "current_spend": null,
+          "fully_claimed": false,
+          "is_applicable": null,
+          "new_user_only": null,
+          "platform_type": null,
+          "product_limit": false,
+          "sub_icon_text": null,
+          "branding_color": null,
+          "claim_end_time": 1798477140,
+          "discount_value": 300000000,
+          "display_labels": null,
+          "fully_redeemed": null,
+          "opv_extra_info": null,
+          "valid_duration": {
+            "type": 0,
+            "value_in_secs": 0
+          },
+          "coin_percentage": null,
+          "customised_flag": null,
+          "invalid_message": null,
+          "percentage_used": 10,
+          "small_icon_list": null,
+          "ui_display_type": null,
+          "activation_popup": null,
+          "claim_start_time": 0,
+          "display_template": null,
+          "dp_category_name": null,
+          "is_shop_official": false,
+          "shop_order_count": 0,
+          "customised_labels": [],
+          "distribution_time": 0,
+          "fsv_error_message": null,
+          "is_claimed_before": false,
+          "is_shop_preferred": true,
+          "min_item_quantity": null,
+          "reward_percentage": 0,
+          "voucher_wallet_id": null,
+          "wallet_redeemable": false,
+          "distributed_labels": [],
+          "external_error_msg": null,
+          "is_customised_icon": null,
+          "partner_extra_info": null,
+          "percentage_claimed": 0,
+          "shopee_wallet_only": false,
+          "sku_opv_extra_info": null,
+          "discount_percentage": 0,
+          "external_error_code": null,
+          "now_food_extra_info": null,
+          "reminder_pn_setting": 10,
+          "voucher_market_type": 1,
+          "customised_mall_name": null,
+          "invalid_message_code": null,
+          "usage_limit_per_user": 1,
+          "voucher_landing_page": null,
+          "activation_popup_info": null,
+          "airpay_opv_extra_info": null,
+          "customer_reference_id": "SHOP-6EDDB9A49A20A2280000001141551440",
+          "remaining_usage_limit": 1,
+          "exclusive_channel_type": null,
+          "detail_multi_reward_info": null,
+          "fsv_voucher_card_ui_info": null,
+          "has_pre_excluded_products": null,
+          "is_activation_popup_voucher": null,
+          "voucher_external_market_type": null,
+          "customised_product_scope_tags": null,
+          "reward_percentage_with_decimal": 0,
+          "customised_product_scope_tag_image_hash": null,
+          "customised_product_scope_tag_image_description": null
+        },
+        {
+          "title": null,
+          "action": null,
+          "shop_id": 94569940,
+          "coin_cap": null,
+          "disabled": null,
+          "end_time": 1798477140,
+          "icon_url": null,
+          "use_link": null,
+          "use_type": 0,
+          "icon_hash": "id-11134216-7r98z-lskqim8r2uah1f",
+          "icon_text": "KASYALIA ",
+          "min_spend": 30000000000,
+          "shop_logo": "id-11134216-7r98z-lskqim8r2uah1f",
+          "shop_name": "KASYALIA ",
+          "signature": "9e5f2196a47eabe66223cd9e3c08a30e35765052ec603de4a9df932d37f1b822",
+          "coin_value": null,
+          "created_by": null,
+          "error_code": 9,
+          "fixed_flag": null,
+          "fully_used": false,
+          "left_count": null,
+          "quota_type": 1,
+          "reward_cap": 0,
+          "shop_count": null,
+          "start_time": 1798125180,
+          "used_count": null,
+          "used_price": 600000000,
+          "valid_days": 0,
+          "coin_earned": null,
+          "description": "Versi aplikasimu tidak mendukung untuk mengakses halaman ini. Mohon update ke versi terbaru untuk mengakses halaman ini.",
+          "has_expired": null,
+          "promotionid": 1582640516579328,
+          "reason_code": null,
+          "reward_type": 0,
+          "spm_channel": [],
+          "usage_limit": null,
+          "collect_time": 0,
+          "discount_cap": 0,
+          "reward_value": 600000000,
+          "voucher_code": "KASYDEC",
+          "current_spend": null,
+          "fully_claimed": false,
+          "is_applicable": null,
+          "new_user_only": null,
+          "platform_type": null,
+          "product_limit": false,
+          "sub_icon_text": null,
+          "branding_color": null,
+          "claim_end_time": 1798477140,
+          "discount_value": 600000000,
+          "display_labels": null,
+          "fully_redeemed": null,
+          "opv_extra_info": null,
+          "valid_duration": {
+            "type": 0,
+            "value_in_secs": 0
+          },
+          "coin_percentage": null,
+          "customised_flag": null,
+          "invalid_message": null,
+          "percentage_used": 19,
+          "small_icon_list": null,
+          "ui_display_type": null,
+          "activation_popup": null,
+          "claim_start_time": 0,
+          "display_template": null,
+          "dp_category_name": null,
+          "is_shop_official": false,
+          "shop_order_count": 0,
+          "customised_labels": [],
+          "distribution_time": 0,
+          "fsv_error_message": null,
+          "is_claimed_before": false,
+          "is_shop_preferred": true,
+          "min_item_quantity": null,
+          "reward_percentage": 0,
+          "voucher_wallet_id": null,
+          "wallet_redeemable": false,
+          "distributed_labels": [],
+          "external_error_msg": null,
+          "is_customised_icon": null,
+          "partner_extra_info": null,
+          "percentage_claimed": 0,
+          "shopee_wallet_only": false,
+          "sku_opv_extra_info": null,
+          "discount_percentage": 0,
+          "external_error_code": null,
+          "now_food_extra_info": null,
+          "reminder_pn_setting": 10,
+          "voucher_market_type": 1,
+          "customised_mall_name": null,
+          "invalid_message_code": null,
+          "usage_limit_per_user": 1,
+          "voucher_landing_page": null,
+          "activation_popup_info": null,
+          "airpay_opv_extra_info": null,
+          "customer_reference_id": "SHOP-A73958F09A20A2280000001141551415",
+          "remaining_usage_limit": 1,
+          "exclusive_channel_type": null,
+          "detail_multi_reward_info": null,
+          "fsv_voucher_card_ui_info": null,
+          "has_pre_excluded_products": null,
+          "is_activation_popup_voucher": null,
+          "voucher_external_market_type": null,
+          "customised_product_scope_tags": null,
+          "reward_percentage_with_decimal": 0,
+          "customised_product_scope_tag_image_hash": null,
+          "customised_product_scope_tag_image_description": null
+        }
+      ],
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": [
-        {
-          "id": 17,
-          "text": "Bebas Pengembalian",
-          "type": null
-        },
         {
           "id": 19,
           "text": "COD-Cek Dulu",
@@ -2690,10 +2843,25 @@
       "attrs": [
         {
           "id": null,
+          "url": "/search?brands=3246395",
+          "name": "Merek",
+          "type": 1,
+          "value": "KASYALIA",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": 3246395,
+          "full_url": "https://shopee.co.id/search?brands=3246395",
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100134,
           "url": null,
-          "name": "Minimum Jumlah Pembelian",
-          "type": 4,
-          "value": "2",
+          "name": "Bahan",
+          "type": 5,
+          "value": "Rajut",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2704,11 +2872,41 @@
           "item_attribute_type": null
         },
         {
-          "id": null,
+          "id": 100162,
           "url": null,
-          "name": "Merek",
-          "type": 1,
-          "value": "-",
+          "name": "Motif",
+          "type": 5,
+          "value": "Polos",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100169,
+          "url": null,
+          "name": "Gaya",
+          "type": 5,
+          "value": "Minimalis",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100161,
+          "url": null,
+          "name": "Kecil",
+          "type": 5,
+          "value": "Tidak",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2723,7 +2921,7 @@
           "url": null,
           "name": "Asal Produk",
           "type": 5,
-          "value": "Lainnya",
+          "value": "Indonesia",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2734,11 +2932,71 @@
           "item_attribute_type": null
         },
         {
-          "id": 100022,
+          "id": 100168,
           "url": null,
-          "name": "Jenis Kelamin",
+          "name": "Panjang Lengan",
           "type": 5,
-          "value": "Unisex",
+          "value": "Lengan Panjang",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100156,
+          "url": null,
+          "name": "Panjang Luaran",
+          "type": 5,
+          "value": "Panjang",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100163,
+          "url": null,
+          "name": "Musim",
+          "type": 5,
+          "value": "Musim Dingin",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 101004,
+          "url": null,
+          "name": "Ukuran Jumbo",
+          "type": 5,
+          "value": "Ya",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100170,
+          "url": null,
+          "name": "Panjang Atasan",
+          "type": 5,
+          "value": "Panjang",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2753,37 +3011,7 @@
           "url": null,
           "name": "Produk Custom",
           "type": 5,
-          "value": "Tidak",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100134,
-          "url": null,
-          "name": "Bahan",
-          "type": 5,
-          "value": "-",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100204,
-          "url": null,
-          "name": "Jenis Kulit",
-          "type": 5,
-          "value": "-",
+          "value": "Ya",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2798,7 +3026,7 @@
           "url": null,
           "name": "Dikirim Dari",
           "type": 6,
-          "value": "KOTA JAKARTA BARAT",
+          "value": "KOTA BANDUNG",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -2811,21 +3039,15 @@
       ],
       "categories": [
         {
-          "catid": 11042921,
+          "catid": 11042745,
           "no_sub": false,
-          "display_name": "Aksesoris Fashion",
+          "display_name": "Pakaian Wanita",
           "is_default_subcat": false
         },
         {
-          "catid": 11042952,
-          "no_sub": false,
-          "display_name": "Kacamata & Aksesoris",
-          "is_default_subcat": false
-        },
-        {
-          "catid": 11042954,
+          "catid": 11042787,
           "no_sub": true,
-          "display_name": "Frame & Lensa Kacamata",
+          "display_name": "Sweater & Cardigan",
           "is_default_subcat": false
         }
       ],
@@ -2840,7 +3062,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Reading Glasses",
+          "text": "SADIE OVERSIZED SWEATER - KASYALIA",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2848,7 +3070,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Unisex (Untuk Pria dan Wanita)",
+          "text": "Available in 10 Colours",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2856,55 +3078,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Kacamata Baca Lensa Plus ( + ) / Kacamata Rabun Dekat",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Dibuat Dengan Bahan Berkualitas",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Material Frame PC",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Meminimalkan Radiasi Kompter / HP",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Fashionable",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Kacamata Baca Plus (+) Pria / Wanita Autofokus, +1.00, +1.25, +1.50, +1.75, +2.25, +2.00,+2.50, +2.75.+3.00, +4.00",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Lensa Autofokus Bisa untuk Ukuran +1.0 s/d +2.0",
+          "text": "And 2 Seasonal Colours: Midnight Blue & Burgundy",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2920,7 +3094,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Lebar Frame: 137mm",
+          "text": "Material: Acrylic Knit",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2928,7 +3102,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Panjang Engsel: 141mm",
+          "text": "All size fit to L",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2936,7 +3110,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Lebar Nosepad: 18mm",
+          "text": "Lingkar Dada 120 cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2944,7 +3118,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Lebar Lensa: 57mm",
+          "text": "Panjang Baju Depan 50 cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2952,15 +3126,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "Tinggi Lensa: 40mm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Berat:20g",
+          "text": "Panjang Baju Belakang 60 cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -2973,74 +3139,10 @@
           "ratio": null,
           "img_id": null,
           "description_type": 1,
-          "empty_paragraph_count": 1
+          "empty_paragraph_count": 2
         },
         {
-          "text": "Isi paket: 1 x Kacamata (Free Bubble Wrap)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "NB: Pengukuran secara manual memungkinkan terdapat selisih beberapa mm",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Kebijakan pengembelian barang:",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Harap rekam sebelum dan saat membuka kemasan barang",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Ongkos kirim pengembalian barang ditanggung pembeli",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Membeli sama dengan SETUJU!!",
+          "text": "*please allow 1-2 cm difference due to mass production",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -3063,16 +3165,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-25T15:23:31.274995+00:00",
-  "created_at": "2026-12-25T15:23:15",
-  "request_id": "fd8142e3-ed62-430f-95b2-592be1de2573",
-  "updated_at": "2026-12-25T15:23:22",
+  "timestamp": "2026-12-25T20:23:21.639764+00:00",
+  "created_at": "2026-12-25T20:23:05",
+  "request_id": "f7d4f2fd-3205-4730-a928-1fe9357ec2a9",
+  "updated_at": "2026-12-25T20:23:12",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.co.id/product/935256205/25292132430",
+    "url": "https://shopee.co.id/product/94569940/21785911032",
     "is_batch_scraping_shopee": true
   }
 }
