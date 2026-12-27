@@ -2,51 +2,52 @@
   "result": {
     "item": {
       "flag": 655360,
-      "name": "Aconatic ทีวี 32 นิ้ว LED HD Google TV รุ่น 32HS1000AN Netflix,Youtube,Frameless Design, Dolby Audio",
-      "brand": "ACONATIC(อะโคเนติค)",
-      "ctime": 1752655370,
-      "image": "th-11134207-81ztd-mtotr9plyd4ze9",
+      "name": "CARRIER แอร์ติดผนังรุ่น TECH-S R32 NEW2026 ขนาด 9000-24500 BTU",
+      "brand": "Carrier(แคเรียร์)",
+      "ctime": 1537255698,
+      "image": "th-11134207-81ztm-mj5t472lwetcd4",
       "liked": false,
-      "price": "649000000",
-      "stock": "8",
-      "title": "Aconatic ทีวี 32 นิ้ว LED HD Google TV รุ่น 32HS1000AN Netflix,Youtube,Frameless Design, Dolby Audio",
+      "price": "1399900000",
+      "stock": "1357999",
+      "title": "CARRIER แอร์ติดผนังรุ่น TECH-S R32 NEW2026 ขนาด 9000-24500 BTU",
       "cat_id": 100010,
       "images": [
-        "th-11134207-81ztd-mtotr9plyd4ze9",
-        "sg-11134201-825ad-mqhjjdokwzk2dc",
-        "sg-11134201-7rdvj-mc90twa3u5ipa0",
-        "sg-11134201-7rdy2-mc90tvuugiwxd6",
-        "sg-11134201-7rdvx-mc90twnpd3qv47",
-        "sg-11134201-7rdyx-mc90twz2v04b45",
-        "sg-11134201-7rdxj-mc90txcy9cfr5e",
-        "sg-11134201-824j3-melnr6bpa0w507"
+        "th-11134207-81ztm-mj5t472lwetcd4",
+        "th-11134207-81ztg-mrtxmxas4t1j4d",
+        "th-11134207-81ztd-mrtxib8t21ac84",
+        "th-11134207-81ztf-mrtxib8y61on6a",
+        "th-11134207-81zte-mj5t79mx5e6dcb",
+        "th-11134207-7rash-m5zjkqpzodfbae",
+        "th-11134207-81ztn-mj5t472ercw10d",
+        "th-11134207-81zte-mrtxk8be6j2g6e"
       ],
-      "itemid": 40508705250,
+      "itemid": 1504579691,
       "models": [
         {
-          "name": "",
-          "sold": 7,
-          "price": "649000000",
-          "stock": 8,
-          "itemid": 40508705250,
+          "name": "12000 BTU,รวมติดตั้งโอน",
+          "sold": 68,
+          "price": "1899900000",
+          "stock": 100000,
+          "itemid": 1504579691,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
-              0
+              1,
+              2
             ],
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 40508705250,
-          "modelid": 147889134489,
+          "item_id": 1504579691,
+          "modelid": 117266651632,
           "name_tr": null,
-          "model_id": "147889134489",
+          "model_id": "117266651632",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 531652715954741,
+          "promotionid": 533669169541227,
           "is_clickable": true,
-          "normal_stock": 8,
+          "normal_stock": 100000,
           "price_stocks": [
             {
               "promotion_type": 301,
@@ -59,33 +60,753 @@
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 531652715954741,
+          "promotion_id": 533669169541227,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "799000000",
+          "price_before_discount": "2490000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "18000 BTU,เฉพาะเครื่องโอน",
+          "sold": 91,
+          "price": "2499900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171279,
+          "name_tr": null,
+          "model_id": "48331171279",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2990000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "9000 BTU,รวมติดตั้งผ่อน 0%",
+          "sold": 21,
+          "price": "1799900000",
+          "stock": 10000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 117266651631,
+          "name_tr": null,
+          "model_id": "117266651631",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 10000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1990000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "18000 BTU,รวมติดตั้งผ่อน 0%",
+          "sold": 26,
+          "price": "2599900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 117266651627,
+          "name_tr": null,
+          "model_id": "117266651627",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2990000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "24500 BTU,รวมติดตั้งโอน",
+          "sold": 12,
+          "price": "3459900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 117266651629,
+          "name_tr": null,
+          "model_id": "117266651629",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3590000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "9000 BTU,เฉพาะเครื่องโอน",
+          "sold": 82,
+          "price": "1399900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171274,
+          "name_tr": null,
+          "model_id": "48331171274",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1990000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "24500 BTU,เฉพาะเครื่องผ่อน 0%",
+          "sold": 73,
+          "price": "3099900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171273,
+          "name_tr": null,
+          "model_id": "48331171273",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3590000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "24500 BTU,เฉพาะเครื่องโอน",
+          "sold": 105,
+          "price": "3099900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171278,
+          "name_tr": null,
+          "model_id": "48331171278",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3590000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "12000 BTU,รวมติดตั้งผ่อน 0%",
+          "sold": 104,
+          "price": "1899900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 117266651633,
+          "name_tr": null,
+          "model_id": "117266651633",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2490000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "24500 BTU,รวมติดตั้งผ่อน 0%",
+          "sold": 18,
+          "price": "3459900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3,
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 117266651628,
+          "name_tr": null,
+          "model_id": "117266651628",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "3590000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "9000 BTU,เฉพาะเครื่องผ่อน 0%",
+          "sold": 54,
+          "price": "1399900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171275,
+          "name_tr": null,
+          "model_id": "48331171275",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1990000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "12000 BTU,เฉพาะเครื่องผ่อน 0%",
+          "sold": 266,
+          "price": "1499900000",
+          "stock": 30000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171277,
+          "name_tr": null,
+          "model_id": "48331171277",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 30000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2490000000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "18000 BTU,เฉพาะเครื่องผ่อน 0%",
+          "sold": 91,
+          "price": "2499900000",
+          "stock": 18000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171280,
+          "name_tr": null,
+          "model_id": "48331171280",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 18000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2990000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "18000 BTU,รวมติดตั้งโอน",
+          "sold": 40,
+          "price": "2599900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 117266651634,
+          "name_tr": null,
+          "model_id": "117266651634",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2990000000",
+          "is_lowest_price_at_shopee": true,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "9000 BTU,รวมติดตั้งโอน",
+          "sold": 8,
+          "price": "1799900000",
+          "stock": 100000,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              0,
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 117266651630,
+          "name_tr": null,
+          "model_id": "117266651630",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 100000,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "1990000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "12000 BTU,เฉพาะเครื่องโอน",
+          "sold": 243,
+          "price": "1499900000",
+          "stock": 99999,
+          "itemid": 1504579691,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1,
+              0
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 1504579691,
+          "modelid": 48331171276,
+          "name_tr": null,
+          "model_id": "48331171276",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 533669169541227,
+          "is_clickable": true,
+          "normal_stock": 99999,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 533669169541227,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "2490000000",
           "is_lowest_price_at_shopee": false,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         }
       ],
-      "shopid": 690552099,
+      "shopid": 90449043,
       "status": 1,
       "is_mart": false,
-      "item_id": 40508705250,
-      "shop_id": 690552099,
+      "item_id": 1504579691,
+      "shop_id": 90449043,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1116633,
+      "brand_id": 1117506,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 2,
+      "cmt_count": 622,
       "coin_info": {
         "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
           {
             "coin_earn": 0
           }
@@ -97,47 +818,75 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1908622,
-        2058593,
-        700640027,
+        1013256,
+        1014045,
+        1009116,
+        1015574,
+        1073861,
+        1400095024,
+        1383578,
+        1400180080,
+        1433607,
+        1428611,
         837903335771681,
-        2073655,
-        844931064601283,
-        844931046478970,
-        2218676,
-        299103340,
-        1000110,
-        1001365,
-        1000028,
         822059879271430,
         822120593837580,
-        2298886,
+        844931046478970,
+        844931064601283,
+        825249635454464,
+        1908622,
+        2073655,
+        2058593,
+        299103340,
+        1001365,
+        1000110,
+        1000028,
+        2218676,
+        2288624,
+        2283614,
+        998236066,
         701025034,
+        1718087960,
+        1428713,
         298628334,
-        1718487979,
         1400970035,
-        2288632,
-        2058592,
-        2063604,
-        1718487989,
-        998286006,
-        2288631,
         2058612,
+        2288631,
+        298893326,
+        1718487989,
+        2058592,
+        998286006,
         2063592,
         2063618,
-        298893326
+        2288632,
+        2063604
       ],
       "pack_size": "",
-      "price_max": "649000000",
-      "price_min": "649000000",
+      "price_max": "3459900000",
+      "price_min": "1399900000",
       "attributes": [
         {
-          "id": 100363,
+          "id": 100408,
           "url": null,
-          "name": "ความละเอียด",
+          "name": "ประเภทการเชื่อมต่อ",
           "type": null,
-          "value": "ส่งสัญญาณภาพที่มีความละเอียดสูง",
-          "val_id": 2436,
+          "value": "แบบไร้สาย",
+          "val_id": 2530,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "ประเทศต้นกำเนิดสินค้า",
+          "type": null,
+          "value": "สหรัฐอเมริกา",
+          "val_id": 110,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -162,12 +911,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100364,
+          "id": 100370,
           "url": null,
-          "name": "ขนาดหน้าจอโทรทัศน์",
+          "name": "ประเภทการประกัน",
           "type": null,
-          "value": "น้อยกว่า 33 นิ้ว",
-          "val_id": 2374,
+          "value": "ประกันของโรงงาน",
+          "val_id": 2419,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -177,12 +926,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100365,
+          "id": 100316,
           "url": null,
-          "name": "ประเภทของหน้าจอโทรทัศน์",
+          "name": "ประเภทมอเตอร์",
           "type": null,
-          "value": "จอแอลซีดี / จอแอลอีดี",
-          "val_id": 2377,
+          "value": "มอเตอร์ความถี่คงที่",
+          "val_id": 2242,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -192,12 +941,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100366,
+          "id": 100268,
           "url": null,
-          "name": "ชนิดโทรทัศน์",
+          "name": "ประเภทเครื่องปรับอากาศ",
           "type": null,
-          "value": "ทีวีดิจิตอล, ทีวีอัจฉริยะ",
-          "val_id": 2410,
+          "value": "เครื่องปรับอากาศแยกส่วน",
+          "val_id": 1990,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -207,12 +956,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100362,
+          "id": 100264,
           "url": null,
-          "name": "ช่องต่อสัญญาณโทรทัศน์",
+          "name": "คุณสมบัติเครื่องปรับอากาศ",
           "type": null,
-          "value": "เสียงออก (มินิแจ็ค), สายสัญญาณภาพ AV ( Audio- Video), ช่องทางการปล่อยสัญญาณดิจิตอลออกมาเป็นแสง (ออพติคอ), อีเธอร์เน็ต (สายแลน)",
-          "val_id": 2356,
+          "value": "ทำความสะอาดอัตโนมัติ, โหมดเงียบ",
+          "val_id": 1947,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -222,27 +971,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100359,
+          "id": 100284,
           "url": null,
-          "name": "คุณสมบัติของทีวี",
+          "name": "ระบายความร้อน/เครื่องทำความร้อน",
           "type": null,
-          "value": "การสะท้อนหน้าจอมือถือ, Netflix, การควบคุมด้วยเสียง, เว็บเบราว์เซอร์, Youtube",
-          "val_id": 2459,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100349,
-          "url": null,
-          "name": "เป็นสมาร์ททีวี",
-          "type": null,
-          "value": "ใช่",
-          "val_id": 2316,
+          "value": "ระบายความร้อน",
+          "val_id": 2056,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -267,21 +1001,6 @@
           "item_attribute_type": null
         },
         {
-          "id": 100526,
-          "url": null,
-          "name": "มีแบตเตอรี่ในตัว",
-          "type": null,
-          "value": "ไม่",
-          "val_id": 2930,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
           "id": 100413,
           "url": null,
           "name": "สภาพ",
@@ -297,11 +1016,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100323,
+          "id": 101350,
           "url": null,
-          "name": "แรงดันไฟฟ้านำเข้า",
+          "name": "เว็บไซต์ใบอนุญาต มอก.",
           "type": null,
-          "value": "220.0V",
+          "value": "https://appdb.tisi.go.th/Q/i.php?d=1845168027",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -312,41 +1031,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100330,
+          "id": 100942,
           "url": null,
-          "name": "สมาร์ททีวีระบบปฏิบัติการ",
+          "name": "ขนาด (ยาว x กว้าง x สูง)",
           "type": null,
-          "value": "Google OS",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "ประเภทการประกัน",
-          "type": null,
-          "value": "ประกันศูนย์บริการ",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100967,
-          "url": null,
-          "name": "หมายเลขมอก.",
-          "type": null,
-          "value": "62368-1-2563",
+          "value": "40*55*60",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -361,7 +1050,7 @@
           "url": null,
           "name": "เลขที่ใบอนุญาตมอก.",
           "type": null,
-          "value": "ท7710-4/62368",
+          "value": "1411-810/1155",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -372,11 +1061,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 101350,
+          "id": 100095,
           "url": null,
-          "name": "เว็บไซต์ใบอนุญาต มอก.",
+          "name": "น้ำหนักของสินค้า",
           "type": null,
-          "value": "https://appdb.tisi.go.th/Q/i.php?d=4232406546",
+          "value": "50kg",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100323,
+          "url": null,
+          "name": "แรงดันไฟฟ้านำเข้า",
+          "type": null,
+          "value": "220V",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100967,
+          "url": null,
+          "name": "หมายเลขมอก.",
+          "type": null,
+          "value": "2134/2553",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -395,15 +1114,21 @@
           "is_default_subcat": false
         },
         {
-          "catid": 100040,
+          "catid": 100039,
           "no_sub": false,
-          "display_name": "ทีวีและ อุปกรณ์ที่เกี่ยวข้อง",
+          "display_name": "เครื่องใช้ไฟฟ้าขนาดใหญ่",
           "is_default_subcat": false
         },
         {
-          "catid": 100185,
+          "catid": 100181,
+          "no_sub": false,
+          "display_name": "อุปกรณ์ทำความเย็น",
+          "is_default_subcat": false
+        },
+        {
+          "catid": 100464,
           "no_sub": true,
-          "display_name": "ทีวี",
+          "display_name": "แอร์",
           "is_default_subcat": false
         }
       ],
@@ -412,29 +1137,29 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "\nAconatic ทีวี 32 นิ้ว LED HD Google TV รุ่น 32HS1000AN ระบบปฏิบัติการ Google/Netflix & Youtube, Wifi, Voice Search, Frameless Design, Dolby Audio,Chromecast Built in (รับประกัน 3 ปี)\n• Product Size : 32 inch\n• Resolution : 1366 x 768\n• CPU : A55*4-1.5GHz\n• GPU : G31MP2\n• DDR : 1.5GB\n• Flash : 8GB\n• Veiwing Angle : 178° /178°\n• Brightness (nit)(Typ.) : 180\n• Color gamut : NTSC68%\n• Refresh frequency : 50/60Hz\n• Surround : Yes\n• Dolby Digital (Decoder) : Yes\n• Dolby Digital Plus (Decoder) : Yes\n• Audio Output Power (RMS) : 2 x 8W\n• Google Assistant Build in : Yes\n• Netflix : Yes\n• Prime video : Yes\n• Youtube : Yes\n• Chromecast : Yes\n• DVB-T/T2 : Yes\n• DVB-C : Yes\n• Wifi : 2.4G/5G\n• Tuner : 1\n• HDMI (1.4) : 2\n• USB (2.0) : 2\n• LAN : 1\n• Component : 1\n• Earphone : 1\n• Digital Audio Output (Coaxial & Optical) : 1 (Coaxial)",
-      "global_sold": 7,
+      "description": "(รบกวนคุณลูกค้าอ่านรายละเอียดให้ครบถ้วนก่อนทำการสั่งซื้อ เพื่อรักษาสิทธิ์ของตนเองนะคะ)\n\n- กรณีสั่งซื้อแบบติดตั้ง ตจว.ต้องรอสินค้าถึง จากนั้นจึงทักแชท แจ้งแอดมินเพื่อคิวช่าง ณ ช่วงเวลานั้นๆ ให้ค่ะ โดยจะเป็นช่างของบริษัทคิวช่าง (ยกเว้นพื้นที่กทม./นนทบุรี/สมุทรปราการ/ปทุมธานี สินค้าจะไปพร้อมช่างวันติดตั้ง โดยหลังจากสั่งซื้อ 1-2 วัน จะมีแอดมินฝ่ายติดตั้งติดต่อนัดคิวล่วงหน้า โดยเป็นช่างของที่ร้านค่ะ)\n\n- กรณีหากลูกค้าไม่มั่นใจว่าจะมีช่างติดตั้งในพื้นที่หรือไม่ สามารถเช็คพื้นที่ก่อนสั่งซื้อได้เลยค่ะ โดยแจ้ง แขวง/เขต หรือ ตำบล/อำเภอ ให้ครบถ้วนนะคะ\n\n- กรณีในตจว. หากสถานที่ติดตั้งคนละที่อยู่กับสถานที่จัดส่ง ลูกค้าจะต้องเป็นผู้นำสินค้าไปที่หน้างานด้วยตนเอง และต้องแจ้งที่อยู่ในการติดตั้งเอาไว้ในแชทล่วงหน้านะคะ\n\n- กรณีต้องการผ่อนชำระ ลูกค้าจะต้องเลือกตัวเลือกแบบผ่อน เช่น รวมติดตั้งผ่อน หรือเฉพาะเครื่องผ่อน และจากนั้นต้องไปเลือกบัตรที่จะผ่อน หรือ SPAY LATER ที่ช่องชำระเงินอีกครั้งนะคะ (หากไม่มีบัตรขึ้นแสดงว่าไม่ได้ร่วมรายการผ่อนค่ะ)\n\n- ระยะเวลาการจัดส่งโดยประมาณ 5-7 วันทำการ (กรณีตจว.ไม่นับวันรับสินค้าขึ้นขนส่งเอกชน วันหยุดเสาร์-อาทิตย์ และวันนักขัตฤกษ์)\n\n- ตจว.จะมีเลขแทรคสำหรับให้เช็คพัสดุ (สามารถแจ้งขอได้ในแชทหลังสั่งซื้อ 2-3 วัน) กทม.และปริมณฑลเป็นขนส่งของร้านโดยตรง จะไม่มีเลขแทรค แต่จะมีขนส่งของทางร้านติตด่อนัดก่อนส่งนะคะ\n\n- เจ้าหน้าที่ขนส่ง จัดส่งเฉพาะบริเวณพื้นราบเท่านั้นนะคะ (หากลูกค้าสั่งซื้อแบบรวมติดตั้งในตจว. จะต้องให้ช่างติดตั้งเป็นผู้นำสินค้าขึ้นไปให้ค่ะ) \n\n- กรณีวันแฟลตเซลล์ ดีเดย์ ระยะเวลา 10-15 วันทำการ (กรณีตจว.ไม่นับวันรับสินค้าขึ้นขนส่งเอกชน วันหยุดเสาร์-อาทิตย์ และวันนักขัตฤกษ์)\n\n***กรณีสถานะขึ้นว่ากำลังจัดส่ง หรือมีระบุวันที่สินค้าจะถึง เป็นเพียงสถานะอัตโนมัติในระบบเมื่อทำการชิพออเดอร์เท่านั้นค่ะ ซึ่งร้านจัดส่งด้วยขนส่งเอกชน และขนส่งของบริษัทโดยตรง สถานะจึงจะไม่ตรงกับในระบบนะคะ (ลูกค้าสามารถกดขยายเวลาการรับสินค้าไว้ได้ค่ะ หรือหากสถานะปรับเป็นส่งสำเร็จตามระบบอัตโนมัติ ไม่ต้องกังวลนะคะ ทางานจะยังมีหลักฐานว่าลูกค้ายังไม่ได้รับสินค้าค่ะ)***\n\nอุปกรณ์สำหรับแอร์ติดผนังจะมีดังนี้ (กรณีสั่งเฉพาะสินค้า)\n\n1. คอยล์ร้อน (คอมเพรสเซอร์)\n2. คอยล์เย็น (แฟนคอยล์)\n3. รีโมทควบคุม\n4. ท่อระบบ (ท่อน้ำยา) 4เมตร\n5. บัตรรับประกัน\n6. น้ำยาระบบจากโรงงาน \n\nกรณีสั่งซื้อแบบรวมติดตั้ง จะได้รับอุปกรณ์เพิ่มเติมจากร้านดังนี้\n\n1. ขาแขวนคอยล์ร้อนแบบมาตรฐาน 1 ชุด\n2. รางครอบท่อ 2 เมตร + ชุดหัวกระโหลก,ข้องอ อย่างละ 1 ชิ้น\n\n***รายละเอียดการติดตั้งทั้งหมด และรายละเอียดส่วนเกินต่างๆจะอยู่ในรูปภาพด้านล่างเพิ่มเติมนะคะ รบกวนลูกค้าพิจารณารายละเอียดให้ครบถ้วนก่อนทำการสั่งซื้อเพื่อรักษาสิทธิ์ของตนเองนะคะ***\n\n*****รบกวนตรวจสอบสินค้าให้เรียบร้อย กรณีเซ็นรับสินค้าแล้ว หากต้องการแก้ไข เปลี่ยนแปลง จะมีค่าบริการเพิ่มเติมทุกกรณีค่ะ*****\n\n- ใบกำกับภาษี ป้องกันการตกหล่น @twcair (มี@นำหน้า)\n",
+      "global_sold": 1617,
       "item_rating": {
-        "rating_star": 5,
+        "rating_star": 4.781350482315113,
         "rating_count": [
+          624,
+          11,
           2,
-          0,
-          0,
-          0,
-          0,
-          2
+          20,
+          53,
+          538
         ],
-        "total_rating_count": 2
+        "total_rating_count": 624
       },
       "item_status": "normal",
-      "liked_count": 16,
+      "liked_count": 4250,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "8",
+      "normal_stock": "1357999",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
@@ -447,58 +1172,22 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11045078,
+          "catid": 11045166,
           "no_sub": false,
-          "display_name": "ทีวี",
+          "display_name": "เครื่องปรับอากาศ",
           "is_default_subcat": false
         },
         {
-          "catid": 11045454,
+          "catid": 11046445,
           "no_sub": true,
-          "display_name": "32 นิ้วหรือน้อยกว่า",
+          "display_name": "เครื่องปรับอากาศและอุปกรณ์",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": false,
-      "shop_detailed": {
-        "name": "TIL Official",
-        "ctime": 1645066561,
-        "shopid": 690552099,
-        "status": null,
-        "userid": 690571684,
-        "account": {
-          "fbid": "",
-          "status": 1,
-          "portrait": "th-11134216-81ztp-mt38iqordeysdc",
-          "username": "til.official",
-          "is_seller": true,
-          "email_verified": true,
-          "phone_verified": true,
-          "total_avg_star": 0,
-          "following_count": 3,
-          "feed_account_info": {
-            "can_post_feed": true
-          }
-        },
-        "vacation": false,
-        "item_count": 197,
-        "rating_bad": null,
-        "rating_good": null,
-        "rating_star": 4.85846,
-        "rating_normal": null,
-        "response_rate": 39,
-        "response_time": 9525,
-        "shop_location": null,
-        "follower_count": 8764,
-        "is_official_shop": true,
-        "last_active_time": 1798355151,
-        "is_shopee_verified": false,
-        "is_preferred_plus_seller": false,
-        "show_official_shop_label": null
-      },
-      "shop_location": "จังหวัดพระนครศรีอยุธยา",
-      "show_discount": 19,
-      "stock_display": "8",
+      "shop_location": "จังหวัดกรุงเทพมหานคร",
+      "show_discount": 40,
+      "stock_display": "1357999",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -508,26 +1197,63 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 7,
+      "historical_sold": 1617,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "TECH-S",
           "type": 0,
           "images": null,
           "name_tr": null,
           "options": [
-            ""
+            "9000 BTU",
+            "12000 BTU",
+            "18000 BTU",
+            "24500 BTU"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "การชำระเงิน",
+          "type": 0,
+          "images": null,
+          "name_tr": null,
+          "options": [
+            "เฉพาะเครื่องโอน",
+            "เฉพาะเครื่องผ่อน 0%",
+            "รวมติดตั้งโอน",
+            "รวมติดตั้งผ่อน 0%"
+          ],
+          "options_tr": null,
+          "properties": null,
+          "summed_stocks": null,
+          "selling_points": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "selling_points_tr": null,
+          "display_indicators": [
+            0,
+            0,
+            0,
             0
           ]
         }
@@ -543,7 +1269,7 @@
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 0,
+      "min_purchase_limit": 1,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -551,263 +1277,375 @@
       "wholesale_tier_list": [],
       "display_similar_sold": null,
       "hidden_price_display": null,
-      "is_partial_fulfilled": true,
+      "is_partial_fulfilled": false,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
-      "max_quantity_display": "8",
+      "max_quantity_display": "สินค้าพร้อมส่ง",
       "selected_real_models": null,
       "welcome_package_type": null,
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "799000000",
+      "price_before_discount": "1990000000",
       "rich_text_description": {
         "paragraph_list": [
           {
+            "text": "(รบกวนคุณลูกค้าอ่านรายละเอียดให้ครบถ้วนก่อนทำการสั่งซื้อ เพื่อรักษาสิทธิ์ของตนเองนะคะ)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- กรณีสั่งซื้อแบบติดตั้ง ตจว.ต้องรอสินค้าถึง จากนั้นจึงทักแชท แจ้งแอดมินเพื่อคิวช่าง ณ ช่วงเวลานั้นๆ ให้ค่ะ โดยจะเป็นช่างของบริษัทคิวช่าง (ยกเว้นพื้นที่กทม./นนทบุรี/สมุทรปราการ/ปทุมธานี สินค้าจะไปพร้อมช่างวันติดตั้ง โดยหลังจากสั่งซื้อ 1-2 วัน จะมีแอดมินฝ่ายติดตั้งติดต่อนัดคิวล่วงหน้า โดยเป็นช่างของที่ร้านค่ะ)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- กรณีหากลูกค้าไม่มั่นใจว่าจะมีช่างติดตั้งในพื้นที่หรือไม่ สามารถเช็คพื้นที่ก่อนสั่งซื้อได้เลยค่ะ โดยแจ้ง แขวง/เขต หรือ ตำบล/อำเภอ ให้ครบถ้วนนะคะ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- กรณีในตจว. หากสถานที่ติดตั้งคนละที่อยู่กับสถานที่จัดส่ง ลูกค้าจะต้องเป็นผู้นำสินค้าไปที่หน้างานด้วยตนเอง และต้องแจ้งที่อยู่ในการติดตั้งเอาไว้ในแชทล่วงหน้านะคะ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- กรณีต้องการผ่อนชำระ ลูกค้าจะต้องเลือกตัวเลือกแบบผ่อน เช่น รวมติดตั้งผ่อน หรือเฉพาะเครื่องผ่อน และจากนั้นต้องไปเลือกบัตรที่จะผ่อน หรือ SPAY LATER ที่ช่องชำระเงินอีกครั้งนะคะ (หากไม่มีบัตรขึ้นแสดงว่าไม่ได้ร่วมรายการผ่อนค่ะ)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- ระยะเวลาการจัดส่งโดยประมาณ 5-7 วันทำการ (กรณีตจว.ไม่นับวันรับสินค้าขึ้นขนส่งเอกชน วันหยุดเสาร์-อาทิตย์ และวันนักขัตฤกษ์)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- ตจว.จะมีเลขแทรคสำหรับให้เช็คพัสดุ (สามารถแจ้งขอได้ในแชทหลังสั่งซื้อ 2-3 วัน) กทม.และปริมณฑลเป็นขนส่งของร้านโดยตรง จะไม่มีเลขแทรค แต่จะมีขนส่งของทางร้านติตด่อนัดก่อนส่งนะคะ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- เจ้าหน้าที่ขนส่ง จัดส่งเฉพาะบริเวณพื้นราบเท่านั้นนะคะ (หากลูกค้าสั่งซื้อแบบรวมติดตั้งในตจว. จะต้องให้ช่างติดตั้งเป็นผู้นำสินค้าขึ้นไปให้ค่ะ) ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- กรณีวันแฟลตเซลล์ ดีเดย์ ระยะเวลา 10-15 วันทำการ (กรณีตจว.ไม่นับวันรับสินค้าขึ้นขนส่งเอกชน วันหยุดเสาร์-อาทิตย์ และวันนักขัตฤกษ์)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "***กรณีสถานะขึ้นว่ากำลังจัดส่ง หรือมีระบุวันที่สินค้าจะถึง เป็นเพียงสถานะอัตโนมัติในระบบเมื่อทำการชิพออเดอร์เท่านั้นค่ะ ซึ่งร้านจัดส่งด้วยขนส่งเอกชน และขนส่งของบริษัทโดยตรง สถานะจึงจะไม่ตรงกับในระบบนะคะ (ลูกค้าสามารถกดขยายเวลาการรับสินค้าไว้ได้ค่ะ หรือหากสถานะปรับเป็นส่งสำเร็จตามระบบอัตโนมัติ ไม่ต้องกังวลนะคะ ทางานจะยังมีหลักฐานว่าลูกค้ายังไม่ได้รับสินค้าค่ะ)***",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "อุปกรณ์สำหรับแอร์ติดผนังจะมีดังนี้ (กรณีสั่งเฉพาะสินค้า)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "1. คอยล์ร้อน (คอมเพรสเซอร์)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "2. คอยล์เย็น (แฟนคอยล์)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "3. รีโมทควบคุม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "4. ท่อระบบ (ท่อน้ำยา) 4เมตร",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "5. บัตรรับประกัน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "6. น้ำยาระบบจากโรงงาน ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "กรณีสั่งซื้อแบบรวมติดตั้ง จะได้รับอุปกรณ์เพิ่มเติมจากร้านดังนี้",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "1. ขาแขวนคอยล์ร้อนแบบมาตรฐาน 1 ชุด",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "2. รางครอบท่อ 2 เมตร + ชุดหัวกระโหลก,ข้องอ อย่างละ 1 ชิ้น",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "***รายละเอียดการติดตั้งทั้งหมด และรายละเอียดส่วนเกินต่างๆจะอยู่ในรูปภาพด้านล่างเพิ่มเติมนะคะ รบกวนลูกค้าพิจารณารายละเอียดให้ครบถ้วนก่อนทำการสั่งซื้อเพื่อรักษาสิทธิ์ของตนเองนะคะ***",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "*****รบกวนตรวจสอบสินค้าให้เรียบร้อย กรณีเซ็นรับสินค้าแล้ว หากต้องการแก้ไข เปลี่ยนแปลง จะมีค่าบริการเพิ่มเติมทุกกรณีค่ะ*****",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "- ใบกำกับภาษี ป้องกันการตกหล่น @twcair (มี@นำหน้า)",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
             "text": null,
             "type": 1,
-            "ratio": 0.707,
-            "img_id": "th-11134208-7ra0m-mc90x72y0x8k76",
+            "ratio": 1,
+            "img_id": "th-11134208-81ztn-mlxgluwxgbnn17",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
-            "text": "Aconatic ทีวี 32 นิ้ว LED HD Google TV รุ่น 32HS1000AN ระบบปฏิบัติการ Google/Netflix & Youtube, Wifi, Voice Search, Frameless Design, Dolby Audio,Chromecast Built in (รับประกัน 3 ปี)",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81zte-mlxgluwxhq8348",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
-            "text": "• Product Size : 32 inch",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "text": null,
+            "type": 1,
+            "ratio": 0.888,
+            "img_id": "th-11134208-81ztn-mlxgluwxj4sjd7",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
-            "text": "• Resolution : 1366 x 768",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "text": null,
+            "type": 1,
+            "ratio": 0.871,
+            "img_id": "th-11134208-81ztm-mlxgluwxkjczbf",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
-            "text": "• CPU : A55*4-1.5GHz",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "text": null,
+            "type": 1,
+            "ratio": 0.954,
+            "img_id": "th-11134208-81ztf-mlxgn6vanjes76",
             "description_type": 1,
             "empty_paragraph_count": null
           },
           {
-            "text": "• GPU : G31MP2",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• DDR : 1.5GB",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Flash : 8GB",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Veiwing Angle : 178° /178°",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Brightness (nit)(Typ.) : 180",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Color gamut : NTSC68%",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Refresh frequency : 50/60Hz",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Surround : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Dolby Digital (Decoder) : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Dolby Digital Plus (Decoder) : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Audio Output Power (RMS) : 2 x 8W",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Google Assistant Build in : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Netflix : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Prime video : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Youtube : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Chromecast : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• DVB-T/T2 : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• DVB-C : Yes",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Wifi : 2.4G/5G",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Tuner : 1",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• HDMI (1.4) : 2",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• USB (2.0) : 2",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• LAN : 1",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Component : 1",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Earphone : 1",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
-            "description_type": 1,
-            "empty_paragraph_count": null
-          },
-          {
-            "text": "• Digital Audio Output (Coaxial & Optical) : 1 (Coaxial)",
-            "type": 0,
-            "ratio": null,
-            "img_id": null,
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81ztg-mlxgn6v72b5se7",
             "description_type": 1,
             "empty_paragraph_count": null
           }
@@ -827,8 +1665,8 @@
       "is_preferred_plus_seller": false,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "799000000",
-      "price_min_before_discount": "799000000",
+      "price_max_before_discount": "3590000000",
+      "price_min_before_discount": "1990000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -848,9 +1686,54 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 2,
+    "cmt_count": 622,
     "coin_info": {
       "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
         {
           "coin_earn": 0
         }
@@ -867,7 +1750,9 @@
     "live_stream": null,
     "button_group": {
       "shop_opt": null,
-      "buy_with_voucher": null,
+      "buy_with_voucher": {
+        "price": null
+      },
       "ineligible_user_platform_exclusive_sku": null
     },
     "detail_level": 1,
@@ -887,22 +1772,22 @@
     "designer_info": null,
     "product_price": {
       "price": {
-        "range_max": "603500000",
-        "range_min": "603500000",
+        "range_max": "3209900000",
+        "range_min": "1255400000",
         "price_mask": null,
         "single_value": -1
       },
       "labels": null,
-      "discount": 24,
+      "discount": 37,
       "pack_size": "",
       "hide_price": false,
       "price_model": {
         "price_max_model_id": null,
         "price_min_model_id": null,
-        "price_single_model_id": 147889134489
+        "price_single_model_id": 48331171274
       },
       "discount_text": null,
-      "hide_discount": false,
+      "hide_discount": true,
       "presale_price": null,
       "price_subtext": null,
       "has_final_price": true,
@@ -911,63 +1796,108 @@
         "price_min_promotion_id": null,
         "price_max_promotion_type": null,
         "price_min_promotion_type": null,
-        "price_single_promotion_id": 531652715954741,
+        "price_single_promotion_id": 533669169541227,
         "price_single_promotion_type": 301
       },
-      "final_price_info": null,
+      "final_price_info": {
+        "model_id": 48331171274,
+        "hint_text": "ราคาหลังโค้ดส่วนลด",
+        "smart_bundle": null,
+        "final_price_vouchers": {
+          "ads_voucher": null,
+          "shop_voucher": {
+            "groups": null,
+            "promotion_id": 1583136099168256,
+            "voucher_code": "CARR17",
+            "voucher_discount": 50000000,
+            "voucher_discount_type": 0,
+            "is_auto_claimed_just_now": false
+          },
+          "platform_voucher": null
+        },
+        "final_price_icon_type": 1,
+        "payment_channel_discount": null,
+        "show_final_price_indicator": true
+      },
       "installment_info": null,
       "lowest_past_price": null,
       "price_subtext_type": null,
-      "final_price_vouchers": null,
+      "final_price_vouchers": [
+        {
+          "groups": null,
+          "promotion_id": 1583136099168256,
+          "voucher_code": "CARR17",
+          "voucher_type": 1,
+          "is_auto_claimed_just_now": false
+        }
+      ],
       "spl_installment_info": null,
       "instalment_cta_action": null,
       "price_before_discount": {
-        "range_max": "799000000",
-        "range_min": "799000000",
+        "range_max": "3590000000",
+        "range_min": "1990000000",
         "price_mask": null,
         "single_value": -1
       },
       "spl_installment_banner": null,
-      "show_final_price_indicator": null,
+      "show_final_price_indicator": true,
       "show_non_logged_in_price_indicator": false
     },
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "TIL Official",
-      "ctime": 1645066561,
-      "shopid": 690552099,
-      "status": null,
-      "userid": 690571684,
-      "account": {
-        "fbid": "",
-        "status": 1,
-        "portrait": "th-11134216-81ztp-mt38iqordeysdc",
-        "username": "til.official",
-        "is_seller": true,
-        "email_verified": true,
-        "phone_verified": true,
-        "total_avg_star": 0,
-        "following_count": 3,
-        "feed_account_info": {
-          "can_post_feed": true
-        }
+      "name": "carrier shop by twc",
+      "ctime": 1536855720,
+      "place": "เขตคลองสามวา, จังหวัดกรุงเทพมหานคร",
+      "banner": {
+        "shopee_choice": null
       },
+      "is_3pf": false,
+      "is_scs": false,
+      "shopid": 90449043,
+      "status": 1,
+      "userid": 90450521,
+      "account": {
+        "status": 1,
+        "portrait": "6ca7f04cb8ed063725b201b5179509e0",
+        "username": "carrier.shop.by.twc"
+      },
+      "is_mart": false,
       "vacation": false,
-      "item_count": 197,
-      "rating_bad": null,
-      "rating_good": null,
-      "rating_star": 4.85846,
-      "rating_normal": null,
-      "response_rate": 39,
-      "response_time": 9525,
-      "shop_location": null,
-      "follower_count": 8764,
+      "is_outlet": false,
+      "item_count": 51,
+      "rating_bad": 407,
+      "sold_total": null,
+      "is_high_end": false,
+      "is_pharmacy": false,
+      "outlet_shop": null,
+      "rating_good": 22213,
+      "rating_star": 4.735166,
+      "session_info": null,
+      "rating_normal": 924,
+      "response_rate": 97,
+      "response_time": 8313,
+      "session_infos": null,
+      "shop_location": "จังหวัดกรุงเทพมหานคร",
+      "follower_count": 911727,
+      "is_smeter_shop": false,
+      "is_instant_mart": false,
+      "vacation_status": null,
+      "authorized_brand": null,
+      "display_fbs_logo": false,
+      "fbs_display_type": 0,
       "is_official_shop": true,
-      "last_active_time": 1798355151,
+      "is_shopee_choice": false,
+      "last_active_time": 1798391475,
+      "shop_location_tr": null,
+      "favorite_shop_info": null,
+      "is_chatroom_online": null,
       "is_shopee_verified": false,
+      "sold_total_display": null,
+      "is_individual_seller": null,
       "is_preferred_plus_seller": false,
-      "show_official_shop_label": null
+      "show_official_shop_label": true,
+      "display_shopee_choice_tick": false
     },
     "shop_vouchers": null,
     "teaser_banner": null,
@@ -1015,19 +1945,19 @@
     "product_images": {
       "video": null,
       "images": [
-        "th-11134207-81ztd-mtotr9plyd4ze9",
-        "sg-11134201-825ad-mqhjjdokwzk2dc",
-        "sg-11134201-7rdvj-mc90twa3u5ipa0",
-        "sg-11134201-7rdy2-mc90tvuugiwxd6",
-        "sg-11134201-7rdvx-mc90twnpd3qv47",
-        "sg-11134201-7rdyx-mc90twz2v04b45",
-        "sg-11134201-7rdxj-mc90txcy9cfr5e",
-        "sg-11134201-824j3-melnr6bpa0w507"
+        "th-11134207-81ztm-mj5t472lwetcd4",
+        "th-11134207-81ztg-mrtxmxas4t1j4d",
+        "th-11134207-81ztd-mrtxib8t21ac84",
+        "th-11134207-81ztf-mrtxib8y61on6a",
+        "th-11134207-81zte-mj5t79mx5e6dcb",
+        "th-11134207-7rash-m5zjkqpzodfbae",
+        "th-11134207-81ztn-mj5t472ercw10d",
+        "th-11134207-81zte-mrtxk8be6j2g6e"
       ],
       "models": null,
       "overlay": {
         "type": 0,
-        "image": "th-11134258-7r98z-lza9f5c8o71l63",
+        "image": "th-11134258-81ztl-mx10qn0fylfk61",
         "description": "",
         "is_pre_order": null,
         "preview_end_time": null
@@ -1043,7 +1973,7 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "th-11134207-81ztd-mtotr9plyd4ze9",
+            "url": "th-11134207-81ztm-mj5t472lwetcd4",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1053,7 +1983,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-825ad-mqhjjdokwzk2dc",
+            "url": "th-11134207-81ztg-mrtxmxas4t1j4d",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1063,7 +1993,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rdvj-mc90twa3u5ipa0",
+            "url": "th-11134207-81ztd-mrtxib8t21ac84",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1073,7 +2003,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rdy2-mc90tvuugiwxd6",
+            "url": "th-11134207-81ztf-mrtxib8y61on6a",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1083,7 +2013,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rdvx-mc90twnpd3qv47",
+            "url": "th-11134207-81zte-mj5t79mx5e6dcb",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1093,7 +2023,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rdyx-mc90twz2v04b45",
+            "url": "th-11134207-7rash-m5zjkqpzodfbae",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1103,7 +2033,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7rdxj-mc90txcy9cfr5e",
+            "url": "th-11134207-81ztn-mj5t472ercw10d",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1113,7 +2043,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-824j3-melnr6bpa0w507",
+            "url": "th-11134207-81zte-mrtxk8be6j2g6e",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -1135,24 +2065,24 @@
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 2,
-      "global_sold": 7,
+      "cmt_count": 622,
+      "global_sold": 1617,
       "hide_rating": false,
-      "liked_count": 16,
-      "rating_star": 5,
+      "liked_count": 4250,
+      "rating_star": 4.781350482315113,
       "hide_reviews": false,
       "rating_count": [
+        624,
+        11,
         2,
-        0,
-        0,
-        0,
-        0,
-        2
+        20,
+        53,
+        538
       ],
-      "historical_sold": 7,
+      "historical_sold": 1617,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": 2,
+      "total_rating_count": 624,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
@@ -1173,11 +2103,7 @@
         "is_non_cc_installment_payment_eligible": false
       }
     },
-    "removed_fields": [
-      "product_price.price",
-      "product_price.price_before_discount",
-      "product_price.discount"
-    ],
+    "removed_fields": {},
     "return_on_spot": null,
     "service_drawer": {
       "services": [
@@ -1239,33 +2165,43 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "603500000"
+        "single_value": "1255400000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "799000000"
+        "single_value": "1990000000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "TECH-S",
         "type": 0,
         "options": [
-          ""
+          "9000 BTU",
+          "12000 BTU",
+          "18000 BTU",
+          "24500 BTU"
+        ]
+      },
+      {
+        "name": "การชำระเงิน",
+        "type": 0,
+        "options": [
+          "เฉพาะเครื่องโอน",
+          "เฉพาะเครื่องผ่อน 0%",
+          "รวมติดตั้งโอน",
+          "รวมติดตั้งผ่อน 0%"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": {
-      "model_id": 147889134489,
+      "model_id": 48331171273,
       "free_return": null,
-      "free_shipping": {
-        "has_fss": false,
-        "min_spend": null
-      },
+      "free_shipping": null,
       "pre_order_text": "",
       "has_free_return": null,
       "delivery_address": {
@@ -1286,16 +2222,16 @@
           "range_max": -1,
           "range_min": -1,
           "price_mask": null,
-          "single_value": 0
+          "single_value": 129800000
         },
         "warning": null,
-        "ship_from_location": "จังหวัดพระนครศรีอยุธยา",
+        "ship_from_location": "จังหวัดกรุงเทพมหานคร",
         "shipping_icon_type": 0
       },
       "shipping_info_text": {
         "edt_to": -62135596800,
         "edt_from": -62135596800,
-        "shipping_fee": 0,
+        "shipping_fee": 129800000,
         "text_template": "Seller Own Fleet, ค่าจัดส่ง {shipping_fee}",
         "formatted_text": {
           "edt": {
@@ -1308,8 +2244,21 @@
           "warning": null,
           "shipping_fee": {
             "format": null,
-            "template": "ส่งฟรี",
-            "attributes": null,
+            "template": "ค่าจัดส่ง {shipping_fee}",
+            "attributes": [
+              {
+                "key": "shipping_fee",
+                "url": null,
+                "type": 2,
+                "value": {
+                  "value_int": 129800000,
+                  "value_str": null
+                },
+                "format": null,
+                "text_color": null,
+                "text_hex_color": null
+              }
+            ],
             "text_color": null,
             "text_hex_color": null
           },
@@ -1321,12 +2270,12 @@
         },
         "instant_pause_type": null,
         "highlight_free_shipping": true,
-        "show_shipping_fee_suffix": true
+        "show_shipping_fee_suffix": false
       },
       "disable_shipping_drawer": null,
       "ungrouped_channel_infos": [],
       "formatted_pre_order_text": null,
-      "is_item_with_price_range": false,
+      "is_item_with_price_range": true,
       "show_grouped_channel_first": false,
       "also_available_channel_name": null,
       "pre_selected_shipping_channel": {
@@ -1335,7 +2284,7 @@
           "range_max": -1,
           "range_min": -1,
           "price_mask": "",
-          "single_value": 0
+          "single_value": 129800000
         },
         "warning": {
           "type": "",
@@ -1377,9 +2326,28 @@
           "formatted_fbs_description_text": null
         },
         "is_integrated_channel": false,
-        "price_before_discount": null,
+        "price_before_discount": {
+          "range_max": -1,
+          "range_min": -1,
+          "price_mask": null,
+          "single_value": 159900000
+        },
         "show_shopee_plus_icon": false,
-        "channel_promotion_infos": [],
+        "channel_promotion_infos": [
+          {
+            "cap": 30100000,
+            "type": 0,
+            "rule_id": 524587075317760,
+            "min_spend": {
+              "range_max": -1,
+              "range_min": -1,
+              "price_mask": "",
+              "single_value": 99900000
+            },
+            "discount_off": 30100000,
+            "display_mode": 1
+          }
+        ],
         "late_delivery_compensation": null,
         "lowest_bpsf_promotion_rule": null
       },
@@ -1394,7 +2362,7 @@
                 "range_max": -1,
                 "range_min": -1,
                 "price_mask": null,
-                "single_value": 0
+                "single_value": 129800000
               },
               "warning": null,
               "rule_type": 0,
@@ -1432,9 +2400,28 @@
                 "formatted_fbs_description_text": null
               },
               "is_integrated_channel": false,
-              "price_before_discount": null,
+              "price_before_discount": {
+                "range_max": -1,
+                "range_min": -1,
+                "price_mask": null,
+                "single_value": 159900000
+              },
               "show_shopee_plus_icon": false,
-              "channel_promotion_infos": null,
+              "channel_promotion_infos": [
+                {
+                  "cap": 30100000,
+                  "type": 0,
+                  "rule_id": 524587075317760,
+                  "min_spend": {
+                    "range_max": -1,
+                    "range_min": -1,
+                    "price_mask": null,
+                    "single_value": 99900000
+                  },
+                  "discount_off": 30100000,
+                  "display_mode": 1
+                }
+              ],
               "late_delivery_compensation": null,
               "lowest_bpsf_promotion_rule": null
             }
@@ -1443,7 +2430,128 @@
       ],
       "selected_late_delivery_compensation_for_drawer": null
     },
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": [
+        {
+          "title": null,
+          "action": null,
+          "shop_id": 90449043,
+          "coin_cap": null,
+          "disabled": null,
+          "end_time": 1806222780,
+          "icon_url": null,
+          "use_link": null,
+          "use_type": 0,
+          "icon_hash": "6ca7f04cb8ed063725b201b5179509e0",
+          "icon_text": "carrier shop by twc",
+          "min_spend": 500000000,
+          "shop_logo": "6ca7f04cb8ed063725b201b5179509e0",
+          "shop_name": "carrier shop by twc",
+          "signature": "dca135ba360b8d8655545ec65395778a1eb79f5faf31033653dfc8abaa16b780",
+          "coin_value": null,
+          "created_by": null,
+          "error_code": 0,
+          "fixed_flag": null,
+          "fully_used": false,
+          "left_count": null,
+          "quota_type": 1,
+          "reward_cap": 0,
+          "shop_count": null,
+          "start_time": 1798183980,
+          "used_count": null,
+          "used_price": 50000000,
+          "valid_days": 0,
+          "coin_earned": null,
+          "description": "โปรดอัปเดทแอป Shopee เวอร์ชั่นล่าสุด เพื่อดูรายละเอียดหน้านี้",
+          "has_expired": null,
+          "promotionid": 1583136099168256,
+          "reason_code": null,
+          "reward_type": 0,
+          "spm_channel": [],
+          "usage_limit": null,
+          "collect_time": 0,
+          "discount_cap": 0,
+          "reward_value": 50000000,
+          "voucher_code": "CARR17",
+          "current_spend": null,
+          "fully_claimed": false,
+          "is_applicable": null,
+          "new_user_only": null,
+          "platform_type": null,
+          "product_limit": true,
+          "sub_icon_text": null,
+          "branding_color": null,
+          "claim_end_time": 1806222780,
+          "discount_value": 50000000,
+          "display_labels": null,
+          "fully_redeemed": null,
+          "opv_extra_info": null,
+          "valid_duration": {
+            "type": 0,
+            "value_in_secs": 0
+          },
+          "coin_percentage": null,
+          "customised_flag": null,
+          "invalid_message": null,
+          "percentage_used": 24,
+          "small_icon_list": null,
+          "ui_display_type": null,
+          "activation_popup": null,
+          "claim_start_time": 0,
+          "display_template": null,
+          "dp_category_name": null,
+          "is_shop_official": true,
+          "shop_order_count": 0,
+          "customised_labels": [],
+          "distribution_time": 0,
+          "fsv_error_message": null,
+          "is_claimed_before": false,
+          "is_shop_preferred": false,
+          "min_item_quantity": null,
+          "reward_percentage": 0,
+          "voucher_wallet_id": null,
+          "wallet_redeemable": false,
+          "distributed_labels": [],
+          "external_error_msg": null,
+          "is_customised_icon": null,
+          "partner_extra_info": null,
+          "percentage_claimed": 0,
+          "shopee_wallet_only": false,
+          "sku_opv_extra_info": null,
+          "discount_percentage": 0,
+          "external_error_code": null,
+          "now_food_extra_info": null,
+          "reminder_pn_setting": 3,
+          "voucher_market_type": 1,
+          "customised_mall_name": null,
+          "invalid_message_code": null,
+          "usage_limit_per_user": 1,
+          "voucher_landing_page": null,
+          "activation_popup_info": null,
+          "airpay_opv_extra_info": null,
+          "customer_reference_id": "SHOP-C1E0F3843F20A2280000001141555144",
+          "remaining_usage_limit": 1,
+          "exclusive_channel_type": null,
+          "detail_multi_reward_info": null,
+          "fsv_voucher_card_ui_info": null,
+          "has_pre_excluded_products": null,
+          "is_activation_popup_voucher": null,
+          "voucher_external_market_type": null,
+          "customised_product_scope_tags": null,
+          "reward_percentage_with_decimal": 0,
+          "customised_product_scope_tag_image_hash": null,
+          "customised_product_scope_tag_image_description": null
+        }
+      ],
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": [
         {
@@ -1486,25 +2594,40 @@
       "attrs": [
         {
           "id": null,
-          "url": "/search?brands=1116633",
+          "url": "/search?brands=1117506",
           "name": "สินค้า",
           "type": 1,
-          "value": "ACONATIC(อะโคเนติค)",
+          "value": "Carrier(แคเรียร์)",
           "val_id": null,
           "name_tr": null,
-          "brand_id": 1116633,
-          "full_url": "https://shopee.co.th/search?brands=1116633",
+          "brand_id": 1117506,
+          "full_url": "https://shopee.co.th/search?brands=1117506",
           "value_tr": null,
           "brand_option": null,
           "is_timestamp": null,
           "item_attribute_type": null
         },
         {
-          "id": 100363,
+          "id": 100408,
           "url": null,
-          "name": "ความละเอียด",
+          "name": "ประเภทการเชื่อมต่อ",
           "type": 5,
-          "value": "ส่งสัญญาณภาพที่มีความละเอียดสูง",
+          "value": "แบบไร้สาย",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100037,
+          "url": null,
+          "name": "ประเทศต้นกำเนิดสินค้า",
+          "type": 5,
+          "value": "สหรัฐอเมริกา",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1530,11 +2653,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100364,
+          "id": 100370,
           "url": null,
-          "name": "ขนาดหน้าจอโทรทัศน์",
+          "name": "ประเภทการประกัน",
           "type": 5,
-          "value": "น้อยกว่า 33 นิ้ว",
+          "value": "ประกันของโรงงาน",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1545,11 +2668,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100365,
+          "id": 100316,
           "url": null,
-          "name": "ประเภทของหน้าจอโทรทัศน์",
+          "name": "ประเภทมอเตอร์",
           "type": 5,
-          "value": "จอแอลซีดี / จอแอลอีดี",
+          "value": "มอเตอร์ความถี่คงที่",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1560,11 +2683,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100366,
+          "id": 100268,
           "url": null,
-          "name": "ชนิดโทรทัศน์",
+          "name": "ประเภทเครื่องปรับอากาศ",
           "type": 5,
-          "value": "ทีวีดิจิตอล, ทีวีอัจฉริยะ",
+          "value": "เครื่องปรับอากาศแยกส่วน",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1575,11 +2698,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100362,
+          "id": 100264,
           "url": null,
-          "name": "ช่องต่อสัญญาณโทรทัศน์",
+          "name": "คุณสมบัติเครื่องปรับอากาศ",
           "type": 5,
-          "value": "เสียงออก (มินิแจ็ค), สายสัญญาณภาพ AV ( Audio- Video), ช่องทางการปล่อยสัญญาณดิจิตอลออกมาเป็นแสง (ออพติคอ), อีเธอร์เน็ต (สายแลน)",
+          "value": "ทำความสะอาดอัตโนมัติ, โหมดเงียบ",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1590,26 +2713,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100359,
+          "id": 100284,
           "url": null,
-          "name": "คุณสมบัติของทีวี",
+          "name": "ระบายความร้อน/เครื่องทำความร้อน",
           "type": 5,
-          "value": "การสะท้อนหน้าจอมือถือ, Netflix, การควบคุมด้วยเสียง, เว็บเบราว์เซอร์, Youtube",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100349,
-          "url": null,
-          "name": "เป็นสมาร์ททีวี",
-          "type": 5,
-          "value": "ใช่",
+          "value": "ระบายความร้อน",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1635,21 +2743,6 @@
           "item_attribute_type": null
         },
         {
-          "id": 100526,
-          "url": null,
-          "name": "มีแบตเตอรี่ในตัว",
-          "type": 5,
-          "value": "ไม่",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
           "id": 100413,
           "url": null,
           "name": "สภาพ",
@@ -1665,11 +2758,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100323,
+          "id": 101350,
           "url": null,
-          "name": "แรงดันไฟฟ้านำเข้า",
+          "name": "เว็บไซต์ใบอนุญาต มอก.",
           "type": 5,
-          "value": "220.0V",
+          "value": "https://appdb.tisi.go.th/Q/i.php?d=1845168027",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1680,41 +2773,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100330,
+          "id": 100942,
           "url": null,
-          "name": "สมาร์ททีวีระบบปฏิบัติการ",
+          "name": "ขนาด (ยาว x กว้าง x สูง)",
           "type": 5,
-          "value": "Google OS",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "ประเภทการประกัน",
-          "type": 5,
-          "value": "ประกันศูนย์บริการ",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100967,
-          "url": null,
-          "name": "หมายเลขมอก.",
-          "type": 5,
-          "value": "62368-1-2563",
+          "value": "40*55*60",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1729,7 +2792,7 @@
           "url": null,
           "name": "เลขที่ใบอนุญาตมอก.",
           "type": 5,
-          "value": "ท7710-4/62368",
+          "value": "1411-810/1155",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1740,11 +2803,41 @@
           "item_attribute_type": null
         },
         {
-          "id": 101350,
+          "id": 100095,
           "url": null,
-          "name": "เว็บไซต์ใบอนุญาต มอก.",
+          "name": "น้ำหนักของสินค้า",
           "type": 5,
-          "value": "https://appdb.tisi.go.th/Q/i.php?d=4232406546",
+          "value": "50kg",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100323,
+          "url": null,
+          "name": "แรงดันไฟฟ้านำเข้า",
+          "type": 5,
+          "value": "220V",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100967,
+          "url": null,
+          "name": "หมายเลขมอก.",
+          "type": 5,
+          "value": "2134/2553",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1759,7 +2852,7 @@
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดพระนครศรีอยุธยา",
+          "value": "จังหวัดกรุงเทพมหานคร",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1778,15 +2871,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11045078,
+          "catid": 11045166,
           "no_sub": false,
-          "display_name": "ทีวี",
+          "display_name": "เครื่องปรับอากาศ",
           "is_default_subcat": false
         },
         {
-          "catid": 11045454,
+          "catid": 11046445,
           "no_sub": true,
-          "display_name": "32 นิ้วหรือน้อยกว่า",
+          "display_name": "เครื่องปรับอากาศและอุปกรณ์",
           "is_default_subcat": false
         }
       ],
@@ -1801,250 +2894,362 @@
     "product_description": {
       "paragraph_list": [
         {
+          "text": "(รบกวนคุณลูกค้าอ่านรายละเอียดให้ครบถ้วนก่อนทำการสั่งซื้อ เพื่อรักษาสิทธิ์ของตนเองนะคะ)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- กรณีสั่งซื้อแบบติดตั้ง ตจว.ต้องรอสินค้าถึง จากนั้นจึงทักแชท แจ้งแอดมินเพื่อคิวช่าง ณ ช่วงเวลานั้นๆ ให้ค่ะ โดยจะเป็นช่างของบริษัทคิวช่าง (ยกเว้นพื้นที่กทม./นนทบุรี/สมุทรปราการ/ปทุมธานี สินค้าจะไปพร้อมช่างวันติดตั้ง โดยหลังจากสั่งซื้อ 1-2 วัน จะมีแอดมินฝ่ายติดตั้งติดต่อนัดคิวล่วงหน้า โดยเป็นช่างของที่ร้านค่ะ)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- กรณีหากลูกค้าไม่มั่นใจว่าจะมีช่างติดตั้งในพื้นที่หรือไม่ สามารถเช็คพื้นที่ก่อนสั่งซื้อได้เลยค่ะ โดยแจ้ง แขวง/เขต หรือ ตำบล/อำเภอ ให้ครบถ้วนนะคะ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- กรณีในตจว. หากสถานที่ติดตั้งคนละที่อยู่กับสถานที่จัดส่ง ลูกค้าจะต้องเป็นผู้นำสินค้าไปที่หน้างานด้วยตนเอง และต้องแจ้งที่อยู่ในการติดตั้งเอาไว้ในแชทล่วงหน้านะคะ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- กรณีต้องการผ่อนชำระ ลูกค้าจะต้องเลือกตัวเลือกแบบผ่อน เช่น รวมติดตั้งผ่อน หรือเฉพาะเครื่องผ่อน และจากนั้นต้องไปเลือกบัตรที่จะผ่อน หรือ SPAY LATER ที่ช่องชำระเงินอีกครั้งนะคะ (หากไม่มีบัตรขึ้นแสดงว่าไม่ได้ร่วมรายการผ่อนค่ะ)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- ระยะเวลาการจัดส่งโดยประมาณ 5-7 วันทำการ (กรณีตจว.ไม่นับวันรับสินค้าขึ้นขนส่งเอกชน วันหยุดเสาร์-อาทิตย์ และวันนักขัตฤกษ์)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- ตจว.จะมีเลขแทรคสำหรับให้เช็คพัสดุ (สามารถแจ้งขอได้ในแชทหลังสั่งซื้อ 2-3 วัน) กทม.และปริมณฑลเป็นขนส่งของร้านโดยตรง จะไม่มีเลขแทรค แต่จะมีขนส่งของทางร้านติตด่อนัดก่อนส่งนะคะ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- เจ้าหน้าที่ขนส่ง จัดส่งเฉพาะบริเวณพื้นราบเท่านั้นนะคะ (หากลูกค้าสั่งซื้อแบบรวมติดตั้งในตจว. จะต้องให้ช่างติดตั้งเป็นผู้นำสินค้าขึ้นไปให้ค่ะ) ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- กรณีวันแฟลตเซลล์ ดีเดย์ ระยะเวลา 10-15 วันทำการ (กรณีตจว.ไม่นับวันรับสินค้าขึ้นขนส่งเอกชน วันหยุดเสาร์-อาทิตย์ และวันนักขัตฤกษ์)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "***กรณีสถานะขึ้นว่ากำลังจัดส่ง หรือมีระบุวันที่สินค้าจะถึง เป็นเพียงสถานะอัตโนมัติในระบบเมื่อทำการชิพออเดอร์เท่านั้นค่ะ ซึ่งร้านจัดส่งด้วยขนส่งเอกชน และขนส่งของบริษัทโดยตรง สถานะจึงจะไม่ตรงกับในระบบนะคะ (ลูกค้าสามารถกดขยายเวลาการรับสินค้าไว้ได้ค่ะ หรือหากสถานะปรับเป็นส่งสำเร็จตามระบบอัตโนมัติ ไม่ต้องกังวลนะคะ ทางานจะยังมีหลักฐานว่าลูกค้ายังไม่ได้รับสินค้าค่ะ)***",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "อุปกรณ์สำหรับแอร์ติดผนังจะมีดังนี้ (กรณีสั่งเฉพาะสินค้า)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "1. คอยล์ร้อน (คอมเพรสเซอร์)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "2. คอยล์เย็น (แฟนคอยล์)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "3. รีโมทควบคุม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "4. ท่อระบบ (ท่อน้ำยา) 4เมตร",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "5. บัตรรับประกัน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "6. น้ำยาระบบจากโรงงาน ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "กรณีสั่งซื้อแบบรวมติดตั้ง จะได้รับอุปกรณ์เพิ่มเติมจากร้านดังนี้",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "1. ขาแขวนคอยล์ร้อนแบบมาตรฐาน 1 ชุด",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "2. รางครอบท่อ 2 เมตร + ชุดหัวกระโหลก,ข้องอ อย่างละ 1 ชิ้น",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "***รายละเอียดการติดตั้งทั้งหมด และรายละเอียดส่วนเกินต่างๆจะอยู่ในรูปภาพด้านล่างเพิ่มเติมนะคะ รบกวนลูกค้าพิจารณารายละเอียดให้ครบถ้วนก่อนทำการสั่งซื้อเพื่อรักษาสิทธิ์ของตนเองนะคะ***",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "*****รบกวนตรวจสอบสินค้าให้เรียบร้อย กรณีเซ็นรับสินค้าแล้ว หากต้องการแก้ไข เปลี่ยนแปลง จะมีค่าบริการเพิ่มเติมทุกกรณีค่ะ*****",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "- ใบกำกับภาษี ป้องกันการตกหล่น @twcair (มี@นำหน้า)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
           "text": null,
           "type": 1,
-          "ratio": 0.707,
-          "img_id": "th-11134208-7ra0m-mc90x72y0x8k76",
+          "ratio": 1,
+          "img_id": "th-11134208-81ztn-mlxgluwxgbnn17",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
-          "text": "Aconatic ทีวี 32 นิ้ว LED HD Google TV รุ่น 32HS1000AN ระบบปฏิบัติการ Google/Netflix & Youtube, Wifi, Voice Search, Frameless Design, Dolby Audio,Chromecast Built in (รับประกัน 3 ปี)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81zte-mlxgluwxhq8348",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
-          "text": "• Product Size : 32 inch",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "text": null,
+          "type": 1,
+          "ratio": 0.888,
+          "img_id": "th-11134208-81ztn-mlxgluwxj4sjd7",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
-          "text": "• Resolution : 1366 x 768",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "text": null,
+          "type": 1,
+          "ratio": 0.871,
+          "img_id": "th-11134208-81ztm-mlxgluwxkjczbf",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
-          "text": "• CPU : A55*4-1.5GHz",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "text": null,
+          "type": 1,
+          "ratio": 0.954,
+          "img_id": "th-11134208-81ztf-mlxgn6vanjes76",
           "description_type": 1,
           "empty_paragraph_count": null
         },
         {
-          "text": "• GPU : G31MP2",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• DDR : 1.5GB",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Flash : 8GB",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Veiwing Angle : 178° /178°",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Brightness (nit)(Typ.) : 180",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Color gamut : NTSC68%",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Refresh frequency : 50/60Hz",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Surround : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Dolby Digital (Decoder) : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Dolby Digital Plus (Decoder) : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Audio Output Power (RMS) : 2 x 8W",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Google Assistant Build in : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Netflix : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Prime video : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Youtube : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Chromecast : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• DVB-T/T2 : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• DVB-C : Yes",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Wifi : 2.4G/5G",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Tuner : 1",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• HDMI (1.4) : 2",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• USB (2.0) : 2",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• LAN : 1",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Component : 1",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Earphone : 1",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "• Digital Audio Output (Coaxial & Optical) : 1 (Coaxial)",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81ztg-mlxgn6v72b5se7",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -2064,16 +3269,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-27T07:23:41.561225+00:00",
-  "created_at": "2026-12-27T07:23:20",
-  "request_id": "18a70ff1-2dd0-4e83-9f97-7257b3c2e1a3",
-  "updated_at": "2026-12-27T07:23:28",
+  "timestamp": "2026-12-27T17:23:49.341936+00:00",
+  "created_at": "2026-12-27T17:23:33",
+  "request_id": "b2a52395-511a-443f-aed8-ec230bed09a8",
+  "updated_at": "2026-12-27T17:23:40",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 8.0,
+  "elapsed_time": 7.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/690552099/40508705250",
+    "url": "https://shopee.co.th/product/90449043/1504579691",
     "is_batch_scraping_shopee": true
   }
 }
