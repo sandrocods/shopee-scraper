@@ -1,53 +1,53 @@
 {
   "result": {
     "item": {
-      "flag": 131072,
-      "name": "SB Design Square ตู้ครัว ขนาด 120 ซม. รุ่น DENKI  (ท็อปหินเทียม สีขาว) (120x40x85 ซม.)  แบรนด์ KUCHE",
-      "brand": "SB Furniture(เอสบี เฟอร์นิเจอร์)",
-      "ctime": 1745460207,
-      "image": "sg-11134201-82608-mk0fjn3u720za7",
+      "flag": 196608,
+      "name": "ขวดใส่สบู่เหลวแบบกด ขวดปั๊มโฟมและขวดแบ่งของเหลว ดีไซน์ทรงเหลี่ยมเรียบง่าย KKHOME",
+      "brand": null,
+      "ctime": 1796023507,
+      "image": "sg-11134201-8258v-mw5fz2paf75zb8",
       "liked": false,
-      "price": "869000000",
-      "stock": "4",
-      "title": "SB Design Square ตู้ครัว ขนาด 120 ซม. รุ่น DENKI  (ท็อปหินเทียม สีขาว) (120x40x85 ซม.)  แบรนด์ KUCHE",
+      "price": "7200000",
+      "stock": "173",
+      "title": "ขวดใส่สบู่เหลวแบบกด ขวดปั๊มโฟมและขวดแบ่งของเหลว ดีไซน์ทรงเหลี่ยมเรียบง่าย KKHOME",
       "cat_id": 100636,
       "images": [
-        "sg-11134201-82608-mk0fjn3u720za7",
-        "sg-11134201-8260s-mjtpzqo45af977",
-        "sg-11134201-8261y-mjtpzrhdztac2b",
-        "sg-11134201-8262g-mjtpzs8wa6me46",
-        "sg-11134201-8262t-mjtpzsw6mu4nc7",
-        "sg-11134201-8260u-mjtpztm1c8p35b",
-        "sg-11134201-825zt-mjtpzu5bmtxi26",
-        "sg-11134201-82605-mjtpzuoop72e26",
-        "sg-11134201-8258a-mrifpjksii2oc6"
+        "sg-11134201-8258v-mw5fz2paf75zb8",
+        "sg-11134201-825ak-mw5fz3ig69zl3a",
+        "sg-11134201-8258u-mw5fz452vpcd0c",
+        "sg-11134201-8257x-mw5fz4rd6eio3b",
+        "sg-11134201-82583-mw5fz5auj6z5df",
+        "sg-11134201-825ag-mw5fz5wie7lx9c",
+        "sg-11134201-8258f-mw5fz6dfe7er64",
+        "sg-11134201-8257y-mw5fz6vdkw0439",
+        "sg-11134201-8259q-mw5fz72b3pqee4"
       ],
-      "itemid": 29184667999,
+      "itemid": 57722383071,
       "models": [
         {
-          "name": "",
-          "sold": 29,
-          "price": "869000000",
-          "stock": 4,
-          "itemid": 29184667999,
+          "name": "White-Foaming-400ml",
+          "sold": 0,
+          "price": "7200000",
+          "stock": 104,
+          "itemid": 57722383071,
           "status": 1,
           "extinfo": {
             "sku_image": "",
             "tier_index": [
               0
             ],
-            "is_pre_order": true,
-            "estimated_days": 8
+            "is_pre_order": false,
+            "estimated_days": 2
           },
-          "item_id": 29184667999,
-          "modelid": 285068719532,
+          "item_id": 57722383071,
+          "modelid": 303125098115,
           "name_tr": null,
-          "model_id": "285068719532",
+          "model_id": "303125098115",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 531793166419037,
+          "promotionid": 530441891692740,
           "is_clickable": true,
-          "normal_stock": 4,
+          "normal_stock": 104,
           "price_stocks": [
             {
               "promotion_type": 301,
@@ -60,37 +60,78 @@
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 531793166419037,
+          "promotion_id": 530441891692740,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "1000000000",
-          "is_lowest_price_at_shopee": true,
+          "price_before_discount": "16000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "White-Normal-600ml",
+          "sold": 0,
+          "price": "7700000",
+          "stock": 69,
+          "itemid": 57722383071,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 57722383071,
+          "modelid": 303125098116,
+          "name_tr": null,
+          "model_id": "303125098116",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 530441891692740,
+          "is_clickable": true,
+          "normal_stock": 69,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 530441891692740,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "16000000",
+          "is_lowest_price_at_shopee": false,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         }
       ],
-      "shopid": 37151635,
+      "shopid": 886613297,
       "status": 1,
       "is_mart": false,
-      "item_id": 29184667999,
-      "shop_id": 37151635,
+      "item_id": 57722383071,
+      "shop_id": 886613297,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 1120446,
+      "brand_id": 0,
+      "cod_flag": null,
       "currency": "THB",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 8,
+      "cmt_count": 0,
       "coin_info": {
-        "coin_earn_items": [
-          {
-            "coin_earn": 0
-          }
-        ],
+        "coin_earn_items": [],
         "coin_earn_label": null,
         "spend_cash_unit": 100000
       },
@@ -98,53 +139,35 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1014045,
-        1433607,
-        1383578,
-        1433620,
-        1009116,
-        1908622,
-        1400095024,
-        1400175096,
-        844931064601283,
-        2073655,
-        2058593,
-        298643324,
-        2103586,
-        298938367,
-        1798588,
-        998091087,
-        2098592,
-        2108635,
-        1000110,
-        1000028,
         1001365,
+        1000028,
+        1908622,
+        1000110,
+        2058593,
         2218676,
-        299103340,
-        700960304,
+        298888364,
+        700640027,
+        844931086908638,
+        844931064601283,
         822059879271430,
-        822120593837580,
-        299283385,
-        1428713,
-        1718087960,
-        300023314,
+        822120593886220,
+        299033477,
+        298923318,
         298628334,
-        1718487979,
-        1400970035,
+        843623424279161,
         2063604,
-        298893326,
+        2288632,
         2058592,
-        2058612,
-        2288631,
-        2063618,
         998286006,
-        1718487989,
-        2063592,
-        2288632
+        2288631,
+        298893326,
+        2063618,
+        2058612,
+        2063592
       ],
       "pack_size": "",
-      "price_max": "869000000",
-      "price_min": "869000000",
+      "price_max": "7700000",
+      "price_min": "7200000",
       "attributes": null,
       "categories": [
         {
@@ -154,15 +177,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 100713,
+          "catid": 100709,
           "no_sub": false,
-          "display_name": "เฟอร์นิเจอร์",
+          "display_name": "ห้องน้ำ",
           "is_default_subcat": false
         },
         {
-          "catid": 101173,
+          "catid": 101133,
           "no_sub": true,
-          "display_name": "ตู้เก็บของ",
+          "display_name": "ที่วางสบู่",
           "is_default_subcat": false
         }
       ],
@@ -171,29 +194,29 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "ตู้ครัว รุ่น Denki ใช้กับเตาไฟฟ้า ขนาด 120 ซม. สีขาว ตัดกับท็อปหินเทียม สีขาว คุณสมบัติ ทนความร้อน ทนรอยขีดข่วน ตู้ครัวหน้าบานเปิด สไตล์ Minimal มาพร้อมฟังก์ชั่น ช่องใส่ไมโครเวฟด้านบน, ตู้เก็บของด้านล่าง และฟังก์ชันถังขยะ ฝาเปิด-ปิด สำหรับทิ้งขยะ ขนาด 39 ลิตร สะดวกต่อการใช้งาน ขนาดเหมาะกับการใช้งานในคอนโด บ้านทาวน์โฮม และหอพัก **ราคาไม่รวมเครื่องใช้ไฟฟ้า เเละอุปกรณ์ตกเเต่ง *ข้อควรระวังสำหรับการใช้งานท็อปหินเทียม 1. หลีกเลี่ยงวางของร้อนจัดโดยตรง ควรใช้แผ่นรองกันความร้อน 2. ห้ามใช้เป็นเขียง ควรใช้เขียงรองทุกครั้ง 3. หลีกเลี่ยงน้ำยาสารเคมีรุนแรง อาจทำให้ผิวเสียหาย 4. ระวังแรงกระแทก ของหนักตกใส่อาจทำให้บิ่นหรือแตก 5. ทำความสะอาดด้วยผ้านุ่มและน้ำสบู่อ่อน เช็ดให้แห้งทุกครั้ง 6. เช็ดคราบอาหารและเครื่องดื่มทันที ป้องกันคราบฝังแน่น 7. หลีกเลี่ยงการยืนหรือกระแทกบริเวณที่ไม่มีตู้รองรับ\nตู้ครัว รุ่น Denki ใช้กับเตาไฟฟ้า ขนาด 120 ซม. สีขาว ตัดกับท็อปหินควอทซ์สีขาว คุณสมบัติ ทนความร้อน ทนรอยขีดข่วน ตู้ครัวหน้าบานเปิด สไตล์ Minimal มาพร้อมฟังก์ชั่น ช่องใส่ไมโครเวฟด้านบน, ตู้เก็บของด้านล่าง และฟังก์ชันถังขยะ ฝาเปิด-ปิด สำหรับทิ้งขยะ สะดวกต่อการใช้งาน ขนาดเหมาะกับการใช้งานในคอนโด บ้านทาวน์โฮม และหอพัก **ราคาไม่รวมเครื่องใช้ไฟฟ้า เเละอุปกรณ์ตกเเต่ง\n\nหมายเหตุ\n1. เมื่อลูกค้าทำรายการชำระเงินสำเร็จ จะได้รับ SMS จาก SBDesignSq ยืนยันคำสั่งซื้อ พร้อมลิงก์เลือกเปลี่ยนวันจัดส่ง ก่อนจัดส่งสินค้า จะมีเจ้าหน้าที่โทรติดต่อยืนยันวันและเวลาจัดส่งอีกครั้ง\n2. เมื่อมียอดสั่งซื้อครบ 7,000 บาทขึ้นไป บริการจัดส่งและติดตั้งฟรี (เฉพาะสินค้าที่ร่วมรายการ เงื่อนไขภายใต้บริษัทกำหนด) หากมียอดสั่งซื้อต่ำกว่า 7,000 บาท มีค่าบริการจัดส่ง และติดตั้งตามพื้นที่จัดส่งของลูกค้า \n**พื้นที่ห่างไกลบางอำเภอ ทางร้านจะแชทแจ้งทางข้อความ หรือโทรแจ้งค่าขนส่งพร้อมประกอบติดตั้งเพิ่มเติม\n3. สินค้าจัดส่งภายใน 10-14 วัน เฉพาะกรุงเทพและปริมณฑล, จัดส่งภายใน 15 - 30 วัน สำหรับพื้นที่ต่างจังหวัด (เขตพื้นที่ดอย ภูเขา จะใช้เวลาจัดส่งนานกว่าปกติ)\n4. หากไม่มีผู้รับสินค้าในวันที่จัดส่งสินค้า ทางบริษัทฯ จำเป็นต้องขนสินค้ากลับโรงงาน ซึ่งทำให้มีค่าใช้จ่ายในการขนส่งขากลับและนำกลับมาส่งใหม่อีกครั้ง โดยคิดค่าบริการ (รอบสอง) สำหรับสินค้าน็อคดาวน์ครั้งละ 1,500 บาท\n5. กรณีจัดส่งและติดตั้งบนคอนโดหรืออาคาร โดยไม่มีลิฟต์ขนส่งหรือสินค้าไม่สามารถนำเข้าลิฟท์ได้ พนักงานจะขนสินค้าขึ้นทางบันได บริการยกสินค้าขึ้นให้ฟรี ระหว่างชั้นที่ 1-3 ตั้งแต่ชั้นที่ 4 ขึ้นไป คิดค่าบริการเพิ่มชั้นละ 500 บาท (หรือเริ่มนับจากชั้นที่รถวนขึ้นไม่ได้)\n6. ขอสงวนสิทธิ์จัดส่งสินค้า 1 คำสั่งซื้อ ต่อ 1 สถานที่จัดส่งเท่านั้น\n7. ขอสงวนสิทธิ์ในการยกเลิกการคำสั่งซื้อ พื้นที่ที่ไม่สามารถจัดส่งได้ ได้แก่ จังหวัด ยะลา ปัตตานี นราธิวาส แม่ฮ่องสอน เกาะต่างๆ และอ.สังขละบุรี จ.กาญจนบุรี, อ.ท่าสองยาง อ.อุ้มผาง อ.พบพระ อ.สามเงา จ.ตาก, อ.ทุ่งช้าง อ.บ่อเกลือ อ.ปัว อ.สองแคว อ.เฉลิมพระเกียรติ อ.เชียงกลาง จ.น่าน, อ.บุ่งคล้า อ.ศรีวิไล อ.เมืองบึงกาฬ จ.บึงกาฬ, อ.คุระบุรี จ.พังงา, อ.สุขสำราญ จ.ระนอง, อ.บ้านโคก อ.ฟากท่า จ.อุตรดิตถ์, อ.อมก๋อย จ.เชียงใหม่\n8. ขอสงวนสิทธิ์ในการยกเลิกการคำสั่งซื้อ หากพบว่าระบบมีการแสดงราคาที่ผิดปกติ หรือเกิดข้อผิดพลาดภาพและข้อมูลจากระบบ โดยไม่ต้องแจ้งให้ทราบล่วงหน้า และขออภัยมา ณ โอกาสนี้\n9. ขอสงวนสิทธิ์ไม่รับเปลี่ยนสินค้า คืนสินค้า คืนเงิน กรณีที่สินค้าประกอบติดตั้งแล้ว หากลูกค้ายืนยันเปลี่ยนสินค้า คืนสินค้า คืนเงิน ลูกค้าต้องรับผิดชอบค่าส่งสินค้าคืนและมูลค่าสินค้าที่เสื่อมสภาพสูงสุด 35% ของราคาสินค้า (กรุณาทักแชทติดต่อเจ้าหน้าที่)\n10. ลูกค้าจะได้รับใบกำกับภาษีทาง SMS ตามหมายเลขโทรศัพท์ที่ลูกค้าระบุในระบบ ภายใน 7 วันทำการหลังจากจัดส่งสินค้า และสามารถเปลี่ยนแปลงแก้ไขใบกำกับภาษีได้ภายใน 7 วันนับจากวันออกเอกสาร",
-      "global_sold": 30,
+      "description": "ขวดปั๊มสบู่เหลวทรงเหลี่ยม ขวดเติมของเหลวอเนกประสงค์\n\nสี: White\nขนาด:\nWhite-Foaming-400ml：7.5*7.5*16.5cm\nWhite-Normal-600ml：6.5*6.5*22.5cm\n\nอัตราส่วนผสมสำหรับแบบหัวปั๊มโฟม：น้ำยา 1 ส่วน : น้ำ 4–8 ส่วน\n\nคุณสมบัติ:\n☑รูปทรงสวยงาม จัดวางบนอ่างล้างหน้า ชั้นวางของ หรือโต๊ะเครื่องแป้งได้อย่างลงตัว\n☑มีแบบหัวปั๊มโฟมและแบบหัวปั๊มธรรมดา แต่ละแบบมีความจุและลักษณะการใช้งานแตกต่างกัน\n☑สามารถเปิดเติมผลิตภัณฑ์ที่ต้องการได้ ช่วยให้จัดเก็บของใช้ประจำวันเป็นระเบียบ\n☑กดใช้งานง่าย เหมาะสำหรับแบ่งบรรจุผลิตภัณฑ์ชนิดเหลวที่ใช้เป็นประจำ\n☑เหมาะสำหรับสบู่เหลว แชมพู ครีมอาบน้ำ โลชั่น และผลิตภัณฑ์อื่นๆ ที่เหมาะกับหัวปั๊ม\n\nสังเกต:\n（1）จัดส่งจากประเทศไทย\n（2）เราจะส่งพัสดุภายใน 24 ~ 48 ชั่วโมงเมื่อเราได้รับคำสั่งซื้อ ร้านหยุดทุกวันอาทิตย์และวันนักขัติฤกษ์นะคะ\n（3）เนื่องจากการวัดด้วยตนเองอนุญาตให้มีข้อผิดพลาด 1-3 มม. ก่อนเสนอราคาโปรดตรวจสอบว่าคุณไม่ทราบ\n（4）เนื่องจากความละเอียดแสงความคมชัดและเหตุผลอื่น ๆ ของจอคอมพิวเตอร์สีจริงอาจแตกต่างจากภาพที่แสดงเล็กน้อย ฉันอยากให้คุณเข้าใจ\n（5）หากคุณมีคำถามใด ๆ เกี่ยวกับผลิตภัณฑ์โปรดอย่ารีบเร่งที่จะให้ความเห็นเชิงลบโปรดติดต่อเราได้ทันเวลาสิ่งนี้สำคัญมาก! หากคุณชอบผลิตภัณฑ์และบริการของเราฉันหวังว่าคุณจะให้ห้าดาวแก่เราขอบคุณ\n",
+      "global_sold": 0,
       "item_rating": {
-        "rating_star": 4.875,
+        "rating_star": 0,
         "rating_count": [
-          8,
           0,
           0,
           0,
-          1,
-          7
+          0,
+          0,
+          0
         ],
-        "total_rating_count": 8
+        "total_rating_count": 0
       },
       "item_status": "normal",
-      "liked_count": 344,
+      "liked_count": 0,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
-      "is_pre_order": true,
+      "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "4",
+      "normal_stock": "173",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
@@ -206,67 +229,104 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11045178,
+          "catid": 11045174,
           "no_sub": false,
-          "display_name": "เฟอร์นิเจอร์",
+          "display_name": "ห้องน้ำ",
           "is_default_subcat": false
         },
         {
-          "catid": 11045815,
+          "catid": 11045779,
           "no_sub": true,
-          "display_name": "ตู้และลิ้นชัก",
+          "display_name": "อุปกรณ์จัดเก็บในห้องน้ำ",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": false,
-      "shop_location": "จังหวัดนนทบุรี",
-      "show_discount": 13,
-      "stock_display": "4",
+      "shop_location": "จังหวัดสมุทรปราการ",
+      "show_discount": 55,
+      "stock_display": "173",
       "description_tr": null,
       "discount_stock": null,
-      "estimated_days": 8,
+      "estimated_days": 2,
       "invoice_option": null,
       "is_super_vitem": null,
       "is_unavailable": false,
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 30,
+      "historical_sold": 0,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "options",
           "type": 0,
-          "images": null,
+          "images": [
+            "sg-11134201-8259m-mw5fz785on4c00",
+            "sg-11134201-825az-mw5fz7e5owlcfb"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "White-Foaming-400ml",
+            "White-Normal-600ml"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [],
+      "video_info_list": [
+        {
+          "vid": "th-11110106-6va0d-mw5fzebuycy08a",
+          "formats": [
+            {
+              "url": "https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+              "defn": "V720P",
+              "path": "api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+              "width": 720,
+              "format": 1600008,
+              "height": 720,
+              "profile": "MP4"
+            }
+          ],
+          "version": 2,
+          "duration": 23,
+          "mms_data": "{\"vid\":\"th-11110106-6va0d-mw5fzebuycy08a\",\"biz\":107,\"duration\":23200,\"create_time\":1796023515,\"update_time\":1796023517,\"serviceID\":2,\"cover\":\"https://down-tx-th.img.susercontent.com/th-11110106-6va0d-mw5fzebuycy08a_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4\",\"width\":720,\"height\":720,\"bitrate\":352448,\"abitrate\":0,\"size\":1029923,\"fps\":25,\"duration\":23200,\"update_time\":1796023523,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":265684,\"abitrate\":0,\"size\":778306,\"fps\":25,\"duration\":23200,\"update_time\":1796023529,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16003091796023523.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16003091796023523.mp4\",\"width\":720,\"height\":720,\"bitrate\":291566,\"abitrate\":0,\"size\":856238,\"fps\":25,\"duration\":23200,\"update_time\":1796023534,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+          "video_id": "api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+          "thumb_url": "th-11110106-6va0d-mw5fzebuycy08a_cover",
+          "item_cover": null,
+          "default_format": {
+            "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.default.mp4",
+            "defn": "V540P",
+            "path": "",
+            "width": 540,
+            "format": 1600323,
+            "height": 540,
+            "profile": "MP4"
+          },
+          "is_aigc_item_cover": null
+        }
+      ],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
       "is_free_shipping": false,
-      "is_official_shop": true,
+      "is_official_shop": false,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
       "is_alcohol_product": false,
       "is_category_failed": null,
-      "min_purchase_limit": 0,
+      "min_purchase_limit": 1,
       "shipping_icon_type": 0,
       "social_proof_label": null,
       "should_show_amp_tag": true,
@@ -277,14 +337,202 @@
       "is_partial_fulfilled": false,
       "is_prescription_item": false,
       "is_service_by_shopee": false,
-      "max_quantity_display": "4",
+      "max_quantity_display": "สินค้าพร้อมส่ง",
       "selected_real_models": null,
       "welcome_package_type": null,
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "1000000000",
-      "rich_text_description": null,
+      "price_before_discount": "16000000",
+      "rich_text_description": {
+        "paragraph_list": [
+          {
+            "text": "ขวดปั๊มสบู่เหลวทรงเหลี่ยม ขวดเติมของเหลวอเนกประสงค์",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "สี: White",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ขนาด:",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "White-Foaming-400ml：7.5*7.5*16.5cm",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "White-Normal-600ml：6.5*6.5*22.5cm",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "อัตราส่วนผสมสำหรับแบบหัวปั๊มโฟม：น้ำยา 1 ส่วน : น้ำ 4–8 ส่วน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "คุณสมบัติ:",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "☑รูปทรงสวยงาม จัดวางบนอ่างล้างหน้า ชั้นวางของ หรือโต๊ะเครื่องแป้งได้อย่างลงตัว",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "☑มีแบบหัวปั๊มโฟมและแบบหัวปั๊มธรรมดา แต่ละแบบมีความจุและลักษณะการใช้งานแตกต่างกัน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "☑สามารถเปิดเติมผลิตภัณฑ์ที่ต้องการได้ ช่วยให้จัดเก็บของใช้ประจำวันเป็นระเบียบ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "☑กดใช้งานง่าย เหมาะสำหรับแบ่งบรรจุผลิตภัณฑ์ชนิดเหลวที่ใช้เป็นประจำ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "☑เหมาะสำหรับสบู่เหลว แชมพู ครีมอาบน้ำ โลชั่น และผลิตภัณฑ์อื่นๆ ที่เหมาะกับหัวปั๊ม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 10001,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": 1
+          },
+          {
+            "text": "สังเกต:",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "（1）จัดส่งจากประเทศไทย",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "（2）เราจะส่งพัสดุภายใน 24 ~ 48 ชั่วโมงเมื่อเราได้รับคำสั่งซื้อ ร้านหยุดทุกวันอาทิตย์และวันนักขัติฤกษ์นะคะ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "（3）เนื่องจากการวัดด้วยตนเองอนุญาตให้มีข้อผิดพลาด 1-3 มม. ก่อนเสนอราคาโปรดตรวจสอบว่าคุณไม่ทราบ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "（4）เนื่องจากความละเอียดแสงความคมชัดและเหตุผลอื่น ๆ ของจอคอมพิวเตอร์สีจริงอาจแตกต่างจากภาพที่แสดงเล็กน้อย ฉันอยากให้คุณเข้าใจ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "（5）หากคุณมีคำถามใด ๆ เกี่ยวกับผลิตภัณฑ์โปรดอย่ารีบเร่งที่จะให้ความเห็นเชิงลบโปรดติดต่อเราได้ทันเวลาสิ่งนี้สำคัญมาก! หากคุณชอบผลิตภัณฑ์และบริการของเราฉันหวังว่าคุณจะให้ห้าดาวแก่เราขอบคุณ",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "sg-11134202-8259v-mw5fz7k32yvd80",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          }
+        ],
+        "source_language": null
+      },
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
       "is_live_streaming_price": null,
@@ -293,20 +541,20 @@
       "presale_dday_start_time": null,
       "show_original_guarantee": null,
       "size_tier_variation_idx": null,
-      "all_models_has_pre_order": true,
+      "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
-      "is_preferred_plus_seller": false,
+      "is_preferred_plus_seller": true,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "1000000000",
-      "price_min_before_discount": "1000000000",
+      "price_max_before_discount": "16000000",
+      "price_min_before_discount": "16000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": false,
       "has_model_with_available_shopee_stock": false,
@@ -319,13 +567,9 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 8,
+    "cmt_count": 0,
     "coin_info": {
-      "coin_earn_items": [
-        {
-          "coin_earn": 0
-        }
-      ],
+      "coin_earn_items": [],
       "coin_earn_label": null,
       "spend_cash_unit": 100000
     },
@@ -347,10 +591,10 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": true,
+      "show_official_shop_label_in_title": false,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -358,19 +602,19 @@
     "designer_info": null,
     "product_price": {
       "price": {
-        "range_max": "808100000",
-        "range_min": "808100000",
+        "range_max": "7700000",
+        "range_min": "7200000",
         "price_mask": null,
         "single_value": -1
       },
       "labels": null,
-      "discount": 19,
+      "discount": 55,
       "pack_size": "",
       "hide_price": false,
       "price_model": {
-        "price_max_model_id": null,
-        "price_min_model_id": null,
-        "price_single_model_id": 285068719532
+        "price_max_model_id": 303125098116,
+        "price_min_model_id": 303125098115,
+        "price_single_model_id": null
       },
       "discount_text": null,
       "hide_discount": false,
@@ -378,12 +622,12 @@
       "price_subtext": null,
       "has_final_price": true,
       "price_promotion": {
-        "price_max_promotion_id": null,
-        "price_min_promotion_id": null,
-        "price_max_promotion_type": null,
-        "price_min_promotion_type": null,
-        "price_single_promotion_id": 531793166419037,
-        "price_single_promotion_type": 301
+        "price_max_promotion_id": 530441891692740,
+        "price_min_promotion_id": 530441891692740,
+        "price_max_promotion_type": 301,
+        "price_min_promotion_type": 301,
+        "price_single_promotion_id": null,
+        "price_single_promotion_type": null
       },
       "final_price_info": null,
       "installment_info": null,
@@ -393,8 +637,8 @@
       "spl_installment_info": null,
       "instalment_cta_action": null,
       "price_before_discount": {
-        "range_max": "1000000000",
-        "range_min": "1000000000",
+        "range_max": "16000000",
+        "range_min": "16000000",
         "price_mask": null,
         "single_value": -1
       },
@@ -403,59 +647,64 @@
       "show_non_logged_in_price_indicator": false
     },
     "shipping_info": null,
-    "shipping_meta": null,
+    "shipping_meta": {
+      "show_cod": null,
+      "show_mart": false,
+      "show_next_day_delivery": false,
+      "show_fufilled_by_shopee": null
+    },
     "shop_detailed": {
-      "name": "SB Design Marketplace",
-      "ctime": 1507021104,
-      "place": "อำเภอบางบัวทอง, จังหวัดนนทบุรี",
+      "name": "KK-HOME",
+      "ctime": 1666231983,
+      "place": "อำเภอบางบ่อ, จังหวัดสมุทรปราการ",
       "banner": {
         "shopee_choice": null
       },
       "is_3pf": false,
       "is_scs": false,
-      "shopid": 37151635,
+      "shopid": 886613297,
       "status": 1,
-      "userid": 37153020,
+      "userid": 886655118,
       "account": {
         "status": 1,
-        "portrait": "th-11134216-81ztg-mpd3z38ee8en63",
-        "username": "sb_designsquare"
+        "portrait": "483d5edd97372c723dfdda0a6016b2fc",
+        "username": "korea_japan_kkhome"
       },
       "is_mart": false,
       "vacation": false,
       "is_outlet": false,
-      "item_count": 5217,
-      "rating_bad": 869,
+      "item_count": 339,
+      "rating_bad": 970,
       "sold_total": null,
       "is_high_end": false,
       "is_pharmacy": false,
       "outlet_shop": null,
-      "rating_good": 139916,
-      "rating_star": 4.878386,
+      "rating_good": 107910,
+      "rating_star": 4.819456,
       "session_info": null,
-      "rating_normal": 2616,
-      "response_rate": 82,
-      "response_time": 7599,
+      "rating_normal": 3522,
+      "response_rate": 100,
+      "response_time": 20,
       "session_infos": null,
-      "shop_location": "จังหวัดนนทบุรี",
-      "follower_count": 2035076,
+      "shop_location": "จังหวัดสมุทรปราการ",
+      "follower_count": 91205,
       "is_smeter_shop": false,
       "is_instant_mart": false,
       "vacation_status": null,
       "authorized_brand": null,
       "display_fbs_logo": false,
       "fbs_display_type": 0,
-      "is_official_shop": true,
+      "is_official_shop": false,
       "is_shopee_choice": false,
-      "last_active_time": 1798544407,
+      "last_active_time": 1798562457,
       "shop_location_tr": null,
       "favorite_shop_info": null,
       "is_chatroom_online": null,
-      "is_shopee_verified": false,
+      "is_shopee_verified": true,
       "sold_total_display": null,
       "is_individual_seller": null,
-      "is_preferred_plus_seller": false,
-      "show_official_shop_label": true,
+      "is_preferred_plus_seller": true,
+      "show_official_shop_label": false,
       "display_shopee_choice_tick": false
     },
     "shop_vouchers": null,
@@ -502,22 +751,72 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": null,
+      "video": {
+        "vid": "th-11110106-6va0d-mw5fzebuycy08a",
+        "formats": [
+          {
+            "url": "https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+            "defn": "V720P",
+            "path": "api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+            "width": 720,
+            "format": 1600008,
+            "height": 720,
+            "profile": "MP4"
+          }
+        ],
+        "version": 2,
+        "duration": 23,
+        "mms_data": "{\"vid\":\"th-11110106-6va0d-mw5fzebuycy08a\",\"biz\":107,\"duration\":23200,\"create_time\":1796023515,\"update_time\":1796023517,\"serviceID\":2,\"cover\":\"https://down-tx-th.img.susercontent.com/th-11110106-6va0d-mw5fzebuycy08a_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4\",\"width\":720,\"height\":720,\"bitrate\":352448,\"abitrate\":0,\"size\":1029923,\"fps\":25,\"duration\":23200,\"update_time\":1796023523,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":265684,\"abitrate\":0,\"size\":778306,\"fps\":25,\"duration\":23200,\"update_time\":1796023529,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16003091796023523.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16003091796023523.mp4\",\"width\":720,\"height\":720,\"bitrate\":291566,\"abitrate\":0,\"size\":856238,\"fps\":25,\"duration\":23200,\"update_time\":1796023534,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+        "video_id": "api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+        "thumb_url": "th-11110106-6va0d-mw5fzebuycy08a_cover",
+        "item_cover": null,
+        "default_format": {
+          "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.default.mp4",
+          "defn": "V540P",
+          "path": "",
+          "width": 540,
+          "format": 1600323,
+          "height": 540,
+          "profile": "MP4"
+        },
+        "is_aigc_item_cover": null
+      },
       "images": [
-        "sg-11134201-82608-mk0fjn3u720za7",
-        "sg-11134201-8260s-mjtpzqo45af977",
-        "sg-11134201-8261y-mjtpzrhdztac2b",
-        "sg-11134201-8262g-mjtpzs8wa6me46",
-        "sg-11134201-8262t-mjtpzsw6mu4nc7",
-        "sg-11134201-8260u-mjtpztm1c8p35b",
-        "sg-11134201-825zt-mjtpzu5bmtxi26",
-        "sg-11134201-82605-mjtpzuoop72e26",
-        "sg-11134201-8258a-mrifpjksii2oc6"
+        "sg-11134201-8258v-mw5fz2paf75zb8",
+        "sg-11134201-825ak-mw5fz3ig69zl3a",
+        "sg-11134201-8258u-mw5fz452vpcd0c",
+        "sg-11134201-8257x-mw5fz4rd6eio3b",
+        "sg-11134201-82583-mw5fz5auj6z5df",
+        "sg-11134201-825ag-mw5fz5wie7lx9c",
+        "sg-11134201-8258f-mw5fz6dfe7er64",
+        "sg-11134201-8257y-mw5fz6vdkw0439",
+        "sg-11134201-8259q-mw5fz72b3pqee4"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "sg-11134201-8259m-mw5fz785on4c00",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-8259m-mw5fz785on4c00",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "sg-11134201-825az-mw5fz7e5owlcfb",
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-825az-mw5fz7e5owlcfb",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": {
         "type": 0,
-        "image": "th-11134258-81ztl-mx10qn0fylfk61",
+        "image": "th-11134258-7r98z-lza9f5c8o71l63",
         "description": "",
         "is_pre_order": null,
         "preview_end_time": null
@@ -532,8 +831,41 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
+          "image": null,
+          "video": {
+            "vid": "th-11110106-6va0d-mw5fzebuycy08a",
+            "formats": [
+              {
+                "url": "https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+                "defn": "V720P",
+                "path": "api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+                "width": 720,
+                "format": 1600008,
+                "height": 720,
+                "profile": "MP4"
+              }
+            ],
+            "version": 2,
+            "duration": 23,
+            "mms_data": "{\"vid\":\"th-11110106-6va0d-mw5fzebuycy08a\",\"biz\":107,\"duration\":23200,\"create_time\":1796023515,\"update_time\":1796023517,\"serviceID\":2,\"cover\":\"https://down-tx-th.img.susercontent.com/th-11110106-6va0d-mw5fzebuycy08a_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4\",\"width\":720,\"height\":720,\"bitrate\":352448,\"abitrate\":0,\"size\":1029923,\"fps\":25,\"duration\":23200,\"update_time\":1796023523,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.default.mp4\",\"width\":540,\"height\":540,\"bitrate\":265684,\"abitrate\":0,\"size\":778306,\"fps\":25,\"duration\":23200,\"update_time\":1796023529,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16003091796023523.mp4\",\"url\":\"https://down-bs-th.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16003091796023523.mp4\",\"width\":720,\"height\":720,\"bitrate\":291566,\"abitrate\":0,\"size\":856238,\"fps\":25,\"duration\":23200,\"update_time\":1796023534,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
+            "video_id": "api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.16000081796023516.mp4",
+            "thumb_url": "th-11110106-6va0d-mw5fzebuycy08a_cover",
+            "item_cover": null,
+            "default_format": {
+              "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/th-11110106-6va0d-mw5fzebuycy08a.default.mp4",
+              "defn": "V540P",
+              "path": "",
+              "width": 540,
+              "format": 1600323,
+              "height": 540,
+              "profile": "MP4"
+            },
+            "is_aigc_item_cover": null
+          }
+        },
+        {
           "image": {
-            "url": "sg-11134201-82608-mk0fjn3u720za7",
+            "url": "sg-11134201-8258v-mw5fz2paf75zb8",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -543,7 +875,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-8260s-mjtpzqo45af977",
+            "url": "sg-11134201-825ak-mw5fz3ig69zl3a",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -553,7 +885,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-8261y-mjtpzrhdztac2b",
+            "url": "sg-11134201-8258u-mw5fz452vpcd0c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -563,7 +895,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-8262g-mjtpzs8wa6me46",
+            "url": "sg-11134201-8257x-mw5fz4rd6eio3b",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -573,7 +905,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-8262t-mjtpzsw6mu4nc7",
+            "url": "sg-11134201-82583-mw5fz5auj6z5df",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -583,7 +915,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-8260u-mjtpztm1c8p35b",
+            "url": "sg-11134201-825ag-mw5fz5wie7lx9c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -593,7 +925,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-825zt-mjtpzu5bmtxi26",
+            "url": "sg-11134201-8258f-mw5fz6dfe7er64",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -603,7 +935,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-82605-mjtpzuoop72e26",
+            "url": "sg-11134201-8257y-mw5fz6vdkw0439",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -613,7 +945,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-8258a-mrifpjksii2oc6",
+            "url": "sg-11134201-8259q-mw5fz72b3pqee4",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -626,33 +958,67 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "White-Foaming-400ml",
+          "image": "sg-11134201-8259m-mw5fz785on4c00",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-8259m-mw5fz785on4c00",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-8259m-mw5fz785on4c00",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "White-Normal-600ml",
+          "image": "sg-11134201-825az-mw5fz7e5owlcfb",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "sg-11134201-825az-mw5fz7e5owlcfb",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "sg-11134201-825az-mw5fz7e5owlcfb",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 8,
-      "global_sold": 30,
+      "cmt_count": 0,
+      "global_sold": 0,
       "hide_rating": false,
-      "liked_count": 344,
-      "rating_star": 4.875,
+      "liked_count": 0,
+      "rating_star": 0,
       "hide_reviews": false,
       "rating_count": [
-        8,
         0,
         0,
         0,
-        1,
-        7
+        0,
+        0,
+        0
       ],
-      "historical_sold": 30,
+      "historical_sold": 0,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": 8,
+      "total_rating_count": 0,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
@@ -678,64 +1044,16 @@
     "service_drawer": {
       "services": [
         {
-          "id": 25,
-          "icon": "th-11134258-7rasl-m16xwcf45stwc2",
+          "id": 22,
+          "icon": "th-11134258-7rasi-m16xwc9aebsk37",
           "type": null,
-          "title": "คืนเงิน/สินค้าฟรีใน 15 วัน",
+          "title": "เก็บเงินปลายทาง",
           "insurance": null,
-          "description": "กรณีที่ได้รับสินค้าผิด/มีตำหนิเพียงแจ้งเรื่องภายใน 15 วันหลังจากที่ได้รับสินค้าและหากคำขอเป็นไปตามเงื่อนไขที่บริษัทฯ กำหนด ลูกค้าจะได้รับเงินคืนเต็มจำนวน รับประกันการช้อปได้อย่างสบายใจและไม่มีค่าใช้จ่ายเพิ่มเติม",
+          "description": "ชำระเงินค่าสินค้าเมื่อคำสั่งซื้อจัดส่งถึงคุณ ระบบจะใช้ระยะเวลาในการอนุมัติคำสั่งซื้อเก็บเงินปลายทางภายใน 30 นาที",
           "free_return": null,
           "product_type": 0,
           "redirection_url": "",
           "insurance_drawer": null
-        },
-        {
-          "id": 26,
-          "icon": "th-11134258-7rasj-m16xwciq0it0a1",
-          "type": null,
-          "title": "ของแท้ 100%",
-          "insurance": null,
-          "description": "Shopee รับประกันว่าสินค้าใน Shopee Mall ทุกชิ้นเป็นของแท้ 100% หากคุณได้รับสินค้าปลอม Shopee การันตีคืนเงินเป็น 2 เท่า ของราคาสินค้าที่คุณจ่าย",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "",
-          "insurance_drawer": null
-        },
-        {
-          "id": 27,
-          "icon": "th-11134258-7rasj-m2t5xiu87kibf8",
-          "type": null,
-          "title": "ดีลพิเศษแบรนด์ชั้นนำ",
-          "insurance": null,
-          "description": "ช้อปสนุกกับดีลพิเศษจากแบรนด์ชั้นนำที่ Shopee Mall",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "",
-          "insurance_drawer": null
-        },
-        {
-          "id": 30,
-          "icon": "th-11134258-7rasd-m16xwchw1qno49",
-          "type": null,
-          "title": "ความคุ้มครองสินค้า",
-          "insurance": null,
-          "description": "เรียนรู้เพิ่มเติม",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=1672933236801559003",
-          "insurance_drawer": {}
-        },
-        {
-          "id": 30,
-          "icon": "th-11134258-7rasd-m16xwchw1qno49",
-          "type": null,
-          "title": "ความคุ้มครองสินค้า",
-          "insurance": null,
-          "description": "เรียนรู้เพิ่มเติม",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210842088935241225",
-          "insurance_drawer": {}
         }
       ]
     },
@@ -747,31 +1065,39 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "808100000"
+        "single_value": "7200000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "1000000000"
+        "single_value": "16000000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "options",
         "type": 0,
+        "images": [
+          "sg-11134201-8259m-mw5fz785on4c00",
+          "sg-11134201-825az-mw5fz7e5owlcfb"
+        ],
         "options": [
-          ""
+          "White-Foaming-400ml",
+          "White-Normal-600ml"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": {
-      "model_id": 285068719532,
+      "model_id": 303125098115,
       "free_return": null,
-      "free_shipping": null,
-      "pre_order_text": "พรีออเดอร์ (จัดส่งใน 8 วัน)",
+      "free_shipping": {
+        "has_fss": true,
+        "min_spend": null
+      },
+      "pre_order_text": "",
       "has_free_return": null,
       "delivery_address": {
         "city": "เขตพระนคร",
@@ -785,106 +1111,185 @@
         "longitude": 100.4951406,
         "vn_data_version": null
       },
-      "show_shipping_to": false,
+      "show_shipping_to": true,
       "shipping_fee_info": {
         "price": {
           "range_max": -1,
           "range_min": -1,
           "price_mask": null,
-          "single_value": 5000000
+          "single_value": 0
         },
         "warning": null,
-        "ship_from_location": "จังหวัดนนทบุรี",
+        "ship_from_location": "จังหวัดสมุทรปราการ",
         "shipping_icon_type": 0
       },
       "shipping_info_text": {
-        "edt_to": -62135596800,
-        "edt_from": -62135596800,
-        "shipping_fee": 5000000,
-        "text_template": "(พรีออเดอร์) Seller Own Fleet จัดส่งภายใน 8 วัน",
+        "edt_to": null,
+        "edt_from": null,
+        "shipping_fee": null,
+        "text_template": null,
         "formatted_text": {
           "edt": {
             "format": null,
-            "template": "{label_pre_order_ships_in_n_days}{+pdp_seller_own_fleet}",
+            "template": "{label_get_by++label_edt_date_exact}",
             "attributes": [
               {
-                "key": "label_pre_order_ships_in_n_days",
+                "key": "label_get_by++label_edt_date_exact",
                 "url": null,
                 "type": 1,
                 "value": {
                   "value_int": null,
-                  "value_str": "พรีออเดอร์ (จัดส่งใน 8 วัน) "
+                  "value_str": "31 ธ.ค."
                 },
                 "format": [
                   1,
-                  5
+                  2
                 ],
                 "text_color": null,
-                "text_hex_color": "#dc720e"
-              },
-              {
-                "key": "+pdp_seller_own_fleet",
-                "url": null,
-                "type": 1,
-                "value": {
-                  "value_int": null,
-                  "value_str": "Seller Own Fleet"
-                },
-                "format": null,
-                "text_color": null,
-                "text_hex_color": "#000000de"
+                "text_hex_color": "#26aa99"
               }
             ],
             "text_color": null,
             "text_hex_color": null
           },
           "warning": null,
-          "shipping_fee": null,
+          "shipping_fee": {
+            "format": null,
+            "template": "ส่งฟรี",
+            "attributes": null,
+            "text_color": null,
+            "text_hex_color": null
+          },
           "fbs_description": null,
-          "late_delivery_compensation": null,
+          "late_delivery_compensation": {
+            "format": null,
+            "template": "รับโค้ดส่วนลด {compensation_amount} หากได้รับสินค้าล่าช้า",
+            "attributes": [
+              {
+                "key": "compensation_amount",
+                "url": null,
+                "type": 2,
+                "value": {
+                  "value_int": 3000000,
+                  "value_str": null
+                },
+                "format": null,
+                "text_color": null,
+                "text_hex_color": null
+              }
+            ],
+            "text_color": null,
+            "text_hex_color": null
+          },
           "display_edt_text_first_line": true,
           "scheduled_delivery_description": null,
           "should_wrap_edt_text_by_attribute": true
         },
         "instant_pause_type": null,
         "highlight_free_shipping": false,
-        "show_shipping_fee_suffix": false
+        "show_shipping_fee_suffix": true
       },
       "disable_shipping_drawer": null,
-      "ungrouped_channel_infos": [],
-      "formatted_pre_order_text": {
-        "format": null,
-        "template": "{label_pre_order_ships_in_n_days}",
-        "attributes": [
-          {
-            "key": "label_pre_order_ships_in_n_days",
-            "url": null,
-            "type": 1,
-            "value": {
-              "value_int": null,
-              "value_str": "พรีออเดอร์ (จัดส่งใน 8 วัน)"
-            },
-            "format": [
-              1,
-              5
+      "ungrouped_channel_infos": [
+        {
+          "name": "Standard Delivery - ส่งธรรมดาในประเทศ",
+          "price": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 0
+          },
+          "warning": null,
+          "rule_type": 0,
+          "xdd_value": null,
+          "channel_id": 7000,
+          "display_text": {
+            "direct_delivery": null,
+            "fulfilled_by_shopee": null,
+            "spx_instant_delivery": null,
+            "late_delivery_compensation": null
+          },
+          "sdv_available": false,
+          "is_xdd_channel": false,
+          "is_sst_included": false,
+          "edt_tracking_info": "{\"edt_min\":2,\"edt_max\":2,\"edt_min_hours\":49,\"edt_max_hours\":49,\"edt_min_minutes\":2895,\"edt_max_minutes\":2895,\"edt_display_identifier\":32905,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+          "hide_shipping_fee": null,
+          "service_type_info": "standard",
+          "subscription_icon": 0,
+          "shipping_icon_type": null,
+          "channel_delivery_info": {
+            "has_edt": true,
+            "edt_text": "จะได้รับภายใน 31 ธ.ค.",
+            "show_edt": true,
+            "sla_message": "",
+            "display_mode": "edt_by_date",
+            "delay_message": null,
+            "formatted_edt_text": [
+              {
+                "format": null,
+                "template": "{label_get_by++label_edt_date_exact}",
+                "attributes": [
+                  {
+                    "key": "label_get_by++label_edt_date_exact",
+                    "url": null,
+                    "type": 1,
+                    "value": {
+                      "value_int": null,
+                      "value_str": "31 ธ.ค."
+                    },
+                    "format": [
+                      1,
+                      2
+                    ],
+                    "text_color": null,
+                    "text_hex_color": "#26aa99"
+                  }
+                ],
+                "text_color": null,
+                "text_hex_color": null
+              }
             ],
-            "text_color": null,
-            "text_hex_color": "#dc720e"
-          }
-        ],
-        "text_color": null,
-        "text_hex_color": null
-      },
-      "is_item_with_price_range": false,
+            "show_edt_as_header": true,
+            "is_fastest_edt_channel": true,
+            "formatted_pre_order_text": null,
+            "estimated_delivery_date_to": 1798736390,
+            "estimated_delivery_time_max": 2,
+            "estimated_delivery_time_min": 2,
+            "estimated_delivery_date_from": 1798736390,
+            "formatted_fbs_description_text": null
+          },
+          "is_integrated_channel": true,
+          "price_before_discount": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 2900000
+          },
+          "show_shopee_plus_icon": false,
+          "channel_promotion_infos": [],
+          "late_delivery_compensation": {
+            "text": null,
+            "type": 1,
+            "amount": 3000000,
+            "coin_cap": 0,
+            "max_coins_cap": null,
+            "is_guaranteed_edt": true,
+            "compensation_amount": null
+          },
+          "lowest_bpsf_promotion_rule": null
+        }
+      ],
+      "formatted_pre_order_text": null,
+      "is_item_with_price_range": true,
       "show_grouped_channel_first": false,
       "also_available_channel_name": null,
       "pre_selected_shipping_channel": {
-        "name": "Seller Own Fleet",
+        "name": "Standard Delivery - ส่งธรรมดาในประเทศ",
         "price": {
           "range_max": -1,
           "range_min": -1,
           "price_mask": "",
-          "single_value": 5000000
+          "single_value": 0
         },
         "warning": {
           "type": "",
@@ -893,169 +1298,123 @@
         },
         "rule_type": 0,
         "xdd_value": 0,
-        "channel_id": 79003,
+        "channel_id": 7000,
         "display_text": {
           "direct_delivery": null,
           "fulfilled_by_shopee": null,
           "spx_instant_delivery": null,
-          "late_delivery_compensation": null
+          "late_delivery_compensation": {
+            "text": "รับโค้ดส่วนลด {compensation_amount} หากได้รับสินค้าล่าช้า",
+            "gdt_max": null,
+            "coins_amount": null,
+            "max_coins_cap": null,
+            "compensation_amount": {
+              "value": 3000000
+            },
+            "coin_interval_in_minutes": null
+          }
         },
         "sdv_available": false,
         "is_xdd_channel": false,
         "is_sst_included": false,
-        "edt_tracking_info": null,
+        "edt_tracking_info": "{\"edt_min\":2,\"edt_max\":2,\"edt_min_hours\":49,\"edt_max_hours\":49,\"edt_min_minutes\":2895,\"edt_max_minutes\":2895,\"edt_display_identifier\":32901,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
         "hide_shipping_fee": null,
-        "service_type_info": "other_logistics",
+        "service_type_info": "standard",
         "subscription_icon": 0,
         "shipping_icon_type": null,
         "channel_delivery_info": {
-          "has_edt": false,
-          "edt_text": null,
-          "show_edt": false,
+          "has_edt": true,
+          "edt_text": "จะได้รับภายใน 31 ธ.ค.",
+          "show_edt": true,
           "sla_message": "",
-          "display_mode": "",
+          "display_mode": "edt_by_date",
           "delay_message": "",
-          "formatted_edt_text": null,
-          "show_edt_as_header": false,
-          "is_fastest_edt_channel": false,
+          "formatted_edt_text": [
+            {
+              "format": [],
+              "template": "{label_get_by++label_edt_date_exact}",
+              "attributes": [
+                {
+                  "key": "label_get_by++label_edt_date_exact",
+                  "url": null,
+                  "type": 1,
+                  "value": {
+                    "value_int": null,
+                    "value_str": "31 ธ.ค."
+                  },
+                  "format": [
+                    1,
+                    2
+                  ],
+                  "text_color": null,
+                  "text_hex_color": "#26aa99"
+                }
+              ],
+              "text_color": null,
+              "text_hex_color": null
+            }
+          ],
+          "show_edt_as_header": true,
+          "is_fastest_edt_channel": true,
           "formatted_pre_order_text": null,
-          "estimated_delivery_date_to": 0,
-          "estimated_delivery_time_max": 0,
-          "estimated_delivery_time_min": 0,
-          "estimated_delivery_date_from": 0,
+          "estimated_delivery_date_to": 1798736390,
+          "estimated_delivery_time_max": 2,
+          "estimated_delivery_time_min": 2,
+          "estimated_delivery_date_from": 1798736390,
           "formatted_fbs_description_text": null
         },
-        "is_integrated_channel": false,
+        "is_integrated_channel": true,
         "price_before_discount": {
           "range_max": -1,
           "range_min": -1,
           "price_mask": null,
-          "single_value": 54900000
+          "single_value": 2900000
         },
         "show_shopee_plus_icon": false,
-        "channel_promotion_infos": [
-          {
-            "cap": 49900000,
-            "type": 0,
-            "rule_id": 513666688958764,
-            "min_spend": {
-              "range_max": -1,
-              "range_min": -1,
-              "price_mask": "",
-              "single_value": 600000000
-            },
-            "discount_off": 49900000,
-            "display_mode": 1
+        "channel_promotion_infos": [],
+        "late_delivery_compensation": {
+          "text": "",
+          "type": 1,
+          "amount": 3000000,
+          "coin_cap": 0,
+          "max_coins_cap": null,
+          "is_guaranteed_edt": true,
+          "compensation_amount": {
+            "value": 3000000
           }
-        ],
-        "late_delivery_compensation": null,
+        },
         "lowest_bpsf_promotion_rule": null
       },
       "also_available_channel_icon_type": null,
-      "grouped_channel_infos_by_service_type": [
-        {
-          "name": "จัดส่งแบบอื่นๆ (ส่งด่วน / ขนส่งอื่นๆ)",
-          "channel_infos": [
-            {
-              "name": "Seller Own Fleet",
-              "price": {
-                "range_max": -1,
-                "range_min": -1,
-                "price_mask": null,
-                "single_value": 5000000
-              },
-              "warning": null,
-              "rule_type": 0,
-              "xdd_value": null,
-              "channel_id": 79003,
-              "display_text": {
-                "direct_delivery": null,
-                "fulfilled_by_shopee": null,
-                "spx_instant_delivery": null,
-                "late_delivery_compensation": null
-              },
-              "sdv_available": false,
-              "is_xdd_channel": false,
-              "is_sst_included": false,
-              "edt_tracking_info": null,
-              "hide_shipping_fee": null,
-              "service_type_info": "other_logistics",
-              "subscription_icon": 0,
-              "shipping_icon_type": null,
-              "channel_delivery_info": {
-                "has_edt": false,
-                "edt_text": null,
-                "show_edt": null,
-                "sla_message": "",
-                "display_mode": null,
-                "delay_message": null,
-                "formatted_edt_text": null,
-                "show_edt_as_header": false,
-                "is_fastest_edt_channel": false,
-                "formatted_pre_order_text": null,
-                "estimated_delivery_date_to": null,
-                "estimated_delivery_time_max": null,
-                "estimated_delivery_time_min": null,
-                "estimated_delivery_date_from": null,
-                "formatted_fbs_description_text": null
-              },
-              "is_integrated_channel": false,
-              "price_before_discount": {
-                "range_max": -1,
-                "range_min": -1,
-                "price_mask": null,
-                "single_value": 54900000
-              },
-              "show_shopee_plus_icon": false,
-              "channel_promotion_infos": [
-                {
-                  "cap": 49900000,
-                  "type": 0,
-                  "rule_id": 513666688958764,
-                  "min_spend": {
-                    "range_max": -1,
-                    "range_min": -1,
-                    "price_mask": null,
-                    "single_value": 600000000
-                  },
-                  "discount_off": 49900000,
-                  "display_mode": 1
-                }
-              ],
-              "late_delivery_compensation": null,
-              "lowest_bpsf_promotion_rule": null
-            }
-          ]
+      "grouped_channel_infos_by_service_type": [],
+      "selected_late_delivery_compensation_for_drawer": {
+        "text": "รับโค้ดส่วนลด {compensation_amount} หากได้รับสินค้าล่าช้า",
+        "type": null,
+        "amount": null,
+        "coin_cap": null,
+        "max_coins_cap": null,
+        "is_guaranteed_edt": null,
+        "compensation_amount": {
+          "value": 3000000
         }
-      ],
-      "selected_late_delivery_compensation_for_drawer": null
+      }
     },
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": [],
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": [
         {
-          "id": 25,
-          "text": "คืนเงิน/สินค้าฟรีใน 15 วัน",
-          "type": null
-        },
-        {
-          "id": 26,
-          "text": "ของแท้ 100%",
-          "type": null
-        },
-        {
-          "id": 27,
-          "text": "ดีลพิเศษแบรนด์ชั้นนำ",
-          "type": null
-        },
-        {
-          "id": 30,
-          "text": "ความคุ้มครองสินค้า",
-          "type": null
-        },
-        {
-          "id": 30,
-          "text": "ความคุ้มครองสินค้า",
+          "id": 22,
+          "text": "เก็บเงินปลายทาง",
           "type": null
         }
       ]
@@ -1078,25 +1437,10 @@
       "attrs": [
         {
           "id": null,
-          "url": "/search?brands=1120446",
-          "name": "สินค้า",
-          "type": 1,
-          "value": "SB Furniture(เอสบี เฟอร์นิเจอร์)",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 1120446,
-          "full_url": "https://shopee.co.th/search?brands=1120446",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": null,
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดนนทบุรี",
+          "value": "จังหวัดสมุทรปราการ",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1115,15 +1459,15 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11045178,
+          "catid": 11045174,
           "no_sub": false,
-          "display_name": "เฟอร์นิเจอร์",
+          "display_name": "ห้องน้ำ",
           "is_default_subcat": false
         },
         {
-          "catid": 11045815,
+          "catid": 11045779,
           "no_sub": true,
-          "display_name": "ตู้และลิ้นชัก",
+          "display_name": "อุปกรณ์จัดเก็บในห้องน้ำ",
           "is_default_subcat": false
         }
       ],
@@ -1138,15 +1482,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "ตู้ครัว รุ่น Denki ใช้กับเตาไฟฟ้า ขนาด 120 ซม. สีขาว ตัดกับท็อปหินเทียม สีขาว คุณสมบัติ ทนความร้อน ทนรอยขีดข่วน ตู้ครัวหน้าบานเปิด สไตล์ Minimal มาพร้อมฟังก์ชั่น ช่องใส่ไมโครเวฟด้านบน, ตู้เก็บของด้านล่าง และฟังก์ชันถังขยะ ฝาเปิด-ปิด สำหรับทิ้งขยะ ขนาด 39 ลิตร สะดวกต่อการใช้งาน ขนาดเหมาะกับการใช้งานในคอนโด บ้านทาวน์โฮม และหอพัก **ราคาไม่รวมเครื่องใช้ไฟฟ้า เเละอุปกรณ์ตกเเต่ง *ข้อควรระวังสำหรับการใช้งานท็อปหินเทียม 1. หลีกเลี่ยงวางของร้อนจัดโดยตรง ควรใช้แผ่นรองกันความร้อน 2. ห้ามใช้เป็นเขียง ควรใช้เขียงรองทุกครั้ง 3. หลีกเลี่ยงน้ำยาสารเคมีรุนแรง อาจทำให้ผิวเสียหาย 4. ระวังแรงกระแทก ของหนักตกใส่อาจทำให้บิ่นหรือแตก 5. ทำความสะอาดด้วยผ้านุ่มและน้ำสบู่อ่อน เช็ดให้แห้งทุกครั้ง 6. เช็ดคราบอาหารและเครื่องดื่มทันที ป้องกันคราบฝังแน่น 7. หลีกเลี่ยงการยืนหรือกระแทกบริเวณที่ไม่มีตู้รองรับ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "ตู้ครัว รุ่น Denki ใช้กับเตาไฟฟ้า ขนาด 120 ซม. สีขาว ตัดกับท็อปหินควอทซ์สีขาว คุณสมบัติ ทนความร้อน ทนรอยขีดข่วน ตู้ครัวหน้าบานเปิด สไตล์ Minimal มาพร้อมฟังก์ชั่น ช่องใส่ไมโครเวฟด้านบน, ตู้เก็บของด้านล่าง และฟังก์ชันถังขยะ ฝาเปิด-ปิด สำหรับทิ้งขยะ สะดวกต่อการใช้งาน ขนาดเหมาะกับการใช้งานในคอนโด บ้านทาวน์โฮม และหอพัก **ราคาไม่รวมเครื่องใช้ไฟฟ้า เเละอุปกรณ์ตกเเต่ง",
+          "text": "ขวดปั๊มสบู่เหลวทรงเหลี่ยม ขวดเติมของเหลวอเนกประสงค์",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1162,7 +1498,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "หมายเหตุ",
+          "text": "สี: White",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1170,7 +1506,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "1. เมื่อลูกค้าทำรายการชำระเงินสำเร็จ จะได้รับ SMS จาก SBDesignSq ยืนยันคำสั่งซื้อ พร้อมลิงก์เลือกเปลี่ยนวันจัดส่ง ก่อนจัดส่งสินค้า จะมีเจ้าหน้าที่โทรติดต่อยืนยันวันและเวลาจัดส่งอีกครั้ง",
+          "text": "ขนาด:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1178,7 +1514,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "2. เมื่อมียอดสั่งซื้อครบ 7,000 บาทขึ้นไป บริการจัดส่งและติดตั้งฟรี (เฉพาะสินค้าที่ร่วมรายการ เงื่อนไขภายใต้บริษัทกำหนด) หากมียอดสั่งซื้อต่ำกว่า 7,000 บาท มีค่าบริการจัดส่ง และติดตั้งตามพื้นที่จัดส่งของลูกค้า ",
+          "text": "White-Foaming-400ml：7.5*7.5*16.5cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1186,7 +1522,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "**พื้นที่ห่างไกลบางอำเภอ ทางร้านจะแชทแจ้งทางข้อความ หรือโทรแจ้งค่าขนส่งพร้อมประกอบติดตั้งเพิ่มเติม",
+          "text": "White-Normal-600ml：6.5*6.5*22.5cm",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1194,7 +1530,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "3. สินค้าจัดส่งภายใน 10-14 วัน เฉพาะกรุงเทพและปริมณฑล, จัดส่งภายใน 15 - 30 วัน สำหรับพื้นที่ต่างจังหวัด (เขตพื้นที่ดอย ภูเขา จะใช้เวลาจัดส่งนานกว่าปกติ)",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "อัตราส่วนผสมสำหรับแบบหัวปั๊มโฟม：น้ำยา 1 ส่วน : น้ำ 4–8 ส่วน",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1202,7 +1546,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "4. หากไม่มีผู้รับสินค้าในวันที่จัดส่งสินค้า ทางบริษัทฯ จำเป็นต้องขนสินค้ากลับโรงงาน ซึ่งทำให้มีค่าใช้จ่ายในการขนส่งขากลับและนำกลับมาส่งใหม่อีกครั้ง โดยคิดค่าบริการ (รอบสอง) สำหรับสินค้าน็อคดาวน์ครั้งละ 1,500 บาท",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "คุณสมบัติ:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1210,7 +1562,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "5. กรณีจัดส่งและติดตั้งบนคอนโดหรืออาคาร โดยไม่มีลิฟต์ขนส่งหรือสินค้าไม่สามารถนำเข้าลิฟท์ได้ พนักงานจะขนสินค้าขึ้นทางบันได บริการยกสินค้าขึ้นให้ฟรี ระหว่างชั้นที่ 1-3 ตั้งแต่ชั้นที่ 4 ขึ้นไป คิดค่าบริการเพิ่มชั้นละ 500 บาท (หรือเริ่มนับจากชั้นที่รถวนขึ้นไม่ได้)",
+          "text": "☑รูปทรงสวยงาม จัดวางบนอ่างล้างหน้า ชั้นวางของ หรือโต๊ะเครื่องแป้งได้อย่างลงตัว",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1218,7 +1570,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "6. ขอสงวนสิทธิ์จัดส่งสินค้า 1 คำสั่งซื้อ ต่อ 1 สถานที่จัดส่งเท่านั้น",
+          "text": "☑มีแบบหัวปั๊มโฟมและแบบหัวปั๊มธรรมดา แต่ละแบบมีความจุและลักษณะการใช้งานแตกต่างกัน",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1226,7 +1578,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "7. ขอสงวนสิทธิ์ในการยกเลิกการคำสั่งซื้อ พื้นที่ที่ไม่สามารถจัดส่งได้ ได้แก่ จังหวัด ยะลา ปัตตานี นราธิวาส แม่ฮ่องสอน เกาะต่างๆ และอ.สังขละบุรี จ.กาญจนบุรี, อ.ท่าสองยาง อ.อุ้มผาง อ.พบพระ อ.สามเงา จ.ตาก, อ.ทุ่งช้าง อ.บ่อเกลือ อ.ปัว อ.สองแคว อ.เฉลิมพระเกียรติ อ.เชียงกลาง จ.น่าน, อ.บุ่งคล้า อ.ศรีวิไล อ.เมืองบึงกาฬ จ.บึงกาฬ, อ.คุระบุรี จ.พังงา, อ.สุขสำราญ จ.ระนอง, อ.บ้านโคก อ.ฟากท่า จ.อุตรดิตถ์, อ.อมก๋อย จ.เชียงใหม่",
+          "text": "☑สามารถเปิดเติมผลิตภัณฑ์ที่ต้องการได้ ช่วยให้จัดเก็บของใช้ประจำวันเป็นระเบียบ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1234,7 +1586,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "8. ขอสงวนสิทธิ์ในการยกเลิกการคำสั่งซื้อ หากพบว่าระบบมีการแสดงราคาที่ผิดปกติ หรือเกิดข้อผิดพลาดภาพและข้อมูลจากระบบ โดยไม่ต้องแจ้งให้ทราบล่วงหน้า และขออภัยมา ณ โอกาสนี้",
+          "text": "☑กดใช้งานง่าย เหมาะสำหรับแบ่งบรรจุผลิตภัณฑ์ชนิดเหลวที่ใช้เป็นประจำ",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1242,7 +1594,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "9. ขอสงวนสิทธิ์ไม่รับเปลี่ยนสินค้า คืนสินค้า คืนเงิน กรณีที่สินค้าประกอบติดตั้งแล้ว หากลูกค้ายืนยันเปลี่ยนสินค้า คืนสินค้า คืนเงิน ลูกค้าต้องรับผิดชอบค่าส่งสินค้าคืนและมูลค่าสินค้าที่เสื่อมสภาพสูงสุด 35% ของราคาสินค้า (กรุณาทักแชทติดต่อเจ้าหน้าที่)",
+          "text": "☑เหมาะสำหรับสบู่เหลว แชมพู ครีมอาบน้ำ โลชั่น และผลิตภัณฑ์อื่นๆ ที่เหมาะกับหัวปั๊ม",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1250,10 +1602,66 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "10. ลูกค้าจะได้รับใบกำกับภาษีทาง SMS ตามหมายเลขโทรศัพท์ที่ลูกค้าระบุในระบบ ภายใน 7 วันทำการหลังจากจัดส่งสินค้า และสามารถเปลี่ยนแปลงแก้ไขใบกำกับภาษีได้ภายใน 7 วันนับจากวันออกเอกสาร",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "สังเกต:",
           "type": 0,
           "ratio": null,
           "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "（1）จัดส่งจากประเทศไทย",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "（2）เราจะส่งพัสดุภายใน 24 ~ 48 ชั่วโมงเมื่อเราได้รับคำสั่งซื้อ ร้านหยุดทุกวันอาทิตย์และวันนักขัติฤกษ์นะคะ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "（3）เนื่องจากการวัดด้วยตนเองอนุญาตให้มีข้อผิดพลาด 1-3 มม. ก่อนเสนอราคาโปรดตรวจสอบว่าคุณไม่ทราบ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "（4）เนื่องจากความละเอียดแสงความคมชัดและเหตุผลอื่น ๆ ของจอคอมพิวเตอร์สีจริงอาจแตกต่างจากภาพที่แสดงเล็กน้อย ฉันอยากให้คุณเข้าใจ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "（5）หากคุณมีคำถามใด ๆ เกี่ยวกับผลิตภัณฑ์โปรดอย่ารีบเร่งที่จะให้ความเห็นเชิงลบโปรดติดต่อเราได้ทันเวลาสิ่งนี้สำคัญมาก! หากคุณชอบผลิตภัณฑ์และบริการของเราฉันหวังว่าคุณจะให้ห้าดาวแก่เราขอบคุณ",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "sg-11134202-8259v-mw5fz7k32yvd80",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -1273,16 +1681,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-29T11:51:39.748470+00:00",
-  "created_at": "2026-12-29T11:44:57",
-  "request_id": "30f994a6-68da-47a6-a933-d1aebf9d52bd",
-  "updated_at": "2026-12-29T11:45:05",
+  "timestamp": "2026-12-29T16:45:12.393527+00:00",
+  "created_at": "2026-12-29T16:44:56",
+  "request_id": "454fcce1-3a19-4ca3-9cb8-d30d3e315e93",
+  "updated_at": "2026-12-29T16:45:01",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 8.0,
+  "elapsed_time": 5.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/37151635/29184667999",
+    "url": "https://shopee.co.th/product/886613297/57722383071",
     "is_batch_scraping_shopee": true
   }
 }
