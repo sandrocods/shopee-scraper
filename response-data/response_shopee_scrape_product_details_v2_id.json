@@ -1,31 +1,464 @@
 {
   "result": {
     "item": {
-      "flag": 196608,
-      "name": "FLXShop - Pisau Dapur Set 5 in 1 / Pisau Dapur Set 5in1 Hitam Putih / 5 Pcs Knife Set Bagus dan Tajam",
-      "brand": null,
-      "ctime": 1755583470,
-      "image": "sg-11134201-824iy-mpgna4xo5n28e3",
+      "flag": 131072,
+      "name": "Campina Carton Package 3 - Es Krim",
+      "brand": "Campina Es Krim",
+      "ctime": 1760683652,
+      "image": "id-11134207-8224y-mfxltz24rril6b",
       "liked": false,
-      "price": "2500000000",
-      "stock": "289",
-      "title": "FLXShop - Pisau Dapur Set 5 in 1 / Pisau Dapur Set 5in1 Hitam Putih / 5 Pcs Knife Set Bagus dan Tajam",
-      "cat_id": 100636,
+      "price": "9000000000",
+      "stock": "4700",
+      "title": "Campina Carton Package 3 - Es Krim",
+      "cat_id": 100629,
       "images": [
-        "sg-11134201-824iy-mpgna4xo5n28e3",
-        "id-11134207-7ra0j-mdl9ikmq4050ee",
-        "id-11134207-7ra0r-mdl9ikmq87uc25",
-        "id-11134207-7ra0q-mdl9ikmq5epge0",
-        "id-11134207-7ra0m-mdl9ikmq6t9w59"
+        "id-11134207-8224y-mfxltz24rril6b",
+        "id-11134207-8224q-mfxltz24t631fa",
+        "id-11134207-8224o-mfxltz24uknhba",
+        "id-11134207-8224t-mfxltz24vz7x62",
+        "id-11134207-8224q-mfxltz24xdsd9b",
+        "id-11134207-8224p-mfxltz25302503",
+        "id-11134207-81ztf-mu1x3sn71yiu70",
+        "id-11134207-8224p-mfxltz24ysct26",
+        "id-11134207-8224p-mfxltz2506x919"
       ],
-      "itemid": 41213900095,
+      "itemid": 44174654556,
       "models": [
         {
-          "name": "",
-          "sold": 194,
-          "price": "2500000000",
-          "stock": 289,
-          "itemid": 41213900095,
+          "name": "Bon Bon",
+          "sold": 0,
+          "price": "30000000000",
+          "stock": 600,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              5
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 286998545094,
+          "name_tr": null,
+          "model_id": "286998545094",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 600,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "30000000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Petit Choco Mix",
+          "sold": 1,
+          "price": "12000000000",
+          "stock": 500,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              8
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 351134517042,
+          "name_tr": null,
+          "model_id": "351134517042",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 500,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "12000000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Petit Milky Crunch",
+          "sold": 2,
+          "price": "11500000000",
+          "stock": 500,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              10
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 351134517044,
+          "name_tr": null,
+          "model_id": "351134517044",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 500,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "11500000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Blue Lemonade",
+          "sold": 4,
+          "price": "9000000000",
+          "stock": 0,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 286998545091,
+          "name_tr": null,
+          "model_id": "286998545091",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "9000000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Hula Hula Maxx",
+          "sold": 2,
+          "price": "19800000000",
+          "stock": 0,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              6
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 271999674013,
+          "name_tr": null,
+          "model_id": "271999674013",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "19800000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Seoul Lychee Yoghurt",
+          "sold": 4,
+          "price": "19800000000",
+          "stock": 600,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 286998545092,
+          "name_tr": null,
+          "model_id": "286998545092",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 600,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "19800000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "16ML Neapolitan",
+          "sold": 1,
+          "price": "24000000000",
+          "stock": 0,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              4
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 286998545093,
+          "name_tr": null,
+          "model_id": "286998545093",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "24000000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Petit Banana Crunch",
+          "sold": 0,
+          "price": "11500000000",
+          "stock": 500,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              13
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 436587968941,
+          "name_tr": null,
+          "model_id": "436587968941",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 500,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "11500000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Korean Shine Muscat",
+          "sold": 3,
+          "price": "19800000000",
+          "stock": 600,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 286998545090,
+          "name_tr": null,
+          "model_id": "286998545090",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 600,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "19800000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Petit Grape",
+          "sold": 1,
+          "price": "12000000000",
+          "stock": 500,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              9
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 351134517043,
+          "name_tr": null,
+          "model_id": "351134517043",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 500,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "12000000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "O'Cheescake",
+          "sold": 0,
+          "price": "30000000000",
+          "stock": 0,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              7
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 271999674014,
+          "name_tr": null,
+          "model_id": "271999674014",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "30000000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Cookie Creamy",
+          "sold": 11,
+          "price": "19800000000",
+          "stock": 0,
+          "itemid": 44174654556,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -35,55 +468,170 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 41213900095,
-          "modelid": 261147641514,
+          "item_id": 44174654556,
+          "modelid": 286998545089,
           "name_tr": null,
-          "model_id": "261147641514",
-          "has_stock": true,
-          "is_grayout": false,
-          "promotionid": 10000013810,
-          "is_clickable": true,
-          "normal_stock": 289,
+          "model_id": "286998545089",
+          "has_stock": false,
+          "is_grayout": true,
+          "promotionid": 0,
+          "is_clickable": false,
+          "normal_stock": 0,
           "price_stocks": [
-            {
-              "promotion_type": 324,
-              "allocated_stock": null,
-              "stock_breakdown_by_location": null
-            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 10000013810,
+          "promotion_id": 0,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "2500000000",
-          "is_lowest_price_at_shopee": true,
+          "price_before_discount": "19800000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Petit Watermelon",
+          "sold": 4,
+          "price": "12000000000",
+          "stock": 500,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              12
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 351134517046,
+          "name_tr": null,
+          "model_id": "351134517046",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 500,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "12000000000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Petit Blackcurrant",
+          "sold": 1,
+          "price": "12000000000",
+          "stock": 400,
+          "itemid": 44174654556,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              11
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 44174654556,
+          "modelid": 351134517045,
+          "name_tr": null,
+          "model_id": "351134517045",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 0,
+          "is_clickable": true,
+          "normal_stock": 400,
+          "price_stocks": [
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 0,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "12000000000",
+          "is_lowest_price_at_shopee": false,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         }
       ],
-      "shopid": 962799431,
+      "shopid": 92757795,
       "status": 1,
       "is_mart": false,
-      "item_id": 41213900095,
-      "shop_id": 962799431,
+      "item_id": 44174654556,
+      "shop_id": 92757795,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 0,
-      "cod_flag": null,
+      "brand_id": 1226306,
       "currency": "IDR",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 69,
+      "cmt_count": 9,
       "coin_info": {
-        "coin_earn_items": [],
+        "coin_earn_items": [
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          },
+          {
+            "coin_earn": 0
+          }
+        ],
         "coin_earn_label": null,
         "spend_cash_unit": 100000
       },
@@ -91,92 +639,136 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        2023641,
-        2018619,
-        844931086908638,
+        1012729,
+        48,
+        1000109,
+        1002164,
+        1000260,
+        2018618,
+        1428713,
+        1718087960,
         844931064601283,
-        1119699,
-        1718093065,
-        1400285055,
         1015914,
         700190087,
-        700810080,
-        299138386,
-        298463379,
-        700765096,
-        1718093079,
-        1059152,
-        1049122,
+        2213652,
+        2383576,
         822059908662278,
-        825465608493600,
-        825465608499232,
-        825465608497696,
+        822120592853526,
+        2283908,
+        1059152,
+        998431074,
+        1059154,
+        2108629,
+        1049112,
+        1049127,
         2048660,
         2048661,
-        1718413083,
+        700005486,
+        700765096,
         1718447999,
-        2383576,
-        298623321,
-        1993623,
-        1718428091,
-        1718088045
+        700005487
       ],
       "pack_size": "",
-      "price_max": "2500000000",
-      "price_min": "2500000000",
+      "price_max": "30000000000",
+      "price_min": "11500000000",
       "attributes": [
+        {
+          "id": 100095,
+          "url": null,
+          "name": "Berat Produk",
+          "type": null,
+          "value": "100g",
+          "val_id": 551,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100010,
+          "url": null,
+          "name": "Masa Penyimpanan",
+          "type": null,
+          "value": "12 Bulan",
+          "val_id": 593,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100016,
+          "url": null,
+          "name": "Tipe Paket",
+          "type": null,
+          "value": "Multipack",
+          "val_id": 358,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100009,
+          "url": null,
+          "name": "Menu Makanan Khusus",
+          "type": null,
+          "value": "Halal",
+          "val_id": 459,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100058,
+          "url": null,
+          "name": "Bentuk Es Krim",
+          "type": null,
+          "value": "Stik",
+          "val_id": 340,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100249,
+          "url": null,
+          "name": "Rasa",
+          "type": null,
+          "value": "Buah-buahan",
+          "val_id": 296,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
         {
           "id": 100037,
           "url": null,
           "name": "Asal Produk",
           "type": null,
-          "value": "Lainnya",
-          "val_id": 93,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101015,
-          "url": null,
-          "name": "Knife Type",
-          "type": null,
-          "value": "Knife Set",
-          "val_id": 14304,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100121,
-          "url": null,
-          "name": "Masa Garansi",
-          "type": null,
-          "value": "Tidak Garansi",
-          "val_id": 5577,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "Jenis Garansi",
-          "type": null,
-          "value": "Tidak Garansi",
-          "val_id": 5576,
+          "value": "Indonesia",
+          "val_id": 68,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -216,12 +808,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100130,
+          "id": 101306,
           "url": null,
-          "name": "Fitur Popok",
+          "name": "Quantity per Pack",
           "type": null,
-          "value": "Bebas BPA, Durable, Rustproof, Dishwasher Safe, Unbreakable",
-          "val_id": 1134,
+          "value": "1",
+          "val_id": 11855,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -231,12 +823,72 @@
           "item_attribute_type": null
         },
         {
-          "id": 100134,
+          "id": 102568,
           "url": null,
-          "name": "Bahan",
+          "name": "Bahan Non Halal",
           "type": null,
-          "value": "Keramik, Stainless Steel",
-          "val_id": 1481,
+          "value": "Tidak mengandung bahan Non Halal",
+          "val_id": 17651,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 102367,
+          "url": null,
+          "name": "Sertifikat Halal",
+          "type": null,
+          "value": "Ada",
+          "val_id": 16865,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100061,
+          "url": null,
+          "name": "Tanggal Kedaluwarsa",
+          "type": null,
+          "value": "31-12-2027",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": true,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100974,
+          "url": null,
+          "name": "Zat Aktif",
+          "type": null,
+          "value": "susu",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100999,
+          "url": null,
+          "name": "Jumlah Produk Dalam Kemasan",
+          "type": null,
+          "value": "1",
+          "val_id": 0,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -248,21 +900,21 @@
       ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100629,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Makanan & Minuman",
           "is_default_subcat": false
         },
         {
-          "catid": 100717,
+          "catid": 100652,
           "no_sub": false,
-          "display_name": "Perlengkapan Dapur",
+          "display_name": "Susu & Olahan",
           "is_default_subcat": false
         },
         {
-          "catid": 101228,
+          "catid": 100843,
           "no_sub": true,
-          "display_name": "Pisau & Gunting Dapur",
+          "display_name": "Es Krim",
           "is_default_subcat": false
         }
       ],
@@ -271,57 +923,57 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "Pisau Dapur Set 5 in 1 / Pisau Dapur Set 5in1 Hitam Putih / 5 Pcs Knife Set Bagus dan Tajam\nBahan : Stainless Steel Campuran Batu Maifan\nIsi 5 Pcs :\n- Pisau Daging\n- Pisau Sayur\n- Pisau Buah\n- Peeler\n- Serrated Cutter\n\nKeunggulan :\n- Bahan anti karat\n- Bahan tajam\n- Terbuat dari campuran batu maifan\n- Pegangan pisau anti slip/ anti licin",
-      "global_sold": 194,
+      "description": "Campina Carton Package 3 memberi keleluasaan penuh untuk memilih aneka es krim favorit dalam kemasan karton praktis. Minimal pembelian 1 karton (tidak bisa dipecah per satuan), cocok untuk:\n\nStok es krim di rumah agar selalu siap jadi camilan premium,\nAcara keluarga, pesta, atau komunitas dengan kebutuhan es krim dalam jumlah besar,\nPenjualan kembali di toko/kafe dengan kualitas resmi dari Campina.\n\nPesanan akan dihantarkan langsung oleh Campina Delivery Team dengan jaminan beku dan kualitas premium tetap terjaga. Praktis, aman, dan fleksibel sesuai kebutuhan Anda.\n\nPesan mudah lewat Campina Home Delivery via Shopee, yang menjangkau 30 kota besar di Pulau Jawa. Pengiriman terjamin beku, sehingga kualitas tetap terjaga sampai ke tangan konsumen.\n\nInformasi Pemesanan Home Delivery Campina Ice Cream\n1. Mohon konfirmasi ketersediaan stok produk sebelum melakukan pemesanan\n2. Jadwal pengiriman Senin – Sabtu Jam 09.00 – 17.00 (sesuai rute pengiriman)\n3. Hari Minggu dan hari libur Nasional tidak ada pengiriman\n4. Pesanan yang masuk di hari Senin – Jumat sebelum jam 16.00 dikirim H+1 (pengiriman kurir Campina)\n5. Pesanan yang masuk di hari Senin – Jumat diatas jam 16.01 dikirim H+2 di hari kerja (pengiriman kurir Campina)\n6. Pesanan yang masuk di hari Sabtu – Minggu akan dikirim di H+2 (hari kerja)\n7. Pengiriman dengan Instan Kurir Gosend / Grab Ekspress, dll di hari Senin – Jumat batas pemesanan di jam 15.00\n8. Pengiriman dengan Instan Kurir Gosend / Grab Ekspress, dll di hari Sabtu batas pemesanan di jam 13.00\n9. Complain harus disertai Video unboxing, jika tidak disertai Video complain tidak dapat diterima\n10. Pengiriman bisa dilakukan ke Kota-kota Besar di Pulau Jawa (sesuai coverage area yang sudah ditentukan pihak Campina)\n11. Pengiriman diluar Jabodetabek, Bandung dan Surabaya disesuaikan dengan jadwal rute pengiriman area setempat\n\nOperational Store :\nSenin - Jumat : 08.00 - 15.00\nSabtu : 08.00 - 13.00\nHari Minggu dan tanggal merah : libur",
+      "global_sold": 34,
       "item_rating": {
-        "rating_star": 4.768115942028985,
+        "rating_star": 5,
         "rating_count": [
-          69,
-          1,
+          9,
           0,
-          2,
-          8,
-          58
+          0,
+          0,
+          0,
+          9
         ],
-        "total_rating_count": 69
+        "total_rating_count": 9
       },
       "item_status": "normal",
-      "liked_count": 24,
+      "liked_count": 25,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "289",
+      "normal_stock": "4700",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11043778,
+          "catid": 11043451,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Makanan & Minuman",
           "is_default_subcat": false
         },
         {
-          "catid": 11043909,
+          "catid": 11043529,
           "no_sub": false,
-          "display_name": "Peralatan Masak",
+          "display_name": "Makanan Segar & Beku",
           "is_default_subcat": false
         },
         {
-          "catid": 11043920,
+          "catid": 11043542,
           "no_sub": true,
-          "display_name": "Pisau & Gunting Dapur",
+          "display_name": "Es Krim",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": false,
-      "shop_location": "KOTA JAKARTA UTARA",
+      "shop_location": "KOTA JAKARTA BARAT",
       "show_discount": 0,
-      "stock_display": "289",
+      "stock_display": "4700",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -331,26 +983,80 @@
       "item_has_video": true,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 194,
+      "historical_sold": 34,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "Produk",
           "type": 0,
-          "images": null,
+          "images": [
+            "id-11134207-82250-mfxmy55qkjyk54",
+            "id-11134207-8224q-mfxltz24xdsd9b",
+            "id-11134207-8224q-mfxltz251lhpa2",
+            "id-11134207-8224p-mfxltz25302503",
+            "id-11134207-8224q-mfxmy55qj5e428",
+            "id-11134207-8224r-mfxmy55qlyj098",
+            "id-11134207-8224w-mfxmy55qrkssf4",
+            "id-11134207-81ztd-mx0sztw7kf0yc5",
+            "id-11134207-81zth-mq2vhd2swdfk56",
+            "id-11134207-81ztl-mq2utiqzz2182b",
+            "id-11134207-81ztq-mq2utiqzxngs5c",
+            "id-11134201-81ztk-mq2vh1sfk5j6c8",
+            "id-11134201-81ztk-mq2vh1svim803d",
+            "id-11134207-81zth-mu1x3sn73d3a13"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "Cookie Creamy",
+            "Korean Shine Muscat",
+            "Blue Lemonade",
+            "Seoul Lychee Yoghurt",
+            "16ML Neapolitan",
+            "Bon Bon",
+            "Hula Hula Maxx",
+            "O'Cheescake",
+            "Petit Choco Mix",
+            "Petit Grape",
+            "Petit Milky Crunch",
+            "Petit Blackcurrant",
+            "Petit Watermelon",
+            "Petit Banana Crunch"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
           "selling_points": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
             ""
           ],
           "selling_points_tr": null,
           "display_indicators": [
+            2,
+            0,
+            2,
+            0,
+            2,
+            0,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
             0
           ]
         }
@@ -360,7 +1066,7 @@
       "bundle_deal_info": null,
       "complaint_policy": null,
       "is_free_shipping": false,
-      "is_official_shop": false,
+      "is_official_shop": true,
       "can_use_wholesale": false,
       "is_item_inherited": false,
       "reference_item_id": "",
@@ -383,7 +1089,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "2500000000",
+      "price_before_discount": "11500000000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -395,18 +1101,18 @@
       "size_tier_variation_idx": null,
       "all_models_has_pre_order": false,
       "has_low_fulfillment_rate": false,
-      "is_preferred_plus_seller": true,
+      "is_preferred_plus_seller": false,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "2500000000",
-      "price_min_before_discount": "2500000000",
+      "price_max_before_discount": "30000000000",
+      "price_min_before_discount": "11500000000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": true,
+      "show_shopee_verified_label": false,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
-      "show_official_shop_label_in_title": false,
+      "show_official_shop_label_in_title": true,
       "is_cc_installment_payment_eligible": false,
       "current_promotion_has_reserve_stock": false,
       "has_model_with_available_shopee_stock": false,
@@ -419,9 +1125,52 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 69,
+    "cmt_count": 9,
     "coin_info": {
-      "coin_earn_items": [],
+      "coin_earn_items": [
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        },
+        {
+          "coin_earn": 0
+        }
+      ],
       "coin_earn_label": null,
       "spend_cash_unit": 100000
     },
@@ -443,10 +1192,10 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": true,
+      "show_shopee_verified_label": false,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
-      "show_official_shop_label_in_title": false,
+      "show_official_shop_label_in_title": true,
       "show_description_translation_button": null
     },
     "bottom_banner": null,
@@ -454,8 +1203,8 @@
     "designer_info": null,
     "product_price": {
       "price": {
-        "range_max": "0",
-        "range_min": "0",
+        "range_max": "24600000000",
+        "range_min": "6500000000",
         "price_mask": null,
         "single_value": -1
       },
@@ -464,9 +1213,9 @@
       "pack_size": "",
       "hide_price": false,
       "price_model": {
-        "price_max_model_id": null,
-        "price_min_model_id": null,
-        "price_single_model_id": 261147641514
+        "price_max_model_id": 286998545094,
+        "price_min_model_id": 351134517044,
+        "price_single_model_id": null
       },
       "discount_text": null,
       "hide_discount": false,
@@ -474,12 +1223,12 @@
       "price_subtext": null,
       "has_final_price": true,
       "price_promotion": {
-        "price_max_promotion_id": null,
-        "price_min_promotion_id": null,
-        "price_max_promotion_type": null,
-        "price_min_promotion_type": null,
-        "price_single_promotion_id": 10000013810,
-        "price_single_promotion_type": 324
+        "price_max_promotion_id": 0,
+        "price_min_promotion_id": 0,
+        "price_max_promotion_type": 0,
+        "price_min_promotion_type": 0,
+        "price_single_promotion_id": null,
+        "price_single_promotion_type": null
       },
       "final_price_info": null,
       "installment_info": null,
@@ -489,8 +1238,8 @@
       "spl_installment_info": null,
       "instalment_cta_action": null,
       "price_before_discount": {
-        "range_max": "2500000000",
-        "range_min": "2500000000",
+        "range_max": "30000000000",
+        "range_min": "11500000000",
         "price_mask": null,
         "single_value": -1
       },
@@ -499,64 +1248,59 @@
       "show_non_logged_in_price_indicator": false
     },
     "shipping_info": null,
-    "shipping_meta": {
-      "show_cod": null,
-      "show_mart": false,
-      "show_next_day_delivery": false,
-      "show_fufilled_by_shopee": null
-    },
+    "shipping_meta": null,
     "shop_detailed": {
-      "name": "FLXShop",
-      "ctime": 1677824891,
-      "place": "KOTA JAKARTA UTARA - PENJARINGAN, DKI JAKARTA, ID",
+      "name": "Campina Ice Cream OfficialShop",
+      "ctime": 1537946111,
+      "place": null,
       "banner": {
         "shopee_choice": null
       },
       "is_3pf": false,
       "is_scs": false,
-      "shopid": 962799431,
+      "shopid": 92757795,
       "status": 1,
-      "userid": 962926362,
+      "userid": 92759273,
       "account": {
         "status": 1,
-        "portrait": "id-11134216-7r98q-lyq0ora9eehnc0",
-        "username": "flxshop"
+        "portrait": "9b2218e8fbc433a1630b6fbf649f2602",
+        "username": "campinaofficial"
       },
       "is_mart": false,
       "vacation": false,
       "is_outlet": false,
-      "item_count": 458,
-      "rating_bad": 358,
+      "item_count": 52,
+      "rating_bad": 18,
       "sold_total": null,
       "is_high_end": false,
       "is_pharmacy": false,
       "outlet_shop": null,
-      "rating_good": 31113,
-      "rating_star": 4.810993,
+      "rating_good": 16274,
+      "rating_star": 4.967265,
       "session_info": null,
-      "rating_normal": 974,
-      "response_rate": 92,
-      "response_time": 8619,
+      "rating_normal": 53,
+      "response_rate": 100,
+      "response_time": 1303,
       "session_infos": null,
-      "shop_location": "KOTA JAKARTA UTARA",
-      "follower_count": 2617,
+      "shop_location": null,
+      "follower_count": 24433,
       "is_smeter_shop": false,
       "is_instant_mart": false,
       "vacation_status": null,
       "authorized_brand": null,
       "display_fbs_logo": false,
       "fbs_display_type": 0,
-      "is_official_shop": false,
+      "is_official_shop": true,
       "is_shopee_choice": false,
-      "last_active_time": 1798476058,
+      "last_active_time": 1798508247,
       "shop_location_tr": null,
       "favorite_shop_info": null,
       "is_chatroom_online": null,
-      "is_shopee_verified": true,
+      "is_shopee_verified": false,
       "sold_total_display": null,
       "is_individual_seller": null,
-      "is_preferred_plus_seller": true,
-      "show_official_shop_label": false,
+      "is_preferred_plus_seller": false,
+      "show_official_shop_label": true,
       "display_shopee_choice_tick": false
     },
     "shop_vouchers": null,
@@ -605,13 +1349,158 @@
     "product_images": {
       "video": null,
       "images": [
-        "sg-11134201-824iy-mpgna4xo5n28e3",
-        "id-11134207-7ra0j-mdl9ikmq4050ee",
-        "id-11134207-7ra0r-mdl9ikmq87uc25",
-        "id-11134207-7ra0q-mdl9ikmq5epge0",
-        "id-11134207-7ra0m-mdl9ikmq6t9w59"
+        "id-11134207-8224y-mfxltz24rril6b",
+        "id-11134207-8224q-mfxltz24t631fa",
+        "id-11134207-8224o-mfxltz24uknhba",
+        "id-11134207-8224t-mfxltz24vz7x62",
+        "id-11134207-8224q-mfxltz24xdsd9b",
+        "id-11134207-8224p-mfxltz25302503",
+        "id-11134207-81ztf-mu1x3sn71yiu70",
+        "id-11134207-8224p-mfxltz24ysct26",
+        "id-11134207-8224p-mfxltz2506x919"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            5
+          ],
+          "gallery_image": "id-11134207-8224r-mfxmy55qlyj098",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224r-mfxmy55qlyj098",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            8
+          ],
+          "gallery_image": "id-11134207-81zth-mq2vhd2swdfk56",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zth-mq2vhd2swdfk56",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            10
+          ],
+          "gallery_image": "id-11134207-81ztq-mq2utiqzxngs5c",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztq-mq2utiqzxngs5c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "id-11134207-8224q-mfxltz251lhpa2",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224q-mfxltz251lhpa2",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            6
+          ],
+          "gallery_image": "id-11134207-8224w-mfxmy55qrkssf4",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224w-mfxmy55qrkssf4",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "id-11134207-8224p-mfxltz25302503",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224p-mfxltz25302503",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            4
+          ],
+          "gallery_image": "id-11134207-8224q-mfxmy55qj5e428",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224q-mfxmy55qj5e428",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            13
+          ],
+          "gallery_image": "id-11134207-81zth-mu1x3sn73d3a13",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zth-mu1x3sn73d3a13",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "id-11134207-8224q-mfxltz24xdsd9b",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224q-mfxltz24xdsd9b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            9
+          ],
+          "gallery_image": "id-11134207-81ztl-mq2utiqzz2182b",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztl-mq2utiqzz2182b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            7
+          ],
+          "gallery_image": "id-11134207-81ztd-mx0sztw7kf0yc5",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztd-mx0sztw7kf0yc5",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "id-11134207-82250-mfxmy55qkjyk54",
+          "gallery_image_info": {
+            "image_hash": "id-11134207-82250-mfxmy55qkjyk54",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            12
+          ],
+          "gallery_image": "id-11134201-81ztk-mq2vh1svim803d",
+          "gallery_image_info": {
+            "image_hash": "id-11134201-81ztk-mq2vh1svim803d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            11
+          ],
+          "gallery_image": "id-11134201-81ztk-mq2vh1sfk5j6c8",
+          "gallery_image_info": {
+            "image_hash": "id-11134201-81ztk-mq2vh1sfk5j6c8",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": null,
       "skincam": null,
       "beautycam": null,
@@ -624,7 +1513,7 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "sg-11134201-824iy-mpgna4xo5n28e3",
+            "url": "id-11134207-8224y-mfxltz24rril6b",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -634,7 +1523,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-7ra0j-mdl9ikmq4050ee",
+            "url": "id-11134207-8224q-mfxltz24t631fa",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -644,7 +1533,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-7ra0r-mdl9ikmq87uc25",
+            "url": "id-11134207-8224o-mfxltz24uknhba",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -654,7 +1543,7 @@
         },
         {
           "image": {
-            "url": "id-11134207-7ra0q-mdl9ikmq5epge0",
+            "url": "id-11134207-8224t-mfxltz24vz7x62",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -664,7 +1553,47 @@
         },
         {
           "image": {
-            "url": "id-11134207-7ra0m-mdl9ikmq6t9w59",
+            "url": "id-11134207-8224q-mfxltz24xdsd9b",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "id-11134207-8224p-mfxltz25302503",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "id-11134207-81ztf-mu1x3sn71yiu70",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "id-11134207-8224p-mfxltz24ysct26",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "id-11134207-8224p-mfxltz2506x919",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -677,33 +1606,259 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "Cookie Creamy",
+          "image": "id-11134207-82250-mfxmy55qkjyk54",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-82250-mfxmy55qkjyk54",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-82250-mfxmy55qkjyk54",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Korean Shine Muscat",
+          "image": "id-11134207-8224q-mfxltz24xdsd9b",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-8224q-mfxltz24xdsd9b",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224q-mfxltz24xdsd9b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Blue Lemonade",
+          "image": "id-11134207-8224q-mfxltz251lhpa2",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-8224q-mfxltz251lhpa2",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224q-mfxltz251lhpa2",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Seoul Lychee Yoghurt",
+          "image": "id-11134207-8224p-mfxltz25302503",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-8224p-mfxltz25302503",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224p-mfxltz25302503",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "16ML Neapolitan",
+          "image": "id-11134207-8224q-mfxmy55qj5e428",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-8224q-mfxmy55qj5e428",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224q-mfxmy55qj5e428",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Bon Bon",
+          "image": "id-11134207-8224r-mfxmy55qlyj098",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-8224r-mfxmy55qlyj098",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224r-mfxmy55qlyj098",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Hula Hula Maxx",
+          "image": "id-11134207-8224w-mfxmy55qrkssf4",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-8224w-mfxmy55qrkssf4",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-8224w-mfxmy55qrkssf4",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "O'Cheescake",
+          "image": "id-11134207-81ztd-mx0sztw7kf0yc5",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81ztd-mx0sztw7kf0yc5",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztd-mx0sztw7kf0yc5",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Petit Choco Mix",
+          "image": "id-11134207-81zth-mq2vhd2swdfk56",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81zth-mq2vhd2swdfk56",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zth-mq2vhd2swdfk56",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Petit Grape",
+          "image": "id-11134207-81ztl-mq2utiqzz2182b",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81ztl-mq2utiqzz2182b",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztl-mq2utiqzz2182b",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Petit Milky Crunch",
+          "image": "id-11134207-81ztq-mq2utiqzxngs5c",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81ztq-mq2utiqzxngs5c",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81ztq-mq2utiqzxngs5c",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Petit Blackcurrant",
+          "image": "id-11134201-81ztk-mq2vh1sfk5j6c8",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134201-81ztk-mq2vh1sfk5j6c8",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134201-81ztk-mq2vh1sfk5j6c8",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Petit Watermelon",
+          "image": "id-11134201-81ztk-mq2vh1svim803d",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134201-81ztk-mq2vh1svim803d",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134201-81ztk-mq2vh1svim803d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Petit Banana Crunch",
+          "image": "id-11134207-81zth-mu1x3sn73d3a13",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "id-11134207-81zth-mu1x3sn73d3a13",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "id-11134207-81zth-mu1x3sn73d3a13",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        1,
+        3,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        0,
+        2,
+        4,
+        6,
+        7
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 69,
-      "global_sold": 194,
+      "cmt_count": 9,
+      "global_sold": 34,
       "hide_rating": false,
-      "liked_count": 24,
-      "rating_star": 4.768115942028985,
+      "liked_count": 25,
+      "rating_star": 5,
       "hide_reviews": false,
       "rating_count": [
-        69,
-        1,
+        9,
         0,
-        2,
-        8,
-        58
+        0,
+        0,
+        0,
+        9
       ],
-      "historical_sold": 194,
+      "historical_sold": 34,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": 69,
+      "total_rating_count": 9,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
@@ -729,40 +1884,16 @@
     "service_drawer": {
       "services": [
         {
-          "id": 17,
-          "icon": "id-11134258-7rash-m16tjwf7wn427e",
+          "id": 23,
+          "icon": "id-11134258-7ras9-m16tplrze8uad8",
           "type": null,
-          "title": "Bebas Pengembalian",
+          "title": "100% Original",
           "insurance": null,
-          "description": "Kamu dapat mengajukan Pengembalian Dana jika berubah pikiran setelah membeli produk ini.",
+          "description": "Produk ini dijamin 100% asli dan akan dikirimkan secara langsung. Jika produk yang diterima tidak asli, kamu dapat mengajukan Pengembalian Dana.",
           "free_return": null,
           "product_type": 0,
-          "redirection_url": "https://shopee.co.id/m/bebas-pengembalian",
+          "redirection_url": "https://shopee.co.id/m/shopee-garansi-ori",
           "insurance_drawer": null
-        },
-        {
-          "id": 19,
-          "icon": "id-11134258-7rase-m16tlztnkelmf6",
-          "type": null,
-          "title": "COD-Cek Dulu",
-          "insurance": null,
-          "description": "Bayar pesanan di tempat. Kamu berhak untuk membuka dan memeriksa barang sebelum melakukan pembayaran ke Kurir..",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://shopee.co.id/m/tentang-cod-cekdulu",
-          "insurance_drawer": null
-        },
-        {
-          "id": 20,
-          "icon": "id-11134258-7rasc-m16tmyxi6x3361",
-          "type": null,
-          "title": "Proteksi Kerusakan +",
-          "insurance": null,
-          "description": "Melindungi barang belanjaanmu dari kerusakan total hingga 6 bulan",
-          "free_return": null,
-          "product_type": 0,
-          "redirection_url": "https://insurance.shopee.co.id/ec/ec-pdp.html?from=pdp&locale=ID&product_id=1749285878540410882",
-          "insurance_drawer": {}
         }
       ]
     },
@@ -774,31 +1905,60 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "0"
+        "single_value": "6500000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "2500000000"
+        "single_value": "11500000000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "Produk",
         "type": 0,
+        "images": [
+          "id-11134207-82250-mfxmy55qkjyk54",
+          "id-11134207-8224q-mfxltz24xdsd9b",
+          "id-11134207-8224q-mfxltz251lhpa2",
+          "id-11134207-8224p-mfxltz25302503",
+          "id-11134207-8224q-mfxmy55qj5e428",
+          "id-11134207-8224r-mfxmy55qlyj098",
+          "id-11134207-8224w-mfxmy55qrkssf4",
+          "id-11134207-81ztd-mx0sztw7kf0yc5",
+          "id-11134207-81zth-mq2vhd2swdfk56",
+          "id-11134207-81ztl-mq2utiqzz2182b",
+          "id-11134207-81ztq-mq2utiqzxngs5c",
+          "id-11134201-81ztk-mq2vh1sfk5j6c8",
+          "id-11134201-81ztk-mq2vh1svim803d",
+          "id-11134207-81zth-mu1x3sn73d3a13"
+        ],
         "options": [
-          ""
+          "Cookie Creamy",
+          "Korean Shine Muscat",
+          "Blue Lemonade",
+          "Seoul Lychee Yoghurt",
+          "16ML Neapolitan",
+          "Bon Bon",
+          "Hula Hula Maxx",
+          "O'Cheescake",
+          "Petit Choco Mix",
+          "Petit Grape",
+          "Petit Milky Crunch",
+          "Petit Blackcurrant",
+          "Petit Watermelon",
+          "Petit Banana Crunch"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": {
-      "model_id": 261147641514,
+      "model_id": 286998545090,
       "free_return": null,
       "free_shipping": {
-        "has_fss": true,
+        "has_fss": false,
         "min_spend": null
       },
       "pre_order_text": "",
@@ -818,13 +1978,13 @@
       "show_shipping_to": true,
       "shipping_fee_info": {
         "price": {
-          "range_max": 200000000,
+          "range_max": 2100000000,
           "range_min": 0,
           "price_mask": null,
           "single_value": -1
         },
         "warning": null,
-        "ship_from_location": "KOTA JAKARTA UTARA",
+        "ship_from_location": "KOTA JAKARTA BARAT",
         "shipping_icon_type": 0
       },
       "shipping_info_text": {
@@ -835,15 +1995,15 @@
         "formatted_text": {
           "edt": {
             "format": null,
-            "template": "{label_get_by++label_fast_edt_today+}{label_edt_instructions_cutoff_time_bracket}",
+            "template": "{label_get_by++label_instant_edt_hours+}{label_edt_instructions_cutoff_time_bracket}",
             "attributes": [
               {
-                "key": "label_get_by++label_fast_edt_today+",
+                "key": "label_get_by++label_instant_edt_hours+",
                 "url": null,
                 "type": 1,
                 "value": {
                   "value_int": null,
-                  "value_str": "Hari Ini "
+                  "value_str": "5 jam "
                 },
                 "format": [
                   1,
@@ -858,7 +2018,7 @@
                 "type": 1,
                 "value": {
                   "value_int": null,
-                  "value_str": "(Pesan sebelum 10:00)"
+                  "value_str": "(Pesan sebelum 09:00)"
                 },
                 "format": null,
                 "text_color": null,
@@ -904,7 +2064,7 @@
         {
           "name": "Instant",
           "price": {
-            "range_max": 200000000,
+            "range_max": 2100000000,
             "range_min": 0,
             "price_mask": null,
             "single_value": -1
@@ -922,7 +2082,7 @@
           "sdv_available": false,
           "is_xdd_channel": false,
           "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":0,\"edt_max\":0,\"edt_min_hours\":9,\"edt_max_hours\":9,\"edt_min_minutes\":483,\"edt_max_minutes\":483,\"edt_display_identifier\":524937,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
+          "edt_tracking_info": "{\"edt_min\":0,\"edt_max\":0,\"edt_min_hours\":5,\"edt_max_hours\":5,\"edt_min_minutes\":261,\"edt_max_minutes\":261,\"edt_display_identifier\":532617,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
           "hide_shipping_fee": null,
           "service_type_info": "instant",
           "subscription_icon": 0,
@@ -937,15 +2097,15 @@
             "formatted_edt_text": [
               {
                 "format": null,
-                "template": "{label_get_by++label_fast_edt_today}",
+                "template": "{label_get_by++label_instant_edt_hours}",
                 "attributes": [
                   {
-                    "key": "label_get_by++label_fast_edt_today",
+                    "key": "label_get_by++label_instant_edt_hours",
                     "url": null,
                     "type": 1,
                     "value": {
                       "value_int": null,
-                      "value_str": "Hari Ini"
+                      "value_str": "5 jam"
                     },
                     "format": [
                       1,
@@ -968,7 +2128,7 @@
                     "type": 1,
                     "value": {
                       "value_int": null,
-                      "value_str": "Jika pesan sebelum 10:00"
+                      "value_str": "Jika pesan sebelum 09:00"
                     },
                     "format": null,
                     "text_color": null,
@@ -982,10 +2142,10 @@
             "show_edt_as_header": true,
             "is_fastest_edt_channel": true,
             "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1798527600,
+            "estimated_delivery_date_to": 1798524000,
             "estimated_delivery_time_max": 0,
             "estimated_delivery_time_min": 0,
-            "estimated_delivery_date_from": 1798527600,
+            "estimated_delivery_date_from": 1798524000,
             "formatted_fbs_description_text": null
           },
           "is_integrated_channel": true,
@@ -993,32 +2153,45 @@
             "range_max": -1,
             "range_min": -1,
             "price_mask": null,
-            "single_value": 2300000000
+            "single_value": 3600000000
           },
           "show_shopee_plus_icon": false,
           "channel_promotion_infos": [
             {
-              "cap": 2100000000,
+              "cap": 1500000000,
               "type": 0,
-              "rule_id": 509748890054656,
+              "rule_id": 444523943837997,
               "min_spend": {
                 "range_max": -1,
                 "range_min": -1,
                 "price_mask": null,
-                "single_value": 0
+                "single_value": 3000000000
               },
-              "discount_off": 2100000000,
+              "discount_off": 1500000000,
+              "display_mode": 1
+            },
+            {
+              "cap": 2000000000,
+              "type": 0,
+              "rule_id": 444523943837998,
+              "min_spend": {
+                "range_max": -1,
+                "range_min": -1,
+                "price_mask": null,
+                "single_value": 12000000000
+              },
+              "discount_off": 2000000000,
               "display_mode": 1
             },
             {
               "cap": null,
               "type": 1,
-              "rule_id": 466663116128256,
+              "rule_id": 444523943833601,
               "min_spend": {
                 "range_max": -1,
                 "range_min": -1,
                 "price_mask": null,
-                "single_value": 15000000000
+                "single_value": 100000000000
               },
               "discount_off": null,
               "display_mode": null
@@ -1036,7 +2209,7 @@
           "lowest_bpsf_promotion_rule": null
         },
         {
-          "name": "Same Day",
+          "name": "Jasa Kirim Toko",
           "price": {
             "range_max": -1,
             "range_min": -1,
@@ -1046,7 +2219,7 @@
           "warning": null,
           "rule_type": 0,
           "xdd_value": null,
-          "channel_id": 8001,
+          "channel_id": 89999,
           "display_text": {
             "direct_delivery": null,
             "fulfilled_by_shopee": null,
@@ -1056,226 +2229,14 @@
           "sdv_available": false,
           "is_xdd_channel": false,
           "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":0,\"edt_max\":0,\"edt_min_hours\":19,\"edt_max_hours\":19,\"edt_min_minutes\":1082,\"edt_max_minutes\":1082,\"edt_display_identifier\":524809,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
-          "hide_shipping_fee": null,
-          "service_type_info": "same_day",
-          "subscription_icon": 0,
-          "shipping_icon_type": null,
-          "channel_delivery_info": {
-            "has_edt": true,
-            "edt_text": "Garansi tiba hari ini",
-            "show_edt": true,
-            "sla_message": "",
-            "display_mode": "edt_by_date",
-            "delay_message": null,
-            "formatted_edt_text": [
-              {
-                "format": null,
-                "template": "{label_get_by++label_fast_edt_today}",
-                "attributes": [
-                  {
-                    "key": "label_get_by++label_fast_edt_today",
-                    "url": null,
-                    "type": 1,
-                    "value": {
-                      "value_int": null,
-                      "value_str": "Hari Ini"
-                    },
-                    "format": [
-                      1
-                    ],
-                    "text_color": null,
-                    "text_hex_color": "#000000de"
-                  }
-                ],
-                "text_color": null,
-                "text_hex_color": null
-              },
-              {
-                "format": null,
-                "template": "{label_edt_instructions_before_cutoff_time_newline}",
-                "attributes": [
-                  {
-                    "key": "label_edt_instructions_before_cutoff_time_newline",
-                    "url": null,
-                    "type": 1,
-                    "value": {
-                      "value_int": null,
-                      "value_str": "Jika pesan sebelum 14:00"
-                    },
-                    "format": null,
-                    "text_color": null,
-                    "text_hex_color": "#212121"
-                  }
-                ],
-                "text_color": null,
-                "text_hex_color": null
-              }
-            ],
-            "show_edt_as_header": true,
-            "is_fastest_edt_channel": false,
-            "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1798563540,
-            "estimated_delivery_time_max": 0,
-            "estimated_delivery_time_min": 0,
-            "estimated_delivery_date_from": 1798563540,
-            "formatted_fbs_description_text": null
-          },
-          "is_integrated_channel": true,
-          "price_before_discount": {
-            "range_max": -1,
-            "range_min": -1,
-            "price_mask": null,
-            "single_value": 1650000000
-          },
-          "show_shopee_plus_icon": false,
-          "channel_promotion_infos": [],
-          "late_delivery_compensation": {
-            "text": null,
-            "type": 1,
-            "amount": 1000000000,
-            "coin_cap": 0,
-            "max_coins_cap": null,
-            "is_guaranteed_edt": true,
-            "compensation_amount": null
-          },
-          "lowest_bpsf_promotion_rule": null
-        },
-        {
-          "name": "Reguler",
-          "price": {
-            "range_max": -1,
-            "range_min": -1,
-            "price_mask": null,
-            "single_value": 0
-          },
-          "warning": null,
-          "rule_type": 0,
-          "xdd_value": null,
-          "channel_id": 8003,
-          "display_text": {
-            "direct_delivery": null,
-            "fulfilled_by_shopee": null,
-            "spx_instant_delivery": null,
-            "late_delivery_compensation": null
-          },
-          "sdv_available": false,
-          "is_xdd_channel": false,
-          "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":1,\"edt_max\":1,\"edt_min_hours\":24,\"edt_max_hours\":24,\"edt_min_minutes\":1440,\"edt_max_minutes\":1440,\"edt_display_identifier\":525321,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
+          "edt_tracking_info": "{\"edt_min\":7,\"edt_max\":10,\"edt_min_hours\":168,\"edt_max_hours\":240,\"edt_min_minutes\":10080,\"edt_max_minutes\":14400,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
           "hide_shipping_fee": null,
           "service_type_info": "regular",
           "subscription_icon": 0,
           "shipping_icon_type": null,
           "channel_delivery_info": {
             "has_edt": true,
-            "edt_text": "Garansi tiba besok",
-            "show_edt": true,
-            "sla_message": "",
-            "display_mode": "edt_by_date",
-            "delay_message": null,
-            "formatted_edt_text": [
-              {
-                "format": null,
-                "template": "{label_get_by++label_fast_edt_tomorrow}",
-                "attributes": [
-                  {
-                    "key": "label_get_by++label_fast_edt_tomorrow",
-                    "url": null,
-                    "type": 1,
-                    "value": {
-                      "value_int": null,
-                      "value_str": "Besok"
-                    },
-                    "format": [
-                      1
-                    ],
-                    "text_color": null,
-                    "text_hex_color": "#000000de"
-                  }
-                ],
-                "text_color": null,
-                "text_hex_color": null
-              },
-              {
-                "format": null,
-                "template": "{label_edt_instructions_before_cutoff_time_newline}",
-                "attributes": [
-                  {
-                    "key": "label_edt_instructions_before_cutoff_time_newline",
-                    "url": null,
-                    "type": 1,
-                    "value": {
-                      "value_int": null,
-                      "value_str": "Jika pesan sebelum 12:00"
-                    },
-                    "format": null,
-                    "text_color": null,
-                    "text_hex_color": "#212121"
-                  }
-                ],
-                "text_color": null,
-                "text_hex_color": null
-              }
-            ],
-            "show_edt_as_header": true,
-            "is_fastest_edt_channel": false,
-            "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1798585079,
-            "estimated_delivery_time_max": 1,
-            "estimated_delivery_time_min": 1,
-            "estimated_delivery_date_from": 1798585079,
-            "formatted_fbs_description_text": null
-          },
-          "is_integrated_channel": true,
-          "price_before_discount": {
-            "range_max": -1,
-            "range_min": -1,
-            "price_mask": null,
-            "single_value": 650000000
-          },
-          "show_shopee_plus_icon": false,
-          "channel_promotion_infos": [],
-          "late_delivery_compensation": {
-            "text": null,
-            "type": 1,
-            "amount": 1000000000,
-            "coin_cap": 0,
-            "max_coins_cap": null,
-            "is_guaranteed_edt": true,
-            "compensation_amount": null
-          },
-          "lowest_bpsf_promotion_rule": null
-        },
-        {
-          "name": "Hemat Kargo",
-          "price": {
-            "range_max": -1,
-            "range_min": -1,
-            "price_mask": null,
-            "single_value": 0
-          },
-          "warning": null,
-          "rule_type": 0,
-          "xdd_value": null,
-          "channel_id": 8005,
-          "display_text": {
-            "direct_delivery": null,
-            "fulfilled_by_shopee": null,
-            "spx_instant_delivery": null,
-            "late_delivery_compensation": null
-          },
-          "sdv_available": false,
-          "is_xdd_channel": false,
-          "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":1,\"edt_max\":3,\"edt_min_hours\":24,\"edt_max_hours\":72,\"edt_min_minutes\":1440,\"edt_max_minutes\":4320,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
-          "hide_shipping_fee": null,
-          "service_type_info": "regular",
-          "subscription_icon": 0,
-          "shipping_icon_type": null,
-          "channel_delivery_info": {
-            "has_edt": true,
-            "edt_text": "Garansi tiba 30 Desember - 1 Januari",
+            "edt_text": "Estimasi tiba 5 - 8 Januari",
             "show_edt": true,
             "sla_message": "",
             "display_mode": "edt_by_date",
@@ -1291,7 +2252,7 @@
                     "type": 1,
                     "value": {
                       "value_int": null,
-                      "value_str": "30 Des - 1 Jan"
+                      "value_str": "5 - 8 Jan"
                     },
                     "format": [
                       1
@@ -1307,30 +2268,17 @@
             "show_edt_as_header": true,
             "is_fastest_edt_channel": false,
             "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1798757879,
-            "estimated_delivery_time_max": 3,
-            "estimated_delivery_time_min": 1,
-            "estimated_delivery_date_from": 1798585079,
+            "estimated_delivery_date_to": 1799372388,
+            "estimated_delivery_time_max": 10,
+            "estimated_delivery_time_min": 7,
+            "estimated_delivery_date_from": 1799113188,
             "formatted_fbs_description_text": null
           },
-          "is_integrated_channel": true,
-          "price_before_discount": {
-            "range_max": -1,
-            "range_min": -1,
-            "price_mask": null,
-            "single_value": 350000000
-          },
+          "is_integrated_channel": false,
+          "price_before_discount": null,
           "show_shopee_plus_icon": false,
-          "channel_promotion_infos": [],
-          "late_delivery_compensation": {
-            "text": null,
-            "type": 1,
-            "amount": 1000000000,
-            "coin_cap": 0,
-            "max_coins_cap": null,
-            "is_guaranteed_edt": true,
-            "compensation_amount": null
-          },
+          "channel_promotion_infos": null,
+          "late_delivery_compensation": null,
           "lowest_bpsf_promotion_rule": null
         },
         {
@@ -1389,13 +2337,13 @@
         }
       ],
       "formatted_pre_order_text": null,
-      "is_item_with_price_range": false,
+      "is_item_with_price_range": true,
       "show_grouped_channel_first": false,
       "also_available_channel_name": "",
       "pre_selected_shipping_channel": {
         "name": "Instant",
         "price": {
-          "range_max": 200000000,
+          "range_max": 2100000000,
           "range_min": 0,
           "price_mask": "",
           "single_value": -1
@@ -1426,7 +2374,7 @@
         "sdv_available": false,
         "is_xdd_channel": false,
         "is_sst_included": false,
-        "edt_tracking_info": "{\"edt_min\":0,\"edt_max\":0,\"edt_min_hours\":9,\"edt_max_hours\":9,\"edt_min_minutes\":483,\"edt_max_minutes\":483,\"edt_display_identifier\":524933,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
+        "edt_tracking_info": "{\"edt_min\":0,\"edt_max\":0,\"edt_min_hours\":5,\"edt_max_hours\":5,\"edt_min_minutes\":261,\"edt_max_minutes\":261,\"edt_display_identifier\":532613,\"buyer_address_hash\":\"K2C6ypZ\",\"is_cache_edt\":false}",
         "hide_shipping_fee": null,
         "service_type_info": "instant",
         "subscription_icon": 0,
@@ -1441,15 +2389,15 @@
           "formatted_edt_text": [
             {
               "format": [],
-              "template": "{label_get_by++label_fast_edt_today}",
+              "template": "{label_get_by++label_instant_edt_hours}",
               "attributes": [
                 {
-                  "key": "label_get_by++label_fast_edt_today",
+                  "key": "label_get_by++label_instant_edt_hours",
                   "url": null,
                   "type": 1,
                   "value": {
                     "value_int": null,
-                    "value_str": "Hari Ini"
+                    "value_str": "5 jam"
                   },
                   "format": [
                     1,
@@ -1472,7 +2420,7 @@
                   "type": 1,
                   "value": {
                     "value_int": null,
-                    "value_str": "Jika pesan sebelum 10:00"
+                    "value_str": "Jika pesan sebelum 09:00"
                   },
                   "format": [],
                   "text_color": null,
@@ -1486,10 +2434,10 @@
           "show_edt_as_header": true,
           "is_fastest_edt_channel": true,
           "formatted_pre_order_text": null,
-          "estimated_delivery_date_to": 1798527600,
+          "estimated_delivery_date_to": 1798524000,
           "estimated_delivery_time_max": 0,
           "estimated_delivery_time_min": 0,
-          "estimated_delivery_date_from": 1798527600,
+          "estimated_delivery_date_from": 1798524000,
           "formatted_fbs_description_text": null
         },
         "is_integrated_channel": true,
@@ -1497,32 +2445,45 @@
           "range_max": -1,
           "range_min": -1,
           "price_mask": null,
-          "single_value": 2300000000
+          "single_value": 3600000000
         },
         "show_shopee_plus_icon": false,
         "channel_promotion_infos": [
           {
-            "cap": 2100000000,
+            "cap": 1500000000,
             "type": 0,
-            "rule_id": 509748890054656,
+            "rule_id": 444523943837997,
             "min_spend": {
               "range_max": -1,
               "range_min": -1,
               "price_mask": "",
-              "single_value": 0
+              "single_value": 3000000000
             },
-            "discount_off": 2100000000,
+            "discount_off": 1500000000,
+            "display_mode": 1
+          },
+          {
+            "cap": 2000000000,
+            "type": 0,
+            "rule_id": 444523943837998,
+            "min_spend": {
+              "range_max": -1,
+              "range_min": -1,
+              "price_mask": "",
+              "single_value": 12000000000
+            },
+            "discount_off": 2000000000,
             "display_mode": 1
           },
           {
             "cap": 0,
             "type": 1,
-            "rule_id": 466663116128256,
+            "rule_id": 444523943833601,
             "min_spend": {
               "range_max": -1,
               "range_min": -1,
               "price_mask": "",
-              "single_value": 15000000000
+              "single_value": 100000000000
             },
             "discount_off": 0,
             "display_mode": 0
@@ -1559,18 +2520,8 @@
     "service_entrance": {
       "services": [
         {
-          "id": 17,
-          "text": "Bebas Pengembalian",
-          "type": null
-        },
-        {
-          "id": 19,
-          "text": "COD-Cek Dulu",
-          "type": null
-        },
-        {
-          "id": 20,
-          "text": "Proteksi Kerusakan +",
+          "id": 23,
+          "text": "100% Original",
           "type": null
         }
       ]
@@ -1593,10 +2544,100 @@
       "attrs": [
         {
           "id": null,
-          "url": null,
+          "url": "/search?brands=1226306",
           "name": "Merek",
           "type": 1,
-          "value": "-",
+          "value": "Campina Es Krim",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": 1226306,
+          "full_url": "https://shopee.co.id/search?brands=1226306",
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100095,
+          "url": null,
+          "name": "Berat Produk",
+          "type": 5,
+          "value": "100g",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100010,
+          "url": null,
+          "name": "Masa Penyimpanan",
+          "type": 5,
+          "value": "12 Bulan",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100016,
+          "url": null,
+          "name": "Tipe Paket",
+          "type": 5,
+          "value": "Multipack",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100009,
+          "url": null,
+          "name": "Menu Makanan Khusus",
+          "type": 5,
+          "value": "Halal",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100058,
+          "url": null,
+          "name": "Bentuk Es Krim",
+          "type": 5,
+          "value": "Stik",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100249,
+          "url": null,
+          "name": "Rasa",
+          "type": 5,
+          "value": "Buah-buahan",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1611,52 +2652,7 @@
           "url": null,
           "name": "Asal Produk",
           "type": 5,
-          "value": "Lainnya",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 101015,
-          "url": null,
-          "name": "Knife Type",
-          "type": 5,
-          "value": "Knife Set",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100121,
-          "url": null,
-          "name": "Masa Garansi",
-          "type": 5,
-          "value": "Tidak Garansi",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100370,
-          "url": null,
-          "name": "Jenis Garansi",
-          "type": 5,
-          "value": "Tidak Garansi",
+          "value": "Indonesia",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1697,11 +2693,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100130,
+          "id": 101306,
           "url": null,
-          "name": "Fitur Popok",
+          "name": "Quantity per Pack",
           "type": 5,
-          "value": "Bebas BPA, Durable, Rustproof, Dishwasher Safe, Unbreakable",
+          "value": "1",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1712,11 +2708,71 @@
           "item_attribute_type": null
         },
         {
-          "id": 100134,
+          "id": 102568,
           "url": null,
-          "name": "Bahan",
+          "name": "Bahan Non Halal",
           "type": 5,
-          "value": "Keramik, Stainless Steel",
+          "value": "Tidak mengandung bahan Non Halal",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 102367,
+          "url": null,
+          "name": "Sertifikat Halal",
+          "type": 5,
+          "value": "Ada",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100061,
+          "url": null,
+          "name": "Tanggal Kedaluwarsa",
+          "type": 5,
+          "value": "31-12-2027",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100974,
+          "url": null,
+          "name": "Zat Aktif",
+          "type": 5,
+          "value": "susu",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100999,
+          "url": null,
+          "name": "Jumlah Produk Dalam Kemasan",
+          "type": 5,
+          "value": "1",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1731,7 +2787,7 @@
           "url": null,
           "name": "Dikirim Dari",
           "type": 6,
-          "value": "KOTA JAKARTA UTARA",
+          "value": "KOTA JAKARTA BARAT",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1744,21 +2800,21 @@
       ],
       "categories": [
         {
-          "catid": 11043778,
+          "catid": 11043451,
           "no_sub": false,
-          "display_name": "Perlengkapan Rumah",
+          "display_name": "Makanan & Minuman",
           "is_default_subcat": false
         },
         {
-          "catid": 11043909,
+          "catid": 11043529,
           "no_sub": false,
-          "display_name": "Peralatan Masak",
+          "display_name": "Makanan Segar & Beku",
           "is_default_subcat": false
         },
         {
-          "catid": 11043920,
+          "catid": 11043542,
           "no_sub": true,
-          "display_name": "Pisau & Gunting Dapur",
+          "display_name": "Es Krim",
           "is_default_subcat": false
         }
       ],
@@ -1773,63 +2829,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Pisau Dapur Set 5 in 1 / Pisau Dapur Set 5in1 Hitam Putih / 5 Pcs Knife Set Bagus dan Tajam",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Bahan : Stainless Steel Campuran Batu Maifan",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Isi 5 Pcs :",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Pisau Daging",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Pisau Sayur",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Pisau Buah",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Peeler",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Serrated Cutter",
+          "text": "Campina Carton Package 3 memberi keleluasaan penuh untuk memilih aneka es krim favorit dalam kemasan karton praktis. Minimal pembelian 1 karton (tidak bisa dipecah per satuan), cocok untuk:",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1845,7 +2845,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Keunggulan :",
+          "text": "Stok es krim di rumah agar selalu siap jadi camilan premium,",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1853,7 +2853,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- Bahan anti karat",
+          "text": "Acara keluarga, pesta, atau komunitas dengan kebutuhan es krim dalam jumlah besar,",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1861,7 +2861,7 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- Bahan tajam",
+          "text": "Penjualan kembali di toko/kafe dengan kualitas resmi dari Campina.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1869,7 +2869,15 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- Terbuat dari campuran batu maifan",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Pesanan akan dihantarkan langsung oleh Campina Delivery Team dengan jaminan beku dan kualitas premium tetap terjaga. Praktis, aman, dan fleksibel sesuai kebutuhan Anda.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1877,7 +2885,159 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "- Pegangan pisau anti slip/ anti licin",
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Pesan mudah lewat Campina Home Delivery via Shopee, yang menjangkau 30 kota besar di Pulau Jawa. Pengiriman terjamin beku, sehingga kualitas tetap terjaga sampai ke tangan konsumen.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Informasi Pemesanan Home Delivery Campina Ice Cream",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "1. Mohon konfirmasi ketersediaan stok produk sebelum melakukan pemesanan",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "2. Jadwal pengiriman Senin – Sabtu Jam 09.00 – 17.00 (sesuai rute pengiriman)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "3. Hari Minggu dan hari libur Nasional tidak ada pengiriman",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "4. Pesanan yang masuk di hari Senin – Jumat sebelum jam 16.00 dikirim H+1 (pengiriman kurir Campina)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "5. Pesanan yang masuk di hari Senin – Jumat diatas jam 16.01 dikirim H+2 di hari kerja (pengiriman kurir Campina)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "6. Pesanan yang masuk di hari Sabtu – Minggu akan dikirim di H+2 (hari kerja)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "7. Pengiriman dengan Instan Kurir Gosend / Grab Ekspress, dll di hari Senin – Jumat batas pemesanan di jam 15.00",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "8. Pengiriman dengan Instan Kurir Gosend / Grab Ekspress, dll di hari Sabtu batas pemesanan di jam 13.00",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "9. Complain harus disertai Video unboxing, jika tidak disertai Video complain tidak dapat diterima",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "10. Pengiriman bisa dilakukan ke Kota-kota Besar di Pulau Jawa (sesuai coverage area yang sudah ditentukan pihak Campina)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "11. Pengiriman diluar Jabodetabek, Bandung dan Surabaya disesuaikan dengan jadwal rute pengiriman area setempat",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 10001,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": 1
+        },
+        {
+          "text": "Operational Store :",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Senin - Jumat : 08.00 - 15.00",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Sabtu : 08.00 - 13.00",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Hari Minggu dan tanggal merah : libur",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1900,16 +3060,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-28T22:58:10.876424+00:00",
-  "created_at": "2026-12-28T22:57:54",
-  "request_id": "b502d394-409c-4075-ba09-0a6bfe51f3b6",
-  "updated_at": "2026-12-28T22:58:01",
+  "timestamp": "2026-12-29T01:40:46.148440+00:00",
+  "created_at": "2026-12-29T01:39:42",
+  "request_id": "df53c889-c2fd-4471-9525-cca09b2e38b5",
+  "updated_at": "2026-12-29T01:39:51",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 7.0,
+  "elapsed_time": 9.0,
   "request_data": {
-    "url": "https://shopee.co.id/product/962799431/41213900095",
+    "url": "https://shopee.co.id/product/92757795/44174654556",
     "is_batch_scraping_shopee": true
   }
 }
