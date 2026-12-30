@@ -2,33 +2,30 @@
   "result": {
     "item": {
       "flag": 131072,
-      "name": "Escorredor de Talheres Inox Porta Talheres Portátil Suporte para Talheres Porta Talher Escorredor",
-      "brand": "123Útil",
-      "ctime": 1741035662,
-      "image": "sg-11134201-7renz-m86y2l4gyi80c1",
+      "name": "Rádio Retro Bluetooth Usb Sd Am Fm Multimídia Carregador Placa Solar com Lanterna XDG-71 XTRAD",
+      "brand": null,
+      "ctime": 1671192563,
+      "image": "br-11134201-22120-s3u64m1yj6kvd9",
       "liked": false,
-      "price": "3990000",
-      "stock": "902",
-      "title": "Escorredor de Talheres Inox Porta Talheres Portátil Suporte para Talheres Porta Talher Escorredor",
-      "cat_id": 100636,
+      "price": "7996000",
+      "stock": "3582",
+      "title": "Rádio Retro Bluetooth Usb Sd Am Fm Multimídia Carregador Placa Solar com Lanterna XDG-71 XTRAD",
+      "cat_id": 100535,
       "images": [
-        "sg-11134201-7renz-m86y2l4gyi80c1",
-        "sg-11134201-7repr-m86y2lpk3p9ld8",
-        "sg-11134201-7ren6-m86y2mbh7l3re1",
-        "sg-11134201-7reon-m86y2n2460ev6b",
-        "sg-11134201-7renl-m86y2nj1fu3969",
-        "sg-11134201-7reoj-m86y2o3ulfahce",
-        "sg-11134201-7reoj-m86y2olbvuleca",
-        "sg-11134201-7reow-m86y2pjqiuuf96"
+        "br-11134201-22120-s3u64m1yj6kvd9",
+        "br-11134201-22120-cep96k1yj6kv4a",
+        "br-11134201-22120-si82lp1yj6kvbe",
+        "br-11134201-22120-o45aij1yj6kv49",
+        "br-11134201-22120-lws2vp1yj6kv81"
       ],
-      "itemid": 22198263761,
+      "itemid": 21668870944,
       "models": [
         {
-          "name": "",
-          "sold": 22,
-          "price": "3990000",
-          "stock": 902,
-          "itemid": 22198263761,
+          "name": "Madeira",
+          "sold": 2070,
+          "price": "9996000",
+          "stock": 933,
+          "itemid": 21668870944,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -38,18 +35,18 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 22198263761,
-          "modelid": 239417835960,
+          "item_id": 21668870944,
+          "modelid": 69221357485,
           "name_tr": null,
-          "model_id": "239417835960",
+          "model_id": "69221357485",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 10000013770,
+          "promotionid": 485899951616237,
           "is_clickable": true,
-          "normal_stock": 902,
+          "normal_stock": 933,
           "price_stocks": [
             {
-              "promotion_type": 324,
+              "promotion_type": 301,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             },
@@ -59,31 +56,163 @@
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 10000013770,
+          "promotion_id": 485899951616237,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "3990000",
-          "is_lowest_price_at_shopee": true,
+          "price_before_discount": "16597000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Aleatório",
+          "sold": 3152,
+          "price": "7996000",
+          "stock": 717,
+          "itemid": 21668870944,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              3
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21668870944,
+          "modelid": 139830821921,
+          "name_tr": null,
+          "model_id": "139830821921",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 485899951616237,
+          "is_clickable": true,
+          "normal_stock": 717,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 485899951616237,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "15997000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Madeira Escuro",
+          "sold": 2327,
+          "price": "9996000",
+          "stock": 941,
+          "itemid": 21668870944,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              1
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21668870944,
+          "modelid": 69221357483,
+          "name_tr": null,
+          "model_id": "69221357483",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 485899951616237,
+          "is_clickable": true,
+          "normal_stock": 941,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 485899951616237,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "16597000",
+          "is_lowest_price_at_shopee": false,
+          "current_promotion_reserved_stock": null,
+          "current_promotion_has_reserve_stock": false
+        },
+        {
+          "name": "Vermelho",
+          "sold": 518,
+          "price": "9996000",
+          "stock": 991,
+          "itemid": 21668870944,
+          "status": 1,
+          "extinfo": {
+            "sku_image": "",
+            "tier_index": [
+              2
+            ],
+            "is_pre_order": false,
+            "estimated_days": 2
+          },
+          "item_id": 21668870944,
+          "modelid": 69221357484,
+          "name_tr": null,
+          "model_id": "69221357484",
+          "has_stock": true,
+          "is_grayout": false,
+          "promotionid": 485899951616237,
+          "is_clickable": true,
+          "normal_stock": 991,
+          "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
+            {
+              "promotion_type": 0,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            }
+          ],
+          "promotion_id": 485899951616237,
+          "has_gimmick_tag": false,
+          "key_measurement": null,
+          "price_before_discount": "16597000",
+          "is_lowest_price_at_shopee": false,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         }
       ],
-      "shopid": 972609319,
+      "shopid": 717396632,
       "status": 1,
       "is_mart": false,
-      "item_id": 22198263761,
-      "shop_id": 972609319,
+      "item_id": 21668870944,
+      "shop_id": 717396632,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
       },
-      "brand_id": 2384040,
+      "brand_id": 0,
       "currency": "BRL",
       "is_adult": false,
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 11,
+      "cmt_count": 4328,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -93,32 +222,43 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        844931064601283,
         1000022,
-        700065075,
-        700065090,
-        822062091122182,
-        835343123222554,
-        595473041,
-        647826546,
-        1718388139,
-        1718388158,
-        595968044,
-        1428713,
+        844931064601283,
+        1717997948,
+        298513406,
         1718087960,
-        298623321
+        1428713,
+        700810080,
+        1718387984,
+        298818315,
+        1823810,
+        998291046,
+        1823833,
+        1718388139,
+        299253360,
+        299213331,
+        2108629,
+        700065053,
+        700065054,
+        822062091122182,
+        595473041,
+        648011521,
+        835343123222554,
+        595968044,
+        700960097,
+        298938356
       ],
       "pack_size": "",
-      "price_max": "3990000",
-      "price_min": "3990000",
+      "price_max": "9996000",
+      "price_min": "7996000",
       "attributes": [
         {
           "id": 100121,
           "url": null,
           "name": "Duração da Garantia",
           "type": null,
-          "value": "1 Mês",
-          "val_id": 776,
+          "value": "3 Meses",
+          "val_id": 799,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -128,57 +268,12 @@
           "item_attribute_type": null
         },
         {
-          "id": 100134,
+          "id": 100413,
           "url": null,
-          "name": "Material",
+          "name": "Condição",
           "type": null,
-          "value": "Plástico, Metal",
-          "val_id": 1207,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100130,
-          "url": null,
-          "name": "Funcionalidades",
-          "type": null,
-          "value": "Livre de BPA, Durável, Resistente à ferrugem",
-          "val_id": 1134,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 106664,
-          "url": null,
-          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
-          "type": null,
-          "value": "Não",
-          "val_id": 20997,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "País de Origem",
-          "type": null,
-          "value": "China",
-          "val_id": 0,
+          "value": "Novo",
+          "val_id": 2497,
           "name_tr": null,
           "brand_id": null,
           "full_url": null,
@@ -192,7 +287,7 @@
           "url": null,
           "name": "Tipo de Garantia",
           "type": null,
-          "value": "Garantia do Fornecedor",
+          "value": "Garantia de Fabricante",
           "val_id": 0,
           "name_tr": null,
           "brand_id": null,
@@ -216,40 +311,25 @@
           "brand_option": null,
           "is_timestamp": false,
           "item_attribute_type": null
-        },
-        {
-          "id": 101029,
-          "url": null,
-          "name": "Tamanho Do Pacote",
-          "type": null,
-          "value": "20CM",
-          "val_id": 0,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": false,
-          "item_attribute_type": null
         }
       ],
       "categories": [
         {
-          "catid": 100636,
+          "catid": 100535,
           "no_sub": false,
-          "display_name": "Casa e Decoração",
+          "display_name": "Áudio",
           "is_default_subcat": false
         },
         {
-          "catid": 100717,
+          "catid": 100579,
           "no_sub": false,
-          "display_name": "Artigos de Cozinha",
+          "display_name": "Reprodutores de Mídia",
           "is_default_subcat": false
         },
         {
-          "catid": 101237,
+          "catid": 100623,
           "no_sub": true,
-          "display_name": "Outros",
+          "display_name": "Reprodutores de Rádio e Cassete",
           "is_default_subcat": false
         }
       ],
@@ -258,57 +338,57 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "Para tirar adesivo so usa secador de cabelo no modo quente,passa bem no adesivo e tira facil\n\nOrganize seus talheres de forma prática e elegante com o porta-talheres da marca Mia Utilidades. Com design moderno e funcional, ele é ideal para manter colheres, garfos, facas e outros utensílios sempre à mão, deixando sua cozinha mais organizada e sofisticada.  \n\nConta com quatro compartimentos bem distribuídos, permitindo separar os talheres conforme a necessidade. Além disso, possui uma base com sistema de drenagem eficiente, evitando o acúmulo de água e mantendo seus utensílios sempre secos e higienizados.  \n\nFabricado com materiais de alta qualidade, o corpo em aço inoxidável garante resistência e durabilidade, enquanto a bandeja de gotejamento em plástico ABS facilita a limpeza e protege contra ferrugem. Sua base antiderrapante proporciona estabilidade, evitando que o suporte tombe ao retirar os talheres.  \n\nEspecificações:  \n\n- Cor: Prata  \n- Tamanho: 18 x 13 x 8,6 cm  \n- Forma: Retangular  \n- Material: Plástico ABS e aço inoxidável  \n- Montagem: Em pé livre  \n- Características: Quatro compartimentos e sistema de drenagem eficiente  \n\nO que acompanha:  \n\n- 1 porta-talheres Mia Utilidades  \n\nDúvidas frequentes:  \n\nO suporte pode ser usado dentro da gaveta?  \nEle foi projetado para ficar sobre a pia ou bancada, mas pode ser utilizado dentro da gaveta se houver espaço suficiente.  \n\nA bandeja de drenagem é removível?  \nSim, a base pode ser removida para facilitar a limpeza.  \n\nO porta-talheres enferruja com o tempo?  \nNão, pois é fabricado em aço inoxidável de alta qualidade, resistente à ferrugem.  \n\nGaranta já o seu e mantenha sua cozinha organizada com mais praticidade e estilo.",
-      "global_sold": 22,
+      "description": "Radio Retro Caixa De Som Bluetooth Carregamento Solar C/alça\n\nA Solar XDG-71 traz uma inovadora placa solar embutida para recarregar a sua caixa de som, recarregue ao ar livre, dependa somente do Sol*.\nPossui as principais funções multimídia, conexão sem fio bluetooth, entrada USB, entradas para Cartão SD e cabo auxiliar 3,5mm. Também conta com rádio FM,AM e SW e função lanterna!\n*Carregamento solar depende da intensidade da luz solar.\n\nPode ser conectado em Computador, Notebook, smartphone e tablet.\n\nBluetooth V5 + EDR (A2DP)\nDistância: Até 10m\nPotência: 5W RMS\nRádio: FM, AM, SW\nFrequência de resposta: 80-18000Hz\nAlimentação: DC 5V\nBateria interna: 1200 mAh\nCarregamento/Uso: 4h / 4h\n* O tempo de carregamento por energia solar varia conforme a intensidade da luz solar.\nDimensões do produto:\n16 x 20 x 20 cm; 980 g\n\nConteúdo da embalagem:\n1 Caixa de som XDG-71\n1 Cabo de alimentação\n1 Manual\n\nAnatel: 12445-21-13346",
+      "global_sold": 8067,
       "item_rating": {
-        "rating_star": 4.909090909090909,
+        "rating_star": 4.908231496426101,
         "rating_count": [
-          11,
-          0,
-          0,
-          0,
-          1,
-          10
+          4337,
+          27,
+          20,
+          48,
+          134,
+          4108
         ],
-        "total_rating_count": 11
+        "total_rating_count": 4337
       },
       "item_status": "normal",
-      "liked_count": 152,
+      "liked_count": 13364,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "902",
+      "normal_stock": "3582",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
       "drug_category": null,
       "fe_categories": [
         {
-          "catid": 11059983,
+          "catid": 11059971,
           "no_sub": false,
-          "display_name": "Casa e Construção",
+          "display_name": "Áudio",
           "is_default_subcat": false
         },
         {
-          "catid": 11060116,
+          "catid": 11060004,
           "no_sub": false,
-          "display_name": "Artigos de Cozinha",
+          "display_name": "Reprodutores de Mídia",
           "is_default_subcat": false
         },
         {
-          "catid": 11061774,
+          "catid": 11060279,
           "no_sub": true,
-          "display_name": "Outros",
+          "display_name": "Reprodutores de Rádio e Cassete",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": false,
-      "shop_location": "Rio de Janeiro",
-      "show_discount": 0,
-      "stock_display": "902",
+      "shop_location": "São Paulo",
+      "show_discount": 50,
+      "stock_display": "3582",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -318,62 +398,40 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 22,
+      "historical_sold": 8067,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
         {
-          "name": "",
+          "name": "Cor",
           "type": 0,
-          "images": null,
+          "images": [
+            "br-11134201-22120-5biv3qfxk6kv7d",
+            "br-11134201-22120-x0ehpfjxk6kv64",
+            "br-11134201-22120-wtq424mxk6kv4a",
+            "br-11134207-7r98o-m1yaowg7d61d71"
+          ],
           "name_tr": null,
           "options": [
-            ""
+            "Madeira",
+            "Madeira Escuro",
+            "Vermelho",
+            "Aleatório"
           ],
           "options_tr": null,
           "properties": null,
           "summed_stocks": null,
-          "selling_points": [
-            ""
-          ],
+          "selling_points": null,
           "selling_points_tr": null,
           "display_indicators": [
+            0,
+            0,
+            0,
             0
           ]
         }
       ],
-      "video_info_list": [
-        {
-          "vid": "sg-11110106-6kiq8-m6x2jbf23ssy1a",
-          "formats": [
-            {
-              "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-              "defn": "V720P",
-              "path": "api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-              "width": 1280,
-              "format": 1600008,
-              "height": 720,
-              "profile": "MP4"
-            }
-          ],
-          "version": 2,
-          "duration": 15,
-          "mms_data": "{\"vid\":\"sg-11110106-6kiq8-m6x2jbf23ssy1a\",\"biz\":107,\"duration\":15020,\"create_time\":1741035625,\"update_time\":1741035628,\"serviceID\":2,\"cover\":\"https://down-bs-br.img.susercontent.com/sg-11110106-6kiq8-m6x2jbf23ssy1a_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4\",\"width\":1280,\"height\":720,\"bitrate\":322600,\"abitrate\":124647,\"size\":852568,\"fps\":25,\"duration\":15000,\"update_time\":1741035634,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":240331,\"abitrate\":32863,\"size\":526217,\"fps\":25,\"duration\":15000,\"update_time\":1741035673,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16003091741035671.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16003091741035671.mp4\",\"width\":1280,\"height\":720,\"bitrate\":217686,\"abitrate\":124647,\"size\":658529,\"fps\":25,\"duration\":15000,\"update_time\":1741035678,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-          "video_id": "api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-          "thumb_url": "sg-11110106-6kiq8-m6x2jbf23ssy1a_cover",
-          "item_cover": null,
-          "default_format": {
-            "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.default.mp4",
-            "defn": "V540P",
-            "path": "",
-            "width": 960,
-            "format": 1600323,
-            "height": 540,
-            "profile": "MP4"
-          },
-          "is_aigc_item_cover": null
-        }
-      ],
+      "video_info_list": [],
       "add_on_deal_info": null,
       "bundle_deal_info": null,
       "complaint_policy": null,
@@ -401,7 +459,7 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "3990000",
+      "price_before_discount": "15997000",
       "rich_text_description": null,
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
@@ -416,12 +474,12 @@
       "is_preferred_plus_seller": false,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "3990000",
-      "price_min_before_discount": "3990000",
+      "price_max_before_discount": "16597000",
+      "price_min_before_discount": "15997000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "is_infant_milk_formula_product": false,
       "current_promotion_reserved_stock": null,
       "show_official_shop_label_in_title": false,
@@ -437,7 +495,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 11,
+    "cmt_count": 4328,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -461,7 +519,7 @@
       "hide_sharing_button": false,
       "show_original_guarantee": null,
       "show_best_price_guarantee": false,
-      "show_shopee_verified_label": false,
+      "show_shopee_verified_label": true,
       "show_lowest_price_guarantee": null,
       "show_lowest_installment_guarantee": null,
       "show_official_shop_label_in_title": false,
@@ -472,19 +530,19 @@
     "designer_info": null,
     "product_price": {
       "price": {
-        "range_max": "3990000",
-        "range_min": "3990000",
+        "range_max": "9497000",
+        "range_min": "7996000",
         "price_mask": null,
         "single_value": -1
       },
       "labels": null,
-      "discount": 0,
+      "discount": 50,
       "pack_size": "",
       "hide_price": false,
       "price_model": {
-        "price_max_model_id": null,
-        "price_min_model_id": null,
-        "price_single_model_id": 239417835960
+        "price_max_model_id": 69221357483,
+        "price_min_model_id": 139830821921,
+        "price_single_model_id": null
       },
       "discount_text": null,
       "hide_discount": false,
@@ -492,12 +550,12 @@
       "price_subtext": null,
       "has_final_price": true,
       "price_promotion": {
-        "price_max_promotion_id": null,
-        "price_min_promotion_id": null,
-        "price_max_promotion_type": null,
-        "price_min_promotion_type": null,
-        "price_single_promotion_id": 10000013770,
-        "price_single_promotion_type": 324
+        "price_max_promotion_id": 485899951616237,
+        "price_min_promotion_id": 485899951616237,
+        "price_max_promotion_type": 301,
+        "price_min_promotion_type": 301,
+        "price_single_promotion_id": null,
+        "price_single_promotion_type": null
       },
       "final_price_info": null,
       "installment_info": null,
@@ -507,8 +565,8 @@
       "spl_installment_info": null,
       "instalment_cta_action": null,
       "price_before_discount": {
-        "range_max": "3990000",
-        "range_min": "3990000",
+        "range_max": "16597000",
+        "range_min": "15997000",
         "price_mask": null,
         "single_value": -1
       },
@@ -519,40 +577,40 @@
     "shipping_info": null,
     "shipping_meta": null,
     "shop_detailed": {
-      "name": "MIA UTILIDADES STORE",
-      "ctime": 1679446240,
-      "place": "Rio de Janeiro, Rio de Janeiro",
+      "name": "Ankco Shop",
+      "ctime": 1647283552,
+      "place": "São Paulo, São Paulo",
       "banner": {
         "shopee_choice": null
       },
       "is_3pf": false,
       "is_scs": false,
-      "shopid": 972609319,
+      "shopid": 717396632,
       "status": 1,
-      "userid": 972747877,
+      "userid": 717416217,
       "account": {
         "status": 1,
-        "portrait": "br-11134216-820m7-mv3w5kqlgcg259",
-        "username": "miautilidades"
+        "portrait": "bca233d95089a966f9207510d30c6dda",
+        "username": "ankcocomercio"
       },
       "is_mart": false,
       "vacation": false,
       "is_outlet": false,
-      "item_count": 432,
-      "rating_bad": 504,
+      "item_count": 633,
+      "rating_bad": 7706,
       "sold_total": null,
       "is_high_end": false,
       "is_pharmacy": false,
       "outlet_shop": null,
-      "rating_good": 16305,
-      "rating_star": 4.728071,
+      "rating_good": 446485,
+      "rating_star": 4.809255,
       "session_info": null,
-      "rating_normal": 875,
-      "response_rate": 50,
-      "response_time": 17860,
+      "rating_normal": 15638,
+      "response_rate": 83,
+      "response_time": 547,
       "session_infos": null,
       "shop_location": "",
-      "follower_count": 1001,
+      "follower_count": 116537,
       "is_smeter_shop": false,
       "is_instant_mart": false,
       "vacation_status": null,
@@ -561,11 +619,11 @@
       "fbs_display_type": 0,
       "is_official_shop": false,
       "is_shopee_choice": false,
-      "last_active_time": 1798580214,
+      "last_active_time": 1798601398,
       "shop_location_tr": null,
       "favorite_shop_info": null,
       "is_chatroom_online": null,
-      "is_shopee_verified": false,
+      "is_shopee_verified": true,
       "sold_total_display": null,
       "is_individual_seller": null,
       "is_preferred_plus_seller": false,
@@ -616,47 +674,56 @@
     },
     "ongoing_banner": null,
     "product_images": {
-      "video": {
-        "vid": "sg-11110106-6kiq8-m6x2jbf23ssy1a",
-        "formats": [
-          {
-            "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-            "defn": "V720P",
-            "path": "api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-            "width": 1280,
-            "format": 1600008,
-            "height": 720,
-            "profile": "MP4"
-          }
-        ],
-        "version": 2,
-        "duration": 15,
-        "mms_data": "{\"vid\":\"sg-11110106-6kiq8-m6x2jbf23ssy1a\",\"biz\":107,\"duration\":15020,\"create_time\":1741035625,\"update_time\":1741035628,\"serviceID\":2,\"cover\":\"https://down-bs-br.img.susercontent.com/sg-11110106-6kiq8-m6x2jbf23ssy1a_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4\",\"width\":1280,\"height\":720,\"bitrate\":322600,\"abitrate\":124647,\"size\":852568,\"fps\":25,\"duration\":15000,\"update_time\":1741035634,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":240331,\"abitrate\":32863,\"size\":526217,\"fps\":25,\"duration\":15000,\"update_time\":1741035673,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16003091741035671.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16003091741035671.mp4\",\"width\":1280,\"height\":720,\"bitrate\":217686,\"abitrate\":124647,\"size\":658529,\"fps\":25,\"duration\":15000,\"update_time\":1741035678,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-        "video_id": "api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-        "thumb_url": "sg-11110106-6kiq8-m6x2jbf23ssy1a_cover",
-        "item_cover": null,
-        "default_format": {
-          "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.default.mp4",
-          "defn": "V540P",
-          "path": "",
-          "width": 960,
-          "format": 1600323,
-          "height": 540,
-          "profile": "MP4"
-        },
-        "is_aigc_item_cover": null
-      },
+      "video": null,
       "images": [
-        "sg-11134201-7renz-m86y2l4gyi80c1",
-        "sg-11134201-7repr-m86y2lpk3p9ld8",
-        "sg-11134201-7ren6-m86y2mbh7l3re1",
-        "sg-11134201-7reon-m86y2n2460ev6b",
-        "sg-11134201-7renl-m86y2nj1fu3969",
-        "sg-11134201-7reoj-m86y2o3ulfahce",
-        "sg-11134201-7reoj-m86y2olbvuleca",
-        "sg-11134201-7reow-m86y2pjqiuuf96"
+        "br-11134201-22120-s3u64m1yj6kvd9",
+        "br-11134201-22120-cep96k1yj6kv4a",
+        "br-11134201-22120-si82lp1yj6kvbe",
+        "br-11134201-22120-o45aij1yj6kv49",
+        "br-11134201-22120-lws2vp1yj6kv81"
       ],
-      "models": null,
+      "models": [
+        {
+          "tier_index": [
+            0
+          ],
+          "gallery_image": "br-11134201-22120-5biv3qfxk6kv7d",
+          "gallery_image_info": {
+            "image_hash": "br-11134201-22120-5biv3qfxk6kv7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            3
+          ],
+          "gallery_image": "br-11134207-7r98o-m1yaowg7d61d71",
+          "gallery_image_info": {
+            "image_hash": "br-11134207-7r98o-m1yaowg7d61d71",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            1
+          ],
+          "gallery_image": "br-11134201-22120-x0ehpfjxk6kv64",
+          "gallery_image_info": {
+            "image_hash": "br-11134201-22120-x0ehpfjxk6kv64",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "tier_index": [
+            2
+          ],
+          "gallery_image": "br-11134201-22120-wtq424mxk6kv4a",
+          "gallery_image_info": {
+            "image_hash": "br-11134201-22120-wtq424mxk6kv4a",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "overlay": null,
       "skincam": null,
       "beautycam": null,
@@ -668,41 +735,8 @@
       "abnormal_status": "",
       "gallery_contents": [
         {
-          "image": null,
-          "video": {
-            "vid": "sg-11110106-6kiq8-m6x2jbf23ssy1a",
-            "formats": [
-              {
-                "url": "https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-                "defn": "V720P",
-                "path": "api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-                "width": 1280,
-                "format": 1600008,
-                "height": 720,
-                "profile": "MP4"
-              }
-            ],
-            "version": 2,
-            "duration": 15,
-            "mms_data": "{\"vid\":\"sg-11110106-6kiq8-m6x2jbf23ssy1a\",\"biz\":107,\"duration\":15020,\"create_time\":1741035625,\"update_time\":1741035628,\"serviceID\":2,\"cover\":\"https://down-bs-br.img.susercontent.com/sg-11110106-6kiq8-m6x2jbf23ssy1a_cover\",\"cover_list\":[],\"formats\":[{\"format\":1600008,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4\",\"width\":1280,\"height\":720,\"bitrate\":322600,\"abitrate\":124647,\"size\":852568,\"fps\":25,\"duration\":15000,\"update_time\":1741035634,\"codec\":\"H264\"}],\"default_format\":{\"format\":1600323,\"defn\":\"V540P\",\"profile\":\"MP4\",\"path\":\"\",\"url\":\"https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.default.mp4\",\"width\":960,\"height\":540,\"bitrate\":240331,\"abitrate\":32863,\"size\":526217,\"fps\":25,\"duration\":15000,\"update_time\":1741035673,\"codec\":\"H264\"},\"extend_formats\":{\"H265\":[{\"format\":1600309,\"defn\":\"V720P\",\"profile\":\"MP4\",\"path\":\"api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16003091741035671.mp4\",\"url\":\"https://down-ws-br.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16003091741035671.mp4\",\"width\":1280,\"height\":720,\"bitrate\":217686,\"abitrate\":124647,\"size\":658529,\"fps\":25,\"duration\":15000,\"update_time\":1741035678,\"codec\":\"H265\"}]},\"ab_test\":\"\"}",
-            "video_id": "api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.16000081741035627.mp4",
-            "thumb_url": "sg-11110106-6kiq8-m6x2jbf23ssy1a_cover",
-            "item_cover": null,
-            "default_format": {
-              "url": "https://mms.vod.susercontent.com/api/v4/11110106/mms/sg-11110106-6kiq8-m6x2jbf23ssy1a.default.mp4",
-              "defn": "V540P",
-              "path": "",
-              "width": 960,
-              "format": 1600323,
-              "height": 540,
-              "profile": "MP4"
-            },
-            "is_aigc_item_cover": null
-          }
-        },
-        {
           "image": {
-            "url": "sg-11134201-7renz-m86y2l4gyi80c1",
+            "url": "br-11134201-22120-s3u64m1yj6kvd9",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -712,7 +746,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7repr-m86y2lpk3p9ld8",
+            "url": "br-11134201-22120-cep96k1yj6kv4a",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -722,7 +756,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7ren6-m86y2mbh7l3re1",
+            "url": "br-11134201-22120-si82lp1yj6kvbe",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -732,7 +766,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7reon-m86y2n2460ev6b",
+            "url": "br-11134201-22120-o45aij1yj6kv49",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -742,37 +776,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-7renl-m86y2nj1fu3969",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-7reoj-m86y2o3ulfahce",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-7reoj-m86y2olbvuleca",
-            "cmt_id": null,
-            "is_aigc_image": null,
-            "label_content": null,
-            "promotion_image_type": null
-          },
-          "video": null
-        },
-        {
-          "image": {
-            "url": "sg-11134201-7reow-m86y2pjqiuuf96",
+            "url": "br-11134201-22120-lws2vp1yj6kv81",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -785,33 +789,99 @@
       "pdp_top_info_list": null,
       "show_find_similar": null,
       "shopee_video_req_id": null,
-      "first_tier_variations": null,
+      "first_tier_variations": [
+        {
+          "name": "Madeira",
+          "image": "br-11134201-22120-5biv3qfxk6kv7d",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "br-11134201-22120-5biv3qfxk6kv7d",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "br-11134201-22120-5biv3qfxk6kv7d",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Madeira Escuro",
+          "image": "br-11134201-22120-x0ehpfjxk6kv64",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "br-11134201-22120-x0ehpfjxk6kv64",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "br-11134201-22120-x0ehpfjxk6kv64",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Vermelho",
+          "image": "br-11134201-22120-wtq424mxk6kv4a",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "br-11134201-22120-wtq424mxk6kv4a",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "br-11134201-22120-wtq424mxk6kv4a",
+            "is_aigc_image": false
+          }
+        },
+        {
+          "name": "Aleatório",
+          "image": "br-11134207-7r98o-m1yaowg7d61d71",
+          "name_tr": null,
+          "summed_stock": null,
+          "gallery_image": "br-11134207-7r98o-m1yaowg7d61d71",
+          "selling_point": "",
+          "selling_point_tr": null,
+          "display_indicator": 0,
+          "show_find_similar": null,
+          "gallery_image_info": {
+            "image_hash": "br-11134207-7r98o-m1yaowg7d61d71",
+            "is_aigc_image": false
+          }
+        }
+      ],
       "shopee_video_info_list": [],
       "shopee_video_rcmd_info": null,
       "show_find_similar_for_selection": false,
       "unavailable_item_recommendation": null,
-      "sorted_variation_image_index_list": []
+      "sorted_variation_image_index_list": [
+        0,
+        1,
+        2,
+        3
+      ]
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 11,
-      "global_sold": 22,
+      "cmt_count": 4328,
+      "global_sold": 8067,
       "hide_rating": false,
-      "liked_count": 152,
-      "rating_star": 4.909090909090909,
+      "liked_count": 13364,
+      "rating_star": 4.908231496426101,
       "hide_reviews": false,
       "rating_count": [
-        11,
-        0,
-        0,
-        0,
-        1,
-        10
+        4337,
+        27,
+        20,
+        48,
+        134,
+        4108
       ],
-      "historical_sold": 22,
+      "historical_sold": 8067,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": 11,
+      "total_rating_count": 4337,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
@@ -845,28 +915,37 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "3990000"
+        "single_value": "7996000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "3990000"
+        "single_value": "15997000"
       }
     },
     "tier_variations": [
       {
-        "name": "",
+        "name": "Cor",
         "type": 0,
+        "images": [
+          "br-11134201-22120-5biv3qfxk6kv7d",
+          "br-11134201-22120-x0ehpfjxk6kv64",
+          "br-11134201-22120-wtq424mxk6kv4a",
+          "br-11134207-7r98o-m1yaowg7d61d71"
+        ],
         "options": [
-          ""
+          "Madeira",
+          "Madeira Escuro",
+          "Vermelho",
+          "Aleatório"
         ]
       }
     ],
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": {
-      "model_id": 239417835960,
+      "model_id": 69221357483,
       "free_return": null,
       "free_shipping": {
         "has_fss": false,
@@ -895,7 +974,7 @@
           "single_value": 0
         },
         "warning": null,
-        "ship_from_location": "Rio de Janeiro",
+        "ship_from_location": "São Paulo",
         "shipping_icon_type": 0
       },
       "shipping_info_text": {
@@ -944,14 +1023,14 @@
           "sdv_available": false,
           "is_xdd_channel": false,
           "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":6,\"edt_max\":9,\"edt_min_hours\":144,\"edt_max_hours\":216,\"edt_min_minutes\":8640,\"edt_max_minutes\":12960,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"bFpyLUF\",\"is_cache_edt\":false}",
+          "edt_tracking_info": "{\"edt_min\":7,\"edt_max\":7,\"edt_min_hours\":168,\"edt_max_hours\":168,\"edt_min_minutes\":10080,\"edt_max_minutes\":10080,\"edt_display_identifier\":32777,\"buyer_address_hash\":\"bFpyLUF\",\"is_cache_edt\":false}",
           "hide_shipping_fee": null,
           "service_type_info": "",
           "subscription_icon": 0,
           "shipping_icon_type": 0,
           "channel_delivery_info": {
             "has_edt": true,
-            "edt_text": "Receba entre 4 e 7/jan",
+            "edt_text": "Receba até 6/jan",
             "show_edt": true,
             "sla_message": "",
             "display_mode": "edt_by_date",
@@ -959,15 +1038,15 @@
             "formatted_edt_text": [
               {
                 "format": [],
-                "template": "{opc_label_receive_by_date_range_self_collect}",
+                "template": "{opc_label_receive_by_date_exact_self_collect}",
                 "attributes": [
                   {
-                    "key": "opc_label_receive_by_date_range_self_collect",
+                    "key": "opc_label_receive_by_date_exact_self_collect",
                     "url": null,
                     "type": 1,
                     "value": {
                       "value_int": null,
-                      "value_str": "Retire a partir de 4 e 7/jan"
+                      "value_str": "Retire a partir de 6/jan"
                     },
                     "format": [
                       1
@@ -983,10 +1062,10 @@
             "show_edt_as_header": true,
             "is_fastest_edt_channel": null,
             "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1799358340,
-            "estimated_delivery_time_max": 9,
-            "estimated_delivery_time_min": 6,
-            "estimated_delivery_date_from": 1799099140,
+            "estimated_delivery_date_to": 1799206673,
+            "estimated_delivery_time_max": 7,
+            "estimated_delivery_time_min": 7,
+            "estimated_delivery_date_from": 1799206673,
             "formatted_fbs_description_text": null
           },
           "is_integrated_channel": true,
@@ -994,14 +1073,14 @@
             "range_max": -1,
             "range_min": -1,
             "price_mask": null,
-            "single_value": 1044000
+            "single_value": 866000
           },
           "show_shopee_plus_icon": false,
           "channel_promotion_infos": [],
           "late_delivery_compensation": null,
           "lowest_bpsf_promotion_rule": {
             "min_spend": 0,
-            "discount_value": 1044000,
+            "discount_value": 866000,
             "is_free_shipping": true,
             "is_item_eligible": true
           }
@@ -1031,14 +1110,14 @@
           "sdv_available": false,
           "is_xdd_channel": false,
           "is_sst_included": false,
-          "edt_tracking_info": "{\"edt_min\":6,\"edt_max\":9,\"edt_min_hours\":144,\"edt_max_hours\":216,\"edt_min_minutes\":8640,\"edt_max_minutes\":12960,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"bFpyLUF\",\"is_cache_edt\":false}",
+          "edt_tracking_info": "{\"edt_min\":7,\"edt_max\":7,\"edt_min_hours\":168,\"edt_max_hours\":168,\"edt_min_minutes\":10080,\"edt_max_minutes\":10080,\"edt_display_identifier\":32777,\"buyer_address_hash\":\"bFpyLUF\",\"is_cache_edt\":false}",
           "hide_shipping_fee": null,
           "service_type_info": "",
           "subscription_icon": 0,
           "shipping_icon_type": 0,
           "channel_delivery_info": {
             "has_edt": true,
-            "edt_text": "Receba entre 4 e 7/jan",
+            "edt_text": "Receba até 6/jan",
             "show_edt": true,
             "sla_message": "",
             "display_mode": "edt_by_date",
@@ -1046,15 +1125,15 @@
             "formatted_edt_text": [
               {
                 "format": [],
-                "template": "{label_receive_by_date_range}",
+                "template": "{label_receive_by_date_exact}",
                 "attributes": [
                   {
-                    "key": "label_receive_by_date_range",
+                    "key": "label_receive_by_date_exact",
                     "url": null,
                     "type": 1,
                     "value": {
                       "value_int": null,
-                      "value_str": "Chega entre 4 e 7/jan"
+                      "value_str": "Receba até 6/jan"
                     },
                     "format": [
                       1
@@ -1070,10 +1149,10 @@
             "show_edt_as_header": true,
             "is_fastest_edt_channel": null,
             "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1799358340,
-            "estimated_delivery_time_max": 9,
-            "estimated_delivery_time_min": 6,
-            "estimated_delivery_date_from": 1799099140,
+            "estimated_delivery_date_to": 1799206673,
+            "estimated_delivery_time_max": 7,
+            "estimated_delivery_time_min": 7,
+            "estimated_delivery_date_from": 1799206673,
             "formatted_fbs_description_text": null
           },
           "is_integrated_channel": true,
@@ -1081,14 +1160,14 @@
             "range_max": -1,
             "range_min": -1,
             "price_mask": null,
-            "single_value": 1305000
+            "single_value": 1083000
           },
           "show_shopee_plus_icon": false,
           "channel_promotion_infos": [],
           "late_delivery_compensation": null,
           "lowest_bpsf_promotion_rule": {
             "min_spend": 0,
-            "discount_value": 1305000,
+            "discount_value": 1083000,
             "is_free_shipping": true,
             "is_item_eligible": true
           }
@@ -1149,7 +1228,7 @@
         }
       ],
       "formatted_pre_order_text": null,
-      "is_item_with_price_range": false,
+      "is_item_with_price_range": true,
       "show_grouped_channel_first": false,
       "also_available_channel_name": "",
       "pre_selected_shipping_channel": {
@@ -1177,14 +1256,14 @@
         "sdv_available": false,
         "is_xdd_channel": false,
         "is_sst_included": false,
-        "edt_tracking_info": "{\"edt_min\":6,\"edt_max\":9,\"edt_min_hours\":144,\"edt_max_hours\":216,\"edt_min_minutes\":8640,\"edt_max_minutes\":12960,\"edt_display_identifier\":0,\"buyer_address_hash\":\"bFpyLUF\",\"is_cache_edt\":false}",
+        "edt_tracking_info": "{\"edt_min\":7,\"edt_max\":7,\"edt_min_hours\":168,\"edt_max_hours\":168,\"edt_min_minutes\":10080,\"edt_max_minutes\":10080,\"edt_display_identifier\":0,\"buyer_address_hash\":\"bFpyLUF\",\"is_cache_edt\":false}",
         "hide_shipping_fee": null,
         "service_type_info": "",
         "subscription_icon": 0,
         "shipping_icon_type": 0,
         "channel_delivery_info": {
           "has_edt": true,
-          "edt_text": "Receba entre 4 e 7/jan",
+          "edt_text": "Receba até 6/jan",
           "show_edt": false,
           "sla_message": "",
           "display_mode": "edt_by_date",
@@ -1192,15 +1271,15 @@
           "formatted_edt_text": [
             {
               "format": [],
-              "template": "{opc_label_receive_by_date_range_self_collect}",
+              "template": "{opc_label_receive_by_date_exact_self_collect}",
               "attributes": [
                 {
-                  "key": "opc_label_receive_by_date_range_self_collect",
+                  "key": "opc_label_receive_by_date_exact_self_collect",
                   "url": null,
                   "type": 1,
                   "value": {
                     "value_int": null,
-                    "value_str": "Retire a partir de 4 e 7/jan"
+                    "value_str": "Retire a partir de 6/jan"
                   },
                   "format": [
                     1
@@ -1216,10 +1295,10 @@
           "show_edt_as_header": true,
           "is_fastest_edt_channel": null,
           "formatted_pre_order_text": null,
-          "estimated_delivery_date_to": 1799358340,
-          "estimated_delivery_time_max": 9,
-          "estimated_delivery_time_min": 6,
-          "estimated_delivery_date_from": 1799099140,
+          "estimated_delivery_date_to": 1799206673,
+          "estimated_delivery_time_max": 7,
+          "estimated_delivery_time_min": 7,
+          "estimated_delivery_date_from": 1799206673,
           "formatted_fbs_description_text": null
         },
         "is_integrated_channel": true,
@@ -1227,14 +1306,14 @@
           "range_max": -1,
           "range_min": -1,
           "price_mask": null,
-          "single_value": 1044000
+          "single_value": 866000
         },
         "show_shopee_plus_icon": false,
         "channel_promotion_infos": [],
         "late_delivery_compensation": null,
         "lowest_bpsf_promotion_rule": {
           "min_spend": 0,
-          "discount_value": 1044000,
+          "discount_value": 866000,
           "is_free_shipping": true,
           "is_item_eligible": true
         }
@@ -1243,17 +1322,7 @@
       "grouped_channel_infos_by_service_type": [],
       "selected_late_delivery_compensation_for_drawer": null
     },
-    "promotion_drawer": {
-      "shop_vouchers": [],
-      "package_promotion": {
-        "add_on_deal": null,
-        "bundle_deal": null
-      },
-      "platform_vouchers": null,
-      "spl_zero_interest": null,
-      "lowest_price_indicator": null,
-      "affiliate_extra_commission": null
-    },
+    "promotion_drawer": null,
     "service_entrance": {
       "services": []
     },
@@ -1274,26 +1343,11 @@
     "product_attributes": {
       "attrs": [
         {
-          "id": null,
-          "url": "/search?brands=2384040",
-          "name": "Marca",
-          "type": 1,
-          "value": "123Útil",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": 2384040,
-          "full_url": "https://shopee.com.br/search?brands=2384040",
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
           "id": 100121,
           "url": null,
           "name": "Duração da Garantia",
           "type": 5,
-          "value": "1 Mês",
+          "value": "3 Meses",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1304,56 +1358,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 100134,
+          "id": 100413,
           "url": null,
-          "name": "Material",
+          "name": "Condição",
           "type": 5,
-          "value": "Plástico, Metal",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100130,
-          "url": null,
-          "name": "Funcionalidades",
-          "type": 5,
-          "value": "Livre de BPA, Durável, Resistente à ferrugem",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 106664,
-          "url": null,
-          "name": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
-          "type": 5,
-          "value": "Não",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
-          "id": 100037,
-          "url": null,
-          "name": "País de Origem",
-          "type": 5,
-          "value": "China",
+          "value": "Novo",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1368,7 +1377,7 @@
           "url": null,
           "name": "Tipo de Garantia",
           "type": 5,
-          "value": "Garantia do Fornecedor",
+          "value": "Garantia de Fabricante",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1394,26 +1403,11 @@
           "item_attribute_type": null
         },
         {
-          "id": 101029,
-          "url": null,
-          "name": "Tamanho Do Pacote",
-          "type": 5,
-          "value": "20CM",
-          "val_id": null,
-          "name_tr": null,
-          "brand_id": null,
-          "full_url": null,
-          "value_tr": null,
-          "brand_option": null,
-          "is_timestamp": null,
-          "item_attribute_type": null
-        },
-        {
           "id": null,
           "url": null,
           "name": "Envio de",
           "type": 6,
-          "value": "Rio de Janeiro",
+          "value": "São Paulo",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1426,21 +1420,21 @@
       ],
       "categories": [
         {
-          "catid": 11059983,
+          "catid": 11059971,
           "no_sub": false,
-          "display_name": "Casa e Construção",
+          "display_name": "Áudio",
           "is_default_subcat": false
         },
         {
-          "catid": 11060116,
+          "catid": 11060004,
           "no_sub": false,
-          "display_name": "Artigos de Cozinha",
+          "display_name": "Reprodutores de Mídia",
           "is_default_subcat": false
         },
         {
-          "catid": 11061774,
+          "catid": 11060279,
           "no_sub": true,
-          "display_name": "Outros",
+          "display_name": "Reprodutores de Rádio e Cassete",
           "is_default_subcat": false
         }
       ],
@@ -1455,7 +1449,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "Para tirar adesivo so usa secador de cabelo no modo quente,passa bem no adesivo e tira facil",
+          "text": "Radio Retro Caixa De Som Bluetooth Carregamento Solar C/alça",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1471,7 +1465,23 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Organize seus talheres de forma prática e elegante com o porta-talheres da marca Mia Utilidades. Com design moderno e funcional, ele é ideal para manter colheres, garfos, facas e outros utensílios sempre à mão, deixando sua cozinha mais organizada e sofisticada.  ",
+          "text": "A Solar XDG-71 traz uma inovadora placa solar embutida para recarregar a sua caixa de som, recarregue ao ar livre, dependa somente do Sol*.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Possui as principais funções multimídia, conexão sem fio bluetooth, entrada USB, entradas para Cartão SD e cabo auxiliar 3,5mm. Também conta com rádio FM,AM e SW e função lanterna!",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "*Carregamento solar depende da intensidade da luz solar.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1487,7 +1497,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Conta com quatro compartimentos bem distribuídos, permitindo separar os talheres conforme a necessidade. Além disso, possui uma base com sistema de drenagem eficiente, evitando o acúmulo de água e mantendo seus utensílios sempre secos e higienizados.  ",
+          "text": "Pode ser conectado em Computador, Notebook, smartphone e tablet.",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1503,7 +1513,87 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Fabricado com materiais de alta qualidade, o corpo em aço inoxidável garante resistência e durabilidade, enquanto a bandeja de gotejamento em plástico ABS facilita a limpeza e protege contra ferrugem. Sua base antiderrapante proporciona estabilidade, evitando que o suporte tombe ao retirar os talheres.  ",
+          "text": "Bluetooth V5 + EDR (A2DP)",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Distância: Até 10m",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Potência: 5W RMS",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Rádio: FM, AM, SW",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Frequência de resposta: 80-18000Hz",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Alimentação: DC 5V",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Bateria interna: 1200 mAh",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Carregamento/Uso: 4h / 4h",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "* O tempo de carregamento por energia solar varia conforme a intensidade da luz solar.",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "Dimensões do produto:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "16 x 20 x 20 cm; 980 g",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1519,7 +1609,31 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "Especificações:  ",
+          "text": "Conteúdo da embalagem:",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "1 Caixa de som XDG-71",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "1 Cabo de alimentação",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "1 Manual",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1535,183 +1649,7 @@
           "empty_paragraph_count": 1
         },
         {
-          "text": "- Cor: Prata  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Tamanho: 18 x 13 x 8,6 cm  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Forma: Retangular  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Material: Plástico ABS e aço inoxidável  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Montagem: Em pé livre  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "- Características: Quatro compartimentos e sistema de drenagem eficiente  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "O que acompanha:  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "- 1 porta-talheres Mia Utilidades  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Dúvidas frequentes:  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "O suporte pode ser usado dentro da gaveta?  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Ele foi projetado para ficar sobre a pia ou bancada, mas pode ser utilizado dentro da gaveta se houver espaço suficiente.  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "A bandeja de drenagem é removível?  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Sim, a base pode ser removida para facilitar a limpeza.  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "O porta-talheres enferruja com o tempo?  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": "Não, pois é fabricado em aço inoxidável de alta qualidade, resistente à ferrugem.  ",
-          "type": 0,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": null
-        },
-        {
-          "text": null,
-          "type": 10001,
-          "ratio": null,
-          "img_id": null,
-          "description_type": 1,
-          "empty_paragraph_count": 1
-        },
-        {
-          "text": "Garanta já o seu e mantenha sua cozinha organizada com mais praticidade e estilo.",
+          "text": "Anatel: 12445-21-13346",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1734,16 +1672,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2026-12-29T21:45:52.079023+00:00",
-  "created_at": "2026-12-29T21:45:36",
-  "request_id": "e503fe2a-2379-4a5d-9f54-f06e7d42b1ef",
-  "updated_at": "2026-12-29T21:45:42",
+  "timestamp": "2026-12-30T03:38:17.271770+00:00",
+  "created_at": "2026-12-30T03:37:50",
+  "request_id": "0d9183b5-e4f8-4f14-8620-057c7bcee96a",
+  "updated_at": "2026-12-30T03:37:55",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
-  "elapsed_time": 6.0,
+  "elapsed_time": 5.0,
   "request_data": {
-    "url": "https://shopee.com.br/product/972609319/22198263761",
+    "url": "https://shopee.com.br/product/717396632/21668870944",
     "is_batch_scraping_shopee": true
   }
 }
