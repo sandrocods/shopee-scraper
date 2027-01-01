@@ -2,30 +2,32 @@
   "result": {
     "item": {
       "flag": 196608,
-      "name": "เมล็ดแตงร้าน 20 เมล็ด",
+      "name": "เครื่องปลูกต้นกล้า สแตนเลทแท้ เครื่องหยอดเมล็ดพันธุ์",
       "brand": null,
-      "ctime": 1668677865,
-      "image": "sg-11134201-22110-ka73bvge2zjv6e",
+      "ctime": 1775027946,
+      "image": "th-11134207-81ztc-mmilr5ca9s0820",
       "liked": false,
-      "price": "1000000",
-      "stock": "1999",
-      "title": "เมล็ดแตงร้าน 20 เมล็ด",
+      "price": "66700000",
+      "stock": "9999",
+      "title": "เครื่องปลูกต้นกล้า สแตนเลทแท้ เครื่องหยอดเมล็ดพันธุ์",
       "cat_id": 100636,
       "images": [
-        "sg-11134201-22110-ka73bvge2zjv6e",
-        "sg-11134201-22110-ex3yxck72zjv3e",
-        "sg-11134201-22110-bigwrdk72zjv1e",
-        "sg-11134201-22110-js0vxck72zjvfc",
-        "sg-11134201-22110-73ttlek72zjvb9"
+        "th-11134207-81ztc-mmilr5ca9s0820",
+        "th-11134207-81ztk-mmila9bpbh1d5c",
+        "th-11134207-81ztk-mmila9buwc90c5",
+        "th-11134207-81zte-mmila9buxqtkfd",
+        "th-11134207-81ztq-mmiladmy4iddf1",
+        "th-11134207-81ztm-mmilado51n2b00",
+        "th-11134207-81ztc-mmiladnmmn0l09"
       ],
-      "itemid": 16689902456,
+      "itemid": 53458051043,
       "models": [
         {
           "name": "",
-          "sold": 1990,
-          "price": "1000000",
-          "stock": 1999,
-          "itemid": 16689902456,
+          "sold": 2,
+          "price": "66700000",
+          "stock": 9999,
+          "itemid": 53458051043,
           "status": 1,
           "extinfo": {
             "sku_image": "",
@@ -35,36 +37,41 @@
             "is_pre_order": false,
             "estimated_days": 2
           },
-          "item_id": 16689902456,
-          "modelid": 213233416884,
+          "item_id": 53458051043,
+          "modelid": 365715339662,
           "name_tr": null,
-          "model_id": "213233416884",
+          "model_id": "365715339662",
           "has_stock": true,
           "is_grayout": false,
-          "promotionid": 0,
+          "promotionid": 520710355632277,
           "is_clickable": true,
-          "normal_stock": 1999,
+          "normal_stock": 9999,
           "price_stocks": [
+            {
+              "promotion_type": 301,
+              "allocated_stock": null,
+              "stock_breakdown_by_location": null
+            },
             {
               "promotion_type": 0,
               "allocated_stock": null,
               "stock_breakdown_by_location": null
             }
           ],
-          "promotion_id": 0,
+          "promotion_id": 520710355632277,
           "has_gimmick_tag": false,
           "key_measurement": null,
-          "price_before_discount": "1000000",
+          "price_before_discount": "95200000",
           "is_lowest_price_at_shopee": false,
           "current_promotion_reserved_stock": null,
           "current_promotion_has_reserve_stock": false
         }
       ],
-      "shopid": 9779171,
+      "shopid": 1671287878,
       "status": 1,
       "is_mart": false,
-      "item_id": 16689902456,
-      "shop_id": 9779171,
+      "item_id": 53458051043,
+      "shop_id": 1671287878,
       "age_gate": {
         "kyc": null,
         "adult_consent": null
@@ -76,7 +83,7 @@
       "spl_info": null,
       "title_tr": null,
       "cb_option": 0,
-      "cmt_count": 441,
+      "cmt_count": 1,
       "coin_info": {
         "coin_earn_items": [],
         "coin_earn_label": null,
@@ -86,39 +93,75 @@
       "is_sexual": false,
       "item_type": 0,
       "label_ids": [
-        1009116,
-        844931064601283,
-        844931086908638,
-        700640027,
-        298888364,
-        2058593,
-        1001365,
-        1000028,
-        1000110,
-        1908622,
         1428713,
         1718087960,
+        844931086908638,
+        844931064601283,
         822059879271430,
         822120593886220,
-        1049107,
-        2218676,
-        843623424279161,
-        1798587,
-        998301363,
+        822120593887756,
+        1001365,
+        1000110,
+        1000028,
+        2058593,
         298628334,
-        1978602,
-        298803386,
+        2063618,
         2063604,
         2058592,
-        298893326,
         2063592,
-        2063618,
-        2058612
+        2058612,
+        298893326
       ],
       "pack_size": "",
-      "price_max": "1000000",
-      "price_min": "1000000",
-      "attributes": null,
+      "price_max": "66700000",
+      "price_min": "66700000",
+      "attributes": [
+        {
+          "id": 102325,
+          "url": null,
+          "name": "Gas Tank",
+          "type": null,
+          "value": "Others",
+          "val_id": 16789,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 102326,
+          "url": null,
+          "name": "Engine",
+          "type": null,
+          "value": "Others",
+          "val_id": 16790,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100967,
+          "url": null,
+          "name": "หมายเลขมอก.",
+          "type": null,
+          "value": "1",
+          "val_id": 0,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": false,
+          "item_attribute_type": null
+        }
+      ],
       "categories": [
         {
           "catid": 100636,
@@ -133,9 +176,9 @@
           "is_default_subcat": false
         },
         {
-          "catid": 101180,
+          "catid": 101183,
           "no_sub": true,
-          "display_name": "เมล็ดพันธุ์พืช",
+          "display_name": "อุปกรณ์จัดสวน",
           "is_default_subcat": false
         }
       ],
@@ -144,29 +187,29 @@
       "is_preview": false,
       "size_chart": null,
       "title_type": 1,
-      "description": "เมล็ดแตงร้าน 20 เมล็ด\nอัตราความงอก80%   ชอบเเดดจัด  ระยะเก็บเกี่ยว 35 วัน ",
-      "global_sold": 1990,
+      "description": "เครื่องปลูกต้นกล้า ***สแตนเลทแท้ ทั้งอัน*** รุ่นใหม่มีตัววัดระยะการปลูก\nราคานี้พร้อมส่ง\nสามรถปลูกต้นกล้าได้ทุกชนิด\nไม่ต้องก้ม ไม่ปวดหลัง\nไม่ต้องตามกลบดินตาม\nทุ่นแรงได้มาก ประหยัดค่าจ้างคนงาน\nเป็นสแตนเลททั้งอันไม่ต้องกลัวสนิม\nน้ำหนักเบาใช้งานง่าย\nรุ่นใหม่ มีตัววัดระยะการปลูก",
+      "global_sold": 2,
       "item_rating": {
-        "rating_star": 4.824833702882484,
+        "rating_star": 5,
         "rating_count": [
-          451,
-          4,
-          3,
-          8,
-          38,
-          398
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
         ],
-        "total_rating_count": 451
+        "total_rating_count": 1
       },
       "item_status": "normal",
-      "liked_count": 38,
+      "liked_count": 6,
       "long_images": null,
       "other_stock": null,
       "drug_details": null,
       "is_free_gift": false,
       "is_pre_order": false,
       "max_quantity": null,
-      "normal_stock": "1999",
+      "normal_stock": "9999",
       "preview_info": null,
       "raw_discount": null,
       "deep_discount": null,
@@ -185,16 +228,16 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11045804,
+          "catid": 11045801,
           "no_sub": true,
-          "display_name": "ต้นไม้และเมล็ดพันธุ์",
+          "display_name": "อุปกรณ์จัดสวน",
           "is_default_subcat": false
         }
       ],
       "is_hide_stock": false,
-      "shop_location": "จังหวัดนนทบุรี",
-      "show_discount": 0,
-      "stock_display": "1999",
+      "shop_location": "จังหวัดสมุทรปราการ",
+      "show_discount": 30,
+      "stock_display": "9999",
       "description_tr": null,
       "discount_stock": null,
       "estimated_days": 2,
@@ -204,7 +247,7 @@
       "item_has_video": false,
       "badge_icon_type": 0,
       "coin_earn_label": null,
-      "historical_sold": 1990,
+      "historical_sold": 2,
       "is_fashion_item": false,
       "size_chart_info": null,
       "tier_variations": [
@@ -256,8 +299,140 @@
       "authorized_brand_name": null,
       "credit_insurance_data": {},
       "is_low_price_eligible": null,
-      "price_before_discount": "1000000",
-      "rich_text_description": null,
+      "price_before_discount": "95200000",
+      "rich_text_description": {
+        "paragraph_list": [
+          {
+            "text": "เครื่องปลูกต้นกล้า ***สแตนเลทแท้ ทั้งอัน*** รุ่นใหม่มีตัววัดระยะการปลูก",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ราคานี้พร้อมส่ง",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "สามรถปลูกต้นกล้าได้ทุกชนิด",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ไม่ต้องก้ม ไม่ปวดหลัง",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ไม่ต้องตามกลบดินตาม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "ทุ่นแรงได้มาก ประหยัดค่าจ้างคนงาน",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "เป็นสแตนเลททั้งอันไม่ต้องกลัวสนิม",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "น้ำหนักเบาใช้งานง่าย",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": "รุ่นใหม่ มีตัววัดระยะการปลูก",
+            "type": 0,
+            "ratio": null,
+            "img_id": null,
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81ztc-mmik8ikl883z22",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81ztq-mmik8ikl9mofd2",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.948,
+            "img_id": "th-11134208-81ztd-mmik8iklb18v9b",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 0.967,
+            "img_id": "th-11134208-81ztf-mmik8iklcftb53",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81ztf-mmik8ikldudr4d",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1,
+            "img_id": "th-11134208-81zth-mmik8iklf8y7c3",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          },
+          {
+            "text": null,
+            "type": 1,
+            "ratio": 1.089,
+            "img_id": "th-11134208-81ztk-mmik8iklgnin7b",
+            "description_type": 1,
+            "empty_paragraph_count": null
+          }
+        ],
+        "source_language": null
+      },
       "overall_purchase_limit": null,
       "show_prescription_feed": false,
       "is_live_streaming_price": null,
@@ -271,8 +446,8 @@
       "is_preferred_plus_seller": false,
       "rich_text_description_tr": null,
       "is_lowest_price_at_shopee": null,
-      "price_max_before_discount": "1000000",
-      "price_min_before_discount": "1000000",
+      "price_max_before_discount": "95200000",
+      "price_min_before_discount": "95200000",
       "should_move_ratings_above": null,
       "show_best_price_guarantee": false,
       "has_lowest_price_guarantee": null,
@@ -292,7 +467,7 @@
       "adult_consent": null
     },
     "trade_in": null,
-    "cmt_count": 441,
+    "cmt_count": 1,
     "coin_info": {
       "coin_earn_items": [],
       "coin_earn_label": null,
@@ -327,19 +502,19 @@
     "designer_info": null,
     "product_price": {
       "price": {
-        "range_max": "1000000",
-        "range_min": "1000000",
+        "range_max": "60000000",
+        "range_min": "60000000",
         "price_mask": null,
         "single_value": -1
       },
       "labels": null,
-      "discount": 0,
+      "discount": 37,
       "pack_size": "",
       "hide_price": false,
       "price_model": {
         "price_max_model_id": null,
         "price_min_model_id": null,
-        "price_single_model_id": 213233416884
+        "price_single_model_id": 365715339662
       },
       "discount_text": null,
       "hide_discount": false,
@@ -351,8 +526,8 @@
         "price_min_promotion_id": null,
         "price_max_promotion_type": null,
         "price_min_promotion_type": null,
-        "price_single_promotion_id": 0,
-        "price_single_promotion_type": 0
+        "price_single_promotion_id": 520710355632277,
+        "price_single_promotion_type": 301
       },
       "final_price_info": null,
       "installment_info": null,
@@ -362,8 +537,8 @@
       "spl_installment_info": null,
       "instalment_cta_action": null,
       "price_before_discount": {
-        "range_max": "1000000",
-        "range_min": "1000000",
+        "range_max": "95200000",
+        "range_min": "95200000",
         "price_mask": null,
         "single_value": -1
       },
@@ -379,40 +554,40 @@
       "show_fufilled_by_shopee": null
     },
     "shop_detailed": {
-      "name": "EVERYDAYPLANT",
-      "ctime": 1473404056,
-      "place": "อำเภอบางกรวย, จังหวัดนนทบุรี",
+      "name": "convenience.store1",
+      "ctime": 1762570365,
+      "place": "อำเภอบางบ่อ, จังหวัดสมุทรปราการ",
       "banner": {
         "shopee_choice": null
       },
       "is_3pf": false,
       "is_scs": false,
-      "shopid": 9779171,
+      "shopid": 1671287878,
       "status": 1,
-      "userid": 9780468,
+      "userid": 1672103073,
       "account": {
         "status": 1,
-        "portrait": "57fd638cd5ffc07d26a9d761262a8230",
-        "username": "everydayplant"
+        "portrait": "th-11134216-81ztp-midw1rag53b48d",
+        "username": "convenience.store1"
       },
       "is_mart": false,
       "vacation": false,
       "is_outlet": false,
-      "item_count": 172,
-      "rating_bad": 1105,
+      "item_count": 1338,
+      "rating_bad": 11,
       "sold_total": null,
       "is_high_end": false,
       "is_pharmacy": false,
       "outlet_shop": null,
-      "rating_good": 227584,
-      "rating_star": 4.836827,
+      "rating_good": 484,
+      "rating_star": 4.756972,
       "session_info": null,
-      "rating_normal": 6299,
-      "response_rate": 64,
-      "response_time": 7422,
+      "rating_normal": 24,
+      "response_rate": 89,
+      "response_time": 10340,
       "session_infos": null,
-      "shop_location": "จังหวัดนนทบุรี",
-      "follower_count": 53998,
+      "shop_location": "จังหวัดสมุทรปราการ",
+      "follower_count": 53,
       "is_smeter_shop": false,
       "is_instant_mart": false,
       "vacation_status": null,
@@ -421,7 +596,7 @@
       "fbs_display_type": 0,
       "is_official_shop": false,
       "is_shopee_choice": false,
-      "last_active_time": 1798724613,
+      "last_active_time": 1798799297,
       "shop_location_tr": null,
       "favorite_shop_info": null,
       "is_chatroom_online": null,
@@ -479,11 +654,13 @@
     "product_images": {
       "video": null,
       "images": [
-        "sg-11134201-22110-ka73bvge2zjv6e",
-        "sg-11134201-22110-ex3yxck72zjv3e",
-        "sg-11134201-22110-bigwrdk72zjv1e",
-        "sg-11134201-22110-js0vxck72zjvfc",
-        "sg-11134201-22110-73ttlek72zjvb9"
+        "th-11134207-81ztc-mmilr5ca9s0820",
+        "th-11134207-81ztk-mmila9bpbh1d5c",
+        "th-11134207-81ztk-mmila9buwc90c5",
+        "th-11134207-81zte-mmila9buxqtkfd",
+        "th-11134207-81ztq-mmiladmy4iddf1",
+        "th-11134207-81ztm-mmilado51n2b00",
+        "th-11134207-81ztc-mmiladnmmn0l09"
       ],
       "models": null,
       "overlay": {
@@ -504,7 +681,7 @@
       "gallery_contents": [
         {
           "image": {
-            "url": "sg-11134201-22110-ka73bvge2zjv6e",
+            "url": "th-11134207-81ztc-mmilr5ca9s0820",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -514,7 +691,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-22110-ex3yxck72zjv3e",
+            "url": "th-11134207-81ztk-mmila9bpbh1d5c",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -524,7 +701,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-22110-bigwrdk72zjv1e",
+            "url": "th-11134207-81ztk-mmila9buwc90c5",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -534,7 +711,7 @@
         },
         {
           "image": {
-            "url": "sg-11134201-22110-js0vxck72zjvfc",
+            "url": "th-11134207-81zte-mmila9buxqtkfd",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -544,7 +721,27 @@
         },
         {
           "image": {
-            "url": "sg-11134201-22110-73ttlek72zjvb9",
+            "url": "th-11134207-81ztq-mmiladmy4iddf1",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztm-mmilado51n2b00",
+            "cmt_id": null,
+            "is_aigc_image": null,
+            "label_content": null,
+            "promotion_image_type": null
+          },
+          "video": null
+        },
+        {
+          "image": {
+            "url": "th-11134207-81ztc-mmiladnmmn0l09",
             "cmt_id": null,
             "is_aigc_image": null,
             "label_content": null,
@@ -566,24 +763,24 @@
     },
     "product_review": {
       "liked": false,
-      "cmt_count": 441,
-      "global_sold": 1990,
+      "cmt_count": 1,
+      "global_sold": 2,
       "hide_rating": false,
-      "liked_count": 38,
-      "rating_star": 4.824833702882484,
+      "liked_count": 6,
+      "rating_star": 5,
       "hide_reviews": false,
       "rating_count": [
-        451,
-        4,
-        3,
-        8,
-        38,
-        398
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
       ],
-      "historical_sold": 1990,
+      "historical_sold": 2,
       "hide_buyer_gallery": false,
       "sold_count_display": null,
-      "total_rating_count": 451,
+      "total_rating_count": 1,
       "display_global_sold": false,
       "global_sold_display": null,
       "review_rcmd_exp_group": null,
@@ -619,6 +816,18 @@
           "product_type": 0,
           "redirection_url": "",
           "insurance_drawer": null
+        },
+        {
+          "id": 23,
+          "icon": "th-11134258-7rasg-m16xwcaecpbo99",
+          "type": null,
+          "title": "ความคุ้มครองสินค้า",
+          "insurance": null,
+          "description": "เรียนรู้เพิ่มเติม",
+          "free_return": null,
+          "product_type": 0,
+          "redirection_url": "https://protection.moneeinsurebroker.co.th/ec/ec-pdp.html?from=pdp&locale=TH&product_id=2210842088935241225",
+          "insurance_drawer": {}
         }
       ]
     },
@@ -630,13 +839,13 @@
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "1000000"
+        "single_value": "60000000"
       },
       "price_before_discount": {
         "range_max": -1,
         "range_min": -1,
         "price_mask": null,
-        "single_value": "1000000"
+        "single_value": "95200000"
       }
     },
     "tier_variations": [
@@ -651,7 +860,7 @@
     "age_gate_control": null,
     "featured_voucher": null,
     "product_shipping": {
-      "model_id": 213233416884,
+      "model_id": 365715339662,
       "free_return": null,
       "free_shipping": {
         "has_fss": true,
@@ -680,7 +889,7 @@
           "single_value": 0
         },
         "warning": null,
-        "ship_from_location": "จังหวัดนนทบุรี",
+        "ship_from_location": "จังหวัดสมุทรปราการ",
         "shipping_icon_type": 0
       },
       "shipping_info_text": {
@@ -699,7 +908,7 @@
                 "type": 1,
                 "value": {
                   "value_int": null,
-                  "value_str": "2 ม.ค. - 8 ม.ค."
+                  "value_str": "6 ม.ค. - 8 ม.ค."
                 },
                 "format": [
                   6
@@ -750,6 +959,84 @@
       },
       "disable_shipping_drawer": null,
       "ungrouped_channel_infos": [
+        {
+          "name": "Standard Delivery Bulky - ส่งสินค้าขนาดใหญ่",
+          "price": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 0
+          },
+          "warning": null,
+          "rule_type": 0,
+          "xdd_value": null,
+          "channel_id": 7001,
+          "display_text": {
+            "direct_delivery": null,
+            "fulfilled_by_shopee": null,
+            "spx_instant_delivery": null,
+            "late_delivery_compensation": null
+          },
+          "sdv_available": false,
+          "is_xdd_channel": false,
+          "is_sst_included": false,
+          "edt_tracking_info": "{\"edt_min\":5,\"edt_max\":7,\"edt_min_hours\":119,\"edt_max_hours\":167,\"edt_min_minutes\":7108,\"edt_max_minutes\":9991,\"edt_display_identifier\":65545,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+          "hide_shipping_fee": null,
+          "service_type_info": "standard",
+          "subscription_icon": 0,
+          "shipping_icon_type": null,
+          "channel_delivery_info": {
+            "has_edt": true,
+            "edt_text": "จะได้รับภายใน 6 ม.ค. - 8 ม.ค.",
+            "show_edt": true,
+            "sla_message": "",
+            "display_mode": "edt_by_date",
+            "delay_message": null,
+            "formatted_edt_text": [
+              {
+                "format": null,
+                "template": "{label_get_by++label_date_range_placeholder_underscore}",
+                "attributes": [
+                  {
+                    "key": "label_get_by++label_date_range_placeholder_underscore",
+                    "url": null,
+                    "type": 1,
+                    "value": {
+                      "value_int": null,
+                      "value_str": "6 ม.ค. - 8 ม.ค."
+                    },
+                    "format": [
+                      1
+                    ],
+                    "text_color": null,
+                    "text_hex_color": "#000000de"
+                  }
+                ],
+                "text_color": null,
+                "text_hex_color": null
+              }
+            ],
+            "show_edt_as_header": true,
+            "is_fastest_edt_channel": false,
+            "formatted_pre_order_text": null,
+            "estimated_delivery_date_to": 1799399513,
+            "estimated_delivery_time_max": 7,
+            "estimated_delivery_time_min": 5,
+            "estimated_delivery_date_from": 1799226531,
+            "formatted_fbs_description_text": null
+          },
+          "is_integrated_channel": true,
+          "price_before_discount": {
+            "range_max": -1,
+            "range_min": -1,
+            "price_mask": null,
+            "single_value": 10000000
+          },
+          "show_shopee_plus_icon": false,
+          "channel_promotion_infos": [],
+          "late_delivery_compensation": null,
+          "lowest_bpsf_promotion_rule": null
+        },
         {
           "name": "Standard Delivery - ส่งธรรมดาในประเทศ",
           "price": {
@@ -810,10 +1097,10 @@
             "show_edt_as_header": true,
             "is_fastest_edt_channel": false,
             "formatted_pre_order_text": null,
-            "estimated_delivery_date_to": 1799386898,
+            "estimated_delivery_date_to": 1799404897,
             "estimated_delivery_time_max": 7,
             "estimated_delivery_time_min": 1,
-            "estimated_delivery_date_from": 1798868498,
+            "estimated_delivery_date_from": 1798886497,
             "formatted_fbs_description_text": null
           },
           "is_integrated_channel": true,
@@ -821,7 +1108,7 @@
             "range_max": -1,
             "range_min": -1,
             "price_mask": null,
-            "single_value": 2900000
+            "single_value": 3500000
           },
           "show_shopee_plus_icon": false,
           "channel_promotion_infos": [],
@@ -840,9 +1127,9 @@
       "formatted_pre_order_text": null,
       "is_item_with_price_range": false,
       "show_grouped_channel_first": false,
-      "also_available_channel_name": null,
+      "also_available_channel_name": "",
       "pre_selected_shipping_channel": {
-        "name": "Standard Delivery - ส่งธรรมดาในประเทศ",
+        "name": "Standard Delivery Bulky - ส่งสินค้าขนาดใหญ่",
         "price": {
           "range_max": -1,
           "range_min": -1,
@@ -856,7 +1143,7 @@
         },
         "rule_type": 0,
         "xdd_value": 0,
-        "channel_id": 7000,
+        "channel_id": 7001,
         "display_text": {
           "direct_delivery": null,
           "fulfilled_by_shopee": null,
@@ -875,14 +1162,14 @@
         "sdv_available": false,
         "is_xdd_channel": false,
         "is_sst_included": false,
-        "edt_tracking_info": "{\"edt_min\":1,\"edt_max\":7,\"edt_min_hours\":24,\"edt_max_hours\":168,\"edt_min_minutes\":1440,\"edt_max_minutes\":10080,\"edt_display_identifier\":65541,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
+        "edt_tracking_info": "{\"edt_min\":5,\"edt_max\":7,\"edt_min_hours\":119,\"edt_max_hours\":167,\"edt_min_minutes\":7108,\"edt_max_minutes\":9991,\"edt_display_identifier\":65541,\"buyer_address_hash\":\"V4yNGSo\",\"is_cache_edt\":false}",
         "hide_shipping_fee": null,
         "service_type_info": "standard",
         "subscription_icon": 0,
         "shipping_icon_type": null,
         "channel_delivery_info": {
           "has_edt": true,
-          "edt_text": "จะได้รับภายใน 2 ม.ค. - 8 ม.ค.",
+          "edt_text": "จะได้รับภายใน 6 ม.ค. - 8 ม.ค.",
           "show_edt": true,
           "sla_message": "",
           "display_mode": "edt_by_date",
@@ -898,7 +1185,7 @@
                   "type": 1,
                   "value": {
                     "value_int": null,
-                    "value_str": "2 ม.ค. - 8 ม.ค."
+                    "value_str": "6 ม.ค. - 8 ม.ค."
                   },
                   "format": [
                     1
@@ -914,10 +1201,10 @@
           "show_edt_as_header": true,
           "is_fastest_edt_channel": false,
           "formatted_pre_order_text": null,
-          "estimated_delivery_date_to": 1799386898,
+          "estimated_delivery_date_to": 1799399513,
           "estimated_delivery_time_max": 7,
-          "estimated_delivery_time_min": 1,
-          "estimated_delivery_date_from": 1798868498,
+          "estimated_delivery_time_min": 5,
+          "estimated_delivery_date_from": 1799226531,
           "formatted_fbs_description_text": null
         },
         "is_integrated_channel": true,
@@ -925,21 +1212,11 @@
           "range_max": -1,
           "range_min": -1,
           "price_mask": null,
-          "single_value": 2900000
+          "single_value": 10000000
         },
         "show_shopee_plus_icon": false,
         "channel_promotion_infos": [],
-        "late_delivery_compensation": {
-          "text": "",
-          "type": 1,
-          "amount": 3000000,
-          "coin_cap": 0,
-          "max_coins_cap": null,
-          "is_guaranteed_edt": true,
-          "compensation_amount": {
-            "value": 3000000
-          }
-        },
+        "late_delivery_compensation": null,
         "lowest_bpsf_promotion_rule": null
       },
       "also_available_channel_icon_type": null,
@@ -956,12 +1233,27 @@
         }
       }
     },
-    "promotion_drawer": null,
+    "promotion_drawer": {
+      "shop_vouchers": [],
+      "package_promotion": {
+        "add_on_deal": null,
+        "bundle_deal": null
+      },
+      "platform_vouchers": null,
+      "spl_zero_interest": null,
+      "lowest_price_indicator": null,
+      "affiliate_extra_commission": null
+    },
     "service_entrance": {
       "services": [
         {
           "id": 22,
           "text": "เก็บเงินปลายทาง",
+          "type": null
+        },
+        {
+          "id": 23,
+          "text": "ความคุ้มครองสินค้า",
           "type": null
         }
       ]
@@ -983,11 +1275,56 @@
     "product_attributes": {
       "attrs": [
         {
+          "id": 102325,
+          "url": null,
+          "name": "Gas Tank",
+          "type": 5,
+          "value": "Others",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 102326,
+          "url": null,
+          "name": "Engine",
+          "type": 5,
+          "value": "Others",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
+          "id": 100967,
+          "url": null,
+          "name": "หมายเลขมอก.",
+          "type": 5,
+          "value": "1",
+          "val_id": null,
+          "name_tr": null,
+          "brand_id": null,
+          "full_url": null,
+          "value_tr": null,
+          "brand_option": null,
+          "is_timestamp": null,
+          "item_attribute_type": null
+        },
+        {
           "id": null,
           "url": null,
           "name": "ส่งจาก",
           "type": 6,
-          "value": "จังหวัดนนทบุรี",
+          "value": "จังหวัดสมุทรปราการ",
           "val_id": null,
           "name_tr": null,
           "brand_id": null,
@@ -1012,9 +1349,9 @@
           "is_default_subcat": false
         },
         {
-          "catid": 11045804,
+          "catid": 11045801,
           "no_sub": true,
-          "display_name": "ต้นไม้และเมล็ดพันธุ์",
+          "display_name": "อุปกรณ์จัดสวน",
           "is_default_subcat": false
         }
       ],
@@ -1029,7 +1366,7 @@
     "product_description": {
       "paragraph_list": [
         {
-          "text": "เมล็ดแตงร้าน 20 เมล็ด",
+          "text": "เครื่องปลูกต้นกล้า ***สแตนเลทแท้ ทั้งอัน*** รุ่นใหม่มีตัววัดระยะการปลูก",
           "type": 0,
           "ratio": null,
           "img_id": null,
@@ -1037,10 +1374,122 @@
           "empty_paragraph_count": null
         },
         {
-          "text": "อัตราความงอก80%   ชอบเเดดจัด  ระยะเก็บเกี่ยว 35 วัน ",
+          "text": "ราคานี้พร้อมส่ง",
           "type": 0,
           "ratio": null,
           "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "สามรถปลูกต้นกล้าได้ทุกชนิด",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ไม่ต้องก้ม ไม่ปวดหลัง",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ไม่ต้องตามกลบดินตาม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "ทุ่นแรงได้มาก ประหยัดค่าจ้างคนงาน",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "เป็นสแตนเลททั้งอันไม่ต้องกลัวสนิม",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "น้ำหนักเบาใช้งานง่าย",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": "รุ่นใหม่ มีตัววัดระยะการปลูก",
+          "type": 0,
+          "ratio": null,
+          "img_id": null,
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81ztc-mmik8ikl883z22",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81ztq-mmik8ikl9mofd2",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.948,
+          "img_id": "th-11134208-81ztd-mmik8iklb18v9b",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 0.967,
+          "img_id": "th-11134208-81ztf-mmik8iklcftb53",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81ztf-mmik8ikldudr4d",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1,
+          "img_id": "th-11134208-81zth-mmik8iklf8y7c3",
+          "description_type": 1,
+          "empty_paragraph_count": null
+        },
+        {
+          "text": null,
+          "type": 1,
+          "ratio": 1.089,
+          "img_id": "th-11134208-81ztk-mmik8iklgnin7b",
           "description_type": 1,
           "empty_paragraph_count": null
         }
@@ -1060,16 +1509,16 @@
     "service_name": "scrape_product_details_v2",
     "service_actor": "shopee"
   },
-  "timestamp": "2027-01-01T05:42:00.244536+00:00",
-  "created_at": "2027-01-01T05:41:33",
-  "request_id": "27044153-8b99-461f-9071-83844c7ab1d8",
-  "updated_at": "2027-01-01T05:41:41",
+  "timestamp": "2027-01-01T10:48:21.650982+00:00",
+  "created_at": "2027-01-01T10:41:32",
+  "request_id": "ea8484c2-ae3d-47ac-866a-be3c2e696847",
+  "updated_at": "2027-01-01T10:41:40",
   "reason_data": "product_found",
   "status_code": 200,
   "task_status": "success",
   "elapsed_time": 8.0,
   "request_data": {
-    "url": "https://shopee.co.th/product/9779171/16689902456",
+    "url": "https://shopee.co.th/product/1671287878/53458051043",
     "is_batch_scraping_shopee": true
   }
 }
